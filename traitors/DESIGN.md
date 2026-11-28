@@ -59,7 +59,8 @@ salesman, a 9-cunning strategist, a 1-lying farmer). The names, jobs and towns a
    random order. Most votes is banished; a tie goes to a revote between the tied players; a second tie is broken by the
    engine's random draw (logged).
 6. **Banishment.** The banished player says a last word; then the host reveals their role to everyone.
-7. **Diary room.** Every player gives a short private diary entry (to camera; nobody in the game hears it).
+7. **Diary room.** Five players, drawn at random each day, give a short private diary entry (to camera; nobody in the
+   game hears it). (Five, not everyone: each model turn takes about a minute on this machine.)
 8. **Night.** The Traitors meet in the tower: two rounds of talk, then each names a Faithful to murder. Most votes is
    murdered; a tie is broken by random draw (logged). There is no recruiting in Season 1 (kept simple; said on screen).
 9. **End check.** Faithfuls win when no Traitor is left. Traitors win when they are as many as the Faithfuls.

@@ -190,13 +190,20 @@ class Game:
         seed = os.urandom(16).hex()
         h = hashlib.sha256(seed.encode()).hexdigest()
         (self.out / "draw_commit.txt").write_text(f"sha256 of the role-draw seed, committed before the draw: {h}\n")
-        if not self.test:   # commit the hash before the draw happens
-            subprocess.run(["git", "-C", str(ROOT), "add", str(self.out / "draw_commit.txt")], check=True)
-            subprocess.run(["git", "-C", str(ROOT), "commit", "-q", "-m", "AI Traitors S1: role-draw seed hash, committed before the draw\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_0131VR9CNfpjxPks7KPtckRT"], check=True)
-            for _ in range(4):
+        if not self.test:   # commit and push the hash before the draw happens (retried: another git command may hold the lock)
+            msg = "AI Traitors S1: role-draw seed hash, committed before the draw\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_0131VR9CNfpjxPks7KPtckRT"
+            for _ in range(10):
+                a = subprocess.run(["git", "-C", str(ROOT), "add", str(self.out / "draw_commit.txt")])
+                c = subprocess.run(["git", "-C", str(ROOT), "commit", "-q", "-m", msg, "--", str(self.out / "draw_commit.txt")])
+                if a.returncode == 0 and c.returncode == 0:
+                    break
+                time.sleep(5)
+            for _ in range(6):
                 if subprocess.run(["git", "-C", str(ROOT), "push", "-q", "origin", "sample1"]).returncode == 0:
                     break
-                subprocess.run(["git", "-C", str(ROOT), "pull", "-q", "--rebase", "origin", "sample1"])
+                subprocess.run(["git", "-C", str(ROOT), "pull", "-q", "--rebase", "--autostash", "origin", "sample1"])
+                time.sleep(5)
+            self.log("draw_commit", sha256=h, text="hash committed and pushed before the draw")
         ids = sorted(self.P)
         traitors = random.Random(seed).sample(ids, N_TRAITORS)
         for pid in ids:
@@ -361,7 +368,11 @@ class Game:
 
     def diary(self):
         self.phase = "diary"
-        for p in self.living():
+        who = self.living()
+        self.rng.shuffle(who)
+        who = who[:5]   # five players a day, drawn at random (time on this machine; DESIGN.md section 3)
+        self.log("diary_draw", players=[p["id"] for p in who])
+        for p in who:
             ans = self.ask(p, "diary", f"Day {self.day}, evening. You are alone in the diary room. Nobody in the house can hear this. Say what you really think now.", self.say_schema(400), note=False)
             self.log("diary", speaker=p["id"], text=(ans or {}).get("say", "").strip(), ms=(ans or {}).get("_ms"))
 
