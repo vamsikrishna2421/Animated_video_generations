@@ -1,4 +1,5 @@
 import { Composition } from "remotion";
+import { CastSheet } from "./traitors/CastSheet";
 import { Promo } from "./Promo";
 import timeline from "./timeline.json";
 import { Titles } from "./titles/Titles";
@@ -58,6 +59,7 @@ import { FM_LEN, FumbleMaking, FumbleMakingProps, FumbleSketch, SKETCH_LEN } fro
 
 export const RemotionRoot: React.FC = () => (
   <>
+      <Composition id="TraitorsCast" component={CastSheet} durationInFrames={1} fps={30} width={1920} height={1440} />
     <Composition
       id="MusePromo"
       component={Promo}
