@@ -133,9 +133,14 @@ export const TraitorsEp: React.FC<{ tl: EpTL }> = ({ tl }) => {
         const k0 = seg(lf, 0, 8);
         if (s.kind === "title") {
           sets.title(c, W, H, f);
-          c.textAlign = "center"; c.font = SANS(150, 900); c.fillStyle = "#f8fafc"; c.fillText("AI", W / 2, 700); c.fillStyle = RED; c.fillText("TRAITORS", W / 2, 860);
-          c.font = SANS(52, 900); c.fillStyle = GOLD; c.fillText(s.title ?? "", W / 2, 1000); c.font = SANS(36, 700); c.fillStyle = "#e5e7eb";
-          wrap(c, s.sub ?? "", 900).forEach((t, q) => c.fillText(t, W / 2, 1080 + q * 48)); c.textAlign = "left";
+          tl.cast.forEach((p, i) => {   // the whole cast behind the title, from the first frame
+            const x = 135 + (i % 6) * 162, y = 1300 + Math.floor(i / 6) * 230;
+            c.save(); c.globalAlpha = 0.9; drawAvatar(c, p.avatar, x, y, 0.42, "neutral", r); c.restore();
+            if (s.mark && p.traitor) { c.save(); hood(c, x, y, 0.42); c.restore(); }
+          });
+          c.textAlign = "center"; c.font = SANS(150, 900); c.fillStyle = "#f8fafc"; c.fillText("AI", W / 2, 600); c.fillStyle = RED; c.fillText("TRAITORS", W / 2, 760);
+          c.font = SANS(52, 900); c.fillStyle = GOLD; c.fillText(s.title ?? "", W / 2, 880); c.font = SANS(40, 800); c.fillStyle = "#e5e7eb";
+          wrap(c, s.sub ?? "", 940).forEach((t, q) => c.fillText(t, W / 2, 960 + q * 54)); c.textAlign = "left";
         } else if (s.kind === "intro" && sp) {
           sets.lounge(c, W, H, f);
           drawAvatar(c, sp.avatar, W / 2, 620 + Math.sin(f / 10) * 4, 1.5, speaking ? talkMood(f) : "smile", r);
@@ -143,8 +148,9 @@ export const TraitorsEp: React.FC<{ tl: EpTL }> = ({ tl }) => {
           c.textAlign = "left"; c.font = SANS(fit(c, sp.name, 600, 58, 900), 900); c.fillStyle = "#fff"; c.fillText(sp.name, 100, 1125);
           c.font = SANS(32, 700); c.fillStyle = "#e9d5ff"; c.fillText(`${sp.age} · ${sp.gender} · ${sp.archetype}`, 100, 1172);
           c.font = SANS(32, 800); c.fillStyle = GOLD; c.fillText(`played by ${sp.model} (${sp.maker})`, 100, 1218);
-          Object.entries(sp.traits).forEach(([t, v], q) => { const x = 100 + (q % 4) * 230, y = 1262 + Math.floor(q / 4) * 44; c.font = SANS(24, 700); c.fillStyle = "#cbd5e1"; c.fillText(`${t} ${v}`, x, y); c.fillStyle = sp.avatar.signature; c.fillRect(x, y + 8, v * 18, 6); });
+          Object.entries(sp.traits).forEach(([t, v], q) => { const x = 100 + (q % 4) * 230, y = 1266 + Math.floor(q / 4) * 46; c.font = SANS(28, 800); c.fillStyle = "#e2e8f0"; c.fillText(`${t} ${v}`, x, y); c.fillStyle = sp.avatar.signature; c.fillRect(x, y + 8, v * 18, 7); });
           if (s.n) tag(c, `${s.n} OF ${s.of}`, W - 160, 380, "#1f2937", "#fde68a", 30);
+          if (speaking) subtitle(c, s.text ?? "", lf - (s.sayFrom ?? 0), 0, s.sayFrames ?? s.frames, 1470);
         } else if ((s.kind === "room" || s.kind === "rt" || s.kind === "tower") && s.present) {
           const setName = s.kind === "rt" ? "round_table" : s.kind === "tower" ? "tower" : s.room ?? "lounge";
           (sets[setName] ?? sets.lounge)(c, W, H, f);

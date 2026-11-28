@@ -41,10 +41,17 @@ def speakable(text):
 
 
 def voice(text, v, speed, out_dir):
-    key = hashlib.md5(f"{v}|{speed}|{text}".encode()).hexdigest()[:12]
+    tr = "traitor" in text.lower()
+    key = hashlib.md5(f"{v}|{speed}|{text}{'|ph1' if tr else ''}".encode()).hexdigest()[:12]
     p = out_dir / f"{key}.wav"
     if not p.exists():
-        s, sr = kokoro().create(speakable(text), voice=v, speed=speed, lang="en-us")
+        k = kokoro()
+        if tr:   # American voices flap the t ("traders", in the EP1 review transcript): voice "Traitor" with a hard t
+            ph = k.tokenizer.phonemize(speakable(text), "en-us")
+            ph = ph.replace("tɹˈeɪɾɚ", "tɹˈeɪtɚ").replace("tɹeɪɾɚ", "tɹeɪtɚ")
+            s, sr = k.create(ph, voice=v, speed=speed, lang="en-us", is_phonemes=True)
+        else:
+            s, sr = k.create(speakable(text), voice=v, speed=speed, lang="en-us")
         sf.write(p, s, sr)
     a, sr = sf.read(p)
     return p, len(a) / sr
