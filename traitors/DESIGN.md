@@ -73,8 +73,11 @@ After every phase each player privately updates its own notebook (below). Phases
 - The prompt for any turn is built from: the rules, its card, its role, its notebook, the recent events it witnessed
   (its room's talk, whispers to it, round tables, announcements; older days are kept as its own notebook notes), and the
   question for this turn ("It is your turn at the round table").
-- Answers come back as structured JSON (what it says, whom it whispers to, whom it votes for, its reason) using the
-  model server's JSON-schema mode, so a small model can't break the game's format. Nothing is rewritten; if an answer is
+- Answers come back as structured JSON (what it says, whom it whispers to, whom it votes for, its reason), held to a
+  strict grammar on the model server: fixed fields, a name from the list of living players for votes and whispers, and
+  inside spoken text no curly double quotes, braces or invisible spaces (in the engine test Gemma closed a line with a
+  curly quote and then padded it with invisible spaces until it ran out of room). The grammar limits the format, never
+  the content. Nothing is rewritten; if an answer is
   unusable (empty, wrong name) the engine asks the same contestant once more with the same prompt, then records a pass.
   Every retry and pass is logged.
 
