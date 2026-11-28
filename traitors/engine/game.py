@@ -122,15 +122,23 @@ class Game:
             sys_txt += "\n\nRoles have not been given out yet."
         others = [look(q) for q in self.P.values() if q["alive"] and q["id"] != p["id"]]
         gone = [f for f in self.facts]
-        # what this player witnessed: everything from the current and previous day, plus the public record
-        recent = [line for d, line in p["heard"] if d >= self.day - 1]
+        # what this player witnessed (Season 1 incident 2, patched live at log seq 133): the previous day's round table,
+        # votes, banishment and host lines, the current day in full, capped at the most recent 5,000 characters
+        keep = ("round table", ", vote]", "HOST:", "banishment]")
+        recent = [line for d, line in p["heard"] if d == self.day - 1 and any(k in line for k in keep)] + [line for d, line in p["heard"] if d == self.day]
+        out, total = [], 0
+        for line in reversed(recent):
+            if total + len(line) > 5000:
+                break
+            out.append(line); total += len(line)
+        recent = list(reversed(out))
         u = "THE OTHER PLAYERS STILL IN THE HOUSE (as you see them)\n" + "\n".join(f"- {o}" for o in others)
         if gone:
             u += "\n\nWHAT EVERYONE KNOWS SO FAR\n" + "\n".join(f"- {f}" for f in gone)
         if recent:
-            u += "\n\nWHAT YOU SAW AND HEARD RECENTLY (in order)\n" + "\n".join(recent[-60:])
+            u += "\n\nWHAT YOU SAW AND HEARD RECENTLY (in order)\n" + "\n".join(recent)
         if p["notes"]:
-            u += "\n\nYOUR OWN PRIVATE NOTES (only you can read these)\n" + "\n".join(f"- {n}" for n in p["notes"][-10:])
+            u += "\n\nYOUR OWN PRIVATE NOTES (only you can read these)\n" + "\n".join(f"- {n}" for n in p["notes"][-8:])
         u += f"\n\nNOW (you are {p['name']}): " + turn
         if kind_hint := getattr(self, "_fresh", None):
             u += " " + kind_hint
