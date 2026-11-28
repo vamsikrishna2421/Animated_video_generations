@@ -51,7 +51,7 @@ class Pool:
         for k in keys:
             out = open(os.path.join(log_dir, f"server_{k}.log"), "w")
             cmd = [LLAMA, "serve", "-m", FILES[k](), "--port", str(PORTS[k]), "-c", str(CTX), "-np", "2", "-t", "4",
-                   "-ctk", "q8_0", "-ctv", "q8_0", "--jinja", "--no-repack"]
+                   "-ctk", "q8_0", "-ctv", "q8_0", "--jinja", "--no-repack", "--cache-ram", "0"]
             self.procs[k] = subprocess.Popen(cmd, stdout=out, stderr=subprocess.STDOUT, env=env)
         for k in keys:
             self._wait(k)
