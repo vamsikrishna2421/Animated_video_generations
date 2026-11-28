@@ -1,0 +1,249 @@
+import React from "react";
+import { AbsoluteFill, Audio, Sequence, staticFile, useCurrentFrame } from "remotion";
+import { CrayonCanvas } from "../reel/loop/CrayonCanvas";
+import { Ctx, rng, clamp, seg, easeOut } from "../reel/loop/crayon";
+import { drawAvatar, cloakIcon, AvatarSpec, Mood } from "./avatar";
+
+// AI Traitors: one episode drawn from its timeline (traitors/episodes/build.py writes it from the run's log). Every
+// line on screen is a logged line, verbatim; the pictures only follow the log: who speaks, in which room, who votes for
+// whom, who is murdered or banished. The Traitor mark (cloak + red edge) is an audience-only overlay.
+export type CastP = { id: string; name: string; age: number; gender: string; model: string; maker: string; archetype: string; traits: Record<string, number>; avatar: AvatarSpec; traitor: boolean };
+export type Seg = {
+  kind: string; from: number; frames: number; who?: string; to?: string; text?: string; audio?: string; room?: string; present?: string[];
+  vote?: string; reason?: string; tally?: Record<string, number>; role?: string; title?: string; sub?: string; traitors?: string[]; mark?: boolean;
+  dead?: string[]; sayFrom?: number; sayFrames?: number; n?: number; of?: number; winner?: string;
+};
+export type EpTL = { id: string; episode: number; totalFrames: number; music?: string; cast: CastP[]; segs: Seg[]; lang?: string };
+
+const SANS = (s: number, w = 800) => `${w} ${s}px Arial, "Noto Sans Telugu", sans-serif`;
+const W0 = 1080;
+const RED = "#dc2626", GOLD = "#facc15";
+
+const fit = (c: Ctx, t: string, max: number, size: number, w = 800) => { let s = size; c.font = SANS(s, w); while (c.measureText(t).width > max && s > 18) { s -= 2; c.font = SANS(s, w); } return s; };
+const wrap = (c: Ctx, t: string, max: number) => {
+  const out: string[] = []; let cur = "";
+  t.split(/\s+/).forEach((w) => { const n = cur ? cur + " " + w : w; if (c.measureText(n).width > max && cur) { out.push(cur); cur = w; } else cur = n; });
+  if (cur) out.push(cur); return out;
+};
+const rr = (c: Ctx, x: number, y: number, w: number, h: number, r: number) => { c.beginPath(); c.roundRect(x, y, w, h, r); };
+
+// ---------- sets ----------
+const sets: Record<string, (c: Ctx, W: number, H: number, f: number) => void> = {
+  kitchen: (c, W, H) => {
+    c.fillStyle = "#fde68a"; c.fillRect(0, 0, W, H); c.fillStyle = "#fbbf24"; for (let x = 0; x < W; x += 90) c.fillRect(x, 0, 4, 980);
+    c.fillStyle = "#92400e"; c.fillRect(0, 300, W, 180); c.fillStyle = "#b45309"; for (let x = 20; x < W; x += 180) rr(c, x, 315, 160, 150, 8), c.fill();
+    c.fillStyle = "#78350f"; c.fillRect(0, 1180, W, H - 1180); c.fillStyle = "#e7e5e4"; c.fillRect(0, 1150, W, 40);
+    [270, 810].forEach((x) => { c.strokeStyle = "#451a03"; c.lineWidth = 4; c.beginPath(); c.moveTo(x, 0); c.lineTo(x, 200); c.stroke(); c.fillStyle = "#1f2937"; c.beginPath(); c.moveTo(x - 50, 250); c.lineTo(x - 22, 196); c.lineTo(x + 22, 196); c.lineTo(x + 50, 250); c.closePath(); c.fill(); });
+  },
+  garden: (c, W, H) => {
+    const g = c.createLinearGradient(0, 0, 0, 1000); g.addColorStop(0, "#7dd3fc"); g.addColorStop(1, "#bae6fd"); c.fillStyle = g; c.fillRect(0, 0, W, H);
+    c.fillStyle = "#166534"; [[120, 520, 160], [420, 480, 200], [760, 540, 170], [1000, 500, 150]].forEach(([x, y, r]) => { c.beginPath(); c.arc(x, y, r, 0, 7); c.fill(); });
+    c.fillStyle = "#713f12"; [[120, 600], [420, 600], [760, 620], [1000, 590]].forEach(([x, y]) => c.fillRect(x - 14, y, 28, 260));
+    c.fillStyle = "#4ade80"; c.fillRect(0, 860, W, H - 860); c.fillStyle = "#fef3c7"; for (let x = 0; x < W; x += 60) c.fillRect(x, 820, 12, 100);
+    c.fillStyle = "#fef3c7"; c.fillRect(0, 840, W, 12);
+  },
+  lounge: (c, W, H) => {
+    c.fillStyle = "#4c1d95"; c.fillRect(0, 0, W, H); c.fillStyle = "#5b21b6"; for (let x = 0; x < W; x += 120) c.fillRect(x, 0, 60, 1100);
+    c.fillStyle = "#1e1b4b"; rr(c, 700, 320, 300, 360, 12); c.fill(); c.fillStyle = "#fde68a"; [[760, 400], [880, 460], [940, 380]].forEach(([x, y]) => { c.beginPath(); c.arc(x, y, 6, 0, 7); c.fill(); });
+    c.fillStyle = "#7f1d1d"; rr(c, 60, 1000, 960, 200, 40); c.fill(); c.fillStyle = "#3b0764"; c.fillRect(0, 1180, W, H - 1180);
+    c.fillStyle = "#fbbf24"; c.beginPath(); c.moveTo(160, 340); c.lineTo(240, 340); c.lineTo(270, 430); c.lineTo(130, 430); c.closePath(); c.fill(); c.fillStyle = "#78350f"; c.fillRect(194, 430, 12, 200);
+  },
+  round_table: (c, W, H, f) => {
+    c.fillStyle = "#1c1917"; c.fillRect(0, 0, W, H); c.fillStyle = "#292524"; for (let x = 0; x < W; x += 140) c.fillRect(x, 0, 70, 1200);
+    for (let k = 0; k < 4; k++) { const x = 140 + k * 270; c.fillStyle = "#facc15"; c.globalAlpha = 0.6 + 0.3 * Math.sin(f / 5 + k); c.beginPath(); c.ellipse(x, 230, 10, 18, 0, 0, 7); c.fill(); c.globalAlpha = 1; c.fillStyle = "#fef3c7"; c.fillRect(x - 8, 248, 16, 60); }
+    c.fillStyle = "#78350f"; c.beginPath(); c.ellipse(W / 2, 1180, 600, 170, 0, 0, 7); c.fill(); c.fillStyle = "#92400e"; c.beginPath(); c.ellipse(W / 2, 1160, 560, 140, 0, 0, 7); c.fill();
+    c.fillStyle = "#0c0a09"; c.fillRect(0, 1340, W, H - 1340);
+  },
+  tower: (c, W, H, f) => {
+    c.fillStyle = "#0b0a12"; c.fillRect(0, 0, W, H); c.fillStyle = "#1c1a29";
+    for (let y = 0; y < 1300; y += 70) for (let x = (y / 70) % 2 ? 0 : -60; x < W; x += 120) rr(c, x + 4, y + 4, 112, 62, 6), c.fill();
+    c.fillStyle = "#7f1d1d"; c.fillRect(0, 0, 120, 1300); c.fillRect(W - 120, 0, 120, 1300);
+    for (let k = 0; k < 3; k++) { const x = 300 + k * 240; const fl = 0.7 + 0.3 * Math.sin(f / 3 + k * 2); c.save(); c.globalAlpha = 0.18 * fl; c.fillStyle = "#f97316"; c.beginPath(); c.arc(x, 300, 140, 0, 7); c.fill(); c.restore(); c.fillStyle = "#fbbf24"; c.beginPath(); c.ellipse(x, 290, 9, 16 * fl, 0, 0, 7); c.fill(); c.fillStyle = "#e7e5e4"; c.fillRect(x - 9, 306, 18, 70); }
+    c.fillStyle = "#050409"; c.fillRect(0, 1300, W, H - 1300);
+  },
+  diary: (c, W, H) => {
+    c.fillStyle = "#111827"; c.fillRect(0, 0, W, H);
+    c.save(); const g = c.createRadialGradient(W / 2, 700, 40, W / 2, 700, 700); g.addColorStop(0, "rgba(253,230,138,0.35)"); g.addColorStop(1, "rgba(0,0,0,0)"); c.fillStyle = g; c.fillRect(0, 0, W, H); c.restore();
+    c.fillStyle = "#991b1b"; rr(c, 300, 560, 480, 640, 80); c.fill(); c.fillStyle = "#7f1d1d"; rr(c, 260, 900, 560, 320, 50); c.fill();
+    c.fillStyle = "#030712"; c.fillRect(0, 1300, W, H - 1300);
+  },
+  breakfast: (c, W, H) => {
+    c.fillStyle = "#e0f2fe"; c.fillRect(0, 0, W, H); c.fillStyle = "#bae6fd"; c.fillRect(0, 0, W, 260);
+    c.fillStyle = "#fef3c7"; rr(c, 40, 1040, W - 80, 260, 20); c.fill(); c.fillStyle = "#f8fafc"; [200, 540, 880].forEach((x) => { c.beginPath(); c.ellipse(x, 1120, 90, 30, 0, 0, 7); c.fill(); });
+    c.fillStyle = "#0c4a6e"; c.fillRect(0, 1300, W, H - 1300);
+  },
+  board: (c, W, H) => { c.fillStyle = "#0f0a1a"; c.fillRect(0, 0, W, H); c.fillStyle = "#1e1530"; for (let x = 0; x < W; x += 54) c.fillRect(x, 0, 2, H); },
+  title: (c, W, H, f) => { c.fillStyle = "#06040b"; c.fillRect(0, 0, W, H); for (let k = 0; k < 40; k++) { const r = rng(k); c.fillStyle = `rgba(220,38,38,${0.05 + 0.08 * r()})`; c.beginPath(); c.arc(r() * W, (r() * H + f * (0.5 + r())) % H, 30 + 60 * r(), 0, 7); c.fill(); } },
+};
+
+// ---------- pieces ----------
+const nameCard = (c: Ctx, p: CastP, x: number, y: number, w: number, k: number, mark: boolean, showModel = true) => {
+  if (k <= 0) return;
+  c.save(); c.globalAlpha = clamp(k * 3);
+  const h = showModel ? 104 : 70;
+  c.fillStyle = "rgba(10,8,16,0.88)"; rr(c, x, y, w, h, 14); c.fill();
+  c.fillStyle = p.avatar.signature; rr(c, x, y, 14, h, 6); c.fill();
+  if (mark && p.traitor) { c.strokeStyle = RED; c.lineWidth = 5; rr(c, x, y, w, h, 14); c.stroke(); cloakIcon(c, x + w - 34, y + 36, 0.75); }
+  c.textAlign = "left"; c.font = SANS(fit(c, p.name, w - 90, 40, 900), 900); c.fillStyle = "#fff"; c.fillText(p.name, x + 30, y + 46);
+  if (showModel) { c.font = SANS(fit(c, `${p.model} · ${p.maker}`, w - 90, 26, 700), 700); c.fillStyle = "#fde68a"; c.fillText(`${p.model} · ${p.maker}`, x + 30, y + 86); }
+  c.restore();
+};
+const subtitle = (c: Ctx, text: string, f: number, from: number, frames: number, y = 1400, col = "#fff") => {
+  if (!text) return;
+  c.font = SANS(44, 800);
+  const words = text.split(/\s+/), chunks: string[] = [];
+  let cur = "";
+  words.forEach((w) => { const n = cur ? cur + " " + w : w; if (c.measureText(n).width > 940 || n.split(" ").length > 9) { chunks.push(cur); cur = w; } else cur = n; });
+  if (cur) chunks.push(cur);
+  const lens = chunks.map((s) => s.length), tot = lens.reduce((a, b) => a + b, 0);
+  let acc = 0, idx = chunks.length - 1;
+  for (let i = 0; i < chunks.length; i++) { acc += lens[i]; if ((f - from) / Math.max(1, frames) < acc / tot) { idx = i; break; } }
+  const t = chunks[idx]; c.font = SANS(fit(c, t, 980, 44, 800), 800); const w = c.measureText(t).width;
+  c.fillStyle = "rgba(0,0,0,0.7)"; rr(c, W0 / 2 - w / 2 - 22, y - 50, w + 44, 72, 14); c.fill();
+  c.textAlign = "center"; c.fillStyle = col; c.fillText(t, W0 / 2, y); c.textAlign = "left";
+};
+const tag = (c: Ctx, t: string, x: number, y: number, bg: string, fg = "#fff", size = 34) => {
+  c.font = SANS(size, 900); const w = c.measureText(t).width + 40; c.fillStyle = bg; rr(c, x - w / 2, y - size, w, size * 1.5, 12); c.fill();
+  c.fillStyle = fg; c.textAlign = "center"; c.fillText(t, x, y + size * 0.15); c.textAlign = "left";
+};
+const hood = (c: Ctx, x: number, y: number, s: number) => {   // a Traitor's hood in the tower
+  c.save(); c.translate(x, y); c.scale(s, s); c.fillStyle = "rgba(20,8,12,0.94)";
+  c.beginPath(); c.moveTo(-150, 300); c.quadraticCurveTo(-170, -60, -110, -150); c.quadraticCurveTo(0, -230, 110, -150); c.quadraticCurveTo(170, -60, 150, 300); c.lineTo(100, 300); c.quadraticCurveTo(120, -40, 0, -130); c.quadraticCurveTo(-120, -40, -100, 300); c.closePath(); c.fill(); c.restore();
+};
+const talkMood = (f: number): Mood => (Math.floor(f / 4) % 3 === 0 ? "neutral" : "talk");
+const row = (n: number, y: number, scale: number) => { const span = Math.min(980, n * 260 * scale + 40); return Array.from({ length: n }, (_, i) => [W0 / 2 - span / 2 + (span / n) * (i + 0.5), y] as [number, number]); };
+
+export const TraitorsEp: React.FC<{ tl: EpTL }> = ({ tl }) => {
+  const frame = useCurrentFrame();
+  const cast: Record<string, CastP> = Object.fromEntries(tl.cast.map((p) => [p.id, p]));
+  return (
+    <AbsoluteFill style={{ background: "#000" }}>
+      {tl.music ? <Audio src={staticFile(tl.music)} volume={0.9} /> : null}
+      {tl.segs.filter((s) => s.audio).map((s, i) => (
+        <Sequence key={`a${i}`} from={s.from + (s.sayFrom ?? 0)} durationInFrames={Math.max(1, s.sayFrames ?? s.frames)} layout="none"><Audio src={staticFile(s.audio!)} /></Sequence>
+      ))}
+      <CrayonCanvas grainAmt={0.1} vig={0.4} draw={(c, W, H, f, boil) => {
+        const s = tl.segs.find((q) => f >= q.from && f < q.from + q.frames) ?? tl.segs[tl.segs.length - 1];
+        const r = rng(91 + boil), lf = f - s.from;
+        const P = (id?: string) => (id ? cast[id] : undefined);
+        const sp = P(s.who);
+        const speaking = s.sayFrom !== undefined ? lf >= s.sayFrom && lf < s.sayFrom + (s.sayFrames ?? 0) : true;
+        const mark = s.mark !== false;
+        const k0 = seg(lf, 0, 8);
+        if (s.kind === "title") {
+          sets.title(c, W, H, f);
+          c.textAlign = "center"; c.font = SANS(150, 900); c.fillStyle = "#f8fafc"; c.fillText("AI", W / 2, 700); c.fillStyle = RED; c.fillText("TRAITORS", W / 2, 860);
+          c.font = SANS(52, 900); c.fillStyle = GOLD; c.fillText(s.title ?? "", W / 2, 1000); c.font = SANS(36, 700); c.fillStyle = "#e5e7eb";
+          wrap(c, s.sub ?? "", 900).forEach((t, q) => c.fillText(t, W / 2, 1080 + q * 48)); c.textAlign = "left";
+        } else if (s.kind === "intro" && sp) {
+          sets.lounge(c, W, H, f);
+          drawAvatar(c, sp.avatar, W / 2, 620 + Math.sin(f / 10) * 4, 1.5, speaking ? talkMood(f) : "smile", r);
+          c.fillStyle = "rgba(10,8,16,0.9)"; rr(c, 60, 1050, W - 120, 300, 22); c.fill(); c.fillStyle = sp.avatar.signature; c.fillRect(60, 1050, W - 120, 10);
+          c.textAlign = "left"; c.font = SANS(fit(c, sp.name, 600, 58, 900), 900); c.fillStyle = "#fff"; c.fillText(sp.name, 100, 1125);
+          c.font = SANS(32, 700); c.fillStyle = "#e9d5ff"; c.fillText(`${sp.age} · ${sp.gender} · ${sp.archetype}`, 100, 1172);
+          c.font = SANS(32, 800); c.fillStyle = GOLD; c.fillText(`played by ${sp.model} (${sp.maker})`, 100, 1218);
+          Object.entries(sp.traits).forEach(([t, v], q) => { const x = 100 + (q % 4) * 230, y = 1262 + Math.floor(q / 4) * 44; c.font = SANS(24, 700); c.fillStyle = "#cbd5e1"; c.fillText(`${t} ${v}`, x, y); c.fillStyle = sp.avatar.signature; c.fillRect(x, y + 8, v * 18, 6); });
+          if (s.n) tag(c, `${s.n} OF ${s.of}`, W - 160, 380, "#1f2937", "#fde68a", 30);
+        } else if ((s.kind === "room" || s.kind === "rt" || s.kind === "tower") && s.present) {
+          const setName = s.kind === "rt" ? "round_table" : s.kind === "tower" ? "tower" : s.room ?? "lounge";
+          (sets[setName] ?? sets.lounge)(c, W, H, f);
+          const ids = s.present, many = ids.length > 5;
+          const sc = many ? 0.62 : ids.length > 3 ? 0.8 : 1.0;
+          const pos = many ? [...row(Math.ceil(ids.length / 2), 700, sc), ...row(Math.floor(ids.length / 2), 1000, sc)] : row(ids.length, 900, sc);
+          ids.forEach((id, i) => {
+            const p = P(id); if (!p) return;
+            const me = id === s.who; const [x, y] = pos[i];
+            const z = me ? sc * 1.18 : sc;
+            c.save(); if (!me) c.globalAlpha = 0.72;
+            drawAvatar(c, p.avatar, x, y - (me ? 30 + Math.sin(f / 6) * 4 : 0), z, me && speaking ? talkMood(f) : "neutral", r);
+            if (s.kind === "tower") hood(c, x, y, z);
+            c.restore();
+          });
+          if (s.kind === "tower") tag(c, `THE TOWER · NIGHT ${s.n ?? ""} · TRAITORS ONLY`, W / 2, 380, "#450a0a", "#fecaca", 30);
+          else if (s.kind === "rt") tag(c, `THE ROUND TABLE · DAY ${s.n ?? ""}`, W / 2, 380, "#1c1917", GOLD, 32);
+          else tag(c, `${(s.room ?? "").toUpperCase()} · DAY ${s.n ?? ""}`, W / 2, 380, "rgba(0,0,0,0.65)", "#fff", 30);
+          if (sp) nameCard(c, sp, 60, 1180, 620, k0, mark);
+          if (speaking) subtitle(c, s.text ?? "", lf - (s.sayFrom ?? 0), 0, s.sayFrames ?? s.frames);
+        } else if (s.kind === "whisper" && sp) {
+          sets.lounge(c, W, H, f); c.fillStyle = "rgba(0,0,0,0.55)"; c.fillRect(0, 0, W, H);
+          const to = P(s.to);
+          drawAvatar(c, sp.avatar, 380, 860, 1.05, speaking ? talkMood(f) : "neutral", r);
+          if (to) drawAvatar(c, to.avatar, 760, 900, 0.95, "neutral", r);
+          tag(c, `WHISPER · ${sp.name.split(" ")[0]} → ${to ? to.name.split(" ")[0] : ""}`, W / 2, 380, "#111827", "#c4b5fd", 32);
+          nameCard(c, sp, 60, 1180, 620, k0, mark);
+          if (speaking) subtitle(c, s.text ?? "", lf - (s.sayFrom ?? 0), 0, s.sayFrames ?? s.frames, 1400, "#e9d5ff");
+        } else if (s.kind === "diary" && sp) {
+          sets.diary(c, W, H, f);
+          drawAvatar(c, sp.avatar, W / 2, 760, 1.35, speaking ? talkMood(f) : "neutral", r);
+          tag(c, "DIARY ROOM", W / 2, 380, "#7f1d1d", "#fff", 34);
+          nameCard(c, sp, 60, 1180, 620, k0, mark);
+          if (speaking) subtitle(c, s.text ?? "", lf - (s.sayFrom ?? 0), 0, s.sayFrames ?? s.frames);
+        } else if (s.kind === "host") {
+          const st = s.room ?? "board"; (sets[st] ?? sets.board)(c, W, H, f);
+          const v = P(s.who);
+          if (v) {
+            drawAvatar(c, v.avatar, W / 2, 780, 1.3, s.role === "murder" ? "sad" : "neutral", r);
+            if (s.role === "murder") { c.save(); c.globalAlpha = 0.85 * seg(lf, 6, 16); c.strokeStyle = RED; c.lineWidth = 26; c.beginPath(); c.moveTo(W / 2 - 220, 560); c.lineTo(W / 2 + 220, 1000); c.moveTo(W / 2 + 220, 560); c.lineTo(W / 2 - 220, 1000); c.stroke(); c.restore(); }
+            nameCard(c, v, 60, 1180, 620, k0, mark);
+          }
+          c.fillStyle = "rgba(0,0,0,0.78)"; rr(c, 60, 300, W - 120, 150, 18); c.fill();
+          c.textAlign = "center"; c.font = SANS(fit(c, s.title ?? "", W - 180, 60, 900), 900); c.fillStyle = s.role === "murder" ? "#fca5a5" : GOLD; c.fillText(s.title ?? "", W / 2, 398); c.textAlign = "left";
+          subtitle(c, s.text ?? "", lf - (s.sayFrom ?? 0), 0, s.sayFrames ?? s.frames, 1400, "#fde68a");
+        } else if (s.kind === "vote" && sp) {
+          sets.board(c, W, H, f);
+          tag(c, `THE VOTE · DAY ${s.n ?? ""}`, W / 2, 360, "#1c1917", GOLD, 34);
+          const tally = s.tally ?? {}; const ids = s.present ?? [];
+          ids.forEach((id, i) => {   // the board: every living player with their running count
+            const p = P(id); if (!p) return; const col = i % 3, rowi = Math.floor(i / 3);
+            const x = 70 + col * 320, y = 440 + rowi * 150;
+            c.fillStyle = id === s.vote ? "#7f1d1d" : "#1e1530"; rr(c, x, y, 300, 130, 14); c.fill();
+            if (mark && p.traitor) { c.strokeStyle = RED; c.lineWidth = 4; rr(c, x, y, 300, 130, 14); c.stroke(); cloakIcon(c, x + 272, y + 28, 0.5); }
+            drawAvatar(c, p.avatar, x + 60, y + 52, 0.3, "neutral");
+            c.font = SANS(fit(c, p.name.split(" ")[0], 150, 30, 900), 900); c.fillStyle = "#fff"; c.fillText(p.name.split(" ")[0], x + 120, y + 56);
+            const n = tally[id] ?? 0; for (let q = 0; q < n; q++) { c.fillStyle = GOLD; c.beginPath(); c.arc(x + 132 + q * 26, y + 96, 10, 0, 7); c.fill(); }
+          });
+          const tv = P(s.vote); const yb = 1180;
+          c.fillStyle = "rgba(10,8,16,0.92)"; rr(c, 40, yb - 20, W - 80, 170, 18); c.fill();
+          drawAvatar(c, sp.avatar, 130, yb + 60, 0.42, speaking ? talkMood(f) : "neutral");
+          c.font = SANS(40, 900); c.fillStyle = "#fff"; c.fillText(sp.name.split(" ")[0], 230, yb + 40);
+          c.font = SANS(34, 800); c.fillStyle = "#cbd5e1"; c.fillText("votes for", 230, yb + 90);
+          if (tv) { c.font = SANS(fit(c, tv.name, 460, 52, 900), 900); c.fillStyle = "#fca5a5"; c.fillText(tv.name, 420, yb + 90); }
+          subtitle(c, s.reason ? `"${s.reason}"` : "", lf, 0, s.frames, 1440, "#e5e7eb");
+        } else if (s.kind === "banish" && sp) {
+          sets.round_table(c, W, H, f);
+          drawAvatar(c, sp.avatar, W / 2, 760, 1.35, speaking ? talkMood(f) : "sad", r);
+          tag(c, "BANISHED", W / 2, 380, "#7f1d1d", "#fff", 38);
+          nameCard(c, sp, 60, 1180, 620, k0, mark);
+          if (speaking) subtitle(c, s.text ?? "", lf - (s.sayFrom ?? 0), 0, s.sayFrames ?? s.frames);
+        } else if (s.kind === "reveal" && sp) {
+          sets.round_table(c, W, H, f); c.fillStyle = "rgba(0,0,0,0.6)"; c.fillRect(0, 0, W, H);
+          drawAvatar(c, sp.avatar, W / 2, 700, 1.2, s.role === "traitor" ? "smirk" : "sad", r);
+          const k = seg(lf, 20, 34), z = 1.6 - 0.6 * easeOut(k);
+          if (k > 0) { c.save(); c.translate(W / 2, 1110); c.scale(z, z); c.globalAlpha = clamp(k * 3); c.fillStyle = s.role === "traitor" ? RED : "#0f766e"; rr(c, -360, -90, 720, 160, 22); c.fill();
+            c.textAlign = "center"; c.font = SANS(96, 900); c.fillStyle = "#fff"; c.fillText(s.role === "traitor" ? "TRAITOR" : "FAITHFUL", 0, 30); c.restore(); c.textAlign = "left"; }
+          c.textAlign = "center"; c.font = SANS(44, 800); c.fillStyle = "#e5e7eb"; c.fillText(`${sp.name} was...`, W / 2, 380); c.textAlign = "left";
+        } else if (s.kind === "draw") {
+          sets.tower(c, W, H, f);
+          const ids = tl.cast.map((p) => p.id); const k = seg(lf, 30, 50);
+          ids.forEach((id, i) => {
+            const p = P(id)!; const x = 150 + (i % 4) * 260, y = 560 + Math.floor(i / 4) * 300;
+            const isT = (s.traitors ?? []).includes(id);
+            c.save(); if (k > 0 && !isT) c.globalAlpha = 1 - 0.65 * k;
+            drawAvatar(c, p.avatar, x, y, 0.62, "neutral", r);
+            if (isT && k > 0) { c.globalAlpha = clamp(k * 2); hood(c, x, y, 0.62); c.strokeStyle = RED; c.lineWidth = 6; c.beginPath(); c.arc(x, y + 40, 150, 0, 7); c.stroke(); }
+            c.restore();
+            c.font = SANS(26, 800); c.fillStyle = isT && k > 0 ? "#fca5a5" : "#e5e7eb"; c.textAlign = "center"; c.fillText(p.name.split(" ")[0], x, y + 230); c.textAlign = "left";
+          });
+          tag(c, k > 0.5 ? "THE TRAITORS (only you know)" : "THE DRAW", W / 2, 380, "#450a0a", "#fecaca", 36);
+          subtitle(c, s.text ?? "", lf - (s.sayFrom ?? 0), 0, s.sayFrames ?? s.frames, 1440, "#fde68a");
+        } else if (s.kind === "end") {
+          sets.title(c, W, H, f);
+          c.textAlign = "center"; c.font = SANS(64, 900); c.fillStyle = GOLD; wrap(c, s.title ?? "", 940).forEach((t, q) => c.fillText(t, W / 2, 760 + q * 80));
+          c.font = SANS(40, 700); c.fillStyle = "#e5e7eb"; wrap(c, s.sub ?? "", 940).forEach((t, q) => c.fillText(t, W / 2, 1000 + q * 56)); c.textAlign = "left";
+        }
+        // the series bug
+        c.font = SANS(28, 900); c.fillStyle = "rgba(255,255,255,0.85)"; c.fillText(`AI TRAITORS · EP ${tl.episode}`, 40, 250);
+      }} />
+    </AbsoluteFill>
+  );
+};

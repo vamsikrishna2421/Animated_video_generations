@@ -8,6 +8,26 @@ import subprocess
 import time
 import urllib.request
 
+# A strict grammar for the answers (instead of the server's JSON-schema mode): inside a spoken string, no curly double
+# quotes, braces, non-breaking or zero-width spaces, line breaks or control characters, so a model can't "close" a
+# string with a curly quote and then pad it (Gemma did, in the engine test). Apostrophes and all other text are free.
+STR_CHAR = r'[^"\\\x00-\x1F\x7F\u00A0\u2000-\u200F\u2028\u2029\u201C\u201D{}]'
+
+
+def gbnf(schema):
+    rules = ['ws ::= [ ]?', f'chr ::= {STR_CHAR}']
+    parts = []
+    for i, (k, v) in enumerate(schema["properties"].items()):
+        if "enum" in v:
+            alts = " | ".join(json.dumps(json.dumps(x)) for x in v["enum"])
+            rules.append(f"v{i} ::= {alts}")
+        else:
+            n = int(v.get("maxLength", 300))
+            rules.append(f'v{i} ::= "\\"" chr{{0,{n}}} "\\""')
+        parts.append(f'"\\"{k}\\"" ws ":" ws v{i}')
+    root = 'root ::= "{" ws ' + ' ws "," ws '.join(parts) + ' ws "}"'
+    return "\n".join([root] + rules)
+
 LLAMA = os.environ.get("LLAMA", "/tmp/claude-0/llbuild/bin/llama")
 MDIR = os.environ.get("TRAITORS_MODELS", "/tmp/claude-0/traitors-models")
 FILES = {
@@ -52,8 +72,7 @@ class Pool:
 
     def chat(self, k, slot, messages, schema, seed, max_tokens=220, temperature=0.8):
         body = {"messages": messages, "temperature": temperature, "top_p": 0.95, "seed": seed, "max_tokens": max_tokens,
-                "cache_prompt": True, "id_slot": slot,
-                "response_format": {"type": "json_schema", "json_schema": {"name": "answer", "schema": schema}}}
+                "cache_prompt": True, "id_slot": slot, "grammar": gbnf(schema)}
         req = urllib.request.Request(f"http://127.0.0.1:{PORTS[k]}/v1/chat/completions", data=json.dumps(body).encode(),
                                      headers={"Content-Type": "application/json"})
         t0 = time.time()

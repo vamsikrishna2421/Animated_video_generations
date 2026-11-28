@@ -117,7 +117,7 @@ class Game:
         u += "\n\nNOW: " + turn
         return [{"role": "system", "content": sys_txt}, {"role": "user", "content": u}]
 
-    def ask(self, p, kind, turn, schema, note=True, max_tokens=220):
+    def ask(self, p, kind, turn, schema, note=True, max_tokens=360):
         if note:
             schema = {**schema, "properties": {**schema["properties"], "note": {"type": "string", "maxLength": 240}},
                       "required": schema["required"] + ["note"]}
@@ -126,6 +126,7 @@ class Game:
             seed = self.rng.randrange(1, 2 ** 31)
             self.promptf.write(json.dumps({"seq_next": self.seq + 1, "player": p["id"], "kind": kind, "seed": seed, "messages": msgs}, ensure_ascii=False) + "\n")
             self.promptf.flush()
+            content, finish = "", None
             try:
                 content, finish, ms, usage = self.pool.chat(p["model"], p["slot"], msgs, schema, seed, max_tokens=max_tokens)
                 ans = json.loads(content)
@@ -134,7 +135,7 @@ class Game:
                 ans["_ms"], ans["_tokens"], ans["_retries"] = ms, usage, attempt
                 return ans
             except Exception as e:   # unusable answer: same prompt once more, then a recorded pass
-                self.log("retry", speaker=p["id"], kind=kind, error=f"{type(e).__name__}: {str(e)[:200]}", attempt=attempt)
+                self.log("retry", speaker=p["id"], kind=kind, error=f"{type(e).__name__}: {str(e)[:200]}", attempt=attempt, finish=finish, raw=content[:600])
         self.log("pass", speaker=p["id"], kind=kind, text="(no usable answer after a retry)")
         return None
 
@@ -153,7 +154,7 @@ class Game:
         order = list(self.P.values())
         self.rng.shuffle(order)
         for p in order:
-            ans = self.ask(p, "intro", "You have just arrived at the house with the other players. Introduce yourself to everyone in a few sentences.", self.say_schema(400), max_tokens=240)
+            ans = self.ask(p, "intro", "You have just arrived at the house with the other players. Introduce yourself to everyone in a few sentences.", self.say_schema(400), max_tokens=400)
             text = (ans or {}).get("say", "").strip()
             ev = self.log("intro", speaker=p["id"], text=text, ms=(ans or {}).get("_ms"))
             if text:

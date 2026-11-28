@@ -1,5 +1,7 @@
 import { Composition } from "remotion";
 import { CastSheet } from "./traitors/CastSheet";
+import { TraitorsEp } from "./traitors/TraitorsEp";
+import { episodes as traitorsEps } from "./traitors/eps";
 import { Promo } from "./Promo";
 import timeline from "./timeline.json";
 import { Titles } from "./titles/Titles";
@@ -60,6 +62,9 @@ import { FM_LEN, FumbleMaking, FumbleMakingProps, FumbleSketch, SKETCH_LEN } fro
 export const RemotionRoot: React.FC = () => (
   <>
       <Composition id="TraitorsCast" component={CastSheet} durationInFrames={1} fps={30} width={1920} height={1440} />
+      {traitorsEps.map((tl) => (
+        <Composition key={tl.id} id={`Traitors-${tl.id}`} component={TraitorsEp as unknown as React.FC<Record<string, unknown>>} defaultProps={{ tl }} durationInFrames={tl.totalFrames} fps={30} width={1080} height={1920} />
+      ))}
     <Composition
       id="MusePromo"
       component={Promo}
