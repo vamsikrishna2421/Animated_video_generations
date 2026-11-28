@@ -1,11 +1,132 @@
 {
  "note": "AI Traitors Season 1 edit: which logged events go into each episode (by seq number in traitors/runs/s1/log.jsonl), and how many whole sentences of a line are shown. Nothing here changes a word.",
  "episodes": [
-  {"n": 1, "title": "EPISODE 1 · THE ARRIVAL", "subtitle": "12 contestants. 6 free AI models on one computer. 3 will secretly be Traitors.",
+  {
+   "n": 1,
+   "title": "EPISODE 1 · THE ARRIVAL",
+   "subtitle": "12 contestants. 6 free AI models on one computer. 3 will secretly be Traitors.",
    "host_title": "AI Traitors. Episode one. The arrival.",
-   "seqs": [{"seq": 2, "sentences": 3}, {"seq": 3, "sentences": 3}, {"seq": 4, "sentences": 3}, {"seq": 5, "sentences": 3}, {"seq": 6, "sentences": 3},
-            {"seq": 7, "sentences": 3}, {"seq": 8, "sentences": 3}, {"seq": 9, "sentences": 3}, {"seq": 10, "sentences": 3}, {"seq": 11, "sentences": 3},
-            {"seq": 12, "sentences": 3}, {"seq": 13, "sentences": 3}, 27],
-   "end_card": "Next: the first night in the tower.", "end_sub": "Every line in this show was said by the AI playing that character. Nothing is scripted."}
+   "seqs": [
+    {
+     "seq": 2,
+     "sentences": 3
+    },
+    {
+     "seq": 3,
+     "sentences": 3
+    },
+    {
+     "seq": 4,
+     "sentences": 3
+    },
+    {
+     "seq": 5,
+     "sentences": 3
+    },
+    {
+     "seq": 6,
+     "sentences": 3
+    },
+    {
+     "seq": 7,
+     "sentences": 3
+    },
+    {
+     "seq": 8,
+     "sentences": 3
+    },
+    {
+     "seq": 9,
+     "sentences": 3
+    },
+    {
+     "seq": 10,
+     "sentences": 3
+    },
+    {
+     "seq": 11,
+     "sentences": 3
+    },
+    {
+     "seq": 12,
+     "sentences": 3
+    },
+    {
+     "seq": 13,
+     "sentences": 3
+    },
+    27
+   ],
+   "end_card": "Next: the first night in the tower.",
+   "end_sub": "Every line in this show was said by the AI playing that character. Nothing is scripted."
+  },
+  {
+   "n": 2,
+   "title": "EPISODE 2 · THE FIRST NIGHT",
+   "subtitle": "Three Traitors meet in the tower. One player won't come down for breakfast.",
+   "host_title": "AI Traitors. Episode two. The first night.",
+   "seqs": [
+    {
+     "seq": 29,
+     "sentences": 4
+    },
+    {
+     "seq": 30,
+     "sentences": 3
+    },
+    {
+     "seq": 32,
+     "sentences": 3
+    },
+    38,
+    {
+     "seq": 41,
+     "sentences": 2
+    },
+    {
+     "seq": 43,
+     "sentences": 3
+    },
+    {
+     "seq": 45,
+     "sentences": 3
+    },
+    {
+     "seq": 57,
+     "sentences": 2
+    },
+    {
+     "seq": 63,
+     "sentences": 3
+    },
+    {
+     "seq": 73,
+     "sentences": 2
+    },
+    {
+     "seq": 84,
+     "sentences": 4
+    },
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    112,
+    {
+     "seq": 116,
+     "sentences": 2
+    }
+   ],
+   "end_card": "Two Traitors left. The tower meets again tonight.",
+   "end_sub": "Every line was said by the AI playing that character. Nothing is scripted."
+  }
  ]
 }
