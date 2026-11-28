@@ -1,0 +1,294 @@
+{
+ "season": 0,
+ "note": "TECHNICAL TEST CAST ONLY (not the season): different names, jobs and traits, used to test the engine so the real cast plays exactly once.",
+ "traitors": 2,
+ "models": {
+  "qwen7b": {
+   "label": "Qwen 2.5 7B",
+   "maker": "Alibaba",
+   "file": "Qwen2.5-7B-Instruct-Q4_K_M (split)",
+   "size_gb": 4.7
+  },
+  "llama8b": {
+   "label": "Llama 3.1 8B",
+   "maker": "Meta",
+   "file": "Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf",
+   "size_gb": 4.9
+  },
+  "mistral7b": {
+   "label": "Mistral 7B",
+   "maker": "Mistral AI",
+   "file": "Mistral-7B-Instruct-v0.3-Q4_K_M.gguf",
+   "size_gb": 4.4
+  },
+  "gemma4b": {
+   "label": "Gemma 3 4B",
+   "maker": "Google",
+   "file": "gemma-3-4b-it-Q4_K_M.gguf",
+   "size_gb": 2.5
+  },
+  "phi4mini": {
+   "label": "Phi-4 mini",
+   "maker": "Microsoft",
+   "file": "microsoft_Phi-4-mini-instruct-Q4_K_M.gguf",
+   "size_gb": 2.5
+  },
+  "granite2b": {
+   "label": "Granite 3.3 2B",
+   "maker": "IBM",
+   "file": "granite-3.3-2b-instruct-Q4_K_M.gguf",
+   "size_gb": 1.5
+  }
+ },
+ "trait_names": [
+  "cunning",
+  "trust",
+  "aggression",
+  "observation",
+  "persuasion",
+  "emotion",
+  "lying"
+ ],
+ "cast": [
+  {
+   "id": "rohan",
+   "name": "Rohan Gupta",
+   "age": 24,
+   "gender": "man",
+   "model": "qwen7b",
+   "archetype": "test player",
+   "about": "A test player (works as a teacher).",
+   "traits": {
+    "cunning": 4,
+    "trust": 3,
+    "aggression": 9,
+    "observation": 5,
+    "persuasion": 6,
+    "emotion": 7,
+    "lying": 3
+   },
+   "plays": "Plays the game in their own way.",
+   "avatar": {
+    "skin": "#9c6a45",
+    "hair": "braid",
+    "hair_color": "#140e0a",
+    "signature": "#0d9488",
+    "accessory": "round_glasses"
+   },
+   "voice_en": {
+    "kokoro": "hf_alpha",
+    "speed": 1.0
+   }
+  },
+  {
+   "id": "isha",
+   "name": "Isha Kapoor",
+   "age": 29,
+   "gender": "woman",
+   "model": "llama8b",
+   "archetype": "test player",
+   "about": "A test player (works as a driver).",
+   "traits": {
+    "cunning": 6,
+    "trust": 5,
+    "aggression": 4,
+    "observation": 3,
+    "persuasion": 8,
+    "emotion": 7,
+    "lying": 7
+   },
+   "plays": "Plays the game in their own way.",
+   "avatar": {
+    "skin": "#a8724a",
+    "hair": "curly",
+    "hair_color": "#120c08",
+    "signature": "#eab308",
+    "accessory": "beanie"
+   },
+   "voice_en": {
+    "kokoro": "am_puck",
+    "speed": 1.08
+   }
+  },
+  {
+   "id": "sameer",
+   "name": "Sameer Joshi",
+   "age": 34,
+   "gender": "man",
+   "model": "gemma4b",
+   "archetype": "test player",
+   "about": "A test player (works as a nurse).",
+   "traits": {
+    "cunning": 4,
+    "trust": 7,
+    "aggression": 2,
+    "observation": 3,
+    "persuasion": 7,
+    "emotion": 6,
+    "lying": 6
+   },
+   "plays": "Plays the game in their own way.",
+   "avatar": {
+    "skin": "#b37a50",
+    "hair": "long_wavy_tips",
+    "hair_color": "#2b1a12",
+    "signature": "#06b6d4",
+    "accessory": "sunglasses_on_head"
+   },
+   "voice_en": {
+    "kokoro": "af_nova",
+    "speed": 1.05
+   }
+  },
+  {
+   "id": "nandini",
+   "name": "Nandini Rao",
+   "age": 39,
+   "gender": "woman",
+   "model": "mistral7b",
+   "archetype": "test player",
+   "about": "A test player (works as a clerk).",
+   "traits": {
+    "cunning": 6,
+    "trust": 2,
+    "aggression": 5,
+    "observation": 9,
+    "persuasion": 6,
+    "emotion": 3,
+    "lying": 4
+   },
+   "plays": "Plays the game in their own way.",
+   "avatar": {
+    "skin": "#b07a52",
+    "hair": "buzz_moustache",
+    "hair_color": "#1c1410",
+    "signature": "#dc2626",
+    "accessory": "gold_chain"
+   },
+   "voice_en": {
+    "kokoro": "am_onyx",
+    "speed": 1.0
+   }
+  },
+  {
+   "id": "aditya",
+   "name": "Aditya Bose",
+   "age": 44,
+   "gender": "man",
+   "model": "phi4mini",
+   "archetype": "test player",
+   "about": "A test player (works as a chef).",
+   "traits": {
+    "cunning": 5,
+    "trust": 2,
+    "aggression": 6,
+    "observation": 6,
+    "persuasion": 4,
+    "emotion": 5,
+    "lying": 2
+   },
+   "plays": "Plays the game in their own way.",
+   "avatar": {
+    "skin": "#c9956b",
+    "hair": "high_ponytail",
+    "hair_color": "#1f140e",
+    "signature": "#ec4899",
+    "accessory": "hoop_earrings"
+   },
+   "voice_en": {
+    "kokoro": "af_bella",
+    "speed": 1.05
+   }
+  },
+  {
+   "id": "kavya",
+   "name": "Kavya Pillai",
+   "age": 49,
+   "gender": "woman",
+   "model": "granite2b",
+   "archetype": "test player",
+   "about": "A test player (works as a tailor).",
+   "traits": {
+    "cunning": 2,
+    "trust": 9,
+    "aggression": 1,
+    "observation": 4,
+    "persuasion": 5,
+    "emotion": 9,
+    "lying": 2
+   },
+   "plays": "Plays the game in their own way.",
+   "avatar": {
+    "skin": "#a26d47",
+    "hair": "side_part",
+    "hair_color": "#0b0807",
+    "signature": "#1e3a8a",
+    "accessory": "wristwatch"
+   },
+   "voice_en": {
+    "kokoro": "am_michael",
+    "speed": 1.05
+   }
+  },
+  {
+   "id": "manoj",
+   "name": "Manoj Patil",
+   "age": 54,
+   "gender": "man",
+   "model": "gemma4b",
+   "archetype": "test player",
+   "about": "A test player (works as a pilot).",
+   "traits": {
+    "cunning": 6,
+    "trust": 4,
+    "aggression": 5,
+    "observation": 7,
+    "persuasion": 6,
+    "emotion": 3,
+    "lying": 3
+   },
+   "plays": "Plays the game in their own way.",
+   "avatar": {
+    "skin": "#b98257",
+    "hair": "wavy_grey_streak",
+    "hair_color": "#2a1d16",
+    "signature": "#64748b",
+    "accessory": "chess_brooch"
+   },
+   "voice_en": {
+    "kokoro": "bf_emma",
+    "speed": 0.98
+   }
+  },
+  {
+   "id": "rekha",
+   "name": "Rekha Nair",
+   "age": 59,
+   "gender": "woman",
+   "model": "granite2b",
+   "archetype": "test player",
+   "about": "A test player (works as a vet).",
+   "traits": {
+    "cunning": 5,
+    "trust": 5,
+    "aggression": 1,
+    "observation": 8,
+    "persuasion": 3,
+    "emotion": 4,
+    "lying": 3
+   },
+   "plays": "Plays the game in their own way.",
+   "avatar": {
+    "skin": "#6f4528",
+    "hair": "short_moustache",
+    "hair_color": "#262626",
+    "signature": "#15803d",
+    "accessory": "shoulder_towel"
+   },
+   "voice_en": {
+    "kokoro": "hm_omega",
+    "speed": 0.95
+   }
+  }
+ ]
+}
