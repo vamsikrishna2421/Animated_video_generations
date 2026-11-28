@@ -109,7 +109,8 @@ const accessory = (c: Ctx, a: AvatarSpec) => {
 // The audience-only Traitor mark (Bujji's decision, Nov 27): a small dark cloak icon. Drawn next to a name card.
 export const cloakIcon = (c: Ctx, x: number, y: number, s: number) => {
   c.save(); c.translate(x, y); c.scale(s, s);
-  c.fillStyle = "#1f0a0a"; c.beginPath(); c.moveTo(0, -30); c.quadraticCurveTo(26, -30, 24, 0); c.lineTo(30, 34); c.lineTo(-30, 34); c.lineTo(-24, 0); c.quadraticCurveTo(-26, -30, 0, -30); c.fill();
-  c.fillStyle = "#7f1d1d"; c.beginPath(); c.ellipse(0, -6, 12, 14, 0, 0, 7); c.fill();
+  c.beginPath(); c.moveTo(0, -30); c.quadraticCurveTo(26, -30, 24, 0); c.lineTo(30, 34); c.lineTo(-30, 34); c.lineTo(-24, 0); c.quadraticCurveTo(-26, -30, 0, -30);
+  c.fillStyle = "#b91c1c"; c.fill(); c.strokeStyle = "#fecaca"; c.lineWidth = 4; c.stroke();
+  c.fillStyle = "#1f0a0a"; c.beginPath(); c.ellipse(0, -6, 12, 14, 0, 0, 7); c.fill();
   c.restore();
 };

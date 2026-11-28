@@ -108,10 +108,11 @@ const tag = (c: Ctx, t: string, x: number, y: number, bg: string, fg = "#fff", s
 };
 const hood = (c: Ctx, x: number, y: number, s: number) => {   // a Traitor's hood in the tower
   c.save(); c.translate(x, y); c.scale(s, s); c.fillStyle = "rgba(20,8,12,0.94)";
-  c.beginPath(); c.moveTo(-150, 300); c.quadraticCurveTo(-170, -60, -110, -150); c.quadraticCurveTo(0, -230, 110, -150); c.quadraticCurveTo(170, -60, 150, 300); c.lineTo(100, 300); c.quadraticCurveTo(120, -40, 0, -130); c.quadraticCurveTo(-120, -40, -100, 300); c.closePath(); c.fill(); c.restore();
+  c.beginPath(); c.moveTo(-150, 300); c.quadraticCurveTo(-170, -60, -110, -150); c.quadraticCurveTo(0, -230, 110, -150); c.quadraticCurveTo(170, -60, 150, 300); c.lineTo(100, 300); c.quadraticCurveTo(120, -40, 0, -130); c.quadraticCurveTo(-120, -40, -100, 300); c.closePath(); c.fill();
+  c.strokeStyle = "#b91c1c"; c.lineWidth = 10; c.beginPath(); c.moveTo(-100, 300); c.quadraticCurveTo(-120, -40, 0, -130); c.quadraticCurveTo(120, -40, 100, 300); c.stroke(); c.restore();
 };
 const talkMood = (f: number): Mood => (Math.floor(f / 4) % 3 === 0 ? "neutral" : "talk");
-const row = (n: number, y: number, scale: number) => { const span = Math.min(980, n * 260 * scale + 40); return Array.from({ length: n }, (_, i) => [W0 / 2 - span / 2 + (span / n) * (i + 0.5), y] as [number, number]); };
+const row = (n: number, y: number, scale: number) => { const span = Math.min(1000, n * 340 * scale + 40); return Array.from({ length: n }, (_, i) => [W0 / 2 - span / 2 + (span / n) * (i + 0.5), y] as [number, number]); };
 
 export const TraitorsEp: React.FC<{ tl: EpTL }> = ({ tl }) => {
   const frame = useCurrentFrame();
