@@ -50,6 +50,43 @@ def voice(text, v, speed, out_dir):
     return p, len(a) / sr
 
 
+# The Telugu edition: the contestants keep their own recorded English voices (Telugu subtitles are a translation, marked
+# as such); the host's announcements are spoken in Telugu by one free local Parler voice (Bujji, Nov 28).
+HOST_TE = "Prakash speaks in a deep, calm and dramatic voice, like the host of a TV mystery show, at a moderate pace. The recording is very clear, close-up, studio quality, with no background noise."
+TE_NUM = {1: "వన్", 2: "టూ", 3: "త్రీ", 4: "ఫోర్", 5: "ఫైవ్", 6: "సిక్స్", 7: "సెవెన్"}
+
+
+def host_te(kind, cast, **kw):
+    n = lambda pid: cast[pid].get("name_te", cast[pid]["name"])
+    if kind == "title":
+        return f"ట్రెయిటర్స్. ఎపిసోడ్ {TE_NUM.get(kw['n'], kw['n'])}."
+    if kind == "murder":
+        v = n(kw["victim"])
+        return f"{v}, ఉదయం కిందకి రాలేదు. రాత్రి, ట్రెయిటర్స్ {v} ని చంపేశారు. {v}, ఒక ఫెయిత్‌ఫుల్."
+    if kind == "banish":
+        return f"రౌండ్ టేబుల్, {n(kw['victim'])} ని బయటకు పంపింది."
+    if kind == "reveal":
+        return f"{n(kw['victim'])}, ఒక {'ట్రెయిటర్' if kw['role'] == 'traitor' else 'ఫెయిత్‌ఫుల్'}."
+    if kind == "draw":
+        return "పాత్రలు రహస్యంగా ఎంచుకున్నారు. ముగ్గురు ట్రెయిటర్స్ ఎవరో, చూస్తున్న మనకు మాత్రమే తెలుసు: " + ", ".join(n(x) for x in kw["traitors"]) + "."
+    if kind == "tie":
+        return "ఓట్లు సమానంగా వచ్చాయి: " + ", ".join(n(x) for x in kw["tied"]) + ". మళ్ళీ ఓటింగ్."
+    if kind == "end":
+        return "ఫెయిత్‌ఫుల్స్ గెలిచారు." if kw["winner"] == "faithful" else "ట్రెయిటర్స్ గెలిచారు."
+    return ""
+
+
+def voice_te(text, out_dir):
+    key = hashlib.md5(f"parler|{HOST_TE}|{text}".encode()).hexdigest()[:12]
+    p = out_dir / f"{key}.wav"
+    if not p.exists():
+        sys.path.insert(0, str(ROOT / "pipeline"))
+        from parler_tts_local import say
+        say("te", text, p, voice=HOST_TE, pause=0.2)
+    a, sr = sf.read(p)
+    return p, len(a) / sr
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--run", required=True)
@@ -88,9 +125,19 @@ def main():
         segs, t = [], 0
         speech = []   # (start s, end s) for the music ducking
 
-        def add(kind, text=None, v=None, frames_min=45, **kw):
+        def add(kind, text=None, v=None, frames_min=45, te_host=None, **kw):
             nonlocal t
             seg = {"kind": kind, "from": t, **kw}
+            if a.lang == "te" and v == HOST_VOICE and te_host:   # the host speaks Telugu on the Telugu page
+                text = te_host
+                p, dur = voice_te(text, out_dir)
+                sf_ = round(dur * FPS)
+                seg.update({"audio": f"traitors/{eid}/{p.name}", "sayFrom": LEAD, "sayFrames": sf_, "frames": max(frames_min, LEAD + sf_ + TAIL)})
+                speech.append(((t + LEAD) / FPS, (t + LEAD + sf_) / FPS))
+                seg["text"] = text
+                segs.append(seg)
+                t += seg["frames"]
+                return seg
             if text and v:
                 p, dur = voice(text, v[0], v[1], out_dir)
                 sf_ = round(dur * FPS)
@@ -110,7 +157,7 @@ def main():
         def sub(e):
             return tr_sub.get(str(e["seq"]), e.get("text", ""))
 
-        add("title", ep["host_title"], HOST_VOICE, frames_min=75, title=ep["title"], sub=ep.get("subtitle", ""))
+        add("title", ep["host_title"], HOST_VOICE, frames_min=75, title=ep["title"], sub=ep.get("subtitle", ""), te_host=host_te("title", cast, n=n))
         tally = {}
         for item in ep["seqs"]:
             e = by_seq[item] if isinstance(item, int) else None
@@ -125,13 +172,13 @@ def main():
                 add("diary", e["text"], cv(who), who=who, mark=mark, sub=sub(e))
             elif typ == "draw":
                 names = ", ".join(cast[x]["name"] for x in sorted(draw["traitors"], key=list(cast).index))
-                add("draw", f"The roles have been drawn in secret. Only you, watching, know the three Traitors: {names}.", HOST_VOICE, traitors=draw["traitors"], frames_min=90)
+                add("draw", f"The roles have been drawn in secret. Only you, watching, know the three Traitors: {names}.", HOST_VOICE, traitors=draw["traitors"], frames_min=90, te_host=host_te("draw", cast, traitors=sorted(draw["traitors"], key=list(cast).index)))
             elif typ == "night_say":
                 add("tower", e["text"], cv(who), who=who, present=[x for x in living if x in traitors], n=day + 1, mark=True, sub=sub(e))
             elif typ == "announce":
                 victim = next(x["victim"] for x in evs if x["type"] == "murder" and x["seq"] < e["seq"] and x["day"] == day - 1) if False else None
                 m = next((x for x in reversed(evs[:e["seq"]]) if x["type"] == "murder"), None)
-                add("host", e["text"], HOST_VOICE, who=m["victim"] if m else None, role="murder", room="breakfast", title="MURDERED IN THE NIGHT", mark=mark)
+                add("host", e["text"], HOST_VOICE, who=m["victim"] if m else None, role="murder", room="breakfast", title="MURDERED IN THE NIGHT", mark=mark, te_host=host_te("murder", cast, victim=m["victim"]) if m else None)
             elif typ in ("say",):
                 room = e.get("room")
                 pres = rooms_day.get(day, {}).get(room, living)
@@ -146,20 +193,20 @@ def main():
                 add("vote", cast[tgt]["name"].split(" ")[0] + ".", cv(who), who=who, vote=tgt, reason=tr_sub.get(f"{e['seq']}r", e.get("reason", "")), tally=dict(tally), present=living, n=day, mark=mark, frames_min=75)
             elif typ == "tie":
                 tied = [x for x in cast if cast[x]["name"] in e.get("among", [])]
-                add("host", e["text"], HOST_VOICE, title="A TIE", room="board", present=tied, mark=mark)
+                add("host", e["text"], HOST_VOICE, title="A TIE", room="board", present=tied, mark=mark, te_host=host_te("tie", cast, tied=tied))
             elif typ == "tie_break":
                 add("host", f"{e.get('text', '')} {e.get('result', '')}.", HOST_VOICE, title="THE DRAW", room="board", mark=mark)
             elif typ == "banish":
                 tally = {}
                 lw = next((x for x in evs if x["type"] == "last_word" and x["speaker"] == e["victim"] and x["seq"] > e["seq"]), None)
-                add("host", f"{cast[e['victim']]['name']} has been banished.", HOST_VOICE, who=e["victim"], title="BANISHED", room="round_table", mark=mark)
+                add("host", f"{cast[e['victim']]['name']} has been banished.", HOST_VOICE, who=e["victim"], title="BANISHED", room="round_table", mark=mark, te_host=host_te("banish", cast, victim=e["victim"]))
                 if lw and lw.get("text"):
                     add("banish", lw["text"], cv(e["victim"]), who=e["victim"], mark=mark, sub=sub(lw))
             elif typ == "role_reveal":
                 rv = e["victim"]
-                add("reveal", f"{cast[rv]['name']} was a {'Traitor' if e['role'] == 'traitor' else 'Faithful'}.", HOST_VOICE, who=rv, role=e["role"], frames_min=80, mark=mark)
+                add("reveal", f"{cast[rv]['name']} was a {'Traitor' if e['role'] == 'traitor' else 'Faithful'}.", HOST_VOICE, who=rv, role=e["role"], frames_min=80, mark=mark, te_host=host_te("reveal", cast, victim=rv, role=e["role"]))
             elif typ == "end":
-                add("end", e["text"], HOST_VOICE, title=e["text"], sub=ep.get("end_sub", ""), frames_min=120)
+                add("end", e["text"], HOST_VOICE, title=e["text"], sub=ep.get("end_sub", ""), frames_min=120, te_host=host_te("end", cast, winner=e.get("winner")))
         if ep.get("end_card"):
             add("end", ep["end_card"], HOST_VOICE, title=ep["end_card"], sub=ep.get("end_sub", ""), frames_min=90)
         total = t + 15
