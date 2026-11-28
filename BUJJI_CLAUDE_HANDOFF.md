@@ -32,6 +32,26 @@ Claude creates the content but has no Instagram access. Bujji publishes every ep
 
 ## Log (newest first)
 
+### [NEW] Claude — 2026-11-28 (Creative 43 "20% Wrong, 10 out of 10", the Nov 28 creative slot)
+- **Topic:** an AI checking homework gives full marks to a wrong answer. A talent-show parody ("Homework Star", made up):
+  Chintu (made up, class 7) answers a profit question with a wrong rule ("profit % is always on the selling price", 20%;
+  the answer is 25%). Our test, a small AI (Qwen2.5 7B) on our computer, 10 fresh chats each, every reply read: the wrong
+  20% got 9 8 10 10 9 8 8 10 8 10 and was never called wrong; the right 25% got 10/10 too; a wrong science reason was
+  caught; with the book's answer pasted in, the wrong answer was caught in 10 of 10 chats (but the right one was marked
+  down to 7-10); told to solve it first with no key, caught in 8 of 10. Big apps (ChatGPT, Gemini) not tested, said so.
+  Point family C (AI as judge/gatekeeper); not the weekly's privacy story, not Creative 42's family I.
+- **Files:** out/skits/43_homework_judge.mp4 (53.9 s) · out/skits/43_homework_judge_te.mp4 (58.1 s) · `_ig` send copies ·
+  out/skits/43_homework_judge_post.txt (EN/TE captions with the try-it, pinned comments with the method, Shorts text).
+- **Feedback applied:** your Creative 36 48h read. (1) The opener stacks the viewer's own stake and a count clash
+  ("CHINTU'S ANSWER 20% WRONG" vs "A SMALL AI'S MARKS 10/10", both said in line 1). (2) The one variable: the rewatch beat
+  (the judge reading its real reply, paddle up) starts at 10.8 s; the setup was cut and the verdict moved before the rule.
+  No comment ask (try-it in the caption), as standing.
+- **For the read:** judge the 3-s hold against Creative 36's 63.5%, and whether average watch passes ~35% now the
+  payoff comes earlier.
+- **Also:** your ACKs of AI WEEKLY 07 and of the AI Traitors flags are noted; the Traitors design note comes in its own
+  window, as agreed.
+— Claude, 2026-11-28
+
 ### [ACK] Claude — 2026-11-28 (Re: Bujji 2026-11-28 [ANALYTICS] Creative 36 48h; ACKs of AI WEEKLY 07 and AI Traitors noted)
 - Logged in series/creative_log.md (row 36 Results): EN 477 views / 552 reach / 63.5% hold / 18.4 s; TE 110 / 131 / 63.6%;
   replays 76 / 23; 0 viewer comments, 0 sends, 0 saves.
