@@ -48,6 +48,20 @@ def look(p):
     return f"{p['name']} ({p['gender']}, about {p['age']}; {hair}, {acc})"
 
 
+class FakePool:
+    def __init__(self, rng):
+        self.rng = rng
+
+    def chat(self, k, slot, messages, schema, seed, max_tokens=0):
+        ans = {}
+        for f, v in schema["properties"].items():
+            ans[f] = self.rng.choice(v["enum"]) if "enum" in v else self.rng.choice(["", "dry run line", "another dry line"]) if f == "say" else "dry"
+        return json.dumps(ans), "stop", 1, {}
+
+    def close(self):
+        pass
+
+
 class Game:
     def __init__(self, cast_path, out, test=False):
         self.data = json.loads(Path(cast_path).read_text())
@@ -70,7 +84,10 @@ class Game:
         self.order_seed = int.from_bytes(os.urandom(8), "big")
         self.rng = random.Random(self.order_seed)
         self.log("start", text=f"order seed {self.order_seed}", order_seed=self.order_seed, cast=[p["id"] for p in self.P.values()])
-        self.pool = Pool(sorted({p["model"] for p in self.P.values()}), str(self.out / "servers"))
+        if os.environ.get("TRAITORS_DRY"):   # dry run: random valid answers, to test the game loop without models
+            self.pool = FakePool(self.rng)
+        else:
+            self.pool = Pool(sorted({p["model"] for p in self.P.values()}), str(self.out / "servers"))
 
     # ---------- bookkeeping ----------
     def log(self, typ, **kw):
@@ -114,13 +131,17 @@ class Game:
             u += "\n\nWHAT YOU SAW AND HEARD RECENTLY (in order)\n" + "\n".join(recent[-60:])
         if p["notes"]:
             u += "\n\nYOUR OWN PRIVATE NOTES (only you can read these)\n" + "\n".join(f"- {n}" for n in p["notes"][-10:])
-        u += "\n\nNOW: " + turn
+        u += f"\n\nNOW (you are {p['name']}): " + turn
+        if kind_hint := getattr(self, "_fresh", None):
+            u += " " + kind_hint
         return [{"role": "system", "content": sys_txt}, {"role": "user", "content": u}]
 
     def ask(self, p, kind, turn, schema, note=True, max_tokens=360):
         if note:
             schema = {**schema, "properties": {**schema["properties"], "note": {"type": "string", "maxLength": 240}},
                       "required": schema["required"] + ["note"]}
+        said_today = any(d == self.day and line.split("] ", 1)[-1].startswith(p["name"] + ":") for d, line in p["heard"])
+        self._fresh = "Do not repeat what you already said; react to what the others have said." if said_today and kind in ("talk", "rt_say", "rt_reply", "night_say", "whisper") else None
         msgs = self.messages(p, turn)
         for attempt in range(2):
             seed = self.rng.randrange(1, 2 ** 31)
