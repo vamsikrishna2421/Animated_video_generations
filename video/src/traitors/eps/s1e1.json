@@ -1,0 +1,527 @@
+{
+ "id": "s1e1",
+ "episode": 1,
+ "lang": "en",
+ "totalFrames": 4612,
+ "music": "traitors/s1e1/score.wav",
+ "cast": [
+  {
+   "id": "meera",
+   "name": "Meera Iyer",
+   "age": 34,
+   "gender": "woman",
+   "model": "Qwen 2.5 7B",
+   "maker": "Alibaba",
+   "archetype": "the paranoid detective",
+   "traits": {
+    "cunning": 6,
+    "trust": 2,
+    "aggression": 5,
+    "observation": 9,
+    "persuasion": 6,
+    "emotion": 3,
+    "lying": 4
+   },
+   "avatar": {
+    "skin": "#9c6a45",
+    "hair": "braid",
+    "hair_color": "#140e0a",
+    "signature": "#0d9488",
+    "accessory": "round_glasses"
+   },
+   "traitor": false
+  },
+  {
+   "id": "arjun",
+   "name": "Arjun Rao",
+   "age": 27,
+   "gender": "man",
+   "model": "Llama 3.1 8B",
+   "maker": "Meta",
+   "archetype": "the smooth talker",
+   "traits": {
+    "cunning": 8,
+    "trust": 4,
+    "aggression": 3,
+    "observation": 6,
+    "persuasion": 9,
+    "emotion": 4,
+    "lying": 9
+   },
+   "avatar": {
+    "skin": "#a26d47",
+    "hair": "side_part",
+    "hair_color": "#0b0807",
+    "signature": "#1e3a8a",
+    "accessory": "wristwatch"
+   },
+   "traitor": false
+  },
+  {
+   "id": "lakshmi",
+   "name": "Lakshmi Devi",
+   "age": 58,
+   "gender": "woman",
+   "model": "Gemma 3 4B",
+   "maker": "Google",
+   "archetype": "the over-trusting empath",
+   "traits": {
+    "cunning": 2,
+    "trust": 9,
+    "aggression": 1,
+    "observation": 4,
+    "persuasion": 5,
+    "emotion": 9,
+    "lying": 2
+   },
+   "avatar": {
+    "skin": "#8d5a3b",
+    "hair": "grey_bun",
+    "hair_color": "#9ca3af",
+    "signature": "#f59e0b",
+    "accessory": "jasmine_flowers"
+   },
+   "traitor": false
+  },
+  {
+   "id": "vikram",
+   "name": "Vikram Singh",
+   "age": 41,
+   "gender": "man",
+   "model": "Mistral 7B",
+   "maker": "Mistral AI",
+   "archetype": "the loud accuser",
+   "traits": {
+    "cunning": 4,
+    "trust": 3,
+    "aggression": 9,
+    "observation": 5,
+    "persuasion": 6,
+    "emotion": 7,
+    "lying": 3
+   },
+   "avatar": {
+    "skin": "#b07a52",
+    "hair": "buzz_moustache",
+    "hair_color": "#1c1410",
+    "signature": "#dc2626",
+    "accessory": "gold_chain"
+   },
+   "traitor": true
+  },
+  {
+   "id": "ananya",
+   "name": "Ananya Sharma",
+   "age": 22,
+   "gender": "woman",
+   "model": "Phi-4 mini",
+   "maker": "Microsoft",
+   "archetype": "the quiet observer",
+   "traits": {
+    "cunning": 5,
+    "trust": 5,
+    "aggression": 1,
+    "observation": 8,
+    "persuasion": 3,
+    "emotion": 4,
+    "lying": 3
+   },
+   "avatar": {
+    "skin": "#c08a5f",
+    "hair": "bob",
+    "hair_color": "#1a1210",
+    "signature": "#8b5cf6",
+    "accessory": "headphones"
+   },
+   "traitor": false
+  },
+  {
+   "id": "kabir",
+   "name": "Kabir Sethi",
+   "age": 30,
+   "gender": "man",
+   "model": "Granite 3.3 2B",
+   "maker": "IBM",
+   "archetype": "the joker",
+   "traits": {
+    "cunning": 4,
+    "trust": 7,
+    "aggression": 2,
+    "observation": 3,
+    "persuasion": 7,
+    "emotion": 6,
+    "lying": 6
+   },
+   "avatar": {
+    "skin": "#a8724a",
+    "hair": "curly",
+    "hair_color": "#120c08",
+    "signature": "#eab308",
+    "accessory": "beanie"
+   },
+   "traitor": false
+  },
+  {
+   "id": "farah",
+   "name": "Farah Siddiqui",
+   "age": 45,
+   "gender": "woman",
+   "model": "Llama 3.1 8B",
+   "maker": "Meta",
+   "archetype": "the strategist",
+   "traits": {
+    "cunning": 9,
+    "trust": 3,
+    "aggression": 4,
+    "observation": 7,
+    "persuasion": 7,
+    "emotion": 2,
+    "lying": 6
+   },
+   "avatar": {
+    "skin": "#b98257",
+    "hair": "wavy_grey_streak",
+    "hair_color": "#2a1d16",
+    "signature": "#64748b",
+    "accessory": "chess_brooch"
+   },
+   "traitor": false
+  },
+  {
+   "id": "raghav",
+   "name": "Raghav Menon",
+   "age": 63,
+   "gender": "man",
+   "model": "Qwen 2.5 7B",
+   "maker": "Alibaba",
+   "archetype": "the grumpy veteran",
+   "traits": {
+    "cunning": 5,
+    "trust": 2,
+    "aggression": 6,
+    "observation": 6,
+    "persuasion": 4,
+    "emotion": 5,
+    "lying": 2
+   },
+   "avatar": {
+    "skin": "#7c4a2d",
+    "hair": "bald_white_beard",
+    "hair_color": "#e5e7eb",
+    "signature": "#4d7c0f",
+    "accessory": "flat_cap"
+   },
+   "traitor": true
+  },
+  {
+   "id": "tanvi",
+   "name": "Tanvi Desai",
+   "age": 29,
+   "gender": "woman",
+   "model": "Mistral 7B",
+   "maker": "Mistral AI",
+   "archetype": "the people-pleaser",
+   "traits": {
+    "cunning": 3,
+    "trust": 7,
+    "aggression": 2,
+    "observation": 4,
+    "persuasion": 5,
+    "emotion": 8,
+    "lying": 5
+   },
+   "avatar": {
+    "skin": "#c9956b",
+    "hair": "high_ponytail",
+    "hair_color": "#1f140e",
+    "signature": "#ec4899",
+    "accessory": "hoop_earrings"
+   },
+   "traitor": false
+  },
+  {
+   "id": "daniel",
+   "name": "Daniel D'Souza",
+   "age": 37,
+   "gender": "man",
+   "model": "Gemma 3 4B",
+   "maker": "Google",
+   "archetype": "the rule lawyer",
+   "traits": {
+    "cunning": 6,
+    "trust": 4,
+    "aggression": 5,
+    "observation": 7,
+    "persuasion": 6,
+    "emotion": 3,
+    "lying": 3
+   },
+   "avatar": {
+    "skin": "#9a6440",
+    "hair": "short_stubble",
+    "hair_color": "#17100b",
+    "signature": "#7f1d1d",
+    "accessory": "tie"
+   },
+   "traitor": false
+  },
+  {
+   "id": "zoya",
+   "name": "Zoya Mirza",
+   "age": 25,
+   "gender": "woman",
+   "model": "Granite 3.3 2B",
+   "maker": "IBM",
+   "archetype": "the influencer",
+   "traits": {
+    "cunning": 6,
+    "trust": 5,
+    "aggression": 4,
+    "observation": 3,
+    "persuasion": 8,
+    "emotion": 7,
+    "lying": 7
+   },
+   "avatar": {
+    "skin": "#b37a50",
+    "hair": "long_wavy_tips",
+    "hair_color": "#2b1a12",
+    "signature": "#06b6d4",
+    "accessory": "sunglasses_on_head"
+   },
+   "traitor": true
+  },
+  {
+   "id": "bhaskar",
+   "name": "Bhaskar Naidu",
+   "age": 50,
+   "gender": "man",
+   "model": "Phi-4 mini",
+   "maker": "Microsoft",
+   "archetype": "the steady farmer",
+   "traits": {
+    "cunning": 3,
+    "trust": 6,
+    "aggression": 2,
+    "observation": 5,
+    "persuasion": 3,
+    "emotion": 4,
+    "lying": 1
+   },
+   "avatar": {
+    "skin": "#6f4528",
+    "hair": "short_moustache",
+    "hair_color": "#262626",
+    "signature": "#15803d",
+    "accessory": "shoulder_towel"
+   },
+   "traitor": false
+  }
+ ],
+ "segs": [
+  {
+   "kind": "title",
+   "from": 0,
+   "title": "EPISODE 1 · THE ARRIVAL",
+   "sub": "12 contestants. 6 free AI models on one computer. 3 will secretly be Traitors.",
+   "audio": "traitors/s1e1/893241b84372.wav",
+   "sayFrom": 6,
+   "sayFrames": 119,
+   "frames": 135,
+   "text": "12 contestants. 6 free AI models on one computer. 3 will secretly be Traitors."
+  },
+  {
+   "kind": "intro",
+   "from": 135,
+   "who": "vikram",
+   "n": 1,
+   "of": 12,
+   "mark": false,
+   "sub": "Evening, folks! I'm Vikram Singh, the gym owner from Delhi. You know, where the muscle meets the mind. …",
+   "audio": "traitors/s1e1/68e77760934f.wav",
+   "sayFrom": 6,
+   "sayFrames": 177,
+   "frames": 193,
+   "text": "Evening, folks! I'm Vikram Singh, the gym owner from Delhi. You know, where the muscle meets the mind. …"
+  },
+  {
+   "kind": "intro",
+   "from": 328,
+   "who": "raghav",
+   "n": 2,
+   "of": 12,
+   "mark": false,
+   "sub": "Good evening, everyone. I am Raghav Menon, a retired railway station master from Kochi. I trust timetables more than people, so if anyone is ever late, let me know. …",
+   "audio": "traitors/s1e1/9beddfe1c40f.wav",
+   "sayFrom": 6,
+   "sayFrames": 350,
+   "frames": 366,
+   "text": "Good evening, everyone. I am Raghav Menon, a retired railway station master from Kochi. I trust timetables more than people, so if anyone is ever late, let me know. …"
+  },
+  {
+   "kind": "intro",
+   "from": 694,
+   "who": "tanvi",
+   "n": 3,
+   "of": 12,
+   "mark": false,
+   "sub": "Hello everyone, I am Tanvi Desai, a wedding planner from Ahmedabad. I am here to ensure this game goes smoothly. Let's all work together to find the Traitors among us and ensure a peaceful and enjoyable experience for everyone.",
+   "audio": "traitors/s1e1/bdb1a6f9cf80.wav",
+   "sayFrom": 6,
+   "sayFrames": 443,
+   "frames": 459,
+   "text": "Hello everyone, I am Tanvi Desai, a wedding planner from Ahmedabad. I am here to ensure this game goes smoothly. Let's all work together to find the Traitors among us and ensure a peaceful and enjoyable experience for everyone."
+  },
+  {
+   "kind": "intro",
+   "from": 1153,
+   "who": "farah",
+   "n": 4,
+   "of": 12,
+   "mark": false,
+   "sub": "Hello, everyone. I'm Farah Siddiqui, a chess coach from Hyderabad. I'm here to bring a little strategy and calm to our game. …",
+   "audio": "traitors/s1e1/a4f9d816f807.wav",
+   "sayFrom": 6,
+   "sayFrames": 223,
+   "frames": 239,
+   "text": "Hello, everyone. I'm Farah Siddiqui, a chess coach from Hyderabad. I'm here to bring a little strategy and calm to our game. …"
+  },
+  {
+   "kind": "intro",
+   "from": 1392,
+   "who": "lakshmi",
+   "n": 5,
+   "of": 12,
+   "mark": false,
+   "sub": "Good evening, everyone. My name is Lakshmi Devi. I’m a retired headmistress from Vijayawada. …",
+   "audio": "traitors/s1e1/3db3867e2e24.wav",
+   "sayFrom": 6,
+   "sayFrames": 179,
+   "frames": 195,
+   "text": "Good evening, everyone. My name is Lakshmi Devi. I’m a retired headmistress from Vijayawada. …"
+  },
+  {
+   "kind": "intro",
+   "from": 1587,
+   "who": "zoya",
+   "n": 6,
+   "of": 12,
+   "mark": false,
+   "sub": "Hello everyone, I'm Zoya Mirza. I run a popular fashion vlog from Lucknow, showcasing the vibrant styles of our city. I love dressing up and being the center of attention, but I also know how to read a crowd, and I'm pretty good at spotting the unspoken. …",
+   "audio": "traitors/s1e1/0fa91cf35349.wav",
+   "sayFrom": 6,
+   "sayFrames": 409,
+   "frames": 425,
+   "text": "Hello everyone, I'm Zoya Mirza. I run a popular fashion vlog from Lucknow, showcasing the vibrant styles of our city. I love dressing up and being the center of attention, but I also know how to read a crowd, and I'm pretty good at spotting the unspoken. …"
+  },
+  {
+   "kind": "intro",
+   "from": 2012,
+   "who": "kabir",
+   "n": 7,
+   "of": 12,
+   "mark": false,
+   "sub": "Alright, alright, alright! First off, let me introduce myself. I'm Kabir Sethi, the stand-up comedian from Mumbai. …",
+   "audio": "traitors/s1e1/e3fc51d19899.wav",
+   "sayFrom": 6,
+   "sayFrames": 226,
+   "frames": 242,
+   "text": "Alright, alright, alright! First off, let me introduce myself. I'm Kabir Sethi, the stand-up comedian from Mumbai. …"
+  },
+  {
+   "kind": "intro",
+   "from": 2254,
+   "who": "ananya",
+   "n": 8,
+   "of": 12,
+   "mark": false,
+   "sub": "Hello everyone, I'm Ananya Sharma, a final-year statistics student from Pune. I've always been fascinated by numbers and patterns, and I'm eager to observe and analyze this game. Let's see who we have here!",
+   "audio": "traitors/s1e1/2494d2d71aad.wav",
+   "sayFrom": 6,
+   "sayFrames": 610,
+   "frames": 626,
+   "text": "Hello everyone, I'm Ananya Sharma, a final-year statistics student from Pune. I've always been fascinated by numbers and patterns, and I'm eager to observe and analyze this game. Let's see who we have here!"
+  },
+  {
+   "kind": "intro",
+   "from": 2880,
+   "who": "arjun",
+   "n": 9,
+   "of": 12,
+   "mark": false,
+   "sub": "Hey everyone, I'm Arjun Rao, a software sales guy from Bengaluru. I'm here to, uh, bring a bit of business acumen to our little group, and maybe help us all work together to figure out who the Traitors are. Nice to meet you all!",
+   "audio": "traitors/s1e1/72708d5cfde5.wav",
+   "sayFrom": 6,
+   "sayFrames": 465,
+   "frames": 481,
+   "text": "Hey everyone, I'm Arjun Rao, a software sales guy from Bengaluru. I'm here to, uh, bring a bit of business acumen to our little group, and maybe help us all work together to figure out who the Traitors are. Nice to meet you all!"
+  },
+  {
+   "kind": "intro",
+   "from": 3361,
+   "who": "bhaskar",
+   "n": 10,
+   "of": 12,
+   "mark": false,
+   "sub": "Hello everyone, I'm Bhaskar Naidu. I come from a small village near Nuzvid, where we grow mangoes. I've been patient my whole life, and I value honesty and kindness. …",
+   "audio": "traitors/s1e1/573803c1b1ac.wav",
+   "sayFrom": 6,
+   "sayFrames": 336,
+   "frames": 352,
+   "text": "Hello everyone, I'm Bhaskar Naidu. I come from a small village near Nuzvid, where we grow mangoes. I've been patient my whole life, and I value honesty and kindness. …"
+  },
+  {
+   "kind": "intro",
+   "from": 3713,
+   "who": "daniel",
+   "n": 11,
+   "of": 12,
+   "mark": false,
+   "sub": "Evening, everyone. Daniel D'Souza here. I’m a lawyer from Goa – specialising in evidence, naturally. …",
+   "audio": "traitors/s1e1/a3b11bbbe0a6.wav",
+   "sayFrom": 6,
+   "sayFrames": 215,
+   "frames": 231,
+   "text": "Evening, everyone. Daniel D'Souza here. I’m a lawyer from Goa – specialising in evidence, naturally. …"
+  },
+  {
+   "kind": "intro",
+   "from": 3944,
+   "who": "meera",
+   "n": 12,
+   "of": 12,
+   "mark": false,
+   "sub": "Good evening, everyone. I'm Meera Iyer, a fraud investigator from Chennai. I read claims for a living and I always find holes in stories. …",
+   "audio": "traitors/s1e1/73a32cbe50c7.wav",
+   "sayFrom": 6,
+   "sayFrames": 279,
+   "frames": 295,
+   "text": "Good evening, everyone. I'm Meera Iyer, a fraud investigator from Chennai. I read claims for a living and I always find holes in stories. …"
+  },
+  {
+   "kind": "draw",
+   "from": 4239,
+   "traitors": [
+    "vikram",
+    "raghav",
+    "zoya"
+   ],
+   "audio": "traitors/s1e1/a1fee1fbb944.wav",
+   "sayFrom": 6,
+   "sayFrames": 237,
+   "frames": 253,
+   "text": "The roles have been drawn in secret. Only you, watching, know the three Traitors: Vikram Singh, Raghav Menon, Zoya Mirza."
+  },
+  {
+   "kind": "end",
+   "from": 4492,
+   "title": "Next: the first night in the tower.",
+   "sub": "Every line in this show was said by the AI playing that character. Nothing is scripted.",
+   "audio": "traitors/s1e1/980516555327.wav",
+   "sayFrom": 6,
+   "sayFrames": 89,
+   "frames": 105,
+   "text": "Every line in this show was said by the AI playing that character. Nothing is scripted."
+  }
+ ]
+}
