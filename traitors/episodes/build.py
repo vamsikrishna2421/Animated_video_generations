@@ -145,7 +145,8 @@ def main():
                 tally[tgt] = tally.get(tgt, 0) + 1
                 add("vote", cast[tgt]["name"].split(" ")[0] + ".", cv(who), who=who, vote=tgt, reason=tr_sub.get(f"{e['seq']}r", e.get("reason", "")), tally=dict(tally), present=living, n=day, mark=mark, frames_min=75)
             elif typ == "tie":
-                add("host", e["text"], HOST_VOICE, title="A TIE", room="board", mark=mark)
+                tied = [x for x in cast if cast[x]["name"] in e.get("among", [])]
+                add("host", e["text"], HOST_VOICE, title="A TIE", room="board", present=tied, mark=mark)
             elif typ == "tie_break":
                 add("host", f"{e.get('text', '')} {e.get('result', '')}.", HOST_VOICE, title="THE DRAW", room="board", mark=mark)
             elif typ == "banish":

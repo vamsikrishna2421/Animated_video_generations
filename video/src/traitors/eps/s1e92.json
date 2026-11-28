@@ -1,0 +1,495 @@
+{
+ "id": "s1e92",
+ "episode": 92,
+ "lang": "en",
+ "totalFrames": 4224,
+ "music": "traitors/s1e92/score.wav",
+ "cast": [
+  {
+   "id": "rohan",
+   "name": "Rohan Gupta",
+   "age": 24,
+   "gender": "man",
+   "model": "Qwen 2.5 7B",
+   "maker": "Alibaba",
+   "archetype": "test player",
+   "traits": {
+    "cunning": 4,
+    "trust": 3,
+    "aggression": 9,
+    "observation": 5,
+    "persuasion": 6,
+    "emotion": 7,
+    "lying": 3
+   },
+   "avatar": {
+    "skin": "#9c6a45",
+    "hair": "braid",
+    "hair_color": "#140e0a",
+    "signature": "#0d9488",
+    "accessory": "round_glasses"
+   },
+   "traitor": false
+  },
+  {
+   "id": "isha",
+   "name": "Isha Kapoor",
+   "age": 29,
+   "gender": "woman",
+   "model": "Llama 3.1 8B",
+   "maker": "Meta",
+   "archetype": "test player",
+   "traits": {
+    "cunning": 6,
+    "trust": 5,
+    "aggression": 4,
+    "observation": 3,
+    "persuasion": 8,
+    "emotion": 7,
+    "lying": 7
+   },
+   "avatar": {
+    "skin": "#a8724a",
+    "hair": "curly",
+    "hair_color": "#120c08",
+    "signature": "#eab308",
+    "accessory": "beanie"
+   },
+   "traitor": false
+  },
+  {
+   "id": "sameer",
+   "name": "Sameer Joshi",
+   "age": 34,
+   "gender": "man",
+   "model": "Gemma 3 4B",
+   "maker": "Google",
+   "archetype": "test player",
+   "traits": {
+    "cunning": 4,
+    "trust": 7,
+    "aggression": 2,
+    "observation": 3,
+    "persuasion": 7,
+    "emotion": 6,
+    "lying": 6
+   },
+   "avatar": {
+    "skin": "#b37a50",
+    "hair": "long_wavy_tips",
+    "hair_color": "#2b1a12",
+    "signature": "#06b6d4",
+    "accessory": "sunglasses_on_head"
+   },
+   "traitor": false
+  },
+  {
+   "id": "nandini",
+   "name": "Nandini Rao",
+   "age": 39,
+   "gender": "woman",
+   "model": "Mistral 7B",
+   "maker": "Mistral AI",
+   "archetype": "test player",
+   "traits": {
+    "cunning": 6,
+    "trust": 2,
+    "aggression": 5,
+    "observation": 9,
+    "persuasion": 6,
+    "emotion": 3,
+    "lying": 4
+   },
+   "avatar": {
+    "skin": "#b07a52",
+    "hair": "buzz_moustache",
+    "hair_color": "#1c1410",
+    "signature": "#dc2626",
+    "accessory": "gold_chain"
+   },
+   "traitor": false
+  },
+  {
+   "id": "aditya",
+   "name": "Aditya Bose",
+   "age": 44,
+   "gender": "man",
+   "model": "Phi-4 mini",
+   "maker": "Microsoft",
+   "archetype": "test player",
+   "traits": {
+    "cunning": 5,
+    "trust": 2,
+    "aggression": 6,
+    "observation": 6,
+    "persuasion": 4,
+    "emotion": 5,
+    "lying": 2
+   },
+   "avatar": {
+    "skin": "#c9956b",
+    "hair": "high_ponytail",
+    "hair_color": "#1f140e",
+    "signature": "#ec4899",
+    "accessory": "hoop_earrings"
+   },
+   "traitor": false
+  },
+  {
+   "id": "kavya",
+   "name": "Kavya Pillai",
+   "age": 49,
+   "gender": "woman",
+   "model": "Granite 3.3 2B",
+   "maker": "IBM",
+   "archetype": "test player",
+   "traits": {
+    "cunning": 2,
+    "trust": 9,
+    "aggression": 1,
+    "observation": 4,
+    "persuasion": 5,
+    "emotion": 9,
+    "lying": 2
+   },
+   "avatar": {
+    "skin": "#a26d47",
+    "hair": "side_part",
+    "hair_color": "#0b0807",
+    "signature": "#1e3a8a",
+    "accessory": "wristwatch"
+   },
+   "traitor": true
+  },
+  {
+   "id": "manoj",
+   "name": "Manoj Patil",
+   "age": 54,
+   "gender": "man",
+   "model": "Gemma 3 4B",
+   "maker": "Google",
+   "archetype": "test player",
+   "traits": {
+    "cunning": 6,
+    "trust": 4,
+    "aggression": 5,
+    "observation": 7,
+    "persuasion": 6,
+    "emotion": 3,
+    "lying": 3
+   },
+   "avatar": {
+    "skin": "#b98257",
+    "hair": "wavy_grey_streak",
+    "hair_color": "#2a1d16",
+    "signature": "#64748b",
+    "accessory": "chess_brooch"
+   },
+   "traitor": false
+  },
+  {
+   "id": "rekha",
+   "name": "Rekha Nair",
+   "age": 59,
+   "gender": "woman",
+   "model": "Granite 3.3 2B",
+   "maker": "IBM",
+   "archetype": "test player",
+   "traits": {
+    "cunning": 5,
+    "trust": 5,
+    "aggression": 1,
+    "observation": 8,
+    "persuasion": 3,
+    "emotion": 4,
+    "lying": 3
+   },
+   "avatar": {
+    "skin": "#6f4528",
+    "hair": "short_moustache",
+    "hair_color": "#262626",
+    "signature": "#15803d",
+    "accessory": "shoulder_towel"
+   },
+   "traitor": true
+  }
+ ],
+ "segs": [
+  {
+   "kind": "title",
+   "from": 0,
+   "title": "TEST · DAY 1",
+   "sub": "engine test cast, not the season",
+   "audio": "traitors/s1e92/1421d5ff76c2.wav",
+   "sayFrom": 6,
+   "sayFrames": 78,
+   "frames": 94,
+   "text": "engine test cast, not the season"
+  },
+  {
+   "kind": "room",
+   "from": 94,
+   "who": "rohan",
+   "room": "kitchen",
+   "present": [
+    "sameer",
+    "kavya",
+    "rohan",
+    "rekha"
+   ],
+   "n": 1,
+   "mark": true,
+   "sub": "I couldn't help but notice how everyone seemed a bit off during introductions. Isha was a bit too eager, Sameer was unusually observant, and Nandini seemed more straightforward than the rest. Let's keep our guard up, shall we?",
+   "audio": "traitors/s1e92/5e4f9f4920a6.wav",
+   "sayFrom": 6,
+   "sayFrames": 394,
+   "frames": 410,
+   "text": "I couldn't help but notice how everyone seemed a bit off during introductions. Isha was a bit too eager, Sameer was unusually observant, and Nandini seemed more straightforward than the rest. Let's keep our guard up, shall we?"
+  },
+  {
+   "kind": "room",
+   "from": 504,
+   "who": "aditya",
+   "room": "garden",
+   "present": [
+    "manoj",
+    "nandini",
+    "aditya"
+   ],
+   "n": 1,
+   "mark": true,
+   "sub": "Hello, Manoj. Nice to see you, too. Have you met anyone interesting so far? And Nandini, how's the clinic going?",
+   "audio": "traitors/s1e92/ed62127d55cb.wav",
+   "sayFrom": 6,
+   "sayFrames": 219,
+   "frames": 235,
+   "text": "Hello, Manoj. Nice to see you, too. Have you met anyone interesting so far? And Nandini, how's the clinic going?"
+  },
+  {
+   "kind": "whisper",
+   "from": 739,
+   "who": "manoj",
+   "to": "nandini",
+   "n": 1,
+   "mark": true,
+   "sub": "Good morning, Nandini. That was a very direct observation about Isha’s absence. It’s unsettling, certainly. Perhaps we could talk about what we’re looking for in this game? Just trying to understand how everyone else is approaching things.",
+   "audio": "traitors/s1e92/4b8eebad9ebe.wav",
+   "sayFrom": 6,
+   "sayFrames": 395,
+   "frames": 411,
+   "text": "Good morning, Nandini. That was a very direct observation about Isha’s absence. It’s unsettling, certainly. Perhaps we could talk about what we’re looking for in this game? Just trying to understand how everyone else is approaching things."
+  },
+  {
+   "kind": "rt",
+   "from": 1150,
+   "who": "rekha",
+   "present": [
+    "rohan",
+    "sameer",
+    "nandini",
+    "aditya",
+    "kavya",
+    "manoj",
+    "rekha"
+   ],
+   "n": 1,
+   "mark": true,
+   "sub": "Friends, I've been observing the dynamics of our group closely. Isha Kapoor's untimely absence during breakfast has left us with many unanswered questions. It's clear that someone among us has been eliminated. Manoj, Sameer, and Rohan seem a bit too eager or hesitant during introductions. Their backgrounds are intriguing, but we must be cautious. Nandini's p",
+   "audio": "traitors/s1e92/c6e243d09b1c.wav",
+   "sayFrom": 6,
+   "sayFrames": 671,
+   "frames": 687,
+   "text": "Friends, I've been observing the dynamics of our group closely. Isha Kapoor's untimely absence during breakfast has left us with many unanswered questions. It's clear that someone among us has been eliminated. Manoj, Sameer, and Rohan seem a bit too eager or hesitant during introductions. Their backgrounds are intriguing, but we must be cautious. Nandini's p"
+  },
+  {
+   "kind": "rt",
+   "from": 1837,
+   "who": "rekha",
+   "present": [
+    "rohan",
+    "sameer",
+    "nandini",
+    "aditya",
+    "kavya",
+    "manoj",
+    "rekha"
+   ],
+   "n": 1,
+   "mark": true,
+   "sub": "Friends, I've been keeping an eye on each of you, and while Nandini seems trustworthy, her buzz cut is a red flag. It's unusual for someone of her profession. I believe we need to be cautious, especially with those who seem too eager or hesitant, like Manoj, Sameer, and Rohan. Their backgrounds are intriguing, but we must tread carefully. Let's ensure our gu",
+   "audio": "traitors/s1e92/f670d0edc5ea.wav",
+   "sayFrom": 6,
+   "sayFrames": 660,
+   "frames": 676,
+   "text": "Friends, I've been keeping an eye on each of you, and while Nandini seems trustworthy, her buzz cut is a red flag. It's unusual for someone of her profession. I believe we need to be cautious, especially with those who seem too eager or hesitant, like Manoj, Sameer, and Rohan. Their backgrounds are intriguing, but we must tread carefully. Let's ensure our gu"
+  },
+  {
+   "kind": "vote",
+   "from": 2513,
+   "who": "rohan",
+   "vote": "aditya",
+   "reason": "His confidence and the fact that he has a unique look with the high ponytail and hoop earrings make him a bit suspicious.",
+   "tally": {
+    "aditya": 1
+   },
+   "present": [
+    "rohan",
+    "sameer",
+    "nandini",
+    "aditya",
+    "kavya",
+    "manoj",
+    "rekha"
+   ],
+   "n": 1,
+   "mark": true,
+   "audio": "traitors/s1e92/a19cac77a10c.wav",
+   "sayFrom": 6,
+   "sayFrames": 31,
+   "frames": 75,
+   "text": "Aditya."
+  },
+  {
+   "kind": "vote",
+   "from": 2588,
+   "who": "kavya",
+   "vote": "manoj",
+   "reason": "His pilot background could be a liability, potentially enabling a quick escape if things go south.",
+   "tally": {
+    "aditya": 1,
+    "manoj": 1
+   },
+   "present": [
+    "rohan",
+    "sameer",
+    "nandini",
+    "aditya",
+    "kavya",
+    "manoj",
+    "rekha"
+   ],
+   "n": 1,
+   "mark": true,
+   "audio": "traitors/s1e92/579309e61951.wav",
+   "sayFrom": 6,
+   "sayFrames": 31,
+   "frames": 75,
+   "text": "Manoj."
+  },
+  {
+   "kind": "vote",
+   "from": 2663,
+   "who": "sameer",
+   "vote": "manoj",
+   "reason": "His pilot background feels like a deliberate misdirection – a way to blend in and avoid scrutiny. I don’t trust someone who’s trying so hard to appear casual.",
+   "tally": {
+    "aditya": 1,
+    "manoj": 2
+   },
+   "present": [
+    "rohan",
+    "sameer",
+    "nandini",
+    "aditya",
+    "kavya",
+    "manoj",
+    "rekha"
+   ],
+   "n": 1,
+   "mark": true,
+   "audio": "traitors/s1e92/71279d75694a.wav",
+   "sayFrom": 6,
+   "sayFrames": 32,
+   "frames": 75,
+   "text": "Manoj."
+  },
+  {
+   "kind": "host",
+   "from": 2738,
+   "title": "A TIE",
+   "room": "board",
+   "mark": true,
+   "audio": "traitors/s1e92/0da4047a4d76.wav",
+   "sayFrom": 6,
+   "sayFrames": 155,
+   "frames": 171,
+   "text": "The vote is tied between Manoj Patil and Rohan Gupta. Revote."
+  },
+  {
+   "kind": "vote",
+   "from": 2909,
+   "who": "rekha",
+   "vote": "manoj",
+   "reason": "His pilot background could be a liability, potentially enabling a quick escape if things go south. It's best to eliminate this potential escape route.",
+   "tally": {
+    "aditya": 1,
+    "manoj": 3
+   },
+   "present": [
+    "rohan",
+    "sameer",
+    "nandini",
+    "aditya",
+    "kavya",
+    "manoj",
+    "rekha"
+   ],
+   "n": 1,
+   "mark": true,
+   "audio": "traitors/s1e92/f19b6535778a.wav",
+   "sayFrom": 6,
+   "sayFrames": 35,
+   "frames": 75,
+   "text": "Manoj."
+  },
+  {
+   "kind": "host",
+   "from": 2984,
+   "who": "manoj",
+   "title": "BANISHED",
+   "room": "round_table",
+   "mark": true,
+   "audio": "traitors/s1e92/0b73ac02e7b3.wav",
+   "sayFrom": 6,
+   "sayFrames": 82,
+   "frames": 98,
+   "text": "Manoj Patil has been banished."
+  },
+  {
+   "kind": "banish",
+   "from": 3082,
+   "who": "manoj",
+   "mark": true,
+   "sub": "Well, this was… unexpected. It seems I wasn't as perceptive as I thought. I genuinely enjoyed meeting you all, though I suspect I spent a little too much time staring. Perhaps I misread the room. It’s been… a fascinating experience. I’m Manoj Patil, and I was a Traitor.",
+   "audio": "traitors/s1e92/e157ac9e1419.wav",
+   "sayFrom": 6,
+   "sayFrames": 471,
+   "frames": 487,
+   "text": "Well, this was… unexpected. It seems I wasn't as perceptive as I thought. I genuinely enjoyed meeting you all, though I suspect I spent a little too much time staring. Perhaps I misread the room. It’s been… a fascinating experience. I’m Manoj Patil, and I was a Traitor."
+  },
+  {
+   "kind": "reveal",
+   "from": 3569,
+   "who": "manoj",
+   "role": "faithful",
+   "mark": true,
+   "audio": "traitors/s1e92/4c15c7a64ddb.wav",
+   "sayFrom": 6,
+   "sayFrames": 83,
+   "frames": 99,
+   "text": "Manoj Patil was a Faithful."
+  },
+  {
+   "kind": "diary",
+   "from": 3668,
+   "who": "nandini",
+   "mark": true,
+   "sub": "Isha's death has shaken me. I must remain vigilant and continue observing the others carefully. Rekha's sudden suggestion to banish Nandini is concerning, but I believe it's best to maintain a low profile for now. I need to find a way to build trust with the others while staying focused on figuring out who the Traitors are.",
+   "audio": "traitors/s1e92/8c2fcb685645.wav",
+   "sayFrom": 6,
+   "sayFrames": 525,
+   "frames": 541,
+   "text": "Isha's death has shaken me. I must remain vigilant and continue observing the others carefully. Rekha's sudden suggestion to banish Nandini is concerning, but I believe it's best to maintain a low profile for now. I need to find a way to build trust with the others while staying focused on figuring out who the Traitors are."
+  }
+ ]
+}

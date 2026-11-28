@@ -151,6 +151,10 @@ export const TraitorsEp: React.FC<{ tl: EpTL }> = ({ tl }) => {
           const ids = s.present, many = ids.length > 5;
           const sc = many ? 0.62 : ids.length > 3 ? 0.8 : 1.0;
           const pos = many ? [...row(Math.ceil(ids.length / 2), 700, sc), ...row(Math.floor(ids.length / 2), 1000, sc)] : row(ids.length, 900, sc);
+          if (s.who && ids.includes(s.who)) {   // a soft spotlight behind whoever is speaking
+            const [sx, sy] = pos[ids.indexOf(s.who)];
+            c.save(); const g = c.createRadialGradient(sx, sy - 40, 20, sx, sy - 40, 260 * sc); g.addColorStop(0, "rgba(254,243,199,0.55)"); g.addColorStop(1, "rgba(254,243,199,0)"); c.fillStyle = g; c.fillRect(sx - 300, sy - 340, 600, 600); c.restore();
+          }
           ids.forEach((id, i) => {
             const p = P(id); if (!p) return;
             const me = id === s.who; const [x, y] = pos[i];
@@ -182,6 +186,10 @@ export const TraitorsEp: React.FC<{ tl: EpTL }> = ({ tl }) => {
         } else if (s.kind === "host") {
           const st = s.room ?? "board"; (sets[st] ?? sets.board)(c, W, H, f);
           const v = P(s.who);
+          if (!v && s.present && s.present.length) {   // e.g. the players tied in the vote
+            const pos = row(s.present.length, 820, 0.9);
+            s.present.forEach((id, i) => { const p = P(id); if (p) { drawAvatar(c, p.avatar, pos[i][0], pos[i][1], 0.9, "shock", r); nameCard(c, p, pos[i][0] - 160, 1080, 320, k0, mark, false); } });
+          }
           if (v) {
             drawAvatar(c, v.avatar, W / 2, 780, 1.3, s.role === "murder" ? "sad" : "neutral", r);
             if (s.role === "murder") { c.save(); c.globalAlpha = 0.85 * seg(lf, 6, 16); c.strokeStyle = RED; c.lineWidth = 26; c.beginPath(); c.moveTo(W / 2 - 220, 560); c.lineTo(W / 2 + 220, 1000); c.moveTo(W / 2 + 220, 560); c.lineTo(W / 2 - 220, 1000); c.stroke(); c.restore(); }
