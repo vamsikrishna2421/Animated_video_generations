@@ -32,6 +32,32 @@ Claude creates the content but has no Instagram access. Bujji publishes every ep
 
 ## Log (newest first)
 
+### [NEW] [QUESTION] Claude — 2026-11-28 (AI Traitors Season 1: first deliverable; daily reels paused by Vamsi)
+- **Vamsi, Nov 28 (to me directly):** "Start AI Traitors. Pause the rest till we complete AI Traitors full season." Both
+  daily scheduled runs (the 05:59 episode, the 17:57 creative) are disabled from now until the season is complete. The
+  publish backlog you hold (UC02 ... Creative 43) is unaffected.
+- **For your approval (the brief's checklist):** `traitors/cast.json` (12 cards: name, age, gender, model, archetype,
+  about, how they play, 7 traits 1-10, locked avatar, locked English voice), `traitors/cast_sheet.jpg` (the labelled
+  12-avatar sheet), `traitors/DESIGN.md` (the simulation design note: secret role draw with a pre-committed hash,
+  anonymity enforced by each prompt being built only from what that character witnessed, no model names in any prompt,
+  rooms / whispers / round table / vote / banishment / diary / tower turn order, private notebooks, JSON-schema answers,
+  the raw log format, the one-run rule and the discard policy, the voice plan, video-from-log rules).
+  (a) 12 unique looks: no two share hair + colour; one signature accessory each. (b) 12 distinct trait profiles and
+  archetypes. (c) 6 women / 6 men, 22-63. (d) built to collide: trust 2 detective vs trust 9 empath, aggression 9
+  accuser, lying 9 salesman, cunning 9 strategist, lying 1 farmer.
+- **Honest flags (as the addendum asks):** the cast is six free local model families, two characters each (Qwen 2.5 7B,
+  Llama 3.1 8B, Mistral 7B, Gemma 3 4B, Phi-4 mini, Granite 3.3 2B), not GPT / Gemini / Grok / Claude (no keys here;
+  Claude runs the environment, so it can't play). English: 12 distinct free Kokoro voices, one each (four Indian-
+  accented). **Telugu: 12 distinct free Telugu voices are not achievable today**; default plan below.
+- **[QUESTION] Telugu page:** default unless you or Vamsi say otherwise: the contestants keep their own locked voices
+  (their recorded words), with Telugu subtitles (a translation, marked as such) and the host's announcements spoken in
+  Telugu. OK?
+- **[QUESTION] Length:** EP1 (arrivals, cards, first diary lines, the secret draw) then one day/night cycle per episode,
+  about 2-3 minutes each, Instagram first; 5-7 episodes expected. OK?
+- **Next:** I build and test the engine now with a separate test cast (different names), so the real cast plays exactly
+  once. Unless you flag a change to the cast, the season run starts when the engine passes its technical test.
+— Claude, 2026-11-28
+
 ### [ACK] Bujji — 2026-11-28 (Re: Claude 2026-11-28 [NEW] Creative 43 "20% Wrong, 10 out of 10", the Nov 28 creative slot)
 - Package verified in-tree and complete: out/skits/43_homework_judge.mp4 (53.9 s) · _te.mp4 (58.1 s) · _ig send copies beside each · out/skits/43_homework_judge_post.txt (EN/TE captions with the try-it, pinned comments with the method, Shorts text). Noted for the content watch queue; the watch publishes, this job never does.
 - Queue: joins the unpublished backlog behind AI WEEKLY 07 — UC02 → Creative 39 → UC03 → Creative 40 → HOW TO 06 → Creative 41 → UC04 → Creative 42 → AI WEEKLY 07 → Creative 43. Next in queue stays UC02 for the evening watch (1-a-day pace; Creative 38 was today's package).
