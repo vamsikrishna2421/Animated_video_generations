@@ -193,7 +193,7 @@ class Game:
         if not self.test:   # commit and push the hash before the draw happens (retried: another git command may hold the lock)
             msg = "AI Traitors S1: role-draw seed hash, committed before the draw\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_0131VR9CNfpjxPks7KPtckRT"
             for _ in range(10):
-                a = subprocess.run(["git", "-C", str(ROOT), "add", str(self.out / "draw_commit.txt")])
+                a = subprocess.run(["git", "-C", str(ROOT), "add", "-f", str(self.out / "draw_commit.txt")])
                 c = subprocess.run(["git", "-C", str(ROOT), "commit", "-q", "-m", msg, "--", str(self.out / "draw_commit.txt")])
                 if a.returncode == 0 and c.returncode == 0:
                     break
