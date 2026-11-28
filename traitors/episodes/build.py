@@ -87,6 +87,23 @@ def voice_te(text, out_dir):
     return p, len(a) / sr
 
 
+SENT = re.compile(r"(?<=[.!?])[\"'\u2019\u201d)]*\s+")
+
+
+def cut(text, sentences=None):
+    """Editing by length only (DESIGN.md section 8): keep the first `sentences` sentences, verbatim; a line the length
+    cap cut mid-word ends at its last full sentence. Either way a shortened line is marked with an ellipsis."""
+    text = (text or "").strip()
+    parts = [p for p in SENT.split(text) if p]
+    trimmed = False
+    if parts and not re.search(r"[.!?][\"'\u2019\u201d)]*$", parts[-1]) and len(parts) > 1:
+        parts = parts[:-1]; trimmed = True   # the cap's cut-off fragment
+    if sentences and len(parts) > sentences:
+        parts = parts[:sentences]; trimmed = True
+    out = " ".join(parts)
+    return (out + " …") if trimmed else out
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--run", required=True)
@@ -155,19 +172,22 @@ def main():
             return (vv["kokoro"], vv["speed"])
 
         def sub(e):
-            return tr_sub.get(str(e["seq"]), e.get("text", ""))
+            return tr_sub.get(str(e["seq"]), cut(e.get("text", "")) if e.get("text") else "")
 
         add("title", ep["host_title"], HOST_VOICE, frames_min=75, title=ep["title"], sub=ep.get("subtitle", ""), te_host=host_te("title", cast, n=n))
         tally = {}
         for item in ep["seqs"]:
-            e = by_seq[item] if isinstance(item, int) else None
+            spec_i = item if isinstance(item, dict) else {"seq": item}
+            e = dict(by_seq[spec_i["seq"]]) if spec_i["seq"] in by_seq else None
             if e is None:
                 continue
+            if e.get("text") and e["type"] not in ("announce", "tie", "tie_break", "end", "role_reveal", "banish", "draw"):
+                e["text"] = cut(e["text"], spec_i.get("sentences"))
             typ, who, day = e["type"], e.get("speaker"), e.get("day")
             living = alive_at[e["seq"]]
             mark = bool(traitors) and e["seq"] > (draw["seq"] if draw else 10 ** 9)
             if typ == "intro":
-                add("intro", e["text"], cv(who), who=who, n=ep["seqs"].index(item) + 1, of=len(cast), mark=False, sub=sub(e))
+                add("intro", e["text"], cv(who), who=who, n=sum(1 for x in ep["seqs"][:ep["seqs"].index(item) + 1] if by_seq.get(x["seq"] if isinstance(x, dict) else x, {}).get("type") == "intro"), of=len(cast), mark=False, sub=sub(e))
             elif typ == "diary":
                 add("diary", e["text"], cv(who), who=who, mark=mark, sub=sub(e))
             elif typ == "draw":
@@ -201,7 +221,7 @@ def main():
                 lw = next((x for x in evs if x["type"] == "last_word" and x["speaker"] == e["victim"] and x["seq"] > e["seq"]), None)
                 add("host", f"{cast[e['victim']]['name']} has been banished.", HOST_VOICE, who=e["victim"], title="BANISHED", room="round_table", mark=mark, te_host=host_te("banish", cast, victim=e["victim"]))
                 if lw and lw.get("text"):
-                    add("banish", lw["text"], cv(e["victim"]), who=e["victim"], mark=mark, sub=sub(lw))
+                    add("banish", cut(lw["text"]), cv(e["victim"]), who=e["victim"], mark=mark, sub=sub(lw))
             elif typ == "role_reveal":
                 rv = e["victim"]
                 add("reveal", f"{cast[rv]['name']} was a {'Traitor' if e['role'] == 'traitor' else 'Faithful'}.", HOST_VOICE, who=rv, role=e["role"], frames_min=80, mark=mark, te_host=host_te("reveal", cast, victim=rv, role=e["role"]))
