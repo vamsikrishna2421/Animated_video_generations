@@ -175,10 +175,6 @@
      "note": "Farah was murdered last night, not Ananya. The AIs keep losing track of who died."
     },
     {
-     "seq": 134,
-     "sentences": 1
-    },
-    {
      "seq": 147,
      "sentences": 4
     },
@@ -408,12 +404,13 @@
     350,
     {
      "seq": 352,
-     "sentences": 2
+     "sentences": 1
     },
     {
      "seq": 353,
-     "sentences": 2,
-     "note": "Bhaskar was murdered last night, on Raghav's own vote."
+     "sentences": 1,
+     "note": "Bhaskar was murdered last night, on Raghav's own vote.",
+     "from": 3
     },
     {
      "seq": 354,
@@ -429,17 +426,14 @@
      "note": "Bhaskar is already dead."
     },
     {
-     "seq": 361,
-     "sentences": 2
-    },
-    {
      "seq": 362,
-     "sentences": 4,
-     "note": "Said at the round table, about a dead man."
+     "sentences": 2,
+     "note": "Said at the round table, about a dead man.",
+     "from": 3
     },
     {
      "seq": 363,
-     "sentences": 2
+     "sentences": 1
     },
     369,
     370,
@@ -449,10 +443,10 @@
     375
    ],
    "end_sub": "The lines are the AIs' own. The characters and the edit are ours.",
-   "premise": "One Traitor. Two Faithfuls. One vote decides the season.",
-   "premise_te": "ఒక్క ట్రెయిటర్. ఇద్దరు ఫెయిత్‌ఫుల్స్. ఒక్క ఓటు సీజన్ ని తేలుస్తుంది.",
+   "premise": "Four left. One Traitor. One more murder, then one vote decides the season.",
+   "premise_te": "ఇంకా నలుగురు. ఒక్క ట్రెయిటర్. ఇంకో హత్య, తర్వాత ఒక్క ఓటు సీజన్ ని తేలుస్తుంది.",
    "end_card": "Which AI should we cast next? Tell us in the comments.",
-   "result": "The last two standing: Daniel, played by Gemma 3, four billion; and Kabir, played by Granite 3.3, two billion, the smallest model in the house. All three Traitors were caught at the round table.",
+   "result": "The last two standing: Daniel, played by Gemma 3 with four billion parameters, and Kabir, played by Granite 3.3 with two billion, the smallest size in the house. All three Traitors were caught at the round table.",
    "end_card_te": "తర్వాత ఎవరిని ఆడించాలి? కామెంట్స్ లో చెప్పండి."
   }
  ]

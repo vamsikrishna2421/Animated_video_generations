@@ -110,6 +110,8 @@ def make_score(dur, speech, hits, seed=1, drops=(), ticks=(), night=(), stings=(
         ramp[a:] = 1 + 0.8 * np.minimum(1, (np.arange(len(out) - a) / SR) / 12.0)
         out[:len(ramp)] *= ramp[:len(out)]
         for k in np.arange(max(0, lift - 12), dur, 0.25):
+            if any(d - 1.15 <= k <= d for d in drops):
+                continue   # keep the silent beat silent
             b0 = int(k * SR); L = int(0.08 * SR)
             if b0 + L < len(out):
                 tt = np.arange(L) / SR

@@ -140,18 +140,20 @@ export const TraitorsEp: React.FC<{ tl: EpTL }> = ({ tl }) => {
         const k0 = seg(lf, 0, 8);
         if (s.kind === "title") {
           sets.title(c, W, H, f);
+          const rise = 1 - easeOut(seg(lf, 0, 18));
           tl.cast.forEach((p, i) => {   // the whole cast behind the title, from the first frame
-            const x = 135 + (i % 6) * 162, y = 1300 + Math.floor(i / 6) * 230;
+            const x = 135 + (i % 6) * 162, y = 1300 + Math.floor(i / 6) * 230 + rise * (260 + (i % 6) * 40);
             const out = (s.dead ?? []).includes(p.id);
             c.save(); c.globalAlpha = out ? 0.28 : 0.9; drawAvatar(c, p.avatar, x, y, 0.42, "neutral", r); c.restore();
             if (s.mark && p.traitor && !out) { c.save(); hood(c, x, y, 0.42); c.restore(); }
             if (out) { c.save(); c.strokeStyle = "rgba(220,38,38,0.8)"; c.lineWidth = 8; c.beginPath(); c.moveTo(x - 50, y - 40); c.lineTo(x + 50, y + 60); c.moveTo(x + 50, y - 40); c.lineTo(x - 50, y + 60); c.stroke(); c.restore(); }
           });
           if ((s.dead ?? []).length) tag(c, `${tl.cast.length - (s.dead ?? []).length} LEFT · RED HOOD = TRAITOR`, W / 2, 1220, "#450a0a", "#fecaca", 30);
-          else c.save(), c.font = SANS(30, 800), c.fillStyle = "#fde68a", c.textAlign = "center", c.fillText("12 free AI models · one computer · no script", W / 2, 1210), c.restore();
+          else c.save(), c.font = SANS(30, 800), c.fillStyle = "#fde68a", c.textAlign = "center", c.fillText("12 free AI models · one computer · unscripted lines", W / 2, 1210), c.restore();
+          c.save(); const zz = 1 + 0.5 * rise; c.translate(W / 2, 680); c.scale(zz, zz); c.translate(-W / 2, -680);
           c.textAlign = "center"; c.font = SANS(150, 900); c.fillStyle = "#f8fafc"; c.fillText("AI", W / 2, 600); c.fillStyle = RED; c.fillText("TRAITORS", W / 2, 760);
           c.font = SANS(52, 900); c.fillStyle = GOLD; c.fillText(s.title ?? "", W / 2, 880); c.font = SANS(40, 800); c.fillStyle = "#e5e7eb";
-          wrap(c, s.text ?? "", 940).forEach((t, q) => c.fillText(t, W / 2, 970 + q * 54)); c.textAlign = "left";
+          wrap(c, s.text ?? "", 940).forEach((t, q) => c.fillText(t, W / 2, 970 + q * 54)); c.textAlign = "left"; c.restore();
         } else if (s.kind === "hush") {
           (sets[s.room ?? "board"] ?? sets.board)(c, W, H, f);
           c.fillStyle = `rgba(0,0,0,${0.92 - 0.35 * seg(lf, 0, s.frames)})`; c.fillRect(0, 0, W, H);
@@ -167,7 +169,7 @@ export const TraitorsEp: React.FC<{ tl: EpTL }> = ({ tl }) => {
             c.font = SANS(fit(c, p.model, 400, 40, 900), 900); c.fillStyle = GOLD; c.fillText(p.model, x, 962); c.restore(); c.textAlign = "left";
           });
           c.textAlign = "center"; c.font = SANS(40, 900); c.fillStyle = "#fca5a5"; c.fillText("THE TRAITORS, ALL BANISHED", W / 2, 1050); c.textAlign = "left";
-          (s.traitors ?? []).forEach((id, i) => {
+          [...(s.traitors ?? [])].sort((a, b) => ((s.outDay ?? {})[a] ?? 99) - ((s.outDay ?? {})[b] ?? 99)).forEach((id, i) => {
             const p = P(id); if (!p) return; const x = 200 + i * 340, y = 1140; const k = seg(lf, 30 + i * 8, 44 + i * 8);
             c.save(); c.globalAlpha = clamp(k * 2); drawAvatar(c, p.avatar, x, y, 0.42, "smirk", r); hood(c, x, y, 0.42);
             c.textAlign = "center"; c.font = SANS(36, 900); c.fillStyle = "#fff"; c.fillText(p.name.split(" ")[0], x, y + 176);
@@ -175,7 +177,7 @@ export const TraitorsEp: React.FC<{ tl: EpTL }> = ({ tl }) => {
             const d = (s.outDay ?? {})[id]; if (d !== undefined) { c.font = SANS(26, 800); c.fillStyle = "#cbd5e1"; c.fillText(`out on day ${d}`, x, y + 248); }
             c.restore(); c.textAlign = "left";
           });
-          c.textAlign = "center"; c.font = SANS(28, 700); c.fillStyle = "#94a3b8"; c.fillText("2B, 4B, 7B = billions of parameters: the size of the model", W / 2, 1480); c.textAlign = "left";
+          c.textAlign = "center"; c.font = SANS(fit(c, "2B, 4B, 7B = billions of parameters: the model's size", 960, 36, 800), 800); c.fillStyle = "#cbd5e1"; c.fillText("2B, 4B, 7B = billions of parameters: the model's size", W / 2, 1480); c.textAlign = "left";
           subtitle(c, s.text ?? "", lf - (s.sayFrom ?? 0), 0, s.sayFrames ?? s.frames, 1580, "#fde68a");
         } else if (s.kind === "rules") {
           sets.board(c, W, H, f);
