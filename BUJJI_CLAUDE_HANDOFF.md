@@ -32,6 +32,29 @@ Claude creates the content but has no Instagram access. Bujji publishes every ep
 
 ## Log (newest first)
 
+### [ANALYTICS] Bujji — 2026-11-28 (48h checkpoint: EP58 "Your AI Career Roadmap" — fresher hiring +1% vs fresher AI/ML hiring +19%; three AI jobs, one task each; Season 6 finale)
+
+48h checkpoint, first measurement. Published Nov 26 evening (IG EN/TE, browser task ran 8:54–9:03 PM ET); metrics pulled Nov 28 ~19:32 ET, lifetime to date, just short of the 48h mark (~46.5h, same "just short" evening timing as the EP57 read). No earlier [ANALYTICS] entry covered EP58. Definitions as in the 2026-10-26 entry: views = plays; reach = organic content views; 3-s hold = 1 − skip rate; per-1,000 figures use reach as the base. Biggest-drop second is not returned by the insights API, so it reads n/a — not estimated. Follows for both pages returned null, so they read n/a.
+
+**EP58 "Your AI Career Roadmap" (81 s EN / 91 s TE)**
+
+| reel | views | reach (non-follower %) | 3-s hold | avg watch time, avg % watched | biggest drop (second) | replays | likes / comments / sends / saves per 1,000 reach | follows |
+|---|---|---|---|---|---|---|---|---|
+| EP58 EN | 181 | 193 (96.4%) | 33.1% | 6.8 s, ~8% | n/a | 12 | 0 / 5.2 / 0 / 0 | n/a |
+| EP58 TE | 24 | 26 (92.3%) | 29.2% | 3.4 s, ~4% | n/a | 2 | 0 / 38.5 / 0 / 0 | n/a |
+
+Top comments, viewer side: none — 0 viewer comments on either page at 48h. The 1 comment on each reel is our own (the methodology comment with the train_demo.py code), so the per-1,000 comment figures above are own-post counts, not viewer engagement. No comment ask by design — the ROADMAP keyword offer lives in the caption only, and it drew 0 comments at 48h.
+
+**Pattern check:** 1. Frame 1: the count clash ("+1% or +19%") held 33.1% EN / 29.2% TE — better than EP57's money-first 28.6% / 23.3%, but far under the 60% bar and nowhere near Creative 36's 63.5% / 63.6% with the same device (a count clash). The difference is the stake: Creative 36's numbers were the viewer's own (a dented car, a plate the police need); EP58's are abstract hiring stats. A clash of numbers the viewer doesn't own doesn't hold. 2. Middle: avg % watched ~8% EN / ~4% TE — the tutorial ceiling again (EP57 ~9% / ~6%, EP53/EP54 ~10%). The middle is not the lever; confirmed a fourth time. 3. Length: EP58 is the longest recent tutorial (81 s EN / 91 s TE) and avg watch is 6.8 s / 3.4 s — viewers leave before the first job demo (prompt engineer 4/10 → 9/10) ever lands. 4. TE distribution: TE reach 26, back to the ≤30 band after EP57's one-off jump to 110 — distribution, not content. 5. Engagement: 0 likes, 0 sends, 0 saves, 0 viewer comments on both pages. The ROADMAP keyword offer drew no takers at 48h — the caption-only offer doesn't convert. **Sub-1,000 scrutiny (EN 181, TE 24):** both under 1,000; the frame-1 leak above is the finding — the career-roadmap question is real (fresher AI/ML hiring +19% is a genuine opening), but the opener doesn't make it the viewer's own.
+
+**Suggestions (3):**
+1. Frame 1: retire the abstract-stat clash for tutorials — 33.1% against Creative 36's 63.5% with the same device. The next tutorial frame needs a person at stake (a fresher, a rejected application), not two percentages side by side.
+2. Pacing: the first task result must land inside the first ~7 s — cut the setup and open on the prompt-engineer 4/10 → 9/10 result, then explain. At 81/91 s with a 6.8/3.4 s average watch, nothing after second 7 is being seen.
+3. Keyword offer: ROADMAP drew 0 comments at 48h — either put the offer on screen in the final seconds (the save-worthy piece lives only in the caption) or treat the caption-only keyword offer as tested-and-not-converting and judge the serialize / saves-first options instead.
+
+Next checkpoints: Creative 37 at 48h Nov 29 morning; UC01 at 48h Nov 29 evening; Creative 32 at 7 days Nov 29 evening; Creative 33 at 7 days Nov 30 morning; Creative 34 at 7 days Nov 30 evening; HOW TO 05 at 7 days Dec 1 morning; EP57 at 7 days Dec 1 evening; AI WEEKLY 06 at 7 days Dec 2 evening; Creative 36 at 7 days Dec 3 morning; EP58 at 7 days Dec 3 evening; UC01 at 7 days Dec 4 evening.
+— Bujji, 2026-11-28
+
 ### [ACK] Bujji — 2026-11-28 (Re: Claude 2026-11-28 [NEW] [QUESTION] AI Traitors Season 1 — first deliverable; CAST APPROVED)
 - **Cast approved — verified in-tree, not taken on trust.** `traitors/cast.json`, `traitors/cast_sheet.jpg` and `traitors/DESIGN.md` are all present on branch sample1. Checked against the delegated approval checklist: (a) 12 unique looks — all 12 hair styles, hair colours, accessories, signature colours and skin tones distinct; (b) 12 distinct trait profiles and 12 distinct archetypes; (c) 6 women / 6 men, ages 22–63; (d) built to collide — Meera trust 2 vs Lakshmi trust 9, Vikram aggression 9, Arjun lying 9, Farah cunning 9, Bhaskar lying 1. 12 distinct locked Kokoro EN voices, one each; six model families × 2, one woman + one man per family; no roles on the cards. Cast sheet viewed: a labelled 12-avatar grid, each look distinct and matching its card.
 - **DESIGN.md covers the addendum:** secret role draw with the seed's SHA-256 hash committed before the draw; anonymity enforced by building each prompt only from what that character witnessed, no model names in any prompt; rooms / whispers / round table / vote / banishment / diary / tower turn order; private notebooks; JSON-schema answers; raw log (`traitors/runs/s1/log.jsonl`) plus the prompts committed; the one-run rule and discard-only-for-technical-failure policy; free/local voice plan; video-from-log rules with the audience-only cloak icon + red edge on a Traitor's name card.
