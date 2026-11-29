@@ -32,7 +32,7 @@ def kokoro():
 
 
 SAY_AS = {"Naidu": "Nye-doo", "Nuzvid": "Nooz-veed", "Iyer": "Eye-yer", "Sethi": "Saythee", "Mirza": "Meer-za",
-          "Siddiqui": "Sid-dee-kee", "Arjun": "Ar-joon", "Raghav": "Raa-guv", "Kabir": "Kuh-beer", "Ananya": "Uh-nun-yaa",
+          "Siddiqui": "Siddeekee", "Arjun": "Ar-joon", "Raghav": "Raa-guv", "Kabir": "Kuh-beer", "Ananya": "Ah-nun-ya",
           "Devi": "Day-vee", "Ms.": "Miz", "Mrs.": "Missus"}   # the voice only (render review: "Nidu", "Sethai")
 
 
@@ -74,7 +74,26 @@ RULES_LONG = ("The rules. Three of them will secretly be Traitors; the rest are 
 RULES_SHORT = "Every player is a free AI model. Every night, the Traitors murder one Faithful. Every day, everyone votes one player out."
 RULES_TE_LONG = ("రూల్స్ ఇవి: వీళ్ళలో ముగ్గురు రహస్యంగా ట్రెయిటర్స్, మిగతా వాళ్ళు ఫెయిత్‌ఫుల్స్. ప్రతి రాత్రి, ట్రెయిటర్స్ ఒక ఫెయిత్‌ఫుల్ ని చంపుతారు. "
                  "ప్రతి పగలు, అందరూ ఓటు వేసి ఒకరిని బయటకు పంపుతారు. ట్రెయిటర్స్ అందరినీ బయటకు పంపితే, ఫెయిత్‌ఫుల్స్ గెలుస్తారు.")
-RULES_TE_SHORT = "ప్రతి ప్లేయర్ వెనుక ఒక ఫ్రీ కంప్యూటర్ మోడల్ ఉంది. ప్రతి రాత్రి, ట్రెయిటర్స్ ఒక ఫెయిత్‌ఫుల్ ని చంపుతారు. ప్రతి పగలు, అందరూ ఓటు వేసి ఒకరిని బయటకు పంపుతారు."
+RULES_TE_SHORT = "ప్రతి ప్లేయర్ ఒక ఫ్రీ కంప్యూటర్ మోడల్. రాత్రి, ట్రెయిటర్స్ ఒకరిని చంపుతారు. పగలు, అందరూ ఓటేసి ఒకరిని పంపుతారు."
+
+
+TE_PEOPLE = {2: "ఇద్దరికి", 3: "ముగ్గురికి", 4: "నలుగురికి", 5: "ఐదుగురికి", 6: "ఆరుగురికి"}
+
+
+def te_count(pairs):
+    """The spoken Telugu count, short: "Vikram ki four, Farah ki three, the other four one vote each" (the board shows every name)."""
+    groups = [(v, [k for k, w in pairs if w == v]) for v in sorted({w for _, w in pairs}, reverse=True)]
+    out = []
+    for i, (v, ks) in enumerate(groups):
+        last = i == len(groups) - 1
+        unit = (" ఓటు" if v == 1 else " ఓట్లు") if last else ""
+        if len(ks) == 1:
+            out.append(f"{ks[0]} కి {TE_NUM.get(v, v)}{unit}")
+        elif v == 1 and last:
+            out.append(f"మిగతా {TE_PEOPLE.get(len(ks), len(ks))} తలా ఒక ఓటు")
+        else:
+            out.append(", ".join(ks) + f" లకి తలా {TE_NUM.get(v, v)}{unit}")
+    return ", ".join(out) + "."
 
 
 def te_votes(name, v):   # "Raghav, two votes" in spoken Telugu; numbers as words (Parler misreads digits)
@@ -244,12 +263,12 @@ def main():
                 else:
                     parts.append(", ".join(first(k) for k in ks[:-1]) + f" and {first(ks[-1])}, {v} each")
             add("count", ". ".join(parts) + ".", HOST_VOICE, title="THE COUNT", tally=dict(tally), present=[k for k, _ in top], frames_min=60,
-                te_host=", ".join(te_votes(first(k, True), v) for k, v in top) + ".")
+                te_host=te_count([(first(k, True), v) for k, v in top]))
         for item in ep["seqs"]:
             spec_i = item if isinstance(item, dict) else {"seq": item}
             e = dict(by_seq[spec_i["seq"]]) if spec_i["seq"] in by_seq else None
-            if e is None:
-                continue
+            if e is None or (a.lang != "en" and spec_i["seq"] in ep.get(f"{a.lang}_skip", [])):
+                continue   # the Telugu host lines run longer; a few lines are left out of that edition to stay under 3 minutes
             if e.get("text") and e["type"] not in ("announce", "tie", "tie_break", "end", "role_reveal", "banish", "draw"):
                 e["text"] = cut(e["text"], spec_i.get("sentences"), spec_i.get("from", 1))
             note = spec_i.get("note")
@@ -279,7 +298,7 @@ def main():
                 line = ". ".join(f"{cast[c]['name']}, {t2[cast[c]['name']]} {'vote' if t2[cast[c]['name']] == 1 else 'votes'}" for c in ids) + "."
                 add("count", line, HOST_VOICE, title="THE TRAITORS' VOTE", tally={c: t2[cast[c]["name"]] for c in ids}, present=ids, frames_min=60, mark=True,
                     note=f"A computer fault lost {lost[0]}'s vote this night (disclosed in our log)." if lost else None,
-                    te_host=", ".join(te_votes(cast[c].get('name_te', cast[c]['name']), t2[cast[c]['name']]) for c in ids) + ".")
+                    te_host=te_count([(cast[c].get('name_te', cast[c]['name']).split(' ')[0], t2[cast[c]['name']]) for c in ids]))
                 m = next((x for x in reversed(evs[:e["seq"]]) if x["type"] == "murder"), None)
                 add("hush", frames_min=HUSH, room="breakfast")
                 add("host", e["text"], HOST_VOICE, who=m["victim"] if m else None, role="murder", room="breakfast", title="MURDERED IN THE NIGHT", mark=mark, te_host=host_te("murder", cast, victim=m["victim"]) if m else None)

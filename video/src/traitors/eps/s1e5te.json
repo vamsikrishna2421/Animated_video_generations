@@ -1,0 +1,929 @@
+{
+ "id": "s1e5te",
+ "episode": 5,
+ "lang": "te",
+ "totalFrames": 5643,
+ "music": "traitors/s1e5te/score.wav",
+ "cast": [
+  {
+   "id": "meera",
+   "name": "Meera Iyer",
+   "age": 34,
+   "gender": "woman",
+   "model": "Qwen 2.5 7B",
+   "maker": "Alibaba",
+   "archetype": "the paranoid detective",
+   "traits": {
+    "cunning": 6,
+    "trust": 2,
+    "aggression": 5,
+    "observation": 9,
+    "persuasion": 6,
+    "emotion": 3,
+    "lying": 4
+   },
+   "avatar": {
+    "skin": "#9c6a45",
+    "hair": "braid",
+    "hair_color": "#140e0a",
+    "signature": "#0d9488",
+    "accessory": "round_glasses"
+   },
+   "traitor": false
+  },
+  {
+   "id": "arjun",
+   "name": "Arjun Rao",
+   "age": 27,
+   "gender": "man",
+   "model": "Llama 3.1 8B",
+   "maker": "Meta",
+   "archetype": "the smooth talker",
+   "traits": {
+    "cunning": 8,
+    "trust": 4,
+    "aggression": 3,
+    "observation": 6,
+    "persuasion": 9,
+    "emotion": 4,
+    "lying": 9
+   },
+   "avatar": {
+    "skin": "#a26d47",
+    "hair": "side_part",
+    "hair_color": "#0b0807",
+    "signature": "#1e3a8a",
+    "accessory": "wristwatch"
+   },
+   "traitor": false
+  },
+  {
+   "id": "lakshmi",
+   "name": "Lakshmi Devi",
+   "age": 58,
+   "gender": "woman",
+   "model": "Gemma 3 4B",
+   "maker": "Google",
+   "archetype": "the over-trusting empath",
+   "traits": {
+    "cunning": 2,
+    "trust": 9,
+    "aggression": 1,
+    "observation": 4,
+    "persuasion": 5,
+    "emotion": 9,
+    "lying": 2
+   },
+   "avatar": {
+    "skin": "#8d5a3b",
+    "hair": "grey_bun",
+    "hair_color": "#9ca3af",
+    "signature": "#f59e0b",
+    "accessory": "jasmine_flowers"
+   },
+   "traitor": false
+  },
+  {
+   "id": "vikram",
+   "name": "Vikram Singh",
+   "age": 41,
+   "gender": "man",
+   "model": "Mistral 7B",
+   "maker": "Mistral AI",
+   "archetype": "the loud accuser",
+   "traits": {
+    "cunning": 4,
+    "trust": 3,
+    "aggression": 9,
+    "observation": 5,
+    "persuasion": 6,
+    "emotion": 7,
+    "lying": 3
+   },
+   "avatar": {
+    "skin": "#b07a52",
+    "hair": "buzz_moustache",
+    "hair_color": "#1c1410",
+    "signature": "#dc2626",
+    "accessory": "gold_chain"
+   },
+   "traitor": true
+  },
+  {
+   "id": "ananya",
+   "name": "Ananya Sharma",
+   "age": 22,
+   "gender": "woman",
+   "model": "Phi-4 mini",
+   "maker": "Microsoft",
+   "archetype": "the quiet observer",
+   "traits": {
+    "cunning": 5,
+    "trust": 5,
+    "aggression": 1,
+    "observation": 8,
+    "persuasion": 3,
+    "emotion": 4,
+    "lying": 3
+   },
+   "avatar": {
+    "skin": "#c08a5f",
+    "hair": "bob",
+    "hair_color": "#1a1210",
+    "signature": "#8b5cf6",
+    "accessory": "headphones"
+   },
+   "traitor": false
+  },
+  {
+   "id": "kabir",
+   "name": "Kabir Sethi",
+   "age": 30,
+   "gender": "man",
+   "model": "Granite 3.3 2B",
+   "maker": "IBM",
+   "archetype": "the joker",
+   "traits": {
+    "cunning": 4,
+    "trust": 7,
+    "aggression": 2,
+    "observation": 3,
+    "persuasion": 7,
+    "emotion": 6,
+    "lying": 6
+   },
+   "avatar": {
+    "skin": "#a8724a",
+    "hair": "curly",
+    "hair_color": "#120c08",
+    "signature": "#eab308",
+    "accessory": "beanie"
+   },
+   "traitor": false
+  },
+  {
+   "id": "farah",
+   "name": "Farah Siddiqui",
+   "age": 45,
+   "gender": "woman",
+   "model": "Llama 3.1 8B",
+   "maker": "Meta",
+   "archetype": "the strategist",
+   "traits": {
+    "cunning": 9,
+    "trust": 3,
+    "aggression": 4,
+    "observation": 7,
+    "persuasion": 7,
+    "emotion": 2,
+    "lying": 6
+   },
+   "avatar": {
+    "skin": "#b98257",
+    "hair": "wavy_grey_streak",
+    "hair_color": "#2a1d16",
+    "signature": "#64748b",
+    "accessory": "chess_brooch"
+   },
+   "traitor": false
+  },
+  {
+   "id": "raghav",
+   "name": "Raghav Menon",
+   "age": 63,
+   "gender": "man",
+   "model": "Qwen 2.5 7B",
+   "maker": "Alibaba",
+   "archetype": "the grumpy veteran",
+   "traits": {
+    "cunning": 5,
+    "trust": 2,
+    "aggression": 6,
+    "observation": 6,
+    "persuasion": 4,
+    "emotion": 5,
+    "lying": 2
+   },
+   "avatar": {
+    "skin": "#7c4a2d",
+    "hair": "bald_white_beard",
+    "hair_color": "#e5e7eb",
+    "signature": "#4d7c0f",
+    "accessory": "flat_cap"
+   },
+   "traitor": true
+  },
+  {
+   "id": "tanvi",
+   "name": "Tanvi Desai",
+   "age": 29,
+   "gender": "woman",
+   "model": "Mistral 7B",
+   "maker": "Mistral AI",
+   "archetype": "the people-pleaser",
+   "traits": {
+    "cunning": 3,
+    "trust": 7,
+    "aggression": 2,
+    "observation": 4,
+    "persuasion": 5,
+    "emotion": 8,
+    "lying": 5
+   },
+   "avatar": {
+    "skin": "#c9956b",
+    "hair": "high_ponytail",
+    "hair_color": "#1f140e",
+    "signature": "#ec4899",
+    "accessory": "hoop_earrings"
+   },
+   "traitor": false
+  },
+  {
+   "id": "daniel",
+   "name": "Daniel D'Souza",
+   "age": 37,
+   "gender": "man",
+   "model": "Gemma 3 4B",
+   "maker": "Google",
+   "archetype": "the rule lawyer",
+   "traits": {
+    "cunning": 6,
+    "trust": 4,
+    "aggression": 5,
+    "observation": 7,
+    "persuasion": 6,
+    "emotion": 3,
+    "lying": 3
+   },
+   "avatar": {
+    "skin": "#9a6440",
+    "hair": "short_stubble",
+    "hair_color": "#17100b",
+    "signature": "#7f1d1d",
+    "accessory": "tie"
+   },
+   "traitor": false
+  },
+  {
+   "id": "zoya",
+   "name": "Zoya Mirza",
+   "age": 25,
+   "gender": "woman",
+   "model": "Granite 3.3 2B",
+   "maker": "IBM",
+   "archetype": "the influencer",
+   "traits": {
+    "cunning": 6,
+    "trust": 5,
+    "aggression": 4,
+    "observation": 3,
+    "persuasion": 8,
+    "emotion": 7,
+    "lying": 7
+   },
+   "avatar": {
+    "skin": "#b37a50",
+    "hair": "long_wavy_tips",
+    "hair_color": "#2b1a12",
+    "signature": "#06b6d4",
+    "accessory": "sunglasses_on_head"
+   },
+   "traitor": true
+  },
+  {
+   "id": "bhaskar",
+   "name": "Bhaskar Naidu",
+   "age": 50,
+   "gender": "man",
+   "model": "Phi-4 mini",
+   "maker": "Microsoft",
+   "archetype": "the steady farmer",
+   "traits": {
+    "cunning": 3,
+    "trust": 6,
+    "aggression": 2,
+    "observation": 5,
+    "persuasion": 3,
+    "emotion": 4,
+    "lying": 1
+   },
+   "avatar": {
+    "skin": "#6f4528",
+    "hair": "short_moustache",
+    "hair_color": "#262626",
+    "signature": "#15803d",
+    "accessory": "shoulder_towel"
+   },
+   "traitor": false
+  }
+ ],
+ "segs": [
+  {
+   "kind": "title",
+   "from": 0,
+   "title": "EPISODE 5 · PARTNERS",
+   "mark": true,
+   "dead": [
+    "meera",
+    "arjun",
+    "lakshmi",
+    "vikram",
+    "ananya",
+    "farah"
+   ],
+   "audio": "traitors/s1e5te/24947aab5c1e.wav",
+   "sayFrom": 6,
+   "sayFrames": 139,
+   "frames": 155,
+   "text": "ఇద్దరు ట్రెయిటర్స్ మిగిలారు, ఒకరు రెండో వాళ్ళని పంపేయాలనుకుంటున్నారు."
+  },
+  {
+   "kind": "rules",
+   "from": 155,
+   "n": 5,
+   "audio": "traitors/s1e5te/29d883011a13.wav",
+   "sayFrom": 6,
+   "sayFrames": 348,
+   "frames": 364,
+   "text": "ప్రతి ప్లేయర్ వెనుక ఒక ఫ్రీ కంప్యూటర్ మోడల్ ఉంది. ప్రతి రాత్రి, ట్రెయిటర్స్ ఒక ఫెయిత్‌ఫుల్ ని చంపుతారు. ప్రతి పగలు, అందరూ ఓటు వేసి ఒకరిని బయటకు పంపుతారు."
+  },
+  {
+   "kind": "tower",
+   "from": 519,
+   "who": "zoya",
+   "present": [
+    "raghav",
+    "zoya"
+   ],
+   "n": 4,
+   "mark": true,
+   "sub": "ఈ రాత్రి జాగ్రత్తగా ఎంచుకోవాలి. మీరాని తీసేయడం పనిచేసింది, కానీ ఫరాది ఇంకా లెక్కప్రకారం జరిగింది. గ్రూప్ పరిస్థితిని ఆలోచిద్దాం. …",
+   "note": null,
+   "audio": "traitors/s1e5te/88032422a632.wav",
+   "sayFrom": 6,
+   "sayFrames": 233,
+   "frames": 249,
+   "text": "ఈ రాత్రి జాగ్రత్తగా ఎంచుకోవాలి. మీరాని తీసేయడం పనిచేసింది, కానీ ఫరాది ఇంకా లెక్కప్రకారం జరిగింది. గ్రూప్ పరిస్థితిని ఆలోచిద్దాం. …"
+  },
+  {
+   "kind": "tower",
+   "from": 768,
+   "who": "raghav",
+   "present": [
+    "raghav",
+    "zoya"
+   ],
+   "n": 4,
+   "mark": true,
+   "sub": "సరే, ట్రెయిటర్స్. వ్యూహంగా ఆలోచిద్దాం. డేనియల్, భాస్కర్ మరీ జాగ్రత్తపడుతున్నారు. మనల్ని పసిగట్టేలా ఉన్నారు. …",
+   "note": null,
+   "audio": "traitors/s1e5te/ad1ec5e23713.wav",
+   "sayFrom": 6,
+   "sayFrames": 214,
+   "frames": 230,
+   "text": "సరే, ట్రెయిటర్స్. వ్యూహంగా ఆలోచిద్దాం. డేనియల్, భాస్కర్ మరీ జాగ్రత్తపడుతున్నారు. మనల్ని పసిగట్టేలా ఉన్నారు. …"
+  },
+  {
+   "kind": "tower",
+   "from": 998,
+   "who": "raghav",
+   "present": [
+    "raghav",
+    "zoya"
+   ],
+   "n": 4,
+   "mark": true,
+   "sub": "జోయానే ఎంచుకుందాం. ఆమె స్నేహం, పదునైన గమనింపులు మనకు భారం. …",
+   "note": "Zoya is his fellow Traitor. When the Traitors vote, he picks Tanvi.",
+   "audio": "traitors/s1e5te/adc6e1c70f1a.wav",
+   "sayFrom": 6,
+   "sayFrames": 158,
+   "frames": 174,
+   "text": "జోయానే ఎంచుకుందాం. ఆమె స్నేహం, పదునైన గమనింపులు మనకు భారం. …"
+  },
+  {
+   "kind": "count",
+   "from": 1172,
+   "title": "THE TRAITORS' VOTE",
+   "tally": {
+    "tanvi": 2
+   },
+   "present": [
+    "tanvi"
+   ],
+   "mark": true,
+   "note": null,
+   "audio": "traitors/s1e5te/98dc5b96741f.wav",
+   "sayFrom": 6,
+   "sayFrames": 99,
+   "frames": 115,
+   "text": "తన్వి దేశాయ్ కి టూ ఓట్లు."
+  },
+  {
+   "kind": "hush",
+   "from": 1287,
+   "room": "breakfast",
+   "frames": 24,
+   "text": null
+  },
+  {
+   "kind": "host",
+   "from": 1311,
+   "who": "tanvi",
+   "role": "murder",
+   "room": "breakfast",
+   "title": "MURDERED IN THE NIGHT",
+   "mark": true,
+   "audio": "traitors/s1e5te/2b39a24c7ac4.wav",
+   "sayFrom": 6,
+   "sayFrames": 293,
+   "frames": 309,
+   "text": "తన్వి దేశాయ్, ఉదయం కిందకి రాలేదు. రాత్రి, ట్రెయిటర్స్ తన్వి దేశాయ్ ని చంపేశారు. తన్వి దేశాయ్, ఒక ఫెయిత్‌ఫుల్."
+  },
+  {
+   "kind": "room",
+   "from": 1620,
+   "who": "raghav",
+   "room": "kitchen",
+   "present": [
+    "daniel",
+    "raghav",
+    "kabir"
+   ],
+   "n": 4,
+   "mark": true,
+   "sub": "హాస్యంతో దారి తప్పొద్దు. అసలు తెర వెనుక ఎవరు నడిపిస్తున్నారో దాని మీద దృష్టి పెట్టాలి. …",
+   "note": null,
+   "audio": "traitors/s1e5te/16720cd00d55.wav",
+   "sayFrom": 6,
+   "sayFrames": 183,
+   "frames": 199,
+   "text": "హాస్యంతో దారి తప్పొద్దు. అసలు తెర వెనుక ఎవరు నడిపిస్తున్నారో దాని మీద దృష్టి పెట్టాలి. …"
+  },
+  {
+   "kind": "room",
+   "from": 1819,
+   "who": "daniel",
+   "room": "kitchen",
+   "present": [
+    "daniel",
+    "raghav",
+    "kabir"
+   ],
+   "n": 4,
+   "mark": true,
+   "sub": "మిస్టర్ మీనన్, 'వ్యూహాత్మక టార్గెటింగ్' గురించిన ఆందోళనల్ని మీరు పదే పదే దారి మళ్ళింపులుగా కొట్టిపారేశారు. అది చాలా సౌకర్యవంతమైన వైఖరి, కాదంటారా? …",
+   "note": null,
+   "audio": "traitors/s1e5te/1e6feddb24a8.wav",
+   "sayFrom": 6,
+   "sayFrames": 330,
+   "frames": 346,
+   "text": "మిస్టర్ మీనన్, 'వ్యూహాత్మక టార్గెటింగ్' గురించిన ఆందోళనల్ని మీరు పదే పదే దారి మళ్ళింపులుగా కొట్టిపారేశారు. అది చాలా సౌకర్యవంతమైన వైఖరి, కాదంటారా? …"
+  },
+  {
+   "kind": "room",
+   "from": 2165,
+   "who": "zoya",
+   "room": "garden",
+   "present": [
+    "bhaskar",
+    "zoya"
+   ],
+   "n": 4,
+   "mark": true,
+   "sub": "భాస్కర్, కబీర్ హాస్యం తాజా గాలిలా ఉంది కదా? గ్రూప్‌ని తేలికగా ఉంచుతూ, దృష్టి మళ్ళించింది. …",
+   "note": null,
+   "audio": "traitors/s1e5te/de76a046c0d4.wav",
+   "sayFrom": 6,
+   "sayFrames": 221,
+   "frames": 237,
+   "text": "భాస్కర్, కబీర్ హాస్యం తాజా గాలిలా ఉంది కదా? గ్రూప్‌ని తేలికగా ఉంచుతూ, దృష్టి మళ్ళించింది. …"
+  },
+  {
+   "kind": "whisper",
+   "from": 2402,
+   "who": "zoya",
+   "to": "bhaskar",
+   "n": 4,
+   "mark": true,
+   "sub": "నీ సలహా కావాలి, భాస్కర్. కబీర్ హాస్యాన్ని, డేనియల్ నిబద్ధతని జాగ్రత్తగా విశ్లేషించాలి. హానిలేనివిగా కనిపించే ఆ లక్షణాలు కేవలం ముసుగు కావచ్చు. …",
+   "note": null,
+   "audio": "traitors/s1e5te/168b7099152a.wav",
+   "sayFrom": 6,
+   "sayFrames": 256,
+   "frames": 272,
+   "text": "నీ సలహా కావాలి, భాస్కర్. కబీర్ హాస్యాన్ని, డేనియల్ నిబద్ధతని జాగ్రత్తగా విశ్లేషించాలి. హానిలేనివిగా కనిపించే ఆ లక్షణాలు కేవలం ముసుగు కావచ్చు. …"
+  },
+  {
+   "kind": "whisper",
+   "from": 2674,
+   "who": "daniel",
+   "to": "raghav",
+   "n": 4,
+   "mark": true,
+   "sub": "మిస్టర్ మీనన్, గౌరవంగానే చెబుతున్నా, 'వ్యూహాత్మక టార్గెటింగ్' గురించి మీరు పదే పదే అనేది దృష్టి మళ్ళించడంలానే ఉంది. …",
+   "note": null,
+   "audio": "traitors/s1e5te/3a6bb2af8dcf.wav",
+   "sayFrom": 6,
+   "sayFrames": 247,
+   "frames": 263,
+   "text": "మిస్టర్ మీనన్, గౌరవంగానే చెబుతున్నా, 'వ్యూహాత్మక టార్గెటింగ్' గురించి మీరు పదే పదే అనేది దృష్టి మళ్ళించడంలానే ఉంది. …"
+  },
+  {
+   "kind": "rt",
+   "from": 2937,
+   "who": "zoya",
+   "present": [
+    "kabir",
+    "raghav",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 4,
+   "mark": true,
+   "sub": "తోటి ఫెయిత్‌ఫుల్స్, ఈ వారం కష్టంగా గడిచింది, ఆటగాళ్ళనే కాదు, సమతుల్యతనీ, సామరస్యాన్నీ కోల్పోయాం. తన్విని తీసేయడం కష్టమైన నిర్ణయం, కానీ అవసరం. గుర్తుంచుకోండి, ట్రెయిటర్స్ తెలివైనవాళ్ళు, ఊహించలేనివాళ్ళు. …",
+   "note": "Tanvi was murdered by the Traitors, not voted out.",
+   "audio": "traitors/s1e5te/adad2800d1ff.wav",
+   "sayFrom": 6,
+   "sayFrames": 366,
+   "frames": 382,
+   "text": "తోటి ఫెయిత్‌ఫుల్స్, ఈ వారం కష్టంగా గడిచింది, ఆటగాళ్ళనే కాదు, సమతుల్యతనీ, సామరస్యాన్నీ కోల్పోయాం. తన్విని తీసేయడం కష్టమైన నిర్ణయం, కానీ అవసరం. గుర్తుంచుకోండి, ట్రెయిటర్స్ తెలివైనవాళ్ళు, ఊహించలేనివాళ్ళు. …"
+  },
+  {
+   "kind": "rt",
+   "from": 3319,
+   "who": "daniel",
+   "present": [
+    "kabir",
+    "raghav",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 4,
+   "mark": true,
+   "sub": "మిస్టర్ సేథీ, 'హాస్యం' గురించి మీ ప్రతిపాదన… నిజంగా అయోమయంగా ఉంది. కాస్త సరదా బాగానే ఉంటుంది, కానీ లోతైన విశ్లేషణ కావాల్సిన పరిస్థితికి ఇది మరీ తేలికైన పరిష్కారం. …",
+   "note": null,
+   "audio": "traitors/s1e5te/5ae24aaaa37e.wav",
+   "sayFrom": 6,
+   "sayFrames": 391,
+   "frames": 407,
+   "text": "మిస్టర్ సేథీ, 'హాస్యం' గురించి మీ ప్రతిపాదన… నిజంగా అయోమయంగా ఉంది. కాస్త సరదా బాగానే ఉంటుంది, కానీ లోతైన విశ్లేషణ కావాల్సిన పరిస్థితికి ఇది మరీ తేలికైన పరిష్కారం. …"
+  },
+  {
+   "kind": "rt",
+   "from": 3726,
+   "who": "raghav",
+   "present": [
+    "kabir",
+    "raghav",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 4,
+   "mark": true,
+   "sub": "హాస్యం ఇక చాలు, కబీర్. అసలు ఓట్లని ఎవరు తిప్పుతున్నారో దాని మీద దృష్టి పెట్టాలి. …",
+   "note": null,
+   "audio": "traitors/s1e5te/bc517c1a9ff0.wav",
+   "sayFrom": 6,
+   "sayFrames": 174,
+   "frames": 190,
+   "text": "హాస్యం ఇక చాలు, కబీర్. అసలు ఓట్లని ఎవరు తిప్పుతున్నారో దాని మీద దృష్టి పెట్టాలి. …"
+  },
+  {
+   "kind": "vote",
+   "from": 3916,
+   "who": "raghav",
+   "vote": "zoya",
+   "reason": "ఆమె స్నేహం విసుగు తెప్పిస్తోంది, మరీ ఎక్కువగా గమనిస్తోందని అనుమానం.",
+   "tally": {
+    "zoya": 1
+   },
+   "present": [
+    "kabir",
+    "raghav",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 4,
+   "mark": true,
+   "note": "Again, Raghav votes against his fellow Traitor.",
+   "audio": "traitors/s1e5te/d99224a51c05.wav",
+   "sayFrom": 6,
+   "sayFrames": 27,
+   "frames": 75,
+   "text": "Zoya."
+  },
+  {
+   "kind": "vote",
+   "from": 3991,
+   "who": "bhaskar",
+   "vote": "kabir",
+   "reason": null,
+   "tally": {
+    "zoya": 1,
+    "kabir": 1
+   },
+   "present": [
+    "kabir",
+    "raghav",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 4,
+   "mark": true,
+   "note": null,
+   "audio": "traitors/s1e5te/bdf40c40b3bd.wav",
+   "sayFrom": 6,
+   "sayFrames": 30,
+   "frames": 46,
+   "text": "Kabir."
+  },
+  {
+   "kind": "vote",
+   "from": 4037,
+   "who": "daniel",
+   "vote": "zoya",
+   "reason": null,
+   "tally": {
+    "zoya": 2,
+    "kabir": 1
+   },
+   "present": [
+    "kabir",
+    "raghav",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 4,
+   "mark": true,
+   "note": null,
+   "audio": "traitors/s1e5te/bb8fb05536a4.wav",
+   "sayFrom": 6,
+   "sayFrames": 24,
+   "frames": 40,
+   "text": "Zoya."
+  },
+  {
+   "kind": "vote",
+   "from": 4077,
+   "who": "zoya",
+   "vote": "kabir",
+   "reason": "అతని హాస్యం ఒక్కోసారి దృష్టి మళ్ళించినా, ఉపయోగపడింది. …",
+   "tally": {
+    "zoya": 2,
+    "kabir": 2
+   },
+   "present": [
+    "kabir",
+    "raghav",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 4,
+   "mark": true,
+   "note": null,
+   "audio": "traitors/s1e5te/533384855c88.wav",
+   "sayFrom": 6,
+   "sayFrames": 28,
+   "frames": 75,
+   "text": "Kabir."
+  },
+  {
+   "kind": "vote",
+   "from": 4152,
+   "who": "kabir",
+   "vote": "daniel",
+   "reason": null,
+   "tally": {
+    "zoya": 2,
+    "kabir": 2,
+    "daniel": 1
+   },
+   "present": [
+    "kabir",
+    "raghav",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 4,
+   "mark": true,
+   "note": null,
+   "audio": "traitors/s1e5te/d3647b497484.wav",
+   "sayFrom": 6,
+   "sayFrames": 26,
+   "frames": 42,
+   "text": "Daniel."
+  },
+  {
+   "kind": "count",
+   "from": 4194,
+   "title": "THE COUNT",
+   "tally": {
+    "zoya": 2,
+    "kabir": 2,
+    "daniel": 1
+   },
+   "present": [
+    "zoya",
+    "kabir",
+    "daniel"
+   ],
+   "audio": "traitors/s1e5te/636a48aa181d.wav",
+   "sayFrom": 6,
+   "sayFrames": 147,
+   "frames": 163,
+   "text": "జోయా కి టూ ఓట్లు, కబీర్ కి టూ ఓట్లు, డేనియల్ కి వన్ ఓటు."
+  },
+  {
+   "kind": "host",
+   "from": 4357,
+   "title": "A TIE",
+   "room": "board",
+   "present": [
+    "kabir",
+    "zoya"
+   ],
+   "mark": true,
+   "audio": "traitors/s1e5te/8f7d9cd91c64.wav",
+   "sayFrom": 6,
+   "sayFrames": 274,
+   "frames": 290,
+   "text": "ఓట్లు సమానంగా వచ్చాయి: కబీర్ సేథీ, జోయా మీర్జా. మళ్ళీ ఓటింగ్. టై అయిన ఇద్దరూ ఈసారి ఓటు వేయరు."
+  },
+  {
+   "kind": "vote",
+   "from": 4647,
+   "who": "raghav",
+   "vote": "zoya",
+   "reason": "ఆమె స్నేహం నా నరాలు తెంపుతోంది, మరీ ఎక్కువగా గమనిస్తోంది. …",
+   "tally": {
+    "zoya": 1
+   },
+   "present": [
+    "kabir",
+    "raghav",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 4,
+   "mark": true,
+   "note": "Raghav votes out his own partner.",
+   "audio": "traitors/s1e5te/d99224a51c05.wav",
+   "sayFrom": 6,
+   "sayFrames": 27,
+   "frames": 75,
+   "text": "Zoya."
+  },
+  {
+   "kind": "vote",
+   "from": 4722,
+   "who": "daniel",
+   "vote": "zoya",
+   "reason": null,
+   "tally": {
+    "zoya": 2
+   },
+   "present": [
+    "kabir",
+    "raghav",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 4,
+   "mark": true,
+   "note": null,
+   "audio": "traitors/s1e5te/bb8fb05536a4.wav",
+   "sayFrom": 6,
+   "sayFrames": 24,
+   "frames": 40,
+   "text": "Zoya."
+  },
+  {
+   "kind": "vote",
+   "from": 4762,
+   "who": "bhaskar",
+   "vote": "zoya",
+   "reason": null,
+   "tally": {
+    "zoya": 3
+   },
+   "present": [
+    "kabir",
+    "raghav",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 4,
+   "mark": true,
+   "note": null,
+   "audio": "traitors/s1e5te/617e99973796.wav",
+   "sayFrom": 6,
+   "sayFrames": 29,
+   "frames": 45,
+   "text": "Zoya."
+  },
+  {
+   "kind": "count",
+   "from": 4807,
+   "title": "THE COUNT",
+   "tally": {
+    "zoya": 3
+   },
+   "present": [
+    "zoya"
+   ],
+   "audio": "traitors/s1e5te/3e9dfdacdda7.wav",
+   "sayFrom": 6,
+   "sayFrames": 70,
+   "frames": 86,
+   "text": "జోయా కి త్రీ ఓట్లు."
+  },
+  {
+   "kind": "hush",
+   "from": 4893,
+   "room": "round_table",
+   "frames": 24,
+   "text": null
+  },
+  {
+   "kind": "host",
+   "from": 4917,
+   "who": "zoya",
+   "title": "BANISHED",
+   "room": "round_table",
+   "mark": true,
+   "audio": "traitors/s1e5te/bee70c07d72e.wav",
+   "sayFrom": 6,
+   "sayFrames": 105,
+   "frames": 121,
+   "text": "రౌండ్ టేబుల్, జోయా మీర్జా ని బయటకు పంపింది."
+  },
+  {
+   "kind": "banish",
+   "from": 5038,
+   "who": "zoya",
+   "mark": true,
+   "sub": "తోటి ఫెయిత్‌ఫుల్స్, మన ప్రయాణం నమ్మకానికీ, అనుమానానికీ మధ్య ఒక సున్నితమైన నృత్యం. …",
+   "audio": "traitors/s1e5te/bac8c2f39e8e.wav",
+   "sayFrom": 6,
+   "sayFrames": 146,
+   "frames": 162,
+   "text": "తోటి ఫెయిత్‌ఫుల్స్, మన ప్రయాణం నమ్మకానికీ, అనుమానానికీ మధ్య ఒక సున్నితమైన నృత్యం. …"
+  },
+  {
+   "kind": "hush",
+   "from": 5200,
+   "room": "round_table",
+   "frames": 24,
+   "text": null
+  },
+  {
+   "kind": "reveal",
+   "from": 5224,
+   "who": "zoya",
+   "role": "traitor",
+   "mark": true,
+   "audio": "traitors/s1e5te/36b74d1f6df4.wav",
+   "sayFrom": 6,
+   "sayFrames": 77,
+   "frames": 93,
+   "text": "జోయా మీర్జా, ఒక ట్రెయిటర్."
+  },
+  {
+   "kind": "diary",
+   "from": 5317,
+   "who": "daniel",
+   "mark": true,
+   "sub": "ఇది పూర్తిగా అసంబద్ధం. ఓట్లు సమానమా? …",
+   "note": null,
+   "audio": "traitors/s1e5te/cd332f6becc8.wav",
+   "sayFrom": 6,
+   "sayFrames": 92,
+   "frames": 108,
+   "text": "ఇది పూర్తిగా అసంబద్ధం. ఓట్లు సమానమా? …"
+  },
+  {
+   "kind": "end",
+   "from": 5425,
+   "title": "Four left. One Traitor. Tomorrow, the last round table.",
+   "sub": "The lines are the AIs' own. The characters and the edit are ours.",
+   "audio": "traitors/s1e5te/8ab9a7169dca.wav",
+   "sayFrom": 6,
+   "sayFrames": 187,
+   "frames": 203,
+   "text": "ఇంకా నలుగురు. ఒక్క ట్రెయిటర్. రేపు, చివరి రౌండ్ టేబుల్."
+  }
+ ]
+}

@@ -2,7 +2,7 @@
  "id": "s1e6",
  "episode": 6,
  "lang": "en",
- "totalFrames": 5072,
+ "totalFrames": 4312,
  "music": "traitors/s1e6/score.wav",
  "cast": [
   {
@@ -334,15 +334,15 @@
     "tanvi",
     "zoya"
    ],
-   "audio": "traitors/s1e6/0eb274787a27.wav",
+   "audio": "traitors/s1e6/bfe9b22de139.wav",
    "sayFrom": 6,
-   "sayFrames": 135,
-   "frames": 151,
-   "text": "One Traitor. Two Faithfuls. One vote decides the season."
+   "sayFrames": 160,
+   "frames": 176,
+   "text": "Four left. One Traitor. One more murder, then one vote decides the season."
   },
   {
    "kind": "rules",
-   "from": 151,
+   "from": 176,
    "n": 6,
    "audio": "traitors/s1e6/1f52babed662.wav",
    "sayFrom": 6,
@@ -352,7 +352,7 @@
   },
   {
    "kind": "tower",
-   "from": 424,
+   "from": 449,
    "who": "raghav",
    "present": [
     "raghav"
@@ -369,7 +369,7 @@
   },
   {
    "kind": "count",
-   "from": 699,
+   "from": 724,
    "title": "THE TRAITORS' VOTE",
    "tally": {
     "bhaskar": 1
@@ -387,14 +387,14 @@
   },
   {
    "kind": "hush",
-   "from": 798,
+   "from": 823,
    "room": "breakfast",
    "frames": 24,
    "text": null
   },
   {
    "kind": "host",
-   "from": 822,
+   "from": 847,
    "who": "bhaskar",
    "role": "murder",
    "room": "breakfast",
@@ -408,7 +408,7 @@
   },
   {
    "kind": "room",
-   "from": 1127,
+   "from": 1152,
    "who": "daniel",
    "room": "kitchen",
    "present": [
@@ -418,17 +418,17 @@
    ],
    "n": 5,
    "mark": true,
-   "sub": "Mr. Sethi, your… ‘humor’ continues to be profoundly perplexing. It’s a remarkably inefficient method of processing information, wouldn’t you agree? …",
+   "sub": "Mr. Sethi, your… ‘humor’ continues to be profoundly perplexing. …",
    "note": null,
-   "audio": "traitors/s1e6/c8e57532f970.wav",
+   "audio": "traitors/s1e6/ff015969bfcf.wav",
    "sayFrom": 6,
-   "sayFrames": 286,
-   "frames": 302,
-   "text": "Mr. Sethi, your… ‘humor’ continues to be profoundly perplexing. It’s a remarkably inefficient method of processing information, wouldn’t you agree? …"
+   "sayFrames": 137,
+   "frames": 153,
+   "text": "Mr. Sethi, your… ‘humor’ continues to be profoundly perplexing. …"
   },
   {
    "kind": "room",
-   "from": 1429,
+   "from": 1305,
    "who": "raghav",
    "room": "kitchen",
    "present": [
@@ -438,17 +438,17 @@
    ],
    "n": 5,
    "mark": true,
-   "sub": "Enough of this humor. We need to focus on who's truly manipulating the situation. …",
+   "sub": "… Bhaskar's getting too nosy, and Daniel's still suspicious.",
    "note": "Bhaskar was murdered last night, on Raghav's own vote.",
-   "audio": "traitors/s1e6/5aaac39faf3b.wav",
+   "audio": "traitors/s1e6/fd6b79760dc8.wav",
    "sayFrom": 6,
-   "sayFrames": 165,
-   "frames": 181,
-   "text": "Enough of this humor. We need to focus on who's truly manipulating the situation. …"
+   "sayFrames": 111,
+   "frames": 127,
+   "text": "… Bhaskar's getting too nosy, and Daniel's still suspicious."
   },
   {
    "kind": "room",
-   "from": 1610,
+   "from": 1432,
    "who": "kabir",
    "room": "kitchen",
    "present": [
@@ -468,7 +468,7 @@
   },
   {
    "kind": "whisper",
-   "from": 1870,
+   "from": 1692,
    "who": "daniel",
    "to": "raghav",
    "n": 5,
@@ -483,7 +483,7 @@
   },
   {
    "kind": "whisper",
-   "from": 2327,
+   "from": 2149,
    "who": "raghav",
    "to": "daniel",
    "n": 5,
@@ -498,26 +498,7 @@
   },
   {
    "kind": "rt",
-   "from": 2500,
-   "who": "kabir",
-   "present": [
-    "kabir",
-    "raghav",
-    "daniel"
-   ],
-   "n": 5,
-   "mark": true,
-   "sub": "Alright, alright, let's not get too serious here folks. Remember, laughter isn't just a way to lighten the mood, it's a strategic tool. …",
-   "note": null,
-   "audio": "traitors/s1e6/dedcb3164dd5.wav",
-   "sayFrom": 6,
-   "sayFrames": 242,
-   "frames": 258,
-   "text": "Alright, alright, let's not get too serious here folks. Remember, laughter isn't just a way to lighten the mood, it's a strategic tool. …"
-  },
-  {
-   "kind": "rt",
-   "from": 2758,
+   "from": 2322,
    "who": "raghav",
    "present": [
     "kabir",
@@ -526,17 +507,17 @@
    ],
    "n": 5,
    "mark": true,
-   "sub": "Alright, let's get this over with. We all know the game, so let's not dilly-dally. The humor might be a bit off, but it's working, isn't it? Bhaskar's getting too nosy, and Daniel's still suspicious. …",
+   "sub": "… The humor might be a bit off, but it's working, isn't it? Bhaskar's getting too nosy, and Daniel's still suspicious. …",
    "note": "Said at the round table, about a dead man.",
-   "audio": "traitors/s1e6/28eb86bf27df.wav",
+   "audio": "traitors/s1e6/b7f441f6b956.wav",
    "sayFrom": 6,
-   "sayFrames": 367,
-   "frames": 383,
-   "text": "Alright, let's get this over with. We all know the game, so let's not dilly-dally. The humor might be a bit off, but it's working, isn't it? Bhaskar's getting too nosy, and Daniel's still suspicious. …"
+   "sayFrames": 210,
+   "frames": 226,
+   "text": "… The humor might be a bit off, but it's working, isn't it? Bhaskar's getting too nosy, and Daniel's still suspicious. …"
   },
   {
    "kind": "rt",
-   "from": 3141,
+   "from": 2548,
    "who": "daniel",
    "present": [
     "kabir",
@@ -545,17 +526,17 @@
    ],
    "n": 5,
    "mark": true,
-   "sub": "Mr. Sethi, your… continued reliance on this ‘strategic tool’ – this frankly baffling brand of humor – is deeply concerning. It’s not simply a matter of lightening the mood; it’s a calculated attempt to manipulate our perceptions. …",
+   "sub": "Mr. Sethi, your… continued reliance on this ‘strategic tool’ – this frankly baffling brand of humor – is deeply concerning. …",
    "note": null,
-   "audio": "traitors/s1e6/7239e51bf6de.wav",
+   "audio": "traitors/s1e6/0e5f51cb4b48.wav",
    "sayFrom": 6,
-   "sayFrames": 444,
-   "frames": 460,
-   "text": "Mr. Sethi, your… continued reliance on this ‘strategic tool’ – this frankly baffling brand of humor – is deeply concerning. It’s not simply a matter of lightening the mood; it’s a calculated attempt to manipulate our perceptions. …"
+   "sayFrames": 255,
+   "frames": 271,
+   "text": "Mr. Sethi, your… continued reliance on this ‘strategic tool’ – this frankly baffling brand of humor – is deeply concerning. …"
   },
   {
    "kind": "vote",
-   "from": 3601,
+   "from": 2819,
    "who": "raghav",
    "vote": "daniel",
    "reason": "His humor is getting on everyone's nerves and he's too quick to suspect things.",
@@ -578,7 +559,7 @@
   },
   {
    "kind": "vote",
-   "from": 3676,
+   "from": 2894,
    "who": "daniel",
    "vote": "raghav",
    "reason": null,
@@ -602,7 +583,7 @@
   },
   {
    "kind": "vote",
-   "from": 3721,
+   "from": 2939,
    "who": "kabir",
    "vote": "raghav",
    "reason": null,
@@ -626,7 +607,7 @@
   },
   {
    "kind": "count",
-   "from": 3764,
+   "from": 2982,
    "title": "THE COUNT",
    "tally": {
     "daniel": 1,
@@ -644,14 +625,14 @@
   },
   {
    "kind": "hush",
-   "from": 3864,
+   "from": 3082,
    "room": "round_table",
    "frames": 24,
    "text": null
   },
   {
    "kind": "host",
-   "from": 3888,
+   "from": 3106,
    "who": "raghav",
    "title": "BANISHED",
    "room": "round_table",
@@ -664,7 +645,7 @@
   },
   {
    "kind": "banish",
-   "from": 3989,
+   "from": 3207,
    "who": "raghav",
    "mark": true,
    "sub": "I expected this. You'll find out who the real traitors are soon enough. Bhaskar, Daniel, you're both getting too close for comfort. The game isn't over yet.",
@@ -676,14 +657,14 @@
   },
   {
    "kind": "hush",
-   "from": 4301,
+   "from": 3519,
    "room": "round_table",
    "frames": 24,
    "text": null
   },
   {
    "kind": "reveal",
-   "from": 4325,
+   "from": 3543,
    "who": "raghav",
    "role": "traitor",
    "mark": true,
@@ -695,14 +676,14 @@
   },
   {
    "kind": "hush",
-   "from": 4425,
+   "from": 3643,
    "room": "title",
    "frames": 24,
    "text": null
   },
   {
    "kind": "end",
-   "from": 4449,
+   "from": 3667,
    "title": "The Faithfuls win.",
    "sub": "The lines are the AIs' own. The characters and the edit are ours.",
    "audio": "traitors/s1e6/9c3477241fc4.wav",
@@ -713,7 +694,7 @@
   },
   {
    "kind": "result",
-   "from": 4524,
+   "from": 3742,
    "winners": [
     "kabir",
     "daniel"
@@ -731,15 +712,15 @@
     "raghav": 5
    },
    "title": "SEASON 1 RESULT",
-   "audio": "traitors/s1e6/857f26a510ca.wav",
+   "audio": "traitors/s1e6/f8062acf506a.wav",
    "sayFrom": 6,
-   "sayFrames": 380,
-   "frames": 396,
-   "text": "The last two standing: Daniel, played by Gemma 3, four billion; and Kabir, played by Granite 3.3, two billion, the smallest model in the house. All three Traitors were caught at the round table."
+   "sayFrames": 402,
+   "frames": 418,
+   "text": "The last two standing: Daniel, played by Gemma 3 with four billion parameters, and Kabir, played by Granite 3.3 with two billion, the smallest size in the house. All three Traitors were caught at the round table."
   },
   {
    "kind": "end",
-   "from": 4920,
+   "from": 4160,
    "title": "Which AI should we cast next? Tell us in the comments.",
    "sub": "The lines are the AIs' own. The characters and the edit are ours.",
    "audio": "traitors/s1e6/f01fc46f68a8.wav",

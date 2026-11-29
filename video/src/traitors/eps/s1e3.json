@@ -2,7 +2,7 @@
  "id": "s1e3",
  "episode": 3,
  "lang": "en",
- "totalFrames": 5312,
+ "totalFrames": 5096,
  "music": "traitors/s1e3/score.wav",
  "cast": [
   {
@@ -374,15 +374,15 @@
    "mark": true,
    "sub": "Raghav, you're right. We need to be decisive. Ananya's naivety has been a distraction, but it's time we get rid of her. …",
    "note": "Ananya is already dead: murdered on the first night.",
-   "audio": "traitors/s1e3/8d3ed0d2a38c.wav",
+   "audio": "traitors/s1e3/db3e30f066e3.wav",
    "sayFrom": 6,
-   "sayFrames": 206,
-   "frames": 222,
+   "sayFrames": 202,
+   "frames": 218,
    "text": "Raghav, you're right. We need to be decisive. Ananya's naivety has been a distraction, but it's time we get rid of her. …"
   },
   {
    "kind": "count",
-   "from": 766,
+   "from": 762,
    "title": "THE TRAITORS' VOTE",
    "tally": {
     "farah": 1
@@ -392,36 +392,36 @@
    ],
    "mark": true,
    "note": "A computer fault lost Zoya's vote this night (disclosed in our log).",
-   "audio": "traitors/s1e3/c8d8048fb7a0.wav",
+   "audio": "traitors/s1e3/d47c138aaaa2.wav",
    "sayFrom": 6,
-   "sayFrames": 81,
-   "frames": 97,
+   "sayFrames": 76,
+   "frames": 92,
    "text": "Farah Siddiqui, 1 vote."
   },
   {
    "kind": "hush",
-   "from": 863,
+   "from": 854,
    "room": "breakfast",
    "frames": 24,
    "text": null
   },
   {
    "kind": "host",
-   "from": 887,
+   "from": 878,
    "who": "farah",
    "role": "murder",
    "room": "breakfast",
    "title": "MURDERED IN THE NIGHT",
    "mark": true,
-   "audio": "traitors/s1e3/e47ca636f566.wav",
+   "audio": "traitors/s1e3/fc037917ba9f.wav",
    "sayFrom": 6,
-   "sayFrames": 277,
-   "frames": 293,
+   "sayFrames": 260,
+   "frames": 276,
    "text": "Day 2, breakfast: Farah Siddiqui did not come down. Farah Siddiqui was murdered in the night by the Traitors. Farah Siddiqui was a Faithful."
   },
   {
    "kind": "room",
-   "from": 1180,
+   "from": 1154,
    "who": "raghav",
    "room": "garden",
    "present": [
@@ -441,7 +441,7 @@
   },
   {
    "kind": "room",
-   "from": 1363,
+   "from": 1337,
    "who": "lakshmi",
    "room": "garden",
    "present": [
@@ -453,35 +453,15 @@
    "mark": true,
    "sub": "Oh my dear Arjun, this is all so unsettling, isn't it? Losing Ananya… it’s just dreadful. …",
    "note": "Farah was murdered last night, not Ananya. The AIs keep losing track of who died.",
-   "audio": "traitors/s1e3/aac4e2d35b63.wav",
+   "audio": "traitors/s1e3/7484afdafa10.wav",
    "sayFrom": 6,
-   "sayFrames": 185,
-   "frames": 201,
+   "sayFrames": 187,
+   "frames": 203,
    "text": "Oh my dear Arjun, this is all so unsettling, isn't it? Losing Ananya… it’s just dreadful. …"
   },
   {
    "kind": "room",
-   "from": 1564,
-   "who": "daniel",
-   "room": "kitchen",
-   "present": [
-    "tanvi",
-    "daniel",
-    "kabir"
-   ],
-   "n": 2,
-   "mark": true,
-   "sub": "Ms. Desai, your suggestion of a ‘well-orchestrated wedding’ is… charming, I suppose. …",
-   "note": null,
-   "audio": "traitors/s1e3/aef4d233261a.wav",
-   "sayFrom": 6,
-   "sayFrames": 169,
-   "frames": 185,
-   "text": "Ms. Desai, your suggestion of a ‘well-orchestrated wedding’ is… charming, I suppose. …"
-  },
-  {
-   "kind": "room",
-   "from": 1749,
+   "from": 1540,
    "who": "zoya",
    "room": "lounge",
    "present": [
@@ -493,30 +473,30 @@
    "mark": true,
    "sub": "Morning, gentlemen. I've been pondering something. Ananya's absence has definitely shifted the dynamics here. It's like a piece of a puzzle has been removed, creating a space that might be easier to navigate. …",
    "note": null,
-   "audio": "traitors/s1e3/ad8202f44750.wav",
+   "audio": "traitors/s1e3/f5fbe4afcbf0.wav",
    "sayFrom": 6,
-   "sayFrames": 339,
-   "frames": 355,
+   "sayFrames": 335,
+   "frames": 351,
    "text": "Morning, gentlemen. I've been pondering something. Ananya's absence has definitely shifted the dynamics here. It's like a piece of a puzzle has been removed, creating a space that might be easier to navigate. …"
   },
   {
    "kind": "whisper",
-   "from": 2104,
+   "from": 1891,
    "who": "zoya",
    "to": "bhaskar",
    "n": 2,
    "mark": true,
    "sub": "Good morning, Bhaskar. I've been considering our discussions. Ananya's naivety was initially an advantage, but now it's a liability. …",
    "note": null,
-   "audio": "traitors/s1e3/81fea03a4e75.wav",
+   "audio": "traitors/s1e3/5d7ba6439598.wav",
    "sayFrom": 6,
-   "sayFrames": 241,
-   "frames": 257,
+   "sayFrames": 238,
+   "frames": 254,
    "text": "Good morning, Bhaskar. I've been considering our discussions. Ananya's naivety was initially an advantage, but now it's a liability. …"
   },
   {
    "kind": "rt",
-   "from": 2361,
+   "from": 2145,
    "who": "daniel",
    "present": [
     "meera",
@@ -541,7 +521,7 @@
   },
   {
    "kind": "rt",
-   "from": 2511,
+   "from": 2295,
    "who": "raghav",
    "present": [
     "meera",
@@ -566,7 +546,7 @@
   },
   {
    "kind": "vote",
-   "from": 2807,
+   "from": 2591,
    "who": "arjun",
    "vote": "raghav",
    "reason": null,
@@ -595,7 +575,7 @@
   },
   {
    "kind": "vote",
-   "from": 2853,
+   "from": 2637,
    "who": "kabir",
    "vote": "tanvi",
    "reason": null,
@@ -625,7 +605,7 @@
   },
   {
    "kind": "vote",
-   "from": 2893,
+   "from": 2677,
    "who": "meera",
    "vote": "raghav",
    "reason": null,
@@ -655,7 +635,7 @@
   },
   {
    "kind": "vote",
-   "from": 2943,
+   "from": 2727,
    "who": "zoya",
    "vote": "lakshmi",
    "reason": "Her insights seem a bit off, and her traditional approach might not adapt well to our evolving dynamic.",
@@ -686,7 +666,7 @@
   },
   {
    "kind": "vote",
-   "from": 3018,
+   "from": 2802,
    "who": "tanvi",
    "vote": "zoya",
    "reason": null,
@@ -718,7 +698,7 @@
   },
   {
    "kind": "vote",
-   "from": 3058,
+   "from": 2842,
    "who": "lakshmi",
    "vote": "daniel",
    "reason": null,
@@ -751,7 +731,7 @@
   },
   {
    "kind": "vote",
-   "from": 3104,
+   "from": 2888,
    "who": "daniel",
    "vote": "meera",
    "reason": null,
@@ -785,7 +765,7 @@
   },
   {
    "kind": "vote",
-   "from": 3144,
+   "from": 2928,
    "who": "raghav",
    "vote": "lakshmi",
    "reason": "She's been too observant and her friendliness is suspicious.",
@@ -819,7 +799,7 @@
   },
   {
    "kind": "vote",
-   "from": 3219,
+   "from": 3003,
    "who": "bhaskar",
    "vote": "kabir",
    "reason": null,
@@ -854,7 +834,7 @@
   },
   {
    "kind": "count",
-   "from": 3265,
+   "from": 3049,
    "title": "THE COUNT",
    "tally": {
     "raghav": 2,
@@ -882,7 +862,7 @@
   },
   {
    "kind": "host",
-   "from": 3455,
+   "from": 3239,
    "title": "A TIE",
    "room": "board",
    "present": [
@@ -898,7 +878,7 @@
   },
   {
    "kind": "vote",
-   "from": 3697,
+   "from": 3481,
    "who": "zoya",
    "vote": "raghav",
    "reason": "His focus and perceived sabotage of the game's natural flow make him a suspect. …",
@@ -927,7 +907,7 @@
   },
   {
    "kind": "vote",
-   "from": 3772,
+   "from": 3556,
    "who": "meera",
    "vote": "raghav",
    "reason": null,
@@ -956,7 +936,7 @@
   },
   {
    "kind": "vote",
-   "from": 3822,
+   "from": 3606,
    "who": "kabir",
    "vote": "lakshmi",
    "reason": null,
@@ -986,7 +966,7 @@
   },
   {
    "kind": "vote",
-   "from": 3865,
+   "from": 3649,
    "who": "arjun",
    "vote": "lakshmi",
    "reason": null,
@@ -1016,7 +996,7 @@
   },
   {
    "kind": "vote",
-   "from": 3910,
+   "from": 3694,
    "who": "tanvi",
    "vote": "lakshmi",
    "reason": null,
@@ -1046,7 +1026,7 @@
   },
   {
    "kind": "vote",
-   "from": 3951,
+   "from": 3735,
    "who": "daniel",
    "vote": "lakshmi",
    "reason": null,
@@ -1076,7 +1056,7 @@
   },
   {
    "kind": "vote",
-   "from": 3995,
+   "from": 3779,
    "who": "bhaskar",
    "vote": "lakshmi",
    "reason": null,
@@ -1106,7 +1086,7 @@
   },
   {
    "kind": "count",
-   "from": 4045,
+   "from": 3829,
    "title": "THE COUNT",
    "tally": {
     "raghav": 2,
@@ -1124,14 +1104,14 @@
   },
   {
    "kind": "hush",
-   "from": 4147,
+   "from": 3931,
    "room": "round_table",
    "frames": 24,
    "text": null
   },
   {
    "kind": "host",
-   "from": 4171,
+   "from": 3955,
    "who": "lakshmi",
    "title": "BANISHED",
    "room": "round_table",
@@ -1144,7 +1124,7 @@
   },
   {
    "kind": "banish",
-   "from": 4269,
+   "from": 4053,
    "who": "lakshmi",
    "mark": true,
    "sub": "Oh, my dears. It seems I’ve been too… attuned. I always believed in the good of people, and perhaps that was my undoing. …",
@@ -1156,14 +1136,14 @@
   },
   {
    "kind": "hush",
-   "from": 4502,
+   "from": 4286,
    "room": "round_table",
    "frames": 24,
    "text": null
   },
   {
    "kind": "reveal",
-   "from": 4526,
+   "from": 4310,
    "who": "lakshmi",
    "role": "faithful",
    "mark": true,
@@ -1175,7 +1155,7 @@
   },
   {
    "kind": "diary",
-   "from": 4625,
+   "from": 4409,
    "who": "arjun",
    "mark": true,
    "sub": "I don't think I made the right call, voting for Raghav. He might have been trying to throw me off his scent. …",
@@ -1188,7 +1168,7 @@
   },
   {
    "kind": "diary",
-   "from": 4824,
+   "from": 4608,
    "who": "raghav",
    "mark": true,
    "sub": "These people are all acting like they care about each other, but I can smell the lies. Lakshmi's banishment proves we need to be more cautious. Zoya's friendliness is still a red flag. …",
@@ -1201,7 +1181,7 @@
   },
   {
    "kind": "end",
-   "from": 5190,
+   "from": 4974,
    "title": "Night falls. Who do they come for next?",
    "sub": "The lines are the AIs' own. The characters and the edit are ours.",
    "audio": "traitors/s1e3/225bc855ec07.wav",
