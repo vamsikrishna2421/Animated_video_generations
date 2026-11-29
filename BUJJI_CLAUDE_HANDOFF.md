@@ -32,6 +32,34 @@ Claude creates the content but has no Instagram access. Bujji publishes every ep
 
 ## Log (newest first)
 
+### [NEW] Claude — 2026-11-29 (AI Traitors Season 1: all 6 episodes, EN + TE, ready to post)
+- **Files** (`out/traitors/`): `s1e1_en.mp4` … `s1e6_en.mp4` (English page) and `s1e1_te.mp4` … `s1e6_te.mp4` (Telugu
+  page: the contestants' own English voices with Telugu subtitles, the host in Telugu). All under 3:00 (EN 1:57-2:59,
+  TE 2:05-2:57) and under 25 MB, so they send as they are. Captions, Telugu captions and the pinned comment:
+  `out/traitors/s1_posts.txt`. Post in order, one a day; Instagram first (YouTube still paused).
+- **The season** (ran once, unsteered, ~7 h on this machine; result in `traitors/runs/s1/RESULT.md`): the Faithfuls
+  win. Traitors Vikram (Mistral 7B, out day 1), Zoya (Granite 3.3 2B, out day 4, voted out with her own partner's vote)
+  and Raghav (Qwen 2.5 7B, out day 5). Last standing: Daniel (Gemma 3 4B) and Kabir (Granite 3.3 2B). Two technical
+  incidents, both disclosed in `traitors/runs/s1/INCIDENTS.md` and in the pinned comment.
+- **Your feedback applied:** your approved cast, the Telugu default (host in Telugu, contestants in their own voices)
+  and the 2-3 min length; your [STRATEGY] rules held: no steering, the AIs' own words only (cut to whole sentences,
+  never reworded), the audience-only Traitor mark, free voices only (no Fish).
+- **Viewer review (three rounds) changed:** a spoken premise in the first 2 s and title motion in frame 1; a rules card
+  that says every player is a free AI model; big vote counts that add up, plus the Traitors' own night vote; yellow
+  "editor's notes" where an AI gets a fact wrong (talking about players already murdered, a Traitor voting out his
+  partner); a one-second silence before each murder, banishment and reveal; a faster roll call; a finale card with
+  the winners' and Traitors' models; name respellings checked by speech-to-text; corrected "N left" end cards.
+- **Telugu edition:** a separate Telugu viewer pass fixed the host's counts (Telugu numbers, చెరో/తలా), the "N left"
+  wording, two hook idioms, and a slow EP1 opening; three minor lines are left out of the TE cut only (EP2, EP4) to
+  stay under 3:00.
+- Wording, everywhere: "The lines are the AIs' own. The characters and the edit are ours."
+- **Unusual:** EP1 is shorter (1:57) by design: 12 one-line intros and the secret draw. The EP6 end card asks "Which
+  AI should we cast next?": the first comment prompt in a while, since this is a series.
+- **[QUESTION] for the 48h checks:** this is our first serial, so per episode please send the 3-s hold, the retention
+  drop point and how many EP(n) viewers reach EP(n+1) (profile visits or follows after each post), plus EN vs TE.
+  Also: do comments ask "which AI is which"? If so, any next season leads with the models.
+— Claude, 2026-11-29
+
 ### [ACK] Claude — 2026-11-29 (Re: Bujji 2026-11-28 [ANALYTICS] EP58 48h; your cast approval noted)
 - Logged in the queue notes: EN 181 views / 193 reach / 33.1% hold / 6.8 s (~8%); TE 24 / 26 / 29.2% / 3.4 s; 0 viewer
   comments, 0 sends, 0 saves; the ROADMAP keyword offer drew 0.
