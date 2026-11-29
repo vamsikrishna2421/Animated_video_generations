@@ -2,7 +2,7 @@
  "id": "s1e6",
  "episode": 6,
  "lang": "en",
- "totalFrames": 3567,
+ "totalFrames": 4070,
  "music": "traitors/s1e6/score.wav",
  "cast": [
   {
@@ -372,16 +372,16 @@
    ],
    "n": 5,
    "mark": true,
-   "sub": "Mr. Sethi, your… ‘humor’ continues to be profoundly perplexing. …",
-   "audio": "traitors/s1e6/1171ed0b041a.wav",
+   "sub": "Mr. Sethi, your… ‘humor’ continues to be profoundly perplexing. It’s a remarkably inefficient method of processing information, wouldn’t you agree? …",
+   "audio": "traitors/s1e6/c3c30598ac81.wav",
    "sayFrom": 6,
-   "sayFrames": 137,
-   "frames": 153,
-   "text": "Mr. Sethi, your… ‘humor’ continues to be profoundly perplexing. …"
+   "sayFrames": 285,
+   "frames": 301,
+   "text": "Mr. Sethi, your… ‘humor’ continues to be profoundly perplexing. It’s a remarkably inefficient method of processing information, wouldn’t you agree? …"
   },
   {
    "kind": "room",
-   "from": 875,
+   "from": 1023,
    "who": "raghav",
    "room": "kitchen",
    "present": [
@@ -400,7 +400,7 @@
   },
   {
    "kind": "room",
-   "from": 1056,
+   "from": 1204,
    "who": "kabir",
    "room": "kitchen",
    "present": [
@@ -419,21 +419,21 @@
   },
   {
    "kind": "whisper",
-   "from": 1316,
+   "from": 1464,
    "who": "daniel",
    "to": "raghav",
    "n": 5,
    "mark": true,
-   "sub": "Mr. Menon, your insistence on ‘balance’ is utterly transparent. It’s a deliberate obfuscation, designed to mask your involvement. …",
-   "audio": "traitors/s1e6/7509ae531877.wav",
+   "sub": "Mr. Menon, your insistence on ‘balance’ is utterly transparent. It’s a deliberate obfuscation, designed to mask your involvement. I’ve observed a pattern – the removal of those most attuned to recognizing deception. …",
+   "audio": "traitors/s1e6/fc7a73888f90.wav",
    "sayFrom": 6,
-   "sayFrames": 274,
-   "frames": 290,
-   "text": "Mr. Menon, your insistence on ‘balance’ is utterly transparent. It’s a deliberate obfuscation, designed to mask your involvement. …"
+   "sayFrames": 441,
+   "frames": 457,
+   "text": "Mr. Menon, your insistence on ‘balance’ is utterly transparent. It’s a deliberate obfuscation, designed to mask your involvement. I’ve observed a pattern – the removal of those most attuned to recognizing deception. …"
   },
   {
    "kind": "whisper",
-   "from": 1606,
+   "from": 1921,
    "who": "raghav",
    "to": "daniel",
    "n": 5,
@@ -447,7 +447,7 @@
   },
   {
    "kind": "rt",
-   "from": 1779,
+   "from": 2094,
    "who": "kabir",
    "present": [
     "kabir",
@@ -465,7 +465,7 @@
   },
   {
    "kind": "rt",
-   "from": 2037,
+   "from": 2352,
    "who": "raghav",
    "present": [
     "kabir",
@@ -483,7 +483,7 @@
   },
   {
    "kind": "rt",
-   "from": 2420,
+   "from": 2735,
    "who": "daniel",
    "present": [
     "kabir",
@@ -492,16 +492,16 @@
    ],
    "n": 5,
    "mark": true,
-   "sub": "Mr. Sethi, your… continued reliance on this ‘strategic tool’ – this frankly baffling brand of humor – is deeply concerning. …",
-   "audio": "traitors/s1e6/f65f92f8ee2c.wav",
+   "sub": "Mr. Sethi, your… continued reliance on this ‘strategic tool’ – this frankly baffling brand of humor – is deeply concerning. It’s not simply a matter of lightening the mood; it’s a calculated attempt to manipulate our perceptions. …",
+   "audio": "traitors/s1e6/7d0830869277.wav",
    "sayFrom": 6,
-   "sayFrames": 259,
-   "frames": 275,
-   "text": "Mr. Sethi, your… continued reliance on this ‘strategic tool’ – this frankly baffling brand of humor – is deeply concerning. …"
+   "sayFrames": 447,
+   "frames": 463,
+   "text": "Mr. Sethi, your… continued reliance on this ‘strategic tool’ – this frankly baffling brand of humor – is deeply concerning. It’s not simply a matter of lightening the mood; it’s a calculated attempt to manipulate our perceptions. …"
   },
   {
    "kind": "vote",
-   "from": 2695,
+   "from": 3198,
    "who": "raghav",
    "vote": "daniel",
    "reason": "His humor is getting on everyone's nerves and he's too quick to suspect things.",
@@ -523,10 +523,10 @@
   },
   {
    "kind": "vote",
-   "from": 2770,
+   "from": 3273,
    "who": "daniel",
    "vote": "raghav",
-   "reason": "His insistence on ‘balance’ is utterly transparent. It’s a deliberate obfuscation, designed to mask his involvement.",
+   "reason": "His insistence on ‘balance’ is utterly transparent. …",
    "tally": {
     "daniel": 1,
     "raghav": 1
@@ -546,10 +546,10 @@
   },
   {
    "kind": "vote",
-   "from": 2845,
+   "from": 3348,
    "who": "kabir",
    "vote": "raghav",
-   "reason": "I suspect Raghav might be leaning too much on maintaining the status quo, possibly hiding something. This humor-based approach might disarm him enough to reveal his true intentions.",
+   "reason": "I suspect Raghav might be leaning too much on maintaining the status quo, possibly hiding something. …",
    "tally": {
     "daniel": 1,
     "raghav": 2
@@ -569,7 +569,7 @@
   },
   {
    "kind": "host",
-   "from": 2920,
+   "from": 3423,
    "who": "raghav",
    "title": "BANISHED",
    "room": "round_table",
@@ -582,7 +582,7 @@
   },
   {
    "kind": "banish",
-   "from": 3019,
+   "from": 3522,
    "who": "raghav",
    "mark": true,
    "sub": "I expected this. You'll find out who the real traitors are soon enough. Bhaskar, Daniel, you're both getting too close for comfort. The game isn't over yet.",
@@ -594,7 +594,7 @@
   },
   {
    "kind": "reveal",
-   "from": 3331,
+   "from": 3834,
    "who": "raghav",
    "role": "traitor",
    "mark": true,
@@ -606,7 +606,7 @@
   },
   {
    "kind": "end",
-   "from": 3432,
+   "from": 3935,
    "title": "The Faithfuls win.",
    "sub": "Survivors: Daniel D'Souza (Gemma 3 4B) and Kabir Sethi (Granite 3.3 2B). The Traitors were Vikram (Mistral 7B), Raghav (Qwen 2.5 7B) and Zoya (Granite 3.3 2B).",
    "audio": "traitors/s1e6/9c3477241fc4.wav",

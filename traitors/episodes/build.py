@@ -94,19 +94,33 @@ def voice_te(text, out_dir):
     return p, len(a) / sr
 
 
-SENT = re.compile(r"(?<=[.!?])[\"'\u2019\u201d)]*\s+")
+ABBR = {"mr", "ms", "mrs", "dr", "st", "vs"}
 
 
-def cut(text, sentences=None):
-    """Editing by length only (DESIGN.md section 8): keep the first `sentences` sentences, verbatim; a line the length
-    cap cut mid-word ends at its last full sentence. Either way a shortened line is marked with an ellipsis."""
+def sentences(text):
+    """Split into sentences on . ! ? (and closing quotes), but not after Mr. / Ms. / Mrs. / Dr."""
+    out, start = [], 0
+    for m in re.finditer(r"[.!?]+[\"'\u2019\u201d)]*(\s+|$)", text):
+        word = re.findall(r"(\w+)$", text[start:m.start()])
+        if word and word[-1].lower() in ABBR and text[m.start()] == ".":
+            continue
+        out.append(text[start:m.end()].strip())
+        start = m.end()
+    if text[start:].strip():
+        out.append(text[start:].strip())
+    return out
+
+
+def cut(text, n=None):
+    """Editing by length only (DESIGN.md section 8): keep the first `n` sentences, verbatim; a line the length cap cut
+    mid-word ends at its last full sentence. Either way a shortened line is marked with an ellipsis."""
     text = (text or "").strip()
-    parts = [p for p in SENT.split(text) if p]
+    parts = sentences(text)
     trimmed = False
-    if parts and not re.search(r"[.!?][\"'\u2019\u201d)]*$", parts[-1]) and len(parts) > 1:
+    if len(parts) > 1 and not re.search(r"[.!?][\"'\u2019\u201d)]*$", parts[-1]):
         parts = parts[:-1]; trimmed = True   # the cap's cut-off fragment
-    if sentences and len(parts) > sentences:
-        parts = parts[:sentences]; trimmed = True
+    if n and len(parts) > n:
+        parts = parts[:n]; trimmed = True
     out = " ".join(parts)
     return (out + " …") if trimmed else out
 
@@ -217,7 +231,7 @@ def main():
             elif typ == "vote_reveal":
                 tgt = next(x for x in cast if cast[x]["name"] == e["vote"])
                 tally[tgt] = tally.get(tgt, 0) + 1
-                add("vote", cast[tgt]["name"].split(" ")[0] + ".", cv(who), who=who, vote=tgt, reason=tr_sub.get(f"{e['seq']}r", e.get("reason", "")), tally=dict(tally), present=living, n=day, mark=mark, frames_min=75)
+                add("vote", cast[tgt]["name"].split(" ")[0] + ".", cv(who), who=who, vote=tgt, reason=tr_sub.get(f"{e['seq']}r", cut(e.get("reason", ""), 1)), tally=dict(tally), present=living, n=day, mark=mark, frames_min=75)
             elif typ == "tie":
                 tied = [x for x in cast if cast[x]["name"] in e.get("among", [])]
                 add("host", e["text"], HOST_VOICE, title="A TIE", room="board", present=tied, mark=mark, te_host=host_te("tie", cast, tied=tied))
