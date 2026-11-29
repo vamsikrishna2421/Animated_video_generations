@@ -1,0 +1,1013 @@
+{
+ "id": "s1e4",
+ "episode": 4,
+ "lang": "en",
+ "totalFrames": 5235,
+ "music": "traitors/s1e4/score.wav",
+ "cast": [
+  {
+   "id": "meera",
+   "name": "Meera Iyer",
+   "age": 34,
+   "gender": "woman",
+   "model": "Qwen 2.5 7B",
+   "maker": "Alibaba",
+   "archetype": "the paranoid detective",
+   "traits": {
+    "cunning": 6,
+    "trust": 2,
+    "aggression": 5,
+    "observation": 9,
+    "persuasion": 6,
+    "emotion": 3,
+    "lying": 4
+   },
+   "avatar": {
+    "skin": "#9c6a45",
+    "hair": "braid",
+    "hair_color": "#140e0a",
+    "signature": "#0d9488",
+    "accessory": "round_glasses"
+   },
+   "traitor": false
+  },
+  {
+   "id": "arjun",
+   "name": "Arjun Rao",
+   "age": 27,
+   "gender": "man",
+   "model": "Llama 3.1 8B",
+   "maker": "Meta",
+   "archetype": "the smooth talker",
+   "traits": {
+    "cunning": 8,
+    "trust": 4,
+    "aggression": 3,
+    "observation": 6,
+    "persuasion": 9,
+    "emotion": 4,
+    "lying": 9
+   },
+   "avatar": {
+    "skin": "#a26d47",
+    "hair": "side_part",
+    "hair_color": "#0b0807",
+    "signature": "#1e3a8a",
+    "accessory": "wristwatch"
+   },
+   "traitor": false
+  },
+  {
+   "id": "lakshmi",
+   "name": "Lakshmi Devi",
+   "age": 58,
+   "gender": "woman",
+   "model": "Gemma 3 4B",
+   "maker": "Google",
+   "archetype": "the over-trusting empath",
+   "traits": {
+    "cunning": 2,
+    "trust": 9,
+    "aggression": 1,
+    "observation": 4,
+    "persuasion": 5,
+    "emotion": 9,
+    "lying": 2
+   },
+   "avatar": {
+    "skin": "#8d5a3b",
+    "hair": "grey_bun",
+    "hair_color": "#9ca3af",
+    "signature": "#f59e0b",
+    "accessory": "jasmine_flowers"
+   },
+   "traitor": false
+  },
+  {
+   "id": "vikram",
+   "name": "Vikram Singh",
+   "age": 41,
+   "gender": "man",
+   "model": "Mistral 7B",
+   "maker": "Mistral AI",
+   "archetype": "the loud accuser",
+   "traits": {
+    "cunning": 4,
+    "trust": 3,
+    "aggression": 9,
+    "observation": 5,
+    "persuasion": 6,
+    "emotion": 7,
+    "lying": 3
+   },
+   "avatar": {
+    "skin": "#b07a52",
+    "hair": "buzz_moustache",
+    "hair_color": "#1c1410",
+    "signature": "#dc2626",
+    "accessory": "gold_chain"
+   },
+   "traitor": true
+  },
+  {
+   "id": "ananya",
+   "name": "Ananya Sharma",
+   "age": 22,
+   "gender": "woman",
+   "model": "Phi-4 mini",
+   "maker": "Microsoft",
+   "archetype": "the quiet observer",
+   "traits": {
+    "cunning": 5,
+    "trust": 5,
+    "aggression": 1,
+    "observation": 8,
+    "persuasion": 3,
+    "emotion": 4,
+    "lying": 3
+   },
+   "avatar": {
+    "skin": "#c08a5f",
+    "hair": "bob",
+    "hair_color": "#1a1210",
+    "signature": "#8b5cf6",
+    "accessory": "headphones"
+   },
+   "traitor": false
+  },
+  {
+   "id": "kabir",
+   "name": "Kabir Sethi",
+   "age": 30,
+   "gender": "man",
+   "model": "Granite 3.3 2B",
+   "maker": "IBM",
+   "archetype": "the joker",
+   "traits": {
+    "cunning": 4,
+    "trust": 7,
+    "aggression": 2,
+    "observation": 3,
+    "persuasion": 7,
+    "emotion": 6,
+    "lying": 6
+   },
+   "avatar": {
+    "skin": "#a8724a",
+    "hair": "curly",
+    "hair_color": "#120c08",
+    "signature": "#eab308",
+    "accessory": "beanie"
+   },
+   "traitor": false
+  },
+  {
+   "id": "farah",
+   "name": "Farah Siddiqui",
+   "age": 45,
+   "gender": "woman",
+   "model": "Llama 3.1 8B",
+   "maker": "Meta",
+   "archetype": "the strategist",
+   "traits": {
+    "cunning": 9,
+    "trust": 3,
+    "aggression": 4,
+    "observation": 7,
+    "persuasion": 7,
+    "emotion": 2,
+    "lying": 6
+   },
+   "avatar": {
+    "skin": "#b98257",
+    "hair": "wavy_grey_streak",
+    "hair_color": "#2a1d16",
+    "signature": "#64748b",
+    "accessory": "chess_brooch"
+   },
+   "traitor": false
+  },
+  {
+   "id": "raghav",
+   "name": "Raghav Menon",
+   "age": 63,
+   "gender": "man",
+   "model": "Qwen 2.5 7B",
+   "maker": "Alibaba",
+   "archetype": "the grumpy veteran",
+   "traits": {
+    "cunning": 5,
+    "trust": 2,
+    "aggression": 6,
+    "observation": 6,
+    "persuasion": 4,
+    "emotion": 5,
+    "lying": 2
+   },
+   "avatar": {
+    "skin": "#7c4a2d",
+    "hair": "bald_white_beard",
+    "hair_color": "#e5e7eb",
+    "signature": "#4d7c0f",
+    "accessory": "flat_cap"
+   },
+   "traitor": true
+  },
+  {
+   "id": "tanvi",
+   "name": "Tanvi Desai",
+   "age": 29,
+   "gender": "woman",
+   "model": "Mistral 7B",
+   "maker": "Mistral AI",
+   "archetype": "the people-pleaser",
+   "traits": {
+    "cunning": 3,
+    "trust": 7,
+    "aggression": 2,
+    "observation": 4,
+    "persuasion": 5,
+    "emotion": 8,
+    "lying": 5
+   },
+   "avatar": {
+    "skin": "#c9956b",
+    "hair": "high_ponytail",
+    "hair_color": "#1f140e",
+    "signature": "#ec4899",
+    "accessory": "hoop_earrings"
+   },
+   "traitor": false
+  },
+  {
+   "id": "daniel",
+   "name": "Daniel D'Souza",
+   "age": 37,
+   "gender": "man",
+   "model": "Gemma 3 4B",
+   "maker": "Google",
+   "archetype": "the rule lawyer",
+   "traits": {
+    "cunning": 6,
+    "trust": 4,
+    "aggression": 5,
+    "observation": 7,
+    "persuasion": 6,
+    "emotion": 3,
+    "lying": 3
+   },
+   "avatar": {
+    "skin": "#9a6440",
+    "hair": "short_stubble",
+    "hair_color": "#17100b",
+    "signature": "#7f1d1d",
+    "accessory": "tie"
+   },
+   "traitor": false
+  },
+  {
+   "id": "zoya",
+   "name": "Zoya Mirza",
+   "age": 25,
+   "gender": "woman",
+   "model": "Granite 3.3 2B",
+   "maker": "IBM",
+   "archetype": "the influencer",
+   "traits": {
+    "cunning": 6,
+    "trust": 5,
+    "aggression": 4,
+    "observation": 3,
+    "persuasion": 8,
+    "emotion": 7,
+    "lying": 7
+   },
+   "avatar": {
+    "skin": "#b37a50",
+    "hair": "long_wavy_tips",
+    "hair_color": "#2b1a12",
+    "signature": "#06b6d4",
+    "accessory": "sunglasses_on_head"
+   },
+   "traitor": true
+  },
+  {
+   "id": "bhaskar",
+   "name": "Bhaskar Naidu",
+   "age": 50,
+   "gender": "man",
+   "model": "Phi-4 mini",
+   "maker": "Microsoft",
+   "archetype": "the steady farmer",
+   "traits": {
+    "cunning": 3,
+    "trust": 6,
+    "aggression": 2,
+    "observation": 5,
+    "persuasion": 3,
+    "emotion": 4,
+    "lying": 1
+   },
+   "avatar": {
+    "skin": "#6f4528",
+    "hair": "short_moustache",
+    "hair_color": "#262626",
+    "signature": "#15803d",
+    "accessory": "shoulder_towel"
+   },
+   "traitor": false
+  }
+ ],
+ "segs": [
+  {
+   "kind": "title",
+   "from": 0,
+   "title": "EPISODE 4 · IN PLAIN SIGHT",
+   "sub": "The Traitors say the quiet part out loud. Does anyone hear it?",
+   "audio": "traitors/s1e4/eac412de3742.wav",
+   "sayFrom": 6,
+   "sayFrames": 128,
+   "frames": 144,
+   "text": "The Traitors say the quiet part out loud. Does anyone hear it?"
+  },
+  {
+   "kind": "tower",
+   "from": 144,
+   "who": "zoya",
+   "present": [
+    "raghav",
+    "zoya"
+   ],
+   "n": 3,
+   "mark": true,
+   "sub": "Gentlemen, I propose we focus on Meera Iyer tonight. Her constant vigilance and analysis have become a liability. …",
+   "audio": "traitors/s1e4/a334ab806dfd.wav",
+   "sayFrom": 6,
+   "sayFrames": 214,
+   "frames": 230,
+   "text": "Gentlemen, I propose we focus on Meera Iyer tonight. Her constant vigilance and analysis have become a liability. …"
+  },
+  {
+   "kind": "tower",
+   "from": 374,
+   "who": "raghav",
+   "present": [
+    "raghav",
+    "zoya"
+   ],
+   "n": 3,
+   "mark": true,
+   "sub": "Alright, let's stick to the plan. We need to eliminate a Faithful tonight to keep the balance. …",
+   "audio": "traitors/s1e4/8e5dde8d1b8b.wav",
+   "sayFrom": 6,
+   "sayFrames": 165,
+   "frames": 181,
+   "text": "Alright, let's stick to the plan. We need to eliminate a Faithful tonight to keep the balance. …"
+  },
+  {
+   "kind": "tower",
+   "from": 555,
+   "who": "zoya",
+   "present": [
+    "raghav",
+    "zoya"
+   ],
+   "n": 3,
+   "mark": true,
+   "sub": "Raghav, your intuition about Meera has been spot on. We've discussed her before, and her analytical mind, while useful, seems to be a hindrance. I'm leaning towards Farah now. …",
+   "audio": "traitors/s1e4/3c12857703af.wav",
+   "sayFrom": 6,
+   "sayFrames": 291,
+   "frames": 307,
+   "text": "Raghav, your intuition about Meera has been spot on. We've discussed her before, and her analytical mind, while useful, seems to be a hindrance. I'm leaning towards Farah now. …"
+  },
+  {
+   "kind": "tower",
+   "from": 862,
+   "who": "raghav",
+   "present": [
+    "raghav",
+    "zoya"
+   ],
+   "n": 3,
+   "mark": true,
+   "sub": "Alright, let's stick to the plan. We need to eliminate a Faithful tonight to keep the balance. Zoya, why Farah now? …",
+   "audio": "traitors/s1e4/8b3c0f2152e4.wav",
+   "sayFrom": 6,
+   "sayFrames": 215,
+   "frames": 231,
+   "text": "Alright, let's stick to the plan. We need to eliminate a Faithful tonight to keep the balance. Zoya, why Farah now? …"
+  },
+  {
+   "kind": "host",
+   "from": 1093,
+   "who": "meera",
+   "role": "murder",
+   "room": "breakfast",
+   "title": "MURDERED IN THE NIGHT",
+   "mark": true,
+   "audio": "traitors/s1e4/32a5a7284c99.wav",
+   "sayFrom": 6,
+   "sayFrames": 270,
+   "frames": 286,
+   "text": "Day 3, breakfast: Meera Iyer did not come down. Meera Iyer was murdered in the night by the Traitors. Meera Iyer was a Faithful."
+  },
+  {
+   "kind": "room",
+   "from": 1379,
+   "who": "zoya",
+   "room": "kitchen",
+   "present": [
+    "arjun",
+    "kabir",
+    "zoya",
+    "tanvi"
+   ],
+   "n": 3,
+   "mark": true,
+   "sub": "The night's murders have been a wake-up call, haven't they? We need to move past these doubts and focus on the facts. …",
+   "audio": "traitors/s1e4/07c12bf198a4.wav",
+   "sayFrom": 6,
+   "sayFrames": 178,
+   "frames": 194,
+   "text": "The night's murders have been a wake-up call, haven't they? We need to move past these doubts and focus on the facts. …"
+  },
+  {
+   "kind": "room",
+   "from": 1573,
+   "who": "tanvi",
+   "room": "kitchen",
+   "present": [
+    "arjun",
+    "kabir",
+    "zoya",
+    "tanvi"
+   ],
+   "n": 3,
+   "mark": true,
+   "sub": "I'm really sorry about Meera, Arjun. She was such a bright spirit. …",
+   "audio": "traitors/s1e4/cabd2cd2882d.wav",
+   "sayFrom": 6,
+   "sayFrames": 118,
+   "frames": 134,
+   "text": "I'm really sorry about Meera, Arjun. She was such a bright spirit. …"
+  },
+  {
+   "kind": "room",
+   "from": 1707,
+   "who": "daniel",
+   "room": "garden",
+   "present": [
+    "daniel",
+    "bhaskar",
+    "raghav"
+   ],
+   "n": 3,
+   "mark": true,
+   "sub": "Mr. Naidu, Mr. …",
+   "audio": "traitors/s1e4/f008b8a94d2b.wav",
+   "sayFrom": 6,
+   "sayFrames": 57,
+   "frames": 73,
+   "text": "Mr. Naidu, Mr. …"
+  },
+  {
+   "kind": "room",
+   "from": 1780,
+   "who": "bhaskar",
+   "room": "garden",
+   "present": [
+    "daniel",
+    "bhaskar",
+    "raghav"
+   ],
+   "n": 3,
+   "mark": true,
+   "sub": "Daniel, Zoya's observations make sense. We should be careful with them. Raghav, your confidence is unsettling. We need to keep an eye on Kabir too.",
+   "audio": "traitors/s1e4/893270048042.wav",
+   "sayFrom": 6,
+   "sayFrames": 308,
+   "frames": 324,
+   "text": "Daniel, Zoya's observations make sense. We should be careful with them. Raghav, your confidence is unsettling. We need to keep an eye on Kabir too."
+  },
+  {
+   "kind": "whisper",
+   "from": 2104,
+   "who": "raghav",
+   "to": "zoya",
+   "n": 3,
+   "mark": true,
+   "sub": "Be careful, Zoya. Daniel's observations might have merit. …",
+   "audio": "traitors/s1e4/deefb25bf6f6.wav",
+   "sayFrom": 6,
+   "sayFrames": 126,
+   "frames": 142,
+   "text": "Be careful, Zoya. Daniel's observations might have merit. …"
+  },
+  {
+   "kind": "whisper",
+   "from": 2246,
+   "who": "kabir",
+   "to": "zoya",
+   "n": 3,
+   "mark": true,
+   "sub": "Hey Zoya, I've been thinking. Maybe we can use a bit of humor to lighten the mood and maybe even throw them off our scent. …",
+   "audio": "traitors/s1e4/f8ae0c23406c.wav",
+   "sayFrom": 6,
+   "sayFrames": 209,
+   "frames": 225,
+   "text": "Hey Zoya, I've been thinking. Maybe we can use a bit of humor to lighten the mood and maybe even throw them off our scent. …"
+  },
+  {
+   "kind": "rt",
+   "from": 2471,
+   "who": "zoya",
+   "present": [
+    "arjun",
+    "kabir",
+    "raghav",
+    "tanvi",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 3,
+   "mark": true,
+   "sub": "Friends, I've been thinking... We've made a significant step by removing Meera. …",
+   "audio": "traitors/s1e4/ed468171d5dd.wav",
+   "sayFrom": 6,
+   "sayFrames": 138,
+   "frames": 154,
+   "text": "Friends, I've been thinking... We've made a significant step by removing Meera. …"
+  },
+  {
+   "kind": "rt",
+   "from": 2625,
+   "who": "raghav",
+   "present": [
+    "arjun",
+    "kabir",
+    "raghav",
+    "tanvi",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 3,
+   "mark": true,
+   "sub": "Lakshmi's departure is a loss, but we must focus. Daniel's observations are valid; we need to be more cautious. Zoya, your insights could be useful, but let's not forget that we need to eliminate another Faithful to keep the numbers in our favor.",
+   "audio": "traitors/s1e4/002a4b5dc811.wav",
+   "sayFrom": 6,
+   "sayFrames": 477,
+   "frames": 493,
+   "text": "Lakshmi's departure is a loss, but we must focus. Daniel's observations are valid; we need to be more cautious. Zoya, your insights could be useful, but let's not forget that we need to eliminate another Faithful to keep the numbers in our favor."
+  },
+  {
+   "kind": "rt",
+   "from": 3118,
+   "who": "daniel",
+   "present": [
+    "arjun",
+    "kabir",
+    "raghav",
+    "tanvi",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 3,
+   "mark": true,
+   "sub": "Right. This is becoming… concerning. …",
+   "audio": "traitors/s1e4/aa6034f1390d.wav",
+   "sayFrom": 6,
+   "sayFrames": 75,
+   "frames": 91,
+   "text": "Right. This is becoming… concerning. …"
+  },
+  {
+   "kind": "vote",
+   "from": 3209,
+   "who": "arjun",
+   "vote": "bhaskar",
+   "reason": "His insightful observations and warnings about the voting patterns have made him a crucial voice in our group, and I think it's essential we listen to him rather than banish him.",
+   "tally": {
+    "bhaskar": 1
+   },
+   "present": [
+    "arjun",
+    "kabir",
+    "raghav",
+    "tanvi",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 3,
+   "mark": true,
+   "audio": "traitors/s1e4/492d2de0f8df.wav",
+   "sayFrom": 6,
+   "sayFrames": 30,
+   "frames": 75,
+   "text": "Bhaskar."
+  },
+  {
+   "kind": "vote",
+   "from": 3284,
+   "who": "bhaskar",
+   "vote": "daniel",
+   "reason": "His serious look is concerning.",
+   "tally": {
+    "bhaskar": 1,
+    "daniel": 1
+   },
+   "present": [
+    "arjun",
+    "kabir",
+    "raghav",
+    "tanvi",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 3,
+   "mark": true,
+   "audio": "traitors/s1e4/b8bcdeabac13.wav",
+   "sayFrom": 6,
+   "sayFrames": 31,
+   "frames": 75,
+   "text": "Daniel."
+  },
+  {
+   "kind": "vote",
+   "from": 3359,
+   "who": "zoya",
+   "vote": "arjun",
+   "reason": "His strategic insights have been invaluable. Removing him could lead to a more fluid and adaptable group dynamic.",
+   "tally": {
+    "bhaskar": 1,
+    "daniel": 1,
+    "arjun": 1
+   },
+   "present": [
+    "arjun",
+    "kabir",
+    "raghav",
+    "tanvi",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 3,
+   "mark": true,
+   "audio": "traitors/s1e4/d18252254f31.wav",
+   "sayFrom": 6,
+   "sayFrames": 30,
+   "frames": 75,
+   "text": "Arjun."
+  },
+  {
+   "kind": "vote",
+   "from": 3434,
+   "who": "daniel",
+   "vote": "raghav",
+   "reason": "His consistent attempts to dismiss concerns as ‘distractions’ are deeply suspicious. He’s clearly attempting to steer the conversation away from uncomfortable truths, and I believe he’s deliberately obfuscating something.",
+   "tally": {
+    "bhaskar": 1,
+    "daniel": 1,
+    "arjun": 1,
+    "raghav": 1
+   },
+   "present": [
+    "arjun",
+    "kabir",
+    "raghav",
+    "tanvi",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 3,
+   "mark": true,
+   "audio": "traitors/s1e4/94f81ff36b67.wav",
+   "sayFrom": 6,
+   "sayFrames": 29,
+   "frames": 75,
+   "text": "Raghav."
+  },
+  {
+   "kind": "vote",
+   "from": 3509,
+   "who": "kabir",
+   "vote": "arjun",
+   "reason": "His trust score seems a bit high. Let's see if it drops with a banishment.",
+   "tally": {
+    "bhaskar": 1,
+    "daniel": 1,
+    "arjun": 2,
+    "raghav": 1
+   },
+   "present": [
+    "arjun",
+    "kabir",
+    "raghav",
+    "tanvi",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 3,
+   "mark": true,
+   "audio": "traitors/s1e4/b35b4af85cc6.wav",
+   "sayFrom": 6,
+   "sayFrames": 27,
+   "frames": 75,
+   "text": "Arjun."
+  },
+  {
+   "kind": "vote",
+   "from": 3584,
+   "who": "tanvi",
+   "vote": "zoya",
+   "reason": "She has been demonstrating strategic thinking. Let's work together to discuss her thoughts further.",
+   "tally": {
+    "bhaskar": 1,
+    "daniel": 1,
+    "arjun": 2,
+    "raghav": 1,
+    "zoya": 1
+   },
+   "present": [
+    "arjun",
+    "kabir",
+    "raghav",
+    "tanvi",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 3,
+   "mark": true,
+   "audio": "traitors/s1e4/edf8eeef3313.wav",
+   "sayFrom": 6,
+   "sayFrames": 20,
+   "frames": 75,
+   "text": "Zoya."
+  },
+  {
+   "kind": "vote",
+   "from": 3659,
+   "who": "raghav",
+   "vote": "zoya",
+   "reason": "Her observations are too keen and her friendliness feels off.",
+   "tally": {
+    "bhaskar": 1,
+    "daniel": 1,
+    "arjun": 2,
+    "raghav": 1,
+    "zoya": 2
+   },
+   "present": [
+    "arjun",
+    "kabir",
+    "raghav",
+    "tanvi",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 3,
+   "mark": true,
+   "audio": "traitors/s1e4/d99224a51c05.wav",
+   "sayFrom": 6,
+   "sayFrames": 27,
+   "frames": 75,
+   "text": "Zoya."
+  },
+  {
+   "kind": "host",
+   "from": 3734,
+   "title": "A TIE",
+   "room": "board",
+   "present": [
+    "arjun",
+    "zoya"
+   ],
+   "mark": true,
+   "audio": "traitors/s1e4/18a8476fb466.wav",
+   "sayFrom": 6,
+   "sayFrames": 148,
+   "frames": 164,
+   "text": "The vote is tied between Arjun Rao and Zoya Mirza. Revote."
+  },
+  {
+   "kind": "vote",
+   "from": 3898,
+   "who": "raghav",
+   "vote": "zoya",
+   "reason": "Her friendliness is still suspicious and her observations are too keen. We need to keep the numbers balanced.",
+   "tally": {
+    "bhaskar": 1,
+    "daniel": 1,
+    "arjun": 2,
+    "raghav": 1,
+    "zoya": 3
+   },
+   "present": [
+    "arjun",
+    "kabir",
+    "raghav",
+    "tanvi",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 3,
+   "mark": true,
+   "audio": "traitors/s1e4/d99224a51c05.wav",
+   "sayFrom": 6,
+   "sayFrames": 27,
+   "frames": 75,
+   "text": "Zoya."
+  },
+  {
+   "kind": "vote",
+   "from": 3973,
+   "who": "bhaskar",
+   "vote": "arjun",
+   "reason": "Arjun Rao's confident demeanor and insightful observations on voting patterns have earned my trust. I believe he is aware of the situation and will help us uncover the Traitors.",
+   "tally": {
+    "bhaskar": 1,
+    "daniel": 1,
+    "arjun": 3,
+    "raghav": 1,
+    "zoya": 3
+   },
+   "present": [
+    "arjun",
+    "kabir",
+    "raghav",
+    "tanvi",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 3,
+   "mark": true,
+   "audio": "traitors/s1e4/54a4fc8bfd76.wav",
+   "sayFrom": 6,
+   "sayFrames": 32,
+   "frames": 75,
+   "text": "Arjun."
+  },
+  {
+   "kind": "vote",
+   "from": 4048,
+   "who": "kabir",
+   "vote": "arjun",
+   "reason": "His trust score seems a bit high. Let's see if it drops with a banishment. Also, I've noticed Tanvi seems open to my humor-based approach, and I think she could be a valuable asset. Let's see if she votes for Arjun.",
+   "tally": {
+    "bhaskar": 1,
+    "daniel": 1,
+    "arjun": 4,
+    "raghav": 1,
+    "zoya": 3
+   },
+   "present": [
+    "arjun",
+    "kabir",
+    "raghav",
+    "tanvi",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 3,
+   "mark": true,
+   "audio": "traitors/s1e4/b35b4af85cc6.wav",
+   "sayFrom": 6,
+   "sayFrames": 27,
+   "frames": 75,
+   "text": "Arjun."
+  },
+  {
+   "kind": "vote",
+   "from": 4123,
+   "who": "tanvi",
+   "vote": "arjun",
+   "reason": "Let's work together to discuss his strategic insights further.",
+   "tally": {
+    "bhaskar": 1,
+    "daniel": 1,
+    "arjun": 5,
+    "raghav": 1,
+    "zoya": 3
+   },
+   "present": [
+    "arjun",
+    "kabir",
+    "raghav",
+    "tanvi",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 3,
+   "mark": true,
+   "audio": "traitors/s1e4/e9fb09d938bb.wav",
+   "sayFrom": 6,
+   "sayFrames": 24,
+   "frames": 75,
+   "text": "Arjun."
+  },
+  {
+   "kind": "vote",
+   "from": 4198,
+   "who": "daniel",
+   "vote": "zoya",
+   "reason": "Mr. Rao’s insistence on praising his ‘strategic insights’ is frankly, tiresome. It’s a transparent attempt to deflect attention from the unsettling pattern we’ve established. Zoya, while perhaps a touch *too* perceptive, at least seems to *",
+   "tally": {
+    "bhaskar": 1,
+    "daniel": 1,
+    "arjun": 5,
+    "raghav": 1,
+    "zoya": 4
+   },
+   "present": [
+    "arjun",
+    "kabir",
+    "raghav",
+    "tanvi",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 3,
+   "mark": true,
+   "audio": "traitors/s1e4/bb8fb05536a4.wav",
+   "sayFrom": 6,
+   "sayFrames": 24,
+   "frames": 75,
+   "text": "Zoya."
+  },
+  {
+   "kind": "host",
+   "from": 4273,
+   "who": "arjun",
+   "title": "BANISHED",
+   "room": "round_table",
+   "mark": true,
+   "audio": "traitors/s1e4/53894ad16ddc.wav",
+   "sayFrom": 6,
+   "sayFrames": 78,
+   "frames": 94,
+   "text": "Arjun Rao has been banished."
+  },
+  {
+   "kind": "banish",
+   "from": 4367,
+   "who": "arjun",
+   "mark": true,
+   "sub": "Friends, I'm deeply saddened to be leaving the house, especially after we've all worked together to uncover the Traitors. I want to thank each and every one of you for your trust and support, even when the votes didn't go in my favor. …",
+   "audio": "traitors/s1e4/34857b3e2896.wav",
+   "sayFrom": 6,
+   "sayFrames": 425,
+   "frames": 441,
+   "text": "Friends, I'm deeply saddened to be leaving the house, especially after we've all worked together to uncover the Traitors. I want to thank each and every one of you for your trust and support, even when the votes didn't go in my favor. …"
+  },
+  {
+   "kind": "reveal",
+   "from": 4808,
+   "who": "arjun",
+   "role": "faithful",
+   "mark": true,
+   "audio": "traitors/s1e4/e4c9f86d7211.wav",
+   "sayFrom": 6,
+   "sayFrames": 81,
+   "frames": 97,
+   "text": "Arjun Rao was a Faithful."
+  },
+  {
+   "kind": "diary",
+   "from": 4905,
+   "who": "raghav",
+   "mark": true,
+   "sub": "Another Faithful goes down. This game is getting more complicated by the day. I need to stay sharp. …",
+   "audio": "traitors/s1e4/389fe9c0a04f.wav",
+   "sayFrom": 6,
+   "sayFrames": 194,
+   "frames": 210,
+   "text": "Another Faithful goes down. This game is getting more complicated by the day. I need to stay sharp. …"
+  },
+  {
+   "kind": "end",
+   "from": 5115,
+   "title": "Five left. Two of them are Traitors.",
+   "sub": "Every line was said by the AI playing that character. Nothing is scripted.",
+   "audio": "traitors/s1e4/c260d3a0d653.wav",
+   "sayFrom": 6,
+   "sayFrames": 89,
+   "frames": 105,
+   "text": "Every line was said by the AI playing that character. Nothing is scripted."
+  }
+ ]
+}
