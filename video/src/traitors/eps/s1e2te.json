@@ -2,7 +2,7 @@
  "id": "s1e2te",
  "episode": 2,
  "lang": "te",
- "totalFrames": 5339,
+ "totalFrames": 5238,
  "music": "traitors/s1e2te/score.wav",
  "cast": [
   {
@@ -335,15 +335,15 @@
    "kind": "rules",
    "from": 210,
    "n": 2,
-   "audio": "traitors/s1e2te/fb1042d65e7e.wav",
+   "audio": "traitors/s1e2te/319069236782.wav",
    "sayFrom": 6,
-   "sayFrames": 281,
-   "frames": 297,
-   "text": "ప్రతి ప్లేయర్ ఒక ఫ్రీ కంప్యూటర్ మోడల్. రాత్రి, ట్రెయిటర్స్ ఒకరిని చంపుతారు. పగలు, అందరూ ఓటేసి ఒకరిని పంపుతారు."
+   "sayFrames": 276,
+   "frames": 292,
+   "text": "ప్రతి ప్లేయర్ ఒక ఫ్రీ కంప్యూటర్ మోడల్. రాత్రి, ట్రెయిటర్స్ ఒకరిని చంపుతారు. పగలు, అందరూ ఓటేసి ఒకరిని బయటకు పంపుతారు."
   },
   {
    "kind": "tower",
-   "from": 507,
+   "from": 502,
    "who": "zoya",
    "present": [
     "vikram",
@@ -362,7 +362,7 @@
   },
   {
    "kind": "tower",
-   "from": 761,
+   "from": 756,
    "who": "vikram",
    "present": [
     "vikram",
@@ -381,7 +381,7 @@
   },
   {
    "kind": "tower",
-   "from": 1091,
+   "from": 1086,
    "who": "raghav",
    "present": [
     "vikram",
@@ -400,7 +400,7 @@
   },
   {
    "kind": "count",
-   "from": 1421,
+   "from": 1416,
    "title": "THE TRAITORS' VOTE",
    "tally": {
     "ananya": 2,
@@ -412,36 +412,36 @@
    ],
    "mark": true,
    "note": null,
-   "audio": "traitors/s1e2te/d93c5d9a2d75.wav",
+   "audio": "traitors/s1e2te/242e73947885.wav",
    "sayFrom": 6,
-   "sayFrames": 90,
-   "frames": 106,
-   "text": "అనన్య కి టూ, ఫరా కి వన్ ఓటు."
+   "sayFrames": 78,
+   "frames": 94,
+   "text": "అనన్యకి రెండు, ఫరాకి ఒకటి."
   },
   {
    "kind": "hush",
-   "from": 1527,
+   "from": 1510,
    "room": "breakfast",
    "frames": 24,
    "text": null
   },
   {
    "kind": "host",
-   "from": 1551,
+   "from": 1534,
    "who": "ananya",
    "role": "murder",
    "room": "breakfast",
    "title": "MURDERED IN THE NIGHT",
    "mark": true,
-   "audio": "traitors/s1e2te/0a5ad7aeb74d.wav",
+   "audio": "traitors/s1e2te/e65a4a514f1b.wav",
    "sayFrom": 6,
-   "sayFrames": 267,
-   "frames": 283,
-   "text": "అనన్య శర్మ, ఉదయం కిందకి రాలేదు. రాత్రి, ట్రెయిటర్స్ అనన్య శర్మ ని చంపేశారు. అనన్య శర్మ, ఒక ఫెయిత్‌ఫుల్."
+   "sayFrames": 366,
+   "frames": 382,
+   "text": "అనన్య శర్మ, పొద్దున్న బ్రేక్‌ఫాస్ట్‌కి రాలేదు. రాత్రి, ట్రెయిటర్స్ అనన్య శర్మని చంపేశారు. అనన్య శర్మ, ఒక ఫెయిత్‌ఫుల్."
   },
   {
    "kind": "room",
-   "from": 1834,
+   "from": 1916,
    "who": "raghav",
    "room": "kitchen",
    "present": [
@@ -462,28 +462,7 @@
   },
   {
    "kind": "room",
-   "from": 1966,
-   "who": "lakshmi",
-   "room": "kitchen",
-   "present": [
-    "lakshmi",
-    "raghav",
-    "zoya",
-    "tanvi"
-   ],
-   "n": 1,
-   "mark": true,
-   "sub": "అయ్యో, అంతా ఏదోలా ఉంది… అనన్య వెళ్ళిపోయింది. ఎంత మంచి అమ్మాయి. …",
-   "note": null,
-   "audio": "traitors/s1e2te/41f699bd13e7.wav",
-   "sayFrom": 6,
-   "sayFrames": 156,
-   "frames": 172,
-   "text": "అయ్యో, అంతా ఏదోలా ఉంది… అనన్య వెళ్ళిపోయింది. ఎంత మంచి అమ్మాయి. …"
-  },
-  {
-   "kind": "room",
-   "from": 2138,
+   "from": 2048,
    "who": "zoya",
    "room": "kitchen",
    "present": [
@@ -504,7 +483,7 @@
   },
   {
    "kind": "room",
-   "from": 2431,
+   "from": 2341,
    "who": "meera",
    "room": "lounge",
    "present": [
@@ -524,7 +503,7 @@
   },
   {
    "kind": "whisper",
-   "from": 2699,
+   "from": 2609,
    "who": "zoya",
    "to": "raghav",
    "n": 1,
@@ -539,7 +518,7 @@
   },
   {
    "kind": "rt",
-   "from": 2970,
+   "from": 2880,
    "who": "vikram",
    "present": [
     "meera",
@@ -566,7 +545,7 @@
   },
   {
    "kind": "rt",
-   "from": 3331,
+   "from": 3241,
    "who": "raghav",
    "present": [
     "meera",
@@ -593,7 +572,7 @@
   },
   {
    "kind": "vote",
-   "from": 3676,
+   "from": 3586,
    "who": "bhaskar",
    "vote": "vikram",
    "reason": null,
@@ -624,7 +603,7 @@
   },
   {
    "kind": "vote",
-   "from": 3724,
+   "from": 3634,
    "who": "lakshmi",
    "vote": "daniel",
    "reason": null,
@@ -656,7 +635,7 @@
   },
   {
    "kind": "vote",
-   "from": 3770,
+   "from": 3680,
    "who": "farah",
    "vote": "vikram",
    "reason": null,
@@ -688,7 +667,7 @@
   },
   {
    "kind": "vote",
-   "from": 3815,
+   "from": 3725,
    "who": "meera",
    "vote": "raghav",
    "reason": null,
@@ -721,7 +700,7 @@
   },
   {
    "kind": "vote",
-   "from": 3865,
+   "from": 3775,
    "who": "zoya",
    "vote": "arjun",
    "reason": "ఆర్డర్, స్ట్రక్చర్ పెట్టాలని మరీ ఆరాటపడుతున్నాడు. …",
@@ -755,7 +734,7 @@
   },
   {
    "kind": "vote",
-   "from": 3940,
+   "from": 3850,
    "who": "raghav",
    "vote": "farah",
    "reason": "ఆమె మరీ ఫ్రెండ్లీగా, మరీ గమనిస్తూ ఉంది. …",
@@ -790,7 +769,7 @@
   },
   {
    "kind": "vote",
-   "from": 4015,
+   "from": 3925,
    "who": "daniel",
    "vote": "farah",
    "reason": null,
@@ -825,7 +804,7 @@
   },
   {
    "kind": "vote",
-   "from": 4055,
+   "from": 3965,
    "who": "arjun",
    "vote": "vikram",
    "reason": null,
@@ -860,7 +839,7 @@
   },
   {
    "kind": "vote",
-   "from": 4099,
+   "from": 4009,
    "who": "kabir",
    "vote": "vikram",
    "reason": null,
@@ -895,7 +874,7 @@
   },
   {
    "kind": "vote",
-   "from": 4141,
+   "from": 4051,
    "who": "vikram",
    "vote": "farah",
    "reason": "ఆమెలో ఏదో తేడా ఉందని ఇప్పటికీ అనిపిస్తోంది. …",
@@ -930,7 +909,7 @@
   },
   {
    "kind": "vote",
-   "from": 4216,
+   "from": 4126,
    "who": "tanvi",
    "vote": "zoya",
    "reason": null,
@@ -966,7 +945,7 @@
   },
   {
    "kind": "count",
-   "from": 4256,
+   "from": 4166,
    "title": "THE COUNT",
    "tally": {
     "vikram": 4,
@@ -984,35 +963,35 @@
     "arjun",
     "zoya"
    ],
-   "audio": "traitors/s1e2te/2868f48e6846.wav",
+   "audio": "traitors/s1e2te/2c02a1326e79.wav",
    "sayFrom": 6,
-   "sayFrames": 135,
-   "frames": 151,
-   "text": "విక్రమ్ కి ఫోర్, ఫరా కి త్రీ, మిగతా నలుగురికి తలా ఒక ఓటు."
+   "sayFrames": 125,
+   "frames": 141,
+   "text": "విక్రమ్‌కి నాలుగు, ఫరాకి మూడు, మిగతా నలుగురికి తలా ఒకటి."
   },
   {
    "kind": "hush",
-   "from": 4407,
+   "from": 4307,
    "room": "round_table",
    "frames": 24,
    "text": null
   },
   {
    "kind": "host",
-   "from": 4431,
+   "from": 4331,
    "who": "vikram",
    "title": "BANISHED",
    "room": "round_table",
    "mark": true,
-   "audio": "traitors/s1e2te/142ef1563732.wav",
+   "audio": "traitors/s1e2te/52137391148d.wav",
    "sayFrom": 6,
-   "sayFrames": 92,
-   "frames": 108,
-   "text": "రౌండ్ టేబుల్, విక్రమ్ సింగ్ ని బయటకు పంపింది."
+   "sayFrames": 91,
+   "frames": 107,
+   "text": "రౌండ్ టేబుల్, విక్రమ్ సింగ్‌ని బయటకు పంపింది."
   },
   {
    "kind": "banish",
-   "from": 4539,
+   "from": 4438,
    "who": "vikram",
    "mark": true,
    "sub": "చూడండి ఫ్రెండ్స్, మౌనంగా ఉండేవాళ్ళు ఏదో దాస్తారని నేనెప్పుడూ చెప్పాను, నేను చెప్పిందే నిజమైంది. గేమ్ వదిలి వెళ్ళడం బాధగా ఉంది, కానీ ఈ వాదనలు, ఈ ఉత్కంఠ ఎప్పటికీ గుర్తుంటాయి. …",
@@ -1024,14 +1003,14 @@
   },
   {
    "kind": "hush",
-   "from": 4882,
+   "from": 4781,
    "room": "round_table",
    "frames": 24,
    "text": null
   },
   {
    "kind": "reveal",
-   "from": 4906,
+   "from": 4805,
    "who": "vikram",
    "role": "traitor",
    "mark": true,
@@ -1043,7 +1022,7 @@
   },
   {
    "kind": "diary",
-   "from": 4999,
+   "from": 4898,
    "who": "meera",
    "mark": true,
    "sub": "నమ్మలేకపోతున్నాను. విక్రమ్ ట్రెయిటర్, ఇప్పుడు మేము పదకొండు మందిమే. …",
@@ -1056,14 +1035,14 @@
   },
   {
    "kind": "end",
-   "from": 5158,
+   "from": 5057,
    "title": "Two Traitors left. The tower meets again tonight.",
    "sub": "The lines are the AIs' own. The characters and the edit are ours.",
-   "audio": "traitors/s1e2te/ecc63f763ab1.wav",
+   "audio": "traitors/s1e2te/950ff76c5121.wav",
    "sayFrom": 6,
    "sayFrames": 150,
    "frames": 166,
-   "text": "ఇంకా ఇద్దరు ట్రెయిటర్స్. ఈ రాత్రి టవర్ మళ్ళీ కలుస్తుంది."
+   "text": "ఇద్దరు ట్రెయిటర్స్ మిగిలారు. ఈ రాత్రి వాళ్ళు మళ్ళీ టవర్‌లో కలుస్తారు."
   }
  ]
 }
