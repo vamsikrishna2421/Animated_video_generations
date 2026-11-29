@@ -2,7 +2,7 @@
  "id": "s1e2",
  "episode": 2,
  "lang": "en",
- "totalFrames": 4995,
+ "totalFrames": 5264,
  "music": "traitors/s1e2/score.wav",
  "cast": [
   {
@@ -323,16 +323,26 @@
    "kind": "title",
    "from": 0,
    "title": "EPISODE 2 · THE FIRST NIGHT",
-   "sub": "Three Traitors meet in the tower. One player won't come down for breakfast.",
-   "audio": "traitors/s1e2/6baa80d43643.wav",
+   "mark": true,
+   "audio": "traitors/s1e2/ec1ebd089626.wav",
    "sayFrom": 6,
-   "sayFrames": 114,
-   "frames": 130,
-   "text": "Three Traitors meet in the tower. One player won't come down for breakfast."
+   "sayFrames": 121,
+   "frames": 137,
+   "text": "Three Traitors. One night. By breakfast, someone is gone."
+  },
+  {
+   "kind": "rules",
+   "from": 137,
+   "n": 2,
+   "audio": "traitors/s1e2/33965bec51da.wav",
+   "sayFrom": 6,
+   "sayFrames": 179,
+   "frames": 195,
+   "text": "Every night, the Traitors murder one Faithful. Every day, everyone votes one player out."
   },
   {
    "kind": "tower",
-   "from": 130,
+   "from": 332,
    "who": "zoya",
    "present": [
     "vikram",
@@ -342,6 +352,7 @@
    "n": 1,
    "mark": true,
    "sub": "Vikram, I've been watching you lot. You're all too serious, too sure of yourselves. I think we should go for Ananya. She seems a bit... …",
+   "note": null,
    "audio": "traitors/s1e2/a070a817955b.wav",
    "sayFrom": 6,
    "sayFrames": 214,
@@ -350,7 +361,7 @@
   },
   {
    "kind": "tower",
-   "from": 360,
+   "from": 562,
    "who": "vikram",
    "present": [
     "vikram",
@@ -360,6 +371,7 @@
    "n": 1,
    "mark": true,
    "sub": "Zoya, Raghav, I've been keeping an eye on them all, but I have to agree with your assessment of Ananya. She seems too trusting, like she'd tell the Traitors everything. Let's get rid of her tonight.",
+   "note": null,
    "audio": "traitors/s1e2/3d29c955b4c9.wav",
    "sayFrom": 6,
    "sayFrames": 311,
@@ -368,7 +380,7 @@
   },
   {
    "kind": "tower",
-   "from": 687,
+   "from": 889,
    "who": "raghav",
    "present": [
     "vikram",
@@ -378,6 +390,7 @@
    "n": 1,
    "mark": true,
    "sub": "Ananya seems too naive, but I agree with targeting someone with a more strategic mind. Let's go with Farah. She's the chess coach and might have insights we need.",
+   "note": null,
    "audio": "traitors/s1e2/b9f0abe1b1d9.wav",
    "sayFrom": 6,
    "sayFrames": 312,
@@ -385,8 +398,28 @@
    "text": "Ananya seems too naive, but I agree with targeting someone with a more strategic mind. Let's go with Farah. She's the chess coach and might have insights we need."
   },
   {
+   "kind": "count",
+   "from": 1217,
+   "title": "THE TRAITORS' VOTE",
+   "tally": {
+    "ananya": 2,
+    "farah": 1
+   },
+   "present": [
+    "ananya",
+    "farah"
+   ],
+   "mark": true,
+   "note": null,
+   "audio": "traitors/s1e2/ea8f501528e6.wav",
+   "sayFrom": 6,
+   "sayFrames": 137,
+   "frames": 153,
+   "text": "Ananya Sharma, 2 votes. Farah Siddiqui, 1 vote."
+  },
+  {
    "kind": "host",
-   "from": 1015,
+   "from": 1370,
    "who": "ananya",
    "role": "murder",
    "room": "breakfast",
@@ -400,7 +433,7 @@
   },
   {
    "kind": "room",
-   "from": 1310,
+   "from": 1665,
    "who": "raghav",
    "room": "kitchen",
    "present": [
@@ -412,6 +445,7 @@
    "n": 1,
    "mark": true,
    "sub": "Let's get this over with. I don't have time for idle chatter.",
+   "note": null,
    "audio": "traitors/s1e2/bd8240a2f51a.wav",
    "sayFrom": 6,
    "sayFrames": 116,
@@ -420,7 +454,7 @@
   },
   {
    "kind": "room",
-   "from": 1442,
+   "from": 1797,
    "who": "lakshmi",
    "room": "kitchen",
    "present": [
@@ -432,6 +466,7 @@
    "n": 1,
    "mark": true,
    "sub": "Oh dear, it’s all so… unsettling. Ananya is gone. Such a lovely girl, too. …",
+   "note": null,
    "audio": "traitors/s1e2/a7eff68dbe4f.wav",
    "sayFrom": 6,
    "sayFrames": 152,
@@ -440,7 +475,7 @@
   },
   {
    "kind": "room",
-   "from": 1610,
+   "from": 1965,
    "who": "zoya",
    "room": "kitchen",
    "present": [
@@ -452,6 +487,7 @@
    "n": 1,
    "mark": true,
    "sub": "Well, Ladies, it's a tight-rope walk, isn't it? Ananya's gone, and now we've got a whole house full of suspects. I've been watching, and I think we've got a few traitors in our midst. …",
+   "note": null,
    "audio": "traitors/s1e2/c0d1b41f9750.wav",
    "sayFrom": 6,
    "sayFrames": 276,
@@ -460,7 +496,7 @@
   },
   {
    "kind": "room",
-   "from": 1902,
+   "from": 2257,
    "who": "meera",
    "room": "lounge",
    "present": [
@@ -471,6 +507,7 @@
    "n": 1,
    "mark": true,
    "sub": "I noticed Vikram and Raghav right away. Vikram's confidence is a bit unsettling, and Raghav seems too quick to dismiss others. …",
+   "note": null,
    "audio": "traitors/s1e2/21e856f7d5d1.wav",
    "sayFrom": 6,
    "sayFrames": 250,
@@ -479,12 +516,13 @@
   },
   {
    "kind": "whisper",
-   "from": 2168,
+   "from": 2523,
    "who": "zoya",
    "to": "raghav",
    "n": 1,
    "mark": true,
    "sub": "Your focus is intriguing, Raghav. I sense a sharper mind than most here, but Farah seems secure. Ananya, on the other hand, is a wild card. …",
+   "note": "Ananya was murdered last night.",
    "audio": "traitors/s1e2/e2210a74336c.wav",
    "sayFrom": 6,
    "sayFrames": 248,
@@ -493,7 +531,7 @@
   },
   {
    "kind": "rt",
-   "from": 2432,
+   "from": 2787,
    "who": "vikram",
    "present": [
     "meera",
@@ -511,6 +549,7 @@
    "n": 1,
    "mark": true,
    "sub": "Folks, I've been thinking about Ananya's absence and it's clear she was too trusting, like a lamb among wolves. I think it's crucial we keep an eye out for anyone who seems too naive or too quiet, like she was. …",
+   "note": null,
    "audio": "traitors/s1e2/58625d1c39ea.wav",
    "sayFrom": 6,
    "sayFrames": 337,
@@ -519,7 +558,7 @@
   },
   {
    "kind": "rt",
-   "from": 2785,
+   "from": 3140,
    "who": "raghav",
    "present": [
     "meera",
@@ -537,6 +576,7 @@
    "n": 1,
    "mark": true,
    "sub": "Let's get this over with. I don't have time for idle chatter. We need to focus on the task at hand. Farah and Zoya seem a bit too friendly, and Lakshmi seems a tad worried. …",
+   "note": "Raghav's model repeats this line almost word for word the next day.",
    "audio": "traitors/s1e2/ca0d964d970a.wav",
    "sayFrom": 6,
    "sayFrames": 329,
@@ -545,7 +585,7 @@
   },
   {
    "kind": "vote",
-   "from": 3130,
+   "from": 3485,
    "who": "bhaskar",
    "vote": "vikram",
    "reason": "His confidence is unsettling.",
@@ -575,7 +615,7 @@
   },
   {
    "kind": "vote",
-   "from": 3205,
+   "from": 3560,
    "who": "lakshmi",
    "vote": "daniel",
    "reason": "He’s asking too many questions, and in a very clinical way. …",
@@ -606,7 +646,7 @@
   },
   {
    "kind": "vote",
-   "from": 3280,
+   "from": 3635,
    "who": "farah",
    "vote": "vikram",
    "reason": "I believe Vikram's keen eye for details is suspicious and may indicate his involvement with the Traitors.",
@@ -637,7 +677,7 @@
   },
   {
    "kind": "vote",
-   "from": 3355,
+   "from": 3710,
    "who": "meera",
    "vote": "raghav",
    "reason": "His quick dismissal of others and preoccupation during the discussion raise some red flags.",
@@ -669,7 +709,7 @@
   },
   {
    "kind": "vote",
-   "from": 3430,
+   "from": 3785,
    "who": "zoya",
    "vote": "arjun",
    "reason": "Seems a bit too eager to impose structure and order. …",
@@ -702,7 +742,7 @@
   },
   {
    "kind": "vote",
-   "from": 3505,
+   "from": 3860,
    "who": "raghav",
    "vote": "farah",
    "reason": "She's too friendly and observant. …",
@@ -736,7 +776,7 @@
   },
   {
    "kind": "vote",
-   "from": 3580,
+   "from": 3935,
    "who": "daniel",
    "vote": "farah",
    "reason": "Her strategic approach suggests a deliberate attempt to manipulate the group dynamics. …",
@@ -770,7 +810,7 @@
   },
   {
    "kind": "vote",
-   "from": 3655,
+   "from": 4010,
    "who": "arjun",
    "vote": "vikram",
    "reason": "I think Vikram's overconfidence and suspicious behavior make him a potential Traitor.",
@@ -804,7 +844,7 @@
   },
   {
    "kind": "vote",
-   "from": 3730,
+   "from": 4085,
    "who": "kabir",
    "vote": "vikram",
    "reason": "I suspect he might be a Traitor due to his keen eye for details, which could also mean he's too quick to judge and label others without all the facts.",
@@ -838,7 +878,7 @@
   },
   {
    "kind": "vote",
-   "from": 3805,
+   "from": 4160,
    "who": "vikram",
    "vote": "farah",
    "reason": "I still believe there is something off about her. …",
@@ -872,7 +912,7 @@
   },
   {
    "kind": "vote",
-   "from": 3880,
+   "from": 4235,
    "who": "tanvi",
    "vote": "zoya",
    "reason": "Zoya seems to be observant, and working together with her could help uncover the Traitors.",
@@ -906,8 +946,34 @@
    "text": "Zoya."
   },
   {
+   "kind": "count",
+   "from": 4310,
+   "title": "THE COUNT",
+   "tally": {
+    "vikram": 4,
+    "daniel": 1,
+    "raghav": 1,
+    "arjun": 1,
+    "farah": 3,
+    "zoya": 1
+   },
+   "present": [
+    "vikram",
+    "farah",
+    "daniel",
+    "raghav",
+    "arjun",
+    "zoya"
+   ],
+   "audio": "traitors/s1e2/e2ccf55435dd.wav",
+   "sayFrom": 6,
+   "sayFrames": 106,
+   "frames": 122,
+   "text": "Vikram, 4. Farah, 3. Daniel, 1."
+  },
+  {
    "kind": "host",
-   "from": 3955,
+   "from": 4432,
    "who": "vikram",
    "title": "BANISHED",
    "room": "round_table",
@@ -920,19 +986,19 @@
   },
   {
    "kind": "banish",
-   "from": 4049,
+   "from": 4526,
    "who": "vikram",
    "mark": true,
-   "sub": "Well, folks, I've always said quiet people are hiding something, and it seems I was right. It's unfortunate that I had to leave the game, but I'll always remember the intense debates and the suspense. I hope the remaining players find the Traitors and bring this game to a close. Remember, the muscle meets the mind, and I'll be watching from the shadows. …",
-   "audio": "traitors/s1e2/2749b377ac72.wav",
+   "sub": "Well, folks, I've always said quiet people are hiding something, and it seems I was right. It's unfortunate that I had to leave the game, but I'll always remember the intense debates and the suspense. …",
+   "audio": "traitors/s1e2/ad22d0de2ba6.wav",
    "sayFrom": 6,
-   "sayFrames": 535,
-   "frames": 551,
-   "text": "Well, folks, I've always said quiet people are hiding something, and it seems I was right. It's unfortunate that I had to leave the game, but I'll always remember the intense debates and the suspense. I hope the remaining players find the Traitors and bring this game to a close. Remember, the muscle meets the mind, and I'll be watching from the shadows. …"
+   "sayFrames": 327,
+   "frames": 343,
+   "text": "Well, folks, I've always said quiet people are hiding something, and it seems I was right. It's unfortunate that I had to leave the game, but I'll always remember the intense debates and the suspense. …"
   },
   {
    "kind": "reveal",
-   "from": 4600,
+   "from": 4869,
    "who": "vikram",
    "role": "traitor",
    "mark": true,
@@ -944,10 +1010,11 @@
   },
   {
    "kind": "diary",
-   "from": 4694,
+   "from": 4963,
    "who": "meera",
    "mark": true,
    "sub": "I can't believe this. Vikram was a Traitor, and now we're down to eleven. …",
+   "note": "Ten players were left, not eleven.",
    "audio": "traitors/s1e2/ecb8984f3995.wav",
    "sayFrom": 6,
    "sayFrames": 143,
@@ -956,14 +1023,14 @@
   },
   {
    "kind": "end",
-   "from": 4853,
+   "from": 5122,
    "title": "Two Traitors left. The tower meets again tonight.",
-   "sub": "Every line was said by the AI playing that character. Nothing is scripted.",
+   "sub": "The lines are the AIs' own. The characters and the edit are ours.",
    "audio": "traitors/s1e2/4c171797aa4b.wav",
    "sayFrom": 6,
    "sayFrames": 111,
    "frames": 127,
-   "text": "Every line was said by the AI playing that character. Nothing is scripted."
+   "text": "The lines are the AIs' own. The characters and the edit are ours."
   }
  ]
 }

@@ -30,9 +30,15 @@ def kokoro():
     return _K[0]
 
 
+SAY_AS = {"Naidu": "Nye-doo", "Nuzvid": "Nooz-veed", "Iyer": "Eye-yer", "Sethi": "Saythee", "Mirza": "Meer-za",
+          "Siddiqui": "Sid-dee-kee", "Arjun": "Ar-joon", "Raghav": "Raa-guv"}   # the voice only (render review: "Nidu", "Sethai")
+
+
 def speakable(text):
-    """What the TTS reads: the logged text with only typography normalised (quotes, dashes, emoji); the subtitle shows
-    the log text verbatim."""
+    """What the TTS reads: the logged text with only typography normalised (quotes, dashes, emoji) and a few names
+    respelled so the voices say them right; the subtitle shows the log text verbatim."""
+    for k, v in SAY_AS.items():
+        text = re.sub(rf"\b{k}\b", v, text)
     t = re.sub(r"[‘’]", "'", text)
     t = re.sub(r"[“”]", '"', t)
     t = re.sub(r"[–—]", ", ", t)
@@ -61,12 +67,22 @@ def voice(text, v, speed, out_dir):
 # as such); the host's announcements are spoken in Telugu by one free local Parler voice (Bujji, Nov 28).
 HOST_TE = "Prakash speaks in a deep, calm and dramatic voice, like the host of a TV mystery show, at a moderate pace. The recording is very clear, close-up, studio quality, with no background noise."
 TE_NUM = {1: "వన్", 2: "టూ", 3: "త్రీ", 4: "ఫోర్", 5: "ఫైవ్", 6: "సిక్స్", 7: "సెవెన్"}
+RULES_LONG = ("The rules. Three of them will secretly be Traitors; the rest are Faithfuls. Every night, the Traitors murder "
+              "one Faithful. Every day, everyone votes one player out. The Faithfuls win if they banish every Traitor.")
+RULES_SHORT = "Every night, the Traitors murder one Faithful. Every day, everyone votes one player out."
+RULES_TE_LONG = ("రూల్స్ ఇవి: వీళ్ళలో ముగ్గురు రహస్యంగా ట్రెయిటర్స్, మిగతా వాళ్ళు ఫెయిత్‌ఫుల్స్. ప్రతి రాత్రి, ట్రెయిటర్స్ ఒక ఫెయిత్‌ఫుల్ ని చంపుతారు. "
+                 "ప్రతి పగలు, అందరూ ఓటు వేసి ఒకరిని బయటకు పంపుతారు. ట్రెయిటర్స్ అందరినీ బయటకు పంపితే, ఫెయిత్‌ఫుల్స్ గెలుస్తారు.")
+RULES_TE_SHORT = "ప్రతి రాత్రి, ట్రెయిటర్స్ ఒక ఫెయిత్‌ఫుల్ ని చంపుతారు. ప్రతి పగలు, అందరూ ఓటు వేసి ఒకరిని బయటకు పంపుతారు."
+
+
+def te_votes(name, v):   # "Raghav, two votes" in spoken Telugu; numbers as words (Parler misreads digits)
+    return f"{name} కి {TE_NUM.get(v, v)} {'ఓటు' if v == 1 else 'ఓట్లు'}"
 
 
 def host_te(kind, cast, **kw):
     n = lambda pid: cast[pid].get("name_te", cast[pid]["name"])
     if kind == "title":
-        return f"ట్రెయిటర్స్. ఎపిసోడ్ {TE_NUM.get(kw['n'], kw['n'])}."
+        return kw.get("premise") or f"ట్రెయిటర్స్. ఎపిసోడ్ {TE_NUM.get(kw['n'], kw['n'])}."
     if kind == "murder":
         v = n(kw["victim"])
         return f"{v}, ఉదయం కిందకి రాలేదు. రాత్రి, ట్రెయిటర్స్ {v} ని చంపేశారు. {v}, ఒక ఫెయిత్‌ఫుల్."
@@ -111,7 +127,7 @@ def sentences(text):
     return out
 
 
-def cut(text, n=None):
+def cut(text, n=None, start=1):
     """Editing by length only (DESIGN.md section 8): keep the first `n` sentences, verbatim; a line the length cap cut
     mid-word ends at its last full sentence. Either way a shortened line is marked with an ellipsis."""
     text = (text or "").strip()
@@ -119,10 +135,13 @@ def cut(text, n=None):
     trimmed = False
     if len(parts) > 1 and not re.search(r"[.!?][\"'\u2019\u201d)]*$", parts[-1]):
         parts = parts[:-1]; trimmed = True   # the cap's cut-off fragment
+    lead = start > 1 and len(parts) >= start
+    if lead:
+        parts = parts[start - 1:]
     if n and len(parts) > n:
         parts = parts[:n]; trimmed = True
     out = " ".join(parts)
-    return (out + " …") if trimmed else out
+    return ("… " if lead else "") + out + (" …" if trimmed else "")
 
 
 def main():
@@ -195,27 +214,55 @@ def main():
         def sub(e):
             return tr_sub.get(str(e["seq"]), cut(e.get("text", "")) if e.get("text") else "")
 
-        add("title", ep["host_title"], HOST_VOICE, frames_min=75, title=ep["title"], sub=ep.get("subtitle", ""), te_host=host_te("title", cast, n=n))
+        # the cold open: the premise, said aloud from the first second, over the whole cast (render review)
+        add("title", ep["premise"], HOST_VOICE, frames_min=75, title=ep["title"], mark=n > 1, te_host=host_te("title", cast, n=n, premise=ep.get("premise_te")))
+        add("rules", RULES_LONG if n == 1 else RULES_SHORT, HOST_VOICE, frames_min=60, n=n, te_host=RULES_TE_LONG if n == 1 else RULES_TE_SHORT)
         tally = {}
+        shown = {(y["seq"] if isinstance(y, dict) else y) for y in ep["seqs"]}
+
+        def count():   # the big count after a round of votes (render review: make the tally readable)
+            if not tally:
+                return
+            top = sorted(tally.items(), key=lambda kv: -kv[1])
+            line = ". ".join(f"{cast[k]['name'].split(' ')[0]}, {v}" for k, v in top[:3]) + "."
+            add("count", line, HOST_VOICE, title="THE COUNT", tally=dict(tally), present=[k for k, _ in top], frames_min=60,
+                te_host=", ".join(te_votes(cast[k].get('name_te', cast[k]['name']).split(' ')[0], v) for k, v in top[:3]) + ".")
         for item in ep["seqs"]:
             spec_i = item if isinstance(item, dict) else {"seq": item}
             e = dict(by_seq[spec_i["seq"]]) if spec_i["seq"] in by_seq else None
             if e is None:
                 continue
             if e.get("text") and e["type"] not in ("announce", "tie", "tie_break", "end", "role_reveal", "banish", "draw"):
-                e["text"] = cut(e["text"], spec_i.get("sentences"))
+                e["text"] = cut(e["text"], spec_i.get("sentences"), spec_i.get("from", 1))
+            note = spec_i.get("note")
             typ, who, day = e["type"], e.get("speaker"), e.get("day")
             living = alive_at[e["seq"]]
             mark = bool(traitors) and e["seq"] > (draw["seq"] if draw else 10 ** 9)
             if typ == "intro":
                 add("intro", e["text"], cv(who), who=who, n=sum(1 for x in ep["seqs"][:ep["seqs"].index(item) + 1] if by_seq.get(x["seq"] if isinstance(x, dict) else x, {}).get("type") == "intro"), of=len(cast), mark=False, sub=sub(e))
             elif typ == "diary":
-                add("diary", e["text"], cv(who), who=who, mark=mark, sub=sub(e))
+                add("diary", e["text"], cv(who), who=who, mark=mark, sub=sub(e), note=note)
             elif typ == "draw":
                 names = ", ".join(cast[x]["name"] for x in sorted(draw["traitors"], key=list(cast).index))
                 add("draw", f"The roles have been drawn in secret. Only you, watching, know the three Traitors: {names}.", HOST_VOICE, traitors=draw["traitors"], frames_min=90, te_host=host_te("draw", cast, traitors=sorted(draw["traitors"], key=list(cast).index)))
             elif typ == "night_say":
-                add("tower", e["text"], cv(who), who=who, present=[x for x in living if x in traitors], n=day + 1, mark=True, sub=sub(e))
+                add("tower", e["text"], cv(who), who=who, present=[x for x in living if x in traitors], n=day + 1, mark=True, sub=sub(e), note=note)
+            elif typ == "announce" and any(x["type"] == "night_say" and x["day"] == day - 1 and x["seq"] in shown for x in evs):
+                # the Traitors' vote that night (render review: show the tower's tally), then the announcement
+                nv = [x for x in evs if x["day"] == day - 1 and x["phase"] == "night" and (x["type"] == "night_vote" or (x["type"] == "pass" and x.get("kind") == "night_vote"))]
+                t2 = {}
+                for x in nv:
+                    if x["type"] == "night_vote":
+                        t2[x["murder"]] = t2.get(x["murder"], 0) + 1
+                lost = [cast[x["speaker"]]["name"].split(" ")[0] for x in nv if x["type"] == "pass"]
+                ids = [c for c in cast if cast[c]["name"] in t2]
+                ids.sort(key=lambda c: -t2[cast[c]["name"]])
+                line = ". ".join(f"{cast[c]['name']}, {t2[cast[c]['name']]} {'vote' if t2[cast[c]['name']] == 1 else 'votes'}" for c in ids) + "."
+                add("count", line, HOST_VOICE, title="THE TRAITORS' VOTE", tally={c: t2[cast[c]["name"]] for c in ids}, present=ids, frames_min=60, mark=True,
+                    note=f"A computer fault lost {lost[0]}'s vote this night (disclosed in our log)." if lost else None,
+                    te_host=", ".join(te_votes(cast[c].get('name_te', cast[c]['name']), t2[cast[c]['name']]) for c in ids) + ".")
+                m = next((x for x in reversed(evs[:e["seq"]]) if x["type"] == "murder"), None)
+                add("host", e["text"], HOST_VOICE, who=m["victim"] if m else None, role="murder", room="breakfast", title="MURDERED IN THE NIGHT", mark=mark, te_host=host_te("murder", cast, victim=m["victim"]) if m else None)
             elif typ == "announce":
                 victim = next(x["victim"] for x in evs if x["type"] == "murder" and x["seq"] < e["seq"] and x["day"] == day - 1) if False else None
                 m = next((x for x in reversed(evs[:e["seq"]]) if x["type"] == "murder"), None)
@@ -223,26 +270,30 @@ def main():
             elif typ in ("say",):
                 room = e.get("room")
                 pres = rooms_day.get(day, {}).get(room, living)
-                add("room", e["text"], cv(who), who=who, room=room, present=[x for x in pres if x in living], n=day, mark=mark, sub=sub(e))
+                add("room", e["text"], cv(who), who=who, room=room, present=[x for x in pres if x in living], n=day, mark=mark, sub=sub(e), note=note)
             elif typ == "whisper":
-                add("whisper", e["text"], cv(who), who=who, to=e["to"], n=day, mark=mark, sub=sub(e))
+                add("whisper", e["text"], cv(who), who=who, to=e["to"], n=day, mark=mark, sub=sub(e), note=note)
             elif typ in ("rt_say", "rt_reply"):
-                add("rt", e["text"], cv(who), who=who, present=living, n=day, mark=mark, sub=sub(e))
+                add("rt", e["text"], cv(who), who=who, present=living, n=day, mark=mark, sub=sub(e), note=note)
             elif typ == "vote_reveal":
                 tgt = next(x for x in cast if cast[x]["name"] == e["vote"])
                 tally[tgt] = tally.get(tgt, 0) + 1
                 add("vote", cast[tgt]["name"].split(" ")[0] + ".", cv(who), who=who, vote=tgt, reason=tr_sub.get(f"{e['seq']}r", cut(e.get("reason", ""), 1)), tally=dict(tally), present=living, n=day, mark=mark, frames_min=75)
             elif typ == "tie":
+                count()
+                tally = {}
                 tied = [x for x in cast if cast[x]["name"] in e.get("among", [])]
                 add("host", e["text"], HOST_VOICE, title="A TIE", room="board", present=tied, mark=mark, te_host=host_te("tie", cast, tied=tied))
             elif typ == "tie_break":
                 add("host", f"{e.get('text', '')} {e.get('result', '')}.", HOST_VOICE, title="THE DRAW", room="board", mark=mark)
             elif typ == "banish":
+                count()
                 tally = {}
                 lw = next((x for x in evs if x["type"] == "last_word" and x["speaker"] == e["victim"] and x["seq"] > e["seq"]), None)
                 add("host", f"{cast[e['victim']]['name']} has been banished.", HOST_VOICE, who=e["victim"], title="BANISHED", room="round_table", mark=mark, te_host=host_te("banish", cast, victim=e["victim"]))
                 if lw and lw.get("text"):
-                    add("banish", cut(lw["text"]), cv(e["victim"]), who=e["victim"], mark=mark, sub=sub(lw))
+                    lwt = cut(lw["text"], ep.get("last_words"))
+                    add("banish", lwt, cv(e["victim"]), who=e["victim"], mark=mark, sub=tr_sub.get(str(lw["seq"]), lwt))
             elif typ == "role_reveal":
                 rv = e["victim"]
                 add("reveal", f"{cast[rv]['name']} was a {'Traitor' if e['role'] == 'traitor' else 'Faithful'}.", HOST_VOICE, who=rv, role=e["role"], frames_min=80, mark=mark, te_host=host_te("reveal", cast, victim=rv, role=e["role"]))
@@ -251,7 +302,12 @@ def main():
         if ep.get("end_card"):
             add("end", ep["end_card"], HOST_VOICE, title=ep["end_card"], sub=ep.get("end_sub", ""), frames_min=90)
         total = t + 15
-        score = make_score(total / FPS, speech, [s["from"] / FPS for s in segs if s["kind"] in ("host", "reveal", "draw", "title")], seed=n)
+        hits = [s["from"] / FPS for s in segs if s["kind"] in ("host", "reveal", "draw", "title")]
+        drops = [s["from"] / FPS for s in segs if s["kind"] == "reveal" or (s["kind"] == "host" and s.get("title") in ("MURDERED IN THE NIGHT", "BANISHED"))]
+        ticks = [(s["from"] + s.get("sayFrom", 0)) / FPS for s in segs if s["kind"] == "vote"]
+        night = [(s["from"] / FPS, (s["from"] + s["frames"]) / FPS) for s in segs if s["kind"] == "tower" or (s["kind"] == "count" and s.get("title") == "THE TRAITORS' VOTE")]
+        stings = [s["from"] / FPS for s in segs if s["kind"] == "reveal"]
+        score = make_score(total / FPS, speech, hits, seed=n, drops=drops, ticks=ticks, night=night, stings=stings)
         sf.write(out_dir / "score.wav", score, 44100)
         roster = []
         for pid, c in cast.items():

@@ -2,7 +2,7 @@
  "id": "s1e5",
  "episode": 5,
  "lang": "en",
- "totalFrames": 5071,
+ "totalFrames": 5223,
  "music": "traitors/s1e5/score.wav",
  "cast": [
   {
@@ -323,16 +323,26 @@
    "kind": "title",
    "from": 0,
    "title": "EPISODE 5 · PARTNERS",
-   "sub": "Two Traitors left, and one of them wants the other gone.",
-   "audio": "traitors/s1e5/aa1a8abf8920.wav",
+   "mark": true,
+   "audio": "traitors/s1e5/4cdfa6a0e16e.wav",
    "sayFrom": 6,
-   "sayFrames": 113,
-   "frames": 129,
+   "sayFrames": 110,
+   "frames": 126,
    "text": "Two Traitors left, and one of them wants the other gone."
   },
   {
+   "kind": "rules",
+   "from": 126,
+   "n": 5,
+   "audio": "traitors/s1e5/33965bec51da.wav",
+   "sayFrom": 6,
+   "sayFrames": 179,
+   "frames": 195,
+   "text": "Every night, the Traitors murder one Faithful. Every day, everyone votes one player out."
+  },
+  {
    "kind": "tower",
-   "from": 129,
+   "from": 321,
    "who": "zoya",
    "present": [
     "raghav",
@@ -341,6 +351,7 @@
    "n": 4,
    "mark": true,
    "sub": "Tonight, we need to choose wisely. Meera's removal was effective, but Farah's was more calculated. Let's consider the group dynamics. …",
+   "note": null,
    "audio": "traitors/s1e5/c58d613fbe8f.wav",
    "sayFrom": 6,
    "sayFrames": 233,
@@ -349,7 +360,7 @@
   },
   {
    "kind": "tower",
-   "from": 378,
+   "from": 570,
    "who": "raghav",
    "present": [
     "raghav",
@@ -358,6 +369,7 @@
    "n": 4,
    "mark": true,
    "sub": "Alright, Traitors. Let's be strategic. Daniel and Bhaskar are getting too cautious. They might be on to us. …",
+   "note": null,
    "audio": "traitors/s1e5/722caca5702a.wav",
    "sayFrom": 6,
    "sayFrames": 214,
@@ -366,7 +378,7 @@
   },
   {
    "kind": "tower",
-   "from": 608,
+   "from": 800,
    "who": "raghav",
    "present": [
     "raghav",
@@ -375,6 +387,7 @@
    "n": 4,
    "mark": true,
    "sub": "Let's go with Zoya. Her friendliness and keen observations are a liability. …",
+   "note": "Zoya is his fellow Traitor.",
    "audio": "traitors/s1e5/2908b805a238.wav",
    "sayFrom": 6,
    "sayFrames": 158,
@@ -382,8 +395,26 @@
    "text": "Let's go with Zoya. Her friendliness and keen observations are a liability. …"
   },
   {
+   "kind": "count",
+   "from": 974,
+   "title": "THE TRAITORS' VOTE",
+   "tally": {
+    "tanvi": 2
+   },
+   "present": [
+    "tanvi"
+   ],
+   "mark": true,
+   "note": null,
+   "audio": "traitors/s1e5/a2b3a5b655b7.wav",
+   "sayFrom": 6,
+   "sayFrames": 80,
+   "frames": 96,
+   "text": "Tanvi Desai, 2 votes."
+  },
+  {
    "kind": "host",
-   "from": 782,
+   "from": 1070,
    "who": "tanvi",
    "role": "murder",
    "room": "breakfast",
@@ -397,7 +428,7 @@
   },
   {
    "kind": "room",
-   "from": 1077,
+   "from": 1365,
    "who": "raghav",
    "room": "kitchen",
    "present": [
@@ -408,6 +439,7 @@
    "n": 4,
    "mark": true,
    "sub": "Let's not get distracted by humor. We need to focus on who's really pulling the strings here. …",
+   "note": null,
    "audio": "traitors/s1e5/be1d7451e1d0.wav",
    "sayFrom": 6,
    "sayFrames": 183,
@@ -416,7 +448,7 @@
   },
   {
    "kind": "room",
-   "from": 1276,
+   "from": 1564,
    "who": "daniel",
    "room": "kitchen",
    "present": [
@@ -427,6 +459,7 @@
    "n": 4,
    "mark": true,
    "sub": "Mr. Menon, you’ve repeatedly dismissed concerns about ‘strategic targeting’ as mere distractions. That’s a remarkably convenient position to adopt, wouldn’t you agree? …",
+   "note": null,
    "audio": "traitors/s1e5/18b7965f5b1a.wav",
    "sayFrom": 6,
    "sayFrames": 330,
@@ -435,7 +468,7 @@
   },
   {
    "kind": "room",
-   "from": 1622,
+   "from": 1910,
    "who": "zoya",
    "room": "garden",
    "present": [
@@ -445,6 +478,7 @@
    "n": 4,
    "mark": true,
    "sub": "Bhaskar, Kabir's comedic observations have been a breath of fresh air, haven't they? It's been a distraction, keeping the group light-hearted. …",
+   "note": null,
    "audio": "traitors/s1e5/bf779b037d78.wav",
    "sayFrom": 6,
    "sayFrames": 220,
@@ -453,12 +487,13 @@
   },
   {
    "kind": "whisper",
-   "from": 1858,
+   "from": 2146,
    "who": "zoya",
    "to": "bhaskar",
    "n": 4,
    "mark": true,
    "sub": "Your wisdom is sought, Bhaskar. We need to carefully analyze Kabir's humor and Daniel's devotion. Their seemingly harmless traits might just be a facade. …",
+   "note": null,
    "audio": "traitors/s1e5/8f4910364582.wav",
    "sayFrom": 6,
    "sayFrames": 255,
@@ -467,12 +502,13 @@
   },
   {
    "kind": "whisper",
-   "from": 2129,
+   "from": 2417,
    "who": "daniel",
    "to": "raghav",
    "n": 4,
    "mark": true,
    "sub": "Mr. Menon, with all due respect, your repeated assertions about ‘strategic targeting’ sound remarkably like deflection. …",
+   "note": null,
    "audio": "traitors/s1e5/0da998028e50.wav",
    "sayFrom": 6,
    "sayFrames": 247,
@@ -481,7 +517,7 @@
   },
   {
    "kind": "rt",
-   "from": 2392,
+   "from": 2680,
    "who": "zoya",
    "present": [
     "kabir",
@@ -493,6 +529,7 @@
    "n": 4,
    "mark": true,
    "sub": "Fellow Faithfuls, we've endured a challenging week, losing not just players but a sense of balance and harmony. Tanvi's removal was a tough decision, but necessary. We must remember, the Traitors are cunning and unpredictable. …",
+   "note": "Tanvi was murdered by the Traitors, not voted out.",
    "audio": "traitors/s1e5/ed1a6e4478b4.wav",
    "sayFrom": 6,
    "sayFrames": 366,
@@ -501,7 +538,7 @@
   },
   {
    "kind": "rt",
-   "from": 2774,
+   "from": 3062,
    "who": "daniel",
    "present": [
     "kabir",
@@ -513,6 +550,7 @@
    "n": 4,
    "mark": true,
    "sub": "Mr. Sethi, your… proposition regarding ‘humor’ is frankly, bewildering. While a little levity might be welcome, it’s a profoundly simplistic solution to a situation demanding rigorous analysis. …",
+   "note": null,
    "audio": "traitors/s1e5/d488797e6e6f.wav",
    "sayFrom": 6,
    "sayFrames": 390,
@@ -521,7 +559,7 @@
   },
   {
    "kind": "rt",
-   "from": 3180,
+   "from": 3468,
    "who": "raghav",
    "present": [
     "kabir",
@@ -533,6 +571,7 @@
    "n": 4,
    "mark": true,
    "sub": "Enough with the humor, Kabir. We need to focus on who's really manipulating the votes. …",
+   "note": null,
    "audio": "traitors/s1e5/bd00193907f2.wav",
    "sayFrom": 6,
    "sayFrames": 174,
@@ -541,7 +580,7 @@
   },
   {
    "kind": "vote",
-   "from": 3370,
+   "from": 3658,
    "who": "raghav",
    "vote": "zoya",
    "reason": "Her friendliness is starting to be a nuisance and I suspect she's observing too much.",
@@ -565,7 +604,7 @@
   },
   {
    "kind": "vote",
-   "from": 3445,
+   "from": 3733,
    "who": "bhaskar",
    "vote": "kabir",
    "reason": "His forced humor feels unnatural and could be masking something deeper.",
@@ -590,7 +629,7 @@
   },
   {
    "kind": "vote",
-   "from": 3520,
+   "from": 3808,
    "who": "daniel",
    "vote": "zoya",
    "reason": "Her insistence on maintaining a 'balanced' perspective is utterly disingenuous. …",
@@ -615,7 +654,7 @@
   },
   {
    "kind": "vote",
-   "from": 3595,
+   "from": 3883,
    "who": "zoya",
    "vote": "kabir",
    "reason": "His comedic nature, while sometimes a distraction, has been beneficial. …",
@@ -640,7 +679,7 @@
   },
   {
    "kind": "vote",
-   "from": 3670,
+   "from": 3958,
    "who": "kabir",
    "vote": "daniel",
    "reason": "His openness to the humor-based strategy seems genuine. …",
@@ -665,8 +704,28 @@
    "text": "Daniel."
   },
   {
+   "kind": "count",
+   "from": 4033,
+   "title": "THE COUNT",
+   "tally": {
+    "zoya": 2,
+    "kabir": 2,
+    "daniel": 1
+   },
+   "present": [
+    "zoya",
+    "kabir",
+    "daniel"
+   ],
+   "audio": "traitors/s1e5/a4abc708aaa0.wav",
+   "sayFrom": 6,
+   "sayFrames": 95,
+   "frames": 111,
+   "text": "Zoya, 2. Kabir, 2. Daniel, 1."
+  },
+  {
    "kind": "host",
-   "from": 3745,
+   "from": 4144,
    "title": "A TIE",
    "room": "board",
    "present": [
@@ -682,14 +741,12 @@
   },
   {
    "kind": "vote",
-   "from": 3913,
+   "from": 4312,
    "who": "raghav",
    "vote": "zoya",
    "reason": "Her friendliness is starting to grate on my nerves and she's been too observant. …",
    "tally": {
-    "zoya": 3,
-    "kabir": 2,
-    "daniel": 1
+    "zoya": 1
    },
    "present": [
     "kabir",
@@ -708,14 +765,12 @@
   },
   {
    "kind": "vote",
-   "from": 3988,
+   "from": 4387,
    "who": "daniel",
    "vote": "zoya",
    "reason": "The vote is tied. …",
    "tally": {
-    "zoya": 4,
-    "kabir": 2,
-    "daniel": 1
+    "zoya": 2
    },
    "present": [
     "kabir",
@@ -734,14 +789,12 @@
   },
   {
    "kind": "vote",
-   "from": 4063,
+   "from": 4462,
    "who": "bhaskar",
    "vote": "zoya",
    "reason": "Her forced humor feels unnatural and could be masking something deeper.",
    "tally": {
-    "zoya": 5,
-    "kabir": 2,
-    "daniel": 1
+    "zoya": 3
    },
    "present": [
     "kabir",
@@ -759,8 +812,24 @@
    "text": "Zoya."
   },
   {
+   "kind": "count",
+   "from": 4537,
+   "title": "THE COUNT",
+   "tally": {
+    "zoya": 3
+   },
+   "present": [
+    "zoya"
+   ],
+   "audio": "traitors/s1e5/bfa621daacef.wav",
+   "sayFrom": 6,
+   "sayFrames": 52,
+   "frames": 68,
+   "text": "Zoya, 3."
+  },
+  {
    "kind": "host",
-   "from": 4138,
+   "from": 4605,
    "who": "zoya",
    "title": "BANISHED",
    "room": "round_table",
@@ -773,19 +842,19 @@
   },
   {
    "kind": "banish",
-   "from": 4233,
+   "from": 4700,
    "who": "zoya",
    "mark": true,
-   "sub": "Fellow Faithfuls, our journey has been a delicate dance between trust and suspicion. I've observed the shifting dynamics, the interplay of our roles, and the subtle nuances of each individual's intent. We've seen the strength in our collective, yet also the fragility that comes with too much insight. …",
-   "audio": "traitors/s1e5/e466059c3c48.wav",
+   "sub": "Fellow Faithfuls, our journey has been a delicate dance between trust and suspicion. …",
+   "audio": "traitors/s1e5/bf2d6007840a.wav",
    "sayFrom": 6,
-   "sayFrames": 461,
-   "frames": 477,
-   "text": "Fellow Faithfuls, our journey has been a delicate dance between trust and suspicion. I've observed the shifting dynamics, the interplay of our roles, and the subtle nuances of each individual's intent. We've seen the strength in our collective, yet also the fragility that comes with too much insight. …"
+   "sayFrames": 146,
+   "frames": 162,
+   "text": "Fellow Faithfuls, our journey has been a delicate dance between trust and suspicion. …"
   },
   {
    "kind": "reveal",
-   "from": 4710,
+   "from": 4862,
    "who": "zoya",
    "role": "traitor",
    "mark": true,
@@ -797,10 +866,11 @@
   },
   {
    "kind": "diary",
-   "from": 4804,
+   "from": 4956,
    "who": "daniel",
    "mark": true,
    "sub": "This is utterly ridiculous. A tie vote? …",
+   "note": null,
    "audio": "traitors/s1e5/be8b0a6b68eb.wav",
    "sayFrom": 6,
    "sayFrames": 92,
@@ -809,14 +879,14 @@
   },
   {
    "kind": "end",
-   "from": 4912,
+   "from": 5064,
    "title": "Three left. One Traitor. Tomorrow, the last round table.",
-   "sub": "Every line was said by the AI playing that character. Nothing is scripted.",
+   "sub": "The lines are the AIs' own. The characters and the edit are ours.",
    "audio": "traitors/s1e5/608c0d93fc74.wav",
    "sayFrom": 6,
    "sayFrames": 128,
    "frames": 144,
-   "text": "Every line was said by the AI playing that character. Nothing is scripted."
+   "text": "The lines are the AIs' own. The characters and the edit are ours."
   }
  ]
 }

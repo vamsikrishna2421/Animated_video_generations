@@ -116,10 +116,16 @@ hash), `tie_break`, `notebook` (each update, private), `retry`, `error`. Alongsi
   lounge, round-table room, diary room and the tower at night, in the house's crayon style; name lower-thirds and vote
   board in each contestant's signature colour.
 - Editing means choosing which logged events go into an episode and in what length; it never changes words, order of
-  cause and effect, or who said what. "Length" means whole sentences: a line may be shown from its start up to a full
-  sentence, marked "…" (e.g. the first two sentences of each introduction in Episode 1). Answers that hit the length
-  cap stop mid-word in the log; on screen they end at their last full sentence, marked "…". Every vote, banishment, role reveal and murder is always shown. Subtitles are the
-  log text verbatim. The full log is public in the repo, so any cut can be checked against it.
+  cause and effect, or who said what. "Length" means whole sentences: a line may be shown as a run of whole sentences,
+  from its start or from a later sentence, marked "…" where it was cut (e.g. one sentence from each introduction in
+  Episode 1). Answers that hit the length cap stop mid-word in the log; on screen they end at their last full sentence,
+  marked "…". Every vote, banishment, role reveal and murder is always shown, with the count after each round and the
+  Traitors' own night vote. Subtitles are the log text verbatim. The full log is public in the repo, so any cut can be
+  checked against it.
+- Editor's notes (render review, Nov 29): a yellow on-screen note, ours and labelled as ours, where a line gets a fact of
+  the game wrong (e.g. talking about a player who was murdered the night before). It never changes the AI's words.
+- The voices read a few names respelled so they are pronounced right ("Naidu" as "Nye-doo"); the subtitles keep the
+  log's spelling.
 - Episode 1: arrivals and introductions (name, age, model, traits, a first diary line by each contestant), then the
   secret draw (the audience sees the three Traitors; the house does not). Episode 2 on: one day/night cycle each.
   Expected season length: 5 to 7 episodes, about 2-3 minutes each (Instagram allows up to 3 minutes).
