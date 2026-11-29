@@ -4,4 +4,5 @@ import t0 from "./s1e1.json";
 import t1 from "./s1e2.json";
 import t2 from "./s1e3.json";
 import t3 from "./s1e4.json";
-export const episodes: EpTL[] = [t0 as unknown as EpTL, t1 as unknown as EpTL, t2 as unknown as EpTL, t3 as unknown as EpTL];
+import t4 from "./s1e5.json";
+export const episodes: EpTL[] = [t0 as unknown as EpTL, t1 as unknown as EpTL, t2 as unknown as EpTL, t3 as unknown as EpTL, t4 as unknown as EpTL];
