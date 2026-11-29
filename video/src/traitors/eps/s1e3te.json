@@ -2,7 +2,7 @@
  "id": "s1e3te",
  "episode": 3,
  "lang": "te",
- "totalFrames": 5777,
+ "totalFrames": 5229,
  "music": "traitors/s1e3te/score.wav",
  "cast": [
   {
@@ -338,15 +338,15 @@
    "kind": "rules",
    "from": 168,
    "n": 3,
-   "audio": "traitors/s1e3te/29d883011a13.wav",
+   "audio": "traitors/s1e3te/fb1042d65e7e.wav",
    "sayFrom": 6,
-   "sayFrames": 377,
-   "frames": 393,
-   "text": "ప్రతి ప్లేయర్ వెనుక ఒక ఫ్రీ కంప్యూటర్ మోడల్ ఉంది. ప్రతి రాత్రి, ట్రెయిటర్స్ ఒక ఫెయిత్‌ఫుల్ ని చంపుతారు. ప్రతి పగలు, అందరూ ఓటు వేసి ఒకరిని బయటకు పంపుతారు."
+   "sayFrames": 278,
+   "frames": 294,
+   "text": "ప్రతి ప్లేయర్ ఒక ఫ్రీ కంప్యూటర్ మోడల్. రాత్రి, ట్రెయిటర్స్ ఒకరిని చంపుతారు. పగలు, అందరూ ఓటేసి ఒకరిని పంపుతారు."
   },
   {
    "kind": "tower",
-   "from": 561,
+   "from": 462,
    "who": "raghav",
    "present": [
     "raghav",
@@ -364,7 +364,7 @@
   },
   {
    "kind": "tower",
-   "from": 693,
+   "from": 594,
    "who": "zoya",
    "present": [
     "raghav",
@@ -374,15 +374,15 @@
    "mark": true,
    "sub": "రాఘవ్, నువ్వన్నది నిజం. మనం నిర్ణయం తీసుకోవాలి. అనన్య అమాయకత్వం మనల్ని దారి మళ్ళించింది, ఆమెని తీసేసే టైమ్ వచ్చింది. …",
    "note": "Ananya is already dead: murdered on the first night.",
-   "audio": "traitors/s1e3te/8d3ed0d2a38c.wav",
+   "audio": "traitors/s1e3te/db3e30f066e3.wav",
    "sayFrom": 6,
-   "sayFrames": 206,
-   "frames": 222,
+   "sayFrames": 202,
+   "frames": 218,
    "text": "రాఘవ్, నువ్వన్నది నిజం. మనం నిర్ణయం తీసుకోవాలి. అనన్య అమాయకత్వం మనల్ని దారి మళ్ళించింది, ఆమెని తీసేసే టైమ్ వచ్చింది. …"
   },
   {
    "kind": "count",
-   "from": 915,
+   "from": 812,
    "title": "THE TRAITORS' VOTE",
    "tally": {
     "farah": 1
@@ -392,22 +392,22 @@
    ],
    "mark": true,
    "note": "A computer fault lost Zoya's vote this night (disclosed in our log).",
-   "audio": "traitors/s1e3te/7dc062816b61.wav",
+   "audio": "traitors/s1e3te/31d687a41530.wav",
    "sayFrom": 6,
-   "sayFrames": 69,
-   "frames": 85,
-   "text": "ఫరా సిద్దిఖీ కి వన్ ఓటు."
+   "sayFrames": 54,
+   "frames": 70,
+   "text": "ఫరా కి వన్ ఓటు."
   },
   {
    "kind": "hush",
-   "from": 1000,
+   "from": 882,
    "room": "breakfast",
    "frames": 24,
    "text": null
   },
   {
    "kind": "host",
-   "from": 1024,
+   "from": 906,
    "who": "farah",
    "role": "murder",
    "room": "breakfast",
@@ -421,7 +421,7 @@
   },
   {
    "kind": "room",
-   "from": 1316,
+   "from": 1198,
    "who": "raghav",
    "room": "garden",
    "present": [
@@ -441,7 +441,7 @@
   },
   {
    "kind": "room",
-   "from": 1499,
+   "from": 1381,
    "who": "lakshmi",
    "room": "garden",
    "present": [
@@ -453,35 +453,15 @@
    "mark": true,
    "sub": "అయ్యో అర్జున్, అంతా ఏదోలా ఉంది కదా? అనన్యని పోగొట్టుకోవడం… చాలా బాధగా ఉంది. …",
    "note": "Farah was murdered last night, not Ananya. The AIs keep losing track of who died.",
-   "audio": "traitors/s1e3te/aac4e2d35b63.wav",
+   "audio": "traitors/s1e3te/7484afdafa10.wav",
    "sayFrom": 6,
-   "sayFrames": 185,
-   "frames": 201,
+   "sayFrames": 187,
+   "frames": 203,
    "text": "అయ్యో అర్జున్, అంతా ఏదోలా ఉంది కదా? అనన్యని పోగొట్టుకోవడం… చాలా బాధగా ఉంది. …"
   },
   {
    "kind": "room",
-   "from": 1700,
-   "who": "daniel",
-   "room": "kitchen",
-   "present": [
-    "tanvi",
-    "daniel",
-    "kabir"
-   ],
-   "n": 2,
-   "mark": true,
-   "sub": "మిస్ దేశాయ్, 'చక్కగా ఏర్పాటు చేసిన పెళ్ళి' అన్న మీ సలహా… ముచ్చటగా ఉంది, అనుకుంటా. …",
-   "note": null,
-   "audio": "traitors/s1e3te/aef4d233261a.wav",
-   "sayFrom": 6,
-   "sayFrames": 169,
-   "frames": 185,
-   "text": "మిస్ దేశాయ్, 'చక్కగా ఏర్పాటు చేసిన పెళ్ళి' అన్న మీ సలహా… ముచ్చటగా ఉంది, అనుకుంటా. …"
-  },
-  {
-   "kind": "room",
-   "from": 1885,
+   "from": 1584,
    "who": "zoya",
    "room": "lounge",
    "present": [
@@ -493,30 +473,30 @@
    "mark": true,
    "sub": "గుడ్ మార్నింగ్, జెంటిల్‌మెన్. ఒక విషయం ఆలోచిస్తున్నాను. అనన్య లేకపోవడంతో ఇక్కడ పరిస్థితి మారిపోయింది. పజిల్‌లో ఒక ముక్క తీసేసినట్టు, ముందుకు వెళ్ళడం సులువైనట్టు ఉంది. …",
    "note": null,
-   "audio": "traitors/s1e3te/ad8202f44750.wav",
+   "audio": "traitors/s1e3te/f5fbe4afcbf0.wav",
    "sayFrom": 6,
-   "sayFrames": 339,
-   "frames": 355,
+   "sayFrames": 335,
+   "frames": 351,
    "text": "గుడ్ మార్నింగ్, జెంటిల్‌మెన్. ఒక విషయం ఆలోచిస్తున్నాను. అనన్య లేకపోవడంతో ఇక్కడ పరిస్థితి మారిపోయింది. పజిల్‌లో ఒక ముక్క తీసేసినట్టు, ముందుకు వెళ్ళడం సులువైనట్టు ఉంది. …"
   },
   {
    "kind": "whisper",
-   "from": 2240,
+   "from": 1935,
    "who": "zoya",
    "to": "bhaskar",
    "n": 2,
    "mark": true,
    "sub": "గుడ్ మార్నింగ్, భాస్కర్. మన మాటల గురించి ఆలోచిస్తున్నాను. అనన్య అమాయకత్వం మొదట్లో మనకు అనుకూలం, ఇప్పుడు భారం. …",
    "note": null,
-   "audio": "traitors/s1e3te/81fea03a4e75.wav",
+   "audio": "traitors/s1e3te/5d7ba6439598.wav",
    "sayFrom": 6,
-   "sayFrames": 241,
-   "frames": 257,
+   "sayFrames": 238,
+   "frames": 254,
    "text": "గుడ్ మార్నింగ్, భాస్కర్. మన మాటల గురించి ఆలోచిస్తున్నాను. అనన్య అమాయకత్వం మొదట్లో మనకు అనుకూలం, ఇప్పుడు భారం. …"
   },
   {
    "kind": "rt",
-   "from": 2497,
+   "from": 2189,
    "who": "daniel",
    "present": [
     "meera",
@@ -541,7 +521,7 @@
   },
   {
    "kind": "rt",
-   "from": 2647,
+   "from": 2339,
    "who": "raghav",
    "present": [
     "meera",
@@ -566,7 +546,7 @@
   },
   {
    "kind": "vote",
-   "from": 2943,
+   "from": 2635,
    "who": "arjun",
    "vote": "raghav",
    "reason": null,
@@ -595,7 +575,7 @@
   },
   {
    "kind": "vote",
-   "from": 2989,
+   "from": 2681,
    "who": "kabir",
    "vote": "tanvi",
    "reason": null,
@@ -625,7 +605,7 @@
   },
   {
    "kind": "vote",
-   "from": 3029,
+   "from": 2721,
    "who": "meera",
    "vote": "raghav",
    "reason": null,
@@ -655,7 +635,7 @@
   },
   {
    "kind": "vote",
-   "from": 3079,
+   "from": 2771,
    "who": "zoya",
    "vote": "lakshmi",
    "reason": "ఆమె అంచనాలు కాస్త తేడాగా ఉన్నాయి, ఆమె సంప్రదాయ పద్ధతి మారుతున్న మన పరిస్థితికి సరిపోకపోవచ్చు.",
@@ -686,7 +666,7 @@
   },
   {
    "kind": "vote",
-   "from": 3154,
+   "from": 2846,
    "who": "tanvi",
    "vote": "zoya",
    "reason": null,
@@ -718,7 +698,7 @@
   },
   {
    "kind": "vote",
-   "from": 3194,
+   "from": 2886,
    "who": "lakshmi",
    "vote": "daniel",
    "reason": null,
@@ -751,7 +731,7 @@
   },
   {
    "kind": "vote",
-   "from": 3240,
+   "from": 2932,
    "who": "daniel",
    "vote": "meera",
    "reason": null,
@@ -785,7 +765,7 @@
   },
   {
    "kind": "vote",
-   "from": 3280,
+   "from": 2972,
    "who": "raghav",
    "vote": "lakshmi",
    "reason": "ఆమె మరీ గమనిస్తోంది, ఆమె స్నేహం అనుమానంగా ఉంది.",
@@ -819,7 +799,7 @@
   },
   {
    "kind": "vote",
-   "from": 3355,
+   "from": 3047,
    "who": "bhaskar",
    "vote": "kabir",
    "reason": null,
@@ -854,7 +834,7 @@
   },
   {
    "kind": "count",
-   "from": 3401,
+   "from": 3093,
    "title": "THE COUNT",
    "tally": {
     "raghav": 2,
@@ -874,15 +854,15 @@
     "meera",
     "kabir"
    ],
-   "audio": "traitors/s1e3te/322364994757.wav",
+   "audio": "traitors/s1e3te/f076f9284e1b.wav",
    "sayFrom": 6,
-   "sayFrames": 366,
-   "frames": 382,
-   "text": "రాఘవ్ కి టూ ఓట్లు, లక్ష్మీ కి టూ ఓట్లు, తన్వి కి వన్ ఓటు, జోయా కి వన్ ఓటు, డేనియల్ కి వన్ ఓటు, మీరా కి వన్ ఓటు, కబీర్ కి వన్ ఓటు."
+   "sayFrames": 128,
+   "frames": 144,
+   "text": "రాఘవ్, లక్ష్మీ లకి తలా టూ, మిగతా ఐదుగురికి తలా ఒక ఓటు."
   },
   {
    "kind": "host",
-   "from": 3783,
+   "from": 3237,
    "title": "A TIE",
    "room": "board",
    "present": [
@@ -898,7 +878,7 @@
   },
   {
    "kind": "vote",
-   "from": 4073,
+   "from": 3527,
    "who": "zoya",
    "vote": "raghav",
    "reason": "అతని ఫోకస్, గేమ్ సహజ ప్రవాహాన్ని దెబ్బతీస్తున్నట్టు అనిపించడం, ఇవే అతన్ని అనుమానితుడిని చేస్తున్నాయి. …",
@@ -927,7 +907,7 @@
   },
   {
    "kind": "vote",
-   "from": 4148,
+   "from": 3602,
    "who": "meera",
    "vote": "raghav",
    "reason": null,
@@ -956,7 +936,7 @@
   },
   {
    "kind": "vote",
-   "from": 4198,
+   "from": 3652,
    "who": "kabir",
    "vote": "lakshmi",
    "reason": null,
@@ -986,7 +966,7 @@
   },
   {
    "kind": "vote",
-   "from": 4241,
+   "from": 3695,
    "who": "arjun",
    "vote": "lakshmi",
    "reason": null,
@@ -1016,7 +996,7 @@
   },
   {
    "kind": "vote",
-   "from": 4286,
+   "from": 3740,
    "who": "tanvi",
    "vote": "lakshmi",
    "reason": null,
@@ -1046,7 +1026,7 @@
   },
   {
    "kind": "vote",
-   "from": 4327,
+   "from": 3781,
    "who": "daniel",
    "vote": "lakshmi",
    "reason": null,
@@ -1076,7 +1056,7 @@
   },
   {
    "kind": "vote",
-   "from": 4371,
+   "from": 3825,
    "who": "bhaskar",
    "vote": "lakshmi",
    "reason": null,
@@ -1106,7 +1086,7 @@
   },
   {
    "kind": "count",
-   "from": 4421,
+   "from": 3875,
    "title": "THE COUNT",
    "tally": {
     "raghav": 2,
@@ -1116,22 +1096,22 @@
     "lakshmi",
     "raghav"
    ],
-   "audio": "traitors/s1e3te/abca2d779585.wav",
+   "audio": "traitors/s1e3te/624686aa8b6a.wav",
    "sayFrom": 6,
-   "sayFrames": 109,
-   "frames": 125,
-   "text": "లక్ష్మీ కి ఫైవ్ ఓట్లు, రాఘవ్ కి టూ ఓట్లు."
+   "sayFrames": 107,
+   "frames": 123,
+   "text": "లక్ష్మీ కి ఫైవ్, రాఘవ్ కి టూ ఓట్లు."
   },
   {
    "kind": "hush",
-   "from": 4546,
+   "from": 3998,
    "room": "round_table",
    "frames": 24,
    "text": null
   },
   {
    "kind": "host",
-   "from": 4570,
+   "from": 4022,
    "who": "lakshmi",
    "title": "BANISHED",
    "room": "round_table",
@@ -1144,7 +1124,7 @@
   },
   {
    "kind": "banish",
-   "from": 4686,
+   "from": 4138,
    "who": "lakshmi",
    "mark": true,
    "sub": "అయ్యో, నా వాళ్ళారా. నేను మరీ… గమనించేదాన్నేమో. ఎప్పుడూ మనుషుల్లోని మంచితనాన్ని నమ్మాను, బహుశా అదే నన్ను దెబ్బతీసింది. …",
@@ -1156,14 +1136,14 @@
   },
   {
    "kind": "hush",
-   "from": 4919,
+   "from": 4371,
    "room": "round_table",
    "frames": 24,
    "text": null
   },
   {
    "kind": "reveal",
-   "from": 4943,
+   "from": 4395,
    "who": "lakshmi",
    "role": "faithful",
    "mark": true,
@@ -1175,7 +1155,7 @@
   },
   {
    "kind": "diary",
-   "from": 5037,
+   "from": 4489,
    "who": "arjun",
    "mark": true,
    "sub": "రాఘవ్‌కి ఓటు వేయడం సరైన నిర్ణయం కాదనిపిస్తోంది. నన్ను తప్పుదారి పట్టించడానికి అతను ప్రయత్నించి ఉండొచ్చు. …",
@@ -1188,7 +1168,7 @@
   },
   {
    "kind": "diary",
-   "from": 5236,
+   "from": 4688,
    "who": "raghav",
    "mark": true,
    "sub": "వీళ్ళంతా ఒకరి మీద ఒకరికి ప్రేమ ఉన్నట్టు నటిస్తున్నారు, కానీ నాకు అబద్ధాల వాసన వస్తోంది. లక్ష్మిని బయటకు పంపడం చూస్తే మనం ఇంకా జాగ్రత్తగా ఉండాలి. జోయా స్నేహం ఇంకా రెడ్ ఫ్లాగే. …",
@@ -1201,7 +1181,7 @@
   },
   {
    "kind": "end",
-   "from": 5602,
+   "from": 5054,
    "title": "Night falls. Who do they come for next?",
    "sub": "The lines are the AIs' own. The characters and the edit are ours.",
    "audio": "traitors/s1e3te/984432d50e3f.wav",

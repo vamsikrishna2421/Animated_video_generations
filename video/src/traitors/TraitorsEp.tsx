@@ -194,7 +194,7 @@ export const TraitorsEp: React.FC<{ tl: EpTL }> = ({ tl }) => {
             c.save(); c.globalAlpha = clamp(k * 2); c.fillStyle = "rgba(30,21,48,0.95)"; rr(c, 60, y, W - 120, 160, 18); c.fill();
             c.fillStyle = col; rr(c, 60, y, 14, 160, 6); c.fill();
             c.font = SANS(54, 900); c.fillStyle = col; c.fillText(h, 100, y + 98);
-            c.font = SANS(fit(c, t, 620, 42, 800), 800); c.fillStyle = "#fff"; wrap(c, t, 620).forEach((l, i) => c.fillText(l, 330, y + 70 + i * 50 - (wrap(c, t, 620).length > 1 ? 0 : -24)));
+            c.font = SANS(40, 800); c.fillStyle = "#fff"; const ls = wrap(c, t, 640); ls.forEach((l, i) => c.fillText(l, 330, y + (ls.length > 1 ? 66 : 94) + i * 50));
             c.restore();
           });
           subtitle(c, s.text ?? "", lf - (s.sayFrom ?? 0), 0, s.sayFrames ?? s.frames, 1500, "#fde68a");
