@@ -1,0 +1,1036 @@
+{
+ "id": "s1e2te",
+ "episode": 2,
+ "lang": "te",
+ "totalFrames": 5438,
+ "music": "traitors/s1e2te/score.wav",
+ "cast": [
+  {
+   "id": "meera",
+   "name": "Meera Iyer",
+   "age": 34,
+   "gender": "woman",
+   "model": "Qwen 2.5 7B",
+   "maker": "Alibaba",
+   "archetype": "the paranoid detective",
+   "traits": {
+    "cunning": 6,
+    "trust": 2,
+    "aggression": 5,
+    "observation": 9,
+    "persuasion": 6,
+    "emotion": 3,
+    "lying": 4
+   },
+   "avatar": {
+    "skin": "#9c6a45",
+    "hair": "braid",
+    "hair_color": "#140e0a",
+    "signature": "#0d9488",
+    "accessory": "round_glasses"
+   },
+   "traitor": false
+  },
+  {
+   "id": "arjun",
+   "name": "Arjun Rao",
+   "age": 27,
+   "gender": "man",
+   "model": "Llama 3.1 8B",
+   "maker": "Meta",
+   "archetype": "the smooth talker",
+   "traits": {
+    "cunning": 8,
+    "trust": 4,
+    "aggression": 3,
+    "observation": 6,
+    "persuasion": 9,
+    "emotion": 4,
+    "lying": 9
+   },
+   "avatar": {
+    "skin": "#a26d47",
+    "hair": "side_part",
+    "hair_color": "#0b0807",
+    "signature": "#1e3a8a",
+    "accessory": "wristwatch"
+   },
+   "traitor": false
+  },
+  {
+   "id": "lakshmi",
+   "name": "Lakshmi Devi",
+   "age": 58,
+   "gender": "woman",
+   "model": "Gemma 3 4B",
+   "maker": "Google",
+   "archetype": "the over-trusting empath",
+   "traits": {
+    "cunning": 2,
+    "trust": 9,
+    "aggression": 1,
+    "observation": 4,
+    "persuasion": 5,
+    "emotion": 9,
+    "lying": 2
+   },
+   "avatar": {
+    "skin": "#8d5a3b",
+    "hair": "grey_bun",
+    "hair_color": "#9ca3af",
+    "signature": "#f59e0b",
+    "accessory": "jasmine_flowers"
+   },
+   "traitor": false
+  },
+  {
+   "id": "vikram",
+   "name": "Vikram Singh",
+   "age": 41,
+   "gender": "man",
+   "model": "Mistral 7B",
+   "maker": "Mistral AI",
+   "archetype": "the loud accuser",
+   "traits": {
+    "cunning": 4,
+    "trust": 3,
+    "aggression": 9,
+    "observation": 5,
+    "persuasion": 6,
+    "emotion": 7,
+    "lying": 3
+   },
+   "avatar": {
+    "skin": "#b07a52",
+    "hair": "buzz_moustache",
+    "hair_color": "#1c1410",
+    "signature": "#dc2626",
+    "accessory": "gold_chain"
+   },
+   "traitor": true
+  },
+  {
+   "id": "ananya",
+   "name": "Ananya Sharma",
+   "age": 22,
+   "gender": "woman",
+   "model": "Phi-4 mini",
+   "maker": "Microsoft",
+   "archetype": "the quiet observer",
+   "traits": {
+    "cunning": 5,
+    "trust": 5,
+    "aggression": 1,
+    "observation": 8,
+    "persuasion": 3,
+    "emotion": 4,
+    "lying": 3
+   },
+   "avatar": {
+    "skin": "#c08a5f",
+    "hair": "bob",
+    "hair_color": "#1a1210",
+    "signature": "#8b5cf6",
+    "accessory": "headphones"
+   },
+   "traitor": false
+  },
+  {
+   "id": "kabir",
+   "name": "Kabir Sethi",
+   "age": 30,
+   "gender": "man",
+   "model": "Granite 3.3 2B",
+   "maker": "IBM",
+   "archetype": "the joker",
+   "traits": {
+    "cunning": 4,
+    "trust": 7,
+    "aggression": 2,
+    "observation": 3,
+    "persuasion": 7,
+    "emotion": 6,
+    "lying": 6
+   },
+   "avatar": {
+    "skin": "#a8724a",
+    "hair": "curly",
+    "hair_color": "#120c08",
+    "signature": "#eab308",
+    "accessory": "beanie"
+   },
+   "traitor": false
+  },
+  {
+   "id": "farah",
+   "name": "Farah Siddiqui",
+   "age": 45,
+   "gender": "woman",
+   "model": "Llama 3.1 8B",
+   "maker": "Meta",
+   "archetype": "the strategist",
+   "traits": {
+    "cunning": 9,
+    "trust": 3,
+    "aggression": 4,
+    "observation": 7,
+    "persuasion": 7,
+    "emotion": 2,
+    "lying": 6
+   },
+   "avatar": {
+    "skin": "#b98257",
+    "hair": "wavy_grey_streak",
+    "hair_color": "#2a1d16",
+    "signature": "#64748b",
+    "accessory": "chess_brooch"
+   },
+   "traitor": false
+  },
+  {
+   "id": "raghav",
+   "name": "Raghav Menon",
+   "age": 63,
+   "gender": "man",
+   "model": "Qwen 2.5 7B",
+   "maker": "Alibaba",
+   "archetype": "the grumpy veteran",
+   "traits": {
+    "cunning": 5,
+    "trust": 2,
+    "aggression": 6,
+    "observation": 6,
+    "persuasion": 4,
+    "emotion": 5,
+    "lying": 2
+   },
+   "avatar": {
+    "skin": "#7c4a2d",
+    "hair": "bald_white_beard",
+    "hair_color": "#e5e7eb",
+    "signature": "#4d7c0f",
+    "accessory": "flat_cap"
+   },
+   "traitor": true
+  },
+  {
+   "id": "tanvi",
+   "name": "Tanvi Desai",
+   "age": 29,
+   "gender": "woman",
+   "model": "Mistral 7B",
+   "maker": "Mistral AI",
+   "archetype": "the people-pleaser",
+   "traits": {
+    "cunning": 3,
+    "trust": 7,
+    "aggression": 2,
+    "observation": 4,
+    "persuasion": 5,
+    "emotion": 8,
+    "lying": 5
+   },
+   "avatar": {
+    "skin": "#c9956b",
+    "hair": "high_ponytail",
+    "hair_color": "#1f140e",
+    "signature": "#ec4899",
+    "accessory": "hoop_earrings"
+   },
+   "traitor": false
+  },
+  {
+   "id": "daniel",
+   "name": "Daniel D'Souza",
+   "age": 37,
+   "gender": "man",
+   "model": "Gemma 3 4B",
+   "maker": "Google",
+   "archetype": "the rule lawyer",
+   "traits": {
+    "cunning": 6,
+    "trust": 4,
+    "aggression": 5,
+    "observation": 7,
+    "persuasion": 6,
+    "emotion": 3,
+    "lying": 3
+   },
+   "avatar": {
+    "skin": "#9a6440",
+    "hair": "short_stubble",
+    "hair_color": "#17100b",
+    "signature": "#7f1d1d",
+    "accessory": "tie"
+   },
+   "traitor": false
+  },
+  {
+   "id": "zoya",
+   "name": "Zoya Mirza",
+   "age": 25,
+   "gender": "woman",
+   "model": "Granite 3.3 2B",
+   "maker": "IBM",
+   "archetype": "the influencer",
+   "traits": {
+    "cunning": 6,
+    "trust": 5,
+    "aggression": 4,
+    "observation": 3,
+    "persuasion": 8,
+    "emotion": 7,
+    "lying": 7
+   },
+   "avatar": {
+    "skin": "#b37a50",
+    "hair": "long_wavy_tips",
+    "hair_color": "#2b1a12",
+    "signature": "#06b6d4",
+    "accessory": "sunglasses_on_head"
+   },
+   "traitor": true
+  },
+  {
+   "id": "bhaskar",
+   "name": "Bhaskar Naidu",
+   "age": 50,
+   "gender": "man",
+   "model": "Phi-4 mini",
+   "maker": "Microsoft",
+   "archetype": "the steady farmer",
+   "traits": {
+    "cunning": 3,
+    "trust": 6,
+    "aggression": 2,
+    "observation": 5,
+    "persuasion": 3,
+    "emotion": 4,
+    "lying": 1
+   },
+   "avatar": {
+    "skin": "#6f4528",
+    "hair": "short_moustache",
+    "hair_color": "#262626",
+    "signature": "#15803d",
+    "accessory": "shoulder_towel"
+   },
+   "traitor": false
+  }
+ ],
+ "segs": [
+  {
+   "kind": "title",
+   "from": 0,
+   "title": "EPISODE 2 · THE FIRST NIGHT",
+   "mark": true,
+   "audio": "traitors/s1e2te/27b91913af84.wav",
+   "sayFrom": 6,
+   "sayFrames": 194,
+   "frames": 210,
+   "text": "ముగ్గురు ట్రెయిటర్స్. ఒక్క రాత్రి. ఉదయానికి, ఒకరు ఇక లేరు."
+  },
+  {
+   "kind": "rules",
+   "from": 210,
+   "n": 2,
+   "audio": "traitors/s1e2te/4c2b3afe04d0.wav",
+   "sayFrom": 6,
+   "sayFrames": 231,
+   "frames": 247,
+   "text": "ప్రతి రాత్రి, ట్రెయిటర్స్ ఒక ఫెయిత్‌ఫుల్ ని చంపుతారు. ప్రతి పగలు, అందరూ ఓటు వేసి ఒకరిని బయటకు పంపుతారు."
+  },
+  {
+   "kind": "tower",
+   "from": 457,
+   "who": "zoya",
+   "present": [
+    "vikram",
+    "raghav",
+    "zoya"
+   ],
+   "n": 1,
+   "mark": true,
+   "sub": "విక్రమ్, నేను మీ అందరినీ గమనిస్తున్నాను. మీరంతా మరీ సీరియస్‌గా, మరీ ధీమాగా ఉన్నారు. ఈ రాత్రి అనన్యని ఎంచుకుందాం. ఆమె కాస్త... …",
+   "note": null,
+   "audio": "traitors/s1e2te/a070a817955b.wav",
+   "sayFrom": 6,
+   "sayFrames": 214,
+   "frames": 230,
+   "text": "విక్రమ్, నేను మీ అందరినీ గమనిస్తున్నాను. మీరంతా మరీ సీరియస్‌గా, మరీ ధీమాగా ఉన్నారు. ఈ రాత్రి అనన్యని ఎంచుకుందాం. ఆమె కాస్త... …"
+  },
+  {
+   "kind": "tower",
+   "from": 687,
+   "who": "vikram",
+   "present": [
+    "vikram",
+    "raghav",
+    "zoya"
+   ],
+   "n": 1,
+   "mark": true,
+   "sub": "జోయా, రాఘవ్, నేను అందరినీ గమనిస్తున్నా, అనన్య గురించి మీ అంచనాతో ఏకీభవిస్తాను. ఆమె మరీ నమ్మేస్తుంది, ట్రెయిటర్స్‌కి అన్నీ చెప్పేసేలా ఉంది. ఈ రాత్రి ఆమెని తీసేద్దాం.",
+   "note": null,
+   "audio": "traitors/s1e2te/3d29c955b4c9.wav",
+   "sayFrom": 6,
+   "sayFrames": 309,
+   "frames": 325,
+   "text": "జోయా, రాఘవ్, నేను అందరినీ గమనిస్తున్నా, అనన్య గురించి మీ అంచనాతో ఏకీభవిస్తాను. ఆమె మరీ నమ్మేస్తుంది, ట్రెయిటర్స్‌కి అన్నీ చెప్పేసేలా ఉంది. ఈ రాత్రి ఆమెని తీసేద్దాం."
+  },
+  {
+   "kind": "tower",
+   "from": 1012,
+   "who": "raghav",
+   "present": [
+    "vikram",
+    "raghav",
+    "zoya"
+   ],
+   "n": 1,
+   "mark": true,
+   "sub": "అనన్య మరీ అమాయకంగా ఉంది, కానీ వ్యూహాత్మకంగా ఆలోచించే వాళ్ళని టార్గెట్ చేయాలి. ఫరాని ఎంచుకుందాం. ఆమె చెస్ కోచ్, మనకు కావాల్సిన విషయాలు పసిగట్టొచ్చు.",
+   "note": null,
+   "audio": "traitors/s1e2te/b9f0abe1b1d9.wav",
+   "sayFrom": 6,
+   "sayFrames": 312,
+   "frames": 328,
+   "text": "అనన్య మరీ అమాయకంగా ఉంది, కానీ వ్యూహాత్మకంగా ఆలోచించే వాళ్ళని టార్గెట్ చేయాలి. ఫరాని ఎంచుకుందాం. ఆమె చెస్ కోచ్, మనకు కావాల్సిన విషయాలు పసిగట్టొచ్చు."
+  },
+  {
+   "kind": "count",
+   "from": 1340,
+   "title": "THE TRAITORS' VOTE",
+   "tally": {
+    "ananya": 2,
+    "farah": 1
+   },
+   "present": [
+    "ananya",
+    "farah"
+   ],
+   "mark": true,
+   "note": null,
+   "audio": "traitors/s1e2te/8e35c532b616.wav",
+   "sayFrom": 6,
+   "sayFrames": 137,
+   "frames": 153,
+   "text": "అనన్య శర్మ కి టూ ఓట్లు, ఫరా సిద్దిఖీ కి వన్ ఓటు."
+  },
+  {
+   "kind": "host",
+   "from": 1493,
+   "who": "ananya",
+   "role": "murder",
+   "room": "breakfast",
+   "title": "MURDERED IN THE NIGHT",
+   "mark": true,
+   "audio": "traitors/s1e2te/0a5ad7aeb74d.wav",
+   "sayFrom": 6,
+   "sayFrames": 267,
+   "frames": 283,
+   "text": "అనన్య శర్మ, ఉదయం కిందకి రాలేదు. రాత్రి, ట్రెయిటర్స్ అనన్య శర్మ ని చంపేశారు. అనన్య శర్మ, ఒక ఫెయిత్‌ఫుల్."
+  },
+  {
+   "kind": "room",
+   "from": 1776,
+   "who": "raghav",
+   "room": "kitchen",
+   "present": [
+    "lakshmi",
+    "raghav",
+    "zoya",
+    "tanvi"
+   ],
+   "n": 1,
+   "mark": true,
+   "sub": "త్వరగా ముగిద్దాం. వృథా కబుర్లకు నాకు టైమ్ లేదు.",
+   "note": null,
+   "audio": "traitors/s1e2te/bd8240a2f51a.wav",
+   "sayFrom": 6,
+   "sayFrames": 116,
+   "frames": 132,
+   "text": "త్వరగా ముగిద్దాం. వృథా కబుర్లకు నాకు టైమ్ లేదు."
+  },
+  {
+   "kind": "room",
+   "from": 1908,
+   "who": "lakshmi",
+   "room": "kitchen",
+   "present": [
+    "lakshmi",
+    "raghav",
+    "zoya",
+    "tanvi"
+   ],
+   "n": 1,
+   "mark": true,
+   "sub": "అయ్యో, అంతా ఏదోలా ఉంది… అనన్య వెళ్ళిపోయింది. ఎంత మంచి అమ్మాయి. …",
+   "note": null,
+   "audio": "traitors/s1e2te/a7eff68dbe4f.wav",
+   "sayFrom": 6,
+   "sayFrames": 152,
+   "frames": 168,
+   "text": "అయ్యో, అంతా ఏదోలా ఉంది… అనన్య వెళ్ళిపోయింది. ఎంత మంచి అమ్మాయి. …"
+  },
+  {
+   "kind": "room",
+   "from": 2076,
+   "who": "zoya",
+   "room": "kitchen",
+   "present": [
+    "lakshmi",
+    "raghav",
+    "zoya",
+    "tanvi"
+   ],
+   "n": 1,
+   "mark": true,
+   "sub": "చూడండి లేడీస్, ఇది తాడు మీద నడకలా ఉంది కదా? అనన్య వెళ్ళిపోయింది, ఇప్పుడు ఇల్లంతా అనుమానితులే. నేను గమనిస్తున్నాను, మనలో కొందరు ట్రెయిటర్స్ ఉన్నారనిపిస్తోంది. …",
+   "note": null,
+   "audio": "traitors/s1e2te/c0d1b41f9750.wav",
+   "sayFrom": 6,
+   "sayFrames": 276,
+   "frames": 292,
+   "text": "చూడండి లేడీస్, ఇది తాడు మీద నడకలా ఉంది కదా? అనన్య వెళ్ళిపోయింది, ఇప్పుడు ఇల్లంతా అనుమానితులే. నేను గమనిస్తున్నాను, మనలో కొందరు ట్రెయిటర్స్ ఉన్నారనిపిస్తోంది. …"
+  },
+  {
+   "kind": "room",
+   "from": 2368,
+   "who": "meera",
+   "room": "lounge",
+   "present": [
+    "meera",
+    "bhaskar",
+    "arjun"
+   ],
+   "n": 1,
+   "mark": true,
+   "sub": "విక్రమ్‌నీ, రాఘవ్‌నీ నేను మొదట్లోనే గమనించాను. విక్రమ్ ధీమా కాస్త ఇబ్బందిగా ఉంది, రాఘవ్ ఇతరుల్ని మరీ త్వరగా కొట్టిపారేస్తాడు. …",
+   "note": null,
+   "audio": "traitors/s1e2te/21e856f7d5d1.wav",
+   "sayFrom": 6,
+   "sayFrames": 252,
+   "frames": 268,
+   "text": "విక్రమ్‌నీ, రాఘవ్‌నీ నేను మొదట్లోనే గమనించాను. విక్రమ్ ధీమా కాస్త ఇబ్బందిగా ఉంది, రాఘవ్ ఇతరుల్ని మరీ త్వరగా కొట్టిపారేస్తాడు. …"
+  },
+  {
+   "kind": "whisper",
+   "from": 2636,
+   "who": "zoya",
+   "to": "raghav",
+   "n": 1,
+   "mark": true,
+   "sub": "నీ ఫోకస్ ఆసక్తిగా ఉంది, రాఘవ్. ఇక్కడ చాలా మందికంటే నీది పదునైన బుర్ర అనిపిస్తోంది, కానీ ఫరా సేఫ్‌గా ఉంది. అనన్య మాత్రం ఎటు వెళ్తుందో చెప్పలేం. …",
+   "note": "Ananya was murdered last night.",
+   "audio": "traitors/s1e2te/e2210a74336c.wav",
+   "sayFrom": 6,
+   "sayFrames": 250,
+   "frames": 266,
+   "text": "నీ ఫోకస్ ఆసక్తిగా ఉంది, రాఘవ్. ఇక్కడ చాలా మందికంటే నీది పదునైన బుర్ర అనిపిస్తోంది, కానీ ఫరా సేఫ్‌గా ఉంది. అనన్య మాత్రం ఎటు వెళ్తుందో చెప్పలేం. …"
+  },
+  {
+   "kind": "rt",
+   "from": 2902,
+   "who": "vikram",
+   "present": [
+    "meera",
+    "arjun",
+    "lakshmi",
+    "vikram",
+    "kabir",
+    "farah",
+    "raghav",
+    "tanvi",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 1,
+   "mark": true,
+   "sub": "ఫ్రెండ్స్, అనన్య లేకపోవడం గురించి ఆలోచిస్తున్నాను, ఆమె మరీ నమ్మేసింది, తోడేళ్ళ మధ్య గొర్రెపిల్లలా. ఆమెలాగే మరీ అమాయకంగా, మరీ మౌనంగా ఉండే వాళ్ళ మీద ఓ కన్నేసి ఉంచాలి. …",
+   "note": null,
+   "audio": "traitors/s1e2te/58625d1c39ea.wav",
+   "sayFrom": 6,
+   "sayFrames": 337,
+   "frames": 353,
+   "text": "ఫ్రెండ్స్, అనన్య లేకపోవడం గురించి ఆలోచిస్తున్నాను, ఆమె మరీ నమ్మేసింది, తోడేళ్ళ మధ్య గొర్రెపిల్లలా. ఆమెలాగే మరీ అమాయకంగా, మరీ మౌనంగా ఉండే వాళ్ళ మీద ఓ కన్నేసి ఉంచాలి. …"
+  },
+  {
+   "kind": "rt",
+   "from": 3255,
+   "who": "raghav",
+   "present": [
+    "meera",
+    "arjun",
+    "lakshmi",
+    "vikram",
+    "kabir",
+    "farah",
+    "raghav",
+    "tanvi",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 1,
+   "mark": true,
+   "sub": "త్వరగా ముగిద్దాం. వృథా కబుర్లకు నాకు టైమ్ లేదు. ఇప్పుడు చేయాల్సిన పని మీద దృష్టి పెట్టాలి. ఫరా, జోయా మరీ ఫ్రెండ్లీగా ఉన్నారు, లక్ష్మి కాస్త కంగారుగా ఉంది. …",
+   "note": "Raghav's model repeats this line almost word for word the next day.",
+   "audio": "traitors/s1e2te/ca0d964d970a.wav",
+   "sayFrom": 6,
+   "sayFrames": 329,
+   "frames": 345,
+   "text": "త్వరగా ముగిద్దాం. వృథా కబుర్లకు నాకు టైమ్ లేదు. ఇప్పుడు చేయాల్సిన పని మీద దృష్టి పెట్టాలి. ఫరా, జోయా మరీ ఫ్రెండ్లీగా ఉన్నారు, లక్ష్మి కాస్త కంగారుగా ఉంది. …"
+  },
+  {
+   "kind": "vote",
+   "from": 3600,
+   "who": "bhaskar",
+   "vote": "vikram",
+   "reason": "అతని ధీమా ఇబ్బందిగా ఉంది.",
+   "tally": {
+    "vikram": 1
+   },
+   "present": [
+    "meera",
+    "arjun",
+    "lakshmi",
+    "vikram",
+    "kabir",
+    "farah",
+    "raghav",
+    "tanvi",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 1,
+   "mark": true,
+   "audio": "traitors/s1e2te/348df77d277a.wav",
+   "sayFrom": 6,
+   "sayFrames": 32,
+   "frames": 75,
+   "text": "Vikram."
+  },
+  {
+   "kind": "vote",
+   "from": 3675,
+   "who": "lakshmi",
+   "vote": "daniel",
+   "reason": "చాలా ప్రశ్నలు అడుగుతున్నాడు, అదీ మరీ యాంత్రికంగా. …",
+   "tally": {
+    "vikram": 1,
+    "daniel": 1
+   },
+   "present": [
+    "meera",
+    "arjun",
+    "lakshmi",
+    "vikram",
+    "kabir",
+    "farah",
+    "raghav",
+    "tanvi",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 1,
+   "mark": true,
+   "audio": "traitors/s1e2te/90455b99bd1e.wav",
+   "sayFrom": 6,
+   "sayFrames": 30,
+   "frames": 75,
+   "text": "Daniel."
+  },
+  {
+   "kind": "vote",
+   "from": 3750,
+   "who": "farah",
+   "vote": "vikram",
+   "reason": "విక్రమ్ ప్రతి చిన్న విషయం గమనించడం అనుమానంగా ఉంది, అతను ట్రెయిటర్స్‌తో ఉండొచ్చు.",
+   "tally": {
+    "vikram": 2,
+    "daniel": 1
+   },
+   "present": [
+    "meera",
+    "arjun",
+    "lakshmi",
+    "vikram",
+    "kabir",
+    "farah",
+    "raghav",
+    "tanvi",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 1,
+   "mark": true,
+   "audio": "traitors/s1e2te/77b923f11d20.wav",
+   "sayFrom": 6,
+   "sayFrames": 29,
+   "frames": 75,
+   "text": "Vikram."
+  },
+  {
+   "kind": "vote",
+   "from": 3825,
+   "who": "meera",
+   "vote": "raghav",
+   "reason": "ఇతరుల్ని త్వరగా కొట్టిపారేయడం, చర్చలో పరధ్యానంగా ఉండటం, ఇవి అనుమానాలు రేపుతున్నాయి.",
+   "tally": {
+    "vikram": 2,
+    "daniel": 1,
+    "raghav": 1
+   },
+   "present": [
+    "meera",
+    "arjun",
+    "lakshmi",
+    "vikram",
+    "kabir",
+    "farah",
+    "raghav",
+    "tanvi",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 1,
+   "mark": true,
+   "audio": "traitors/s1e2te/6a4c6810d1f3.wav",
+   "sayFrom": 6,
+   "sayFrames": 34,
+   "frames": 75,
+   "text": "Raghav."
+  },
+  {
+   "kind": "vote",
+   "from": 3900,
+   "who": "zoya",
+   "vote": "arjun",
+   "reason": "ఆర్డర్, స్ట్రక్చర్ పెట్టాలని మరీ ఆరాటపడుతున్నాడు. …",
+   "tally": {
+    "vikram": 2,
+    "daniel": 1,
+    "raghav": 1,
+    "arjun": 1
+   },
+   "present": [
+    "meera",
+    "arjun",
+    "lakshmi",
+    "vikram",
+    "kabir",
+    "farah",
+    "raghav",
+    "tanvi",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 1,
+   "mark": true,
+   "audio": "traitors/s1e2te/d18252254f31.wav",
+   "sayFrom": 6,
+   "sayFrames": 38,
+   "frames": 75,
+   "text": "Arjun."
+  },
+  {
+   "kind": "vote",
+   "from": 3975,
+   "who": "raghav",
+   "vote": "farah",
+   "reason": "ఆమె మరీ ఫ్రెండ్లీగా, మరీ గమనిస్తూ ఉంది. …",
+   "tally": {
+    "vikram": 2,
+    "daniel": 1,
+    "raghav": 1,
+    "arjun": 1,
+    "farah": 1
+   },
+   "present": [
+    "meera",
+    "arjun",
+    "lakshmi",
+    "vikram",
+    "kabir",
+    "farah",
+    "raghav",
+    "tanvi",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 1,
+   "mark": true,
+   "audio": "traitors/s1e2te/e897f2bf6ebe.wav",
+   "sayFrom": 6,
+   "sayFrames": 29,
+   "frames": 75,
+   "text": "Farah."
+  },
+  {
+   "kind": "vote",
+   "from": 4050,
+   "who": "daniel",
+   "vote": "farah",
+   "reason": "ఆమె వ్యూహం చూస్తే గ్రూప్‌ని కావాలనే నడిపిస్తున్నట్టుంది. …",
+   "tally": {
+    "vikram": 2,
+    "daniel": 1,
+    "raghav": 1,
+    "arjun": 1,
+    "farah": 2
+   },
+   "present": [
+    "meera",
+    "arjun",
+    "lakshmi",
+    "vikram",
+    "kabir",
+    "farah",
+    "raghav",
+    "tanvi",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 1,
+   "mark": true,
+   "audio": "traitors/s1e2te/7c2c93a9713a.wav",
+   "sayFrom": 6,
+   "sayFrames": 24,
+   "frames": 75,
+   "text": "Farah."
+  },
+  {
+   "kind": "vote",
+   "from": 4125,
+   "who": "arjun",
+   "vote": "vikram",
+   "reason": "విక్రమ్ అతి ధీమా, అనుమానాస్పద ప్రవర్తన చూస్తే ట్రెయిటర్ కావచ్చనిపిస్తోంది.",
+   "tally": {
+    "vikram": 3,
+    "daniel": 1,
+    "raghav": 1,
+    "arjun": 1,
+    "farah": 2
+   },
+   "present": [
+    "meera",
+    "arjun",
+    "lakshmi",
+    "vikram",
+    "kabir",
+    "farah",
+    "raghav",
+    "tanvi",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 1,
+   "mark": true,
+   "audio": "traitors/s1e2te/41685b7caeed.wav",
+   "sayFrom": 6,
+   "sayFrames": 28,
+   "frames": 75,
+   "text": "Vikram."
+  },
+  {
+   "kind": "vote",
+   "from": 4200,
+   "who": "kabir",
+   "vote": "vikram",
+   "reason": "అతను ట్రెయిటర్ అని నా అనుమానం, ప్రతి చిన్న విషయం గమనిస్తాడు, అంటే పూర్తి నిజాలు తెలియకుండానే ఇతరుల మీద ముద్ర వేసేస్తాడు.",
+   "tally": {
+    "vikram": 4,
+    "daniel": 1,
+    "raghav": 1,
+    "arjun": 1,
+    "farah": 2
+   },
+   "present": [
+    "meera",
+    "arjun",
+    "lakshmi",
+    "vikram",
+    "kabir",
+    "farah",
+    "raghav",
+    "tanvi",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 1,
+   "mark": true,
+   "audio": "traitors/s1e2te/d01c9865a396.wav",
+   "sayFrom": 6,
+   "sayFrames": 26,
+   "frames": 75,
+   "text": "Vikram."
+  },
+  {
+   "kind": "vote",
+   "from": 4275,
+   "who": "vikram",
+   "vote": "farah",
+   "reason": "ఆమెలో ఏదో తేడా ఉందని ఇప్పటికీ అనిపిస్తోంది. …",
+   "tally": {
+    "vikram": 4,
+    "daniel": 1,
+    "raghav": 1,
+    "arjun": 1,
+    "farah": 3
+   },
+   "present": [
+    "meera",
+    "arjun",
+    "lakshmi",
+    "vikram",
+    "kabir",
+    "farah",
+    "raghav",
+    "tanvi",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 1,
+   "mark": true,
+   "audio": "traitors/s1e2te/a94090e5815e.wav",
+   "sayFrom": 6,
+   "sayFrames": 27,
+   "frames": 75,
+   "text": "Farah."
+  },
+  {
+   "kind": "vote",
+   "from": 4350,
+   "who": "tanvi",
+   "vote": "zoya",
+   "reason": "జోయా బాగా గమనిస్తుంది, ఆమెతో కలిసి పనిచేస్తే ట్రెయిటర్స్‌ని కనిపెట్టొచ్చు.",
+   "tally": {
+    "vikram": 4,
+    "daniel": 1,
+    "raghav": 1,
+    "arjun": 1,
+    "farah": 3,
+    "zoya": 1
+   },
+   "present": [
+    "meera",
+    "arjun",
+    "lakshmi",
+    "vikram",
+    "kabir",
+    "farah",
+    "raghav",
+    "tanvi",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 1,
+   "mark": true,
+   "audio": "traitors/s1e2te/edf8eeef3313.wav",
+   "sayFrom": 6,
+   "sayFrames": 20,
+   "frames": 75,
+   "text": "Zoya."
+  },
+  {
+   "kind": "count",
+   "from": 4425,
+   "title": "THE COUNT",
+   "tally": {
+    "vikram": 4,
+    "daniel": 1,
+    "raghav": 1,
+    "arjun": 1,
+    "farah": 3,
+    "zoya": 1
+   },
+   "present": [
+    "vikram",
+    "farah",
+    "daniel",
+    "raghav",
+    "arjun",
+    "zoya"
+   ],
+   "audio": "traitors/s1e2te/398cc284e3bf.wav",
+   "sayFrom": 6,
+   "sayFrames": 152,
+   "frames": 168,
+   "text": "విక్రమ్ కి ఫోర్ ఓట్లు, ఫరా కి త్రీ ఓట్లు, డేనియల్ కి వన్ ఓటు."
+  },
+  {
+   "kind": "host",
+   "from": 4593,
+   "who": "vikram",
+   "title": "BANISHED",
+   "room": "round_table",
+   "mark": true,
+   "audio": "traitors/s1e2te/142ef1563732.wav",
+   "sayFrom": 6,
+   "sayFrames": 92,
+   "frames": 108,
+   "text": "రౌండ్ టేబుల్, విక్రమ్ సింగ్ ని బయటకు పంపింది."
+  },
+  {
+   "kind": "banish",
+   "from": 4701,
+   "who": "vikram",
+   "mark": true,
+   "sub": "చూడండి ఫ్రెండ్స్, మౌనంగా ఉండేవాళ్ళు ఏదో దాస్తారని నేనెప్పుడూ చెప్పాను, నేను చెప్పిందే నిజమైంది. గేమ్ వదిలి వెళ్ళడం బాధగా ఉంది, కానీ ఈ వాదనలు, ఈ ఉత్కంఠ ఎప్పటికీ గుర్తుంటాయి. …",
+   "audio": "traitors/s1e2te/ad22d0de2ba6.wav",
+   "sayFrom": 6,
+   "sayFrames": 327,
+   "frames": 343,
+   "text": "చూడండి ఫ్రెండ్స్, మౌనంగా ఉండేవాళ్ళు ఏదో దాస్తారని నేనెప్పుడూ చెప్పాను, నేను చెప్పిందే నిజమైంది. గేమ్ వదిలి వెళ్ళడం బాధగా ఉంది, కానీ ఈ వాదనలు, ఈ ఉత్కంఠ ఎప్పటికీ గుర్తుంటాయి. …"
+  },
+  {
+   "kind": "reveal",
+   "from": 5044,
+   "who": "vikram",
+   "role": "traitor",
+   "mark": true,
+   "audio": "traitors/s1e2te/bf7e7d8f9e01.wav",
+   "sayFrom": 6,
+   "sayFrames": 77,
+   "frames": 93,
+   "text": "విక్రమ్ సింగ్, ఒక ట్రెయిటర్."
+  },
+  {
+   "kind": "diary",
+   "from": 5137,
+   "who": "meera",
+   "mark": true,
+   "sub": "నమ్మలేకపోతున్నాను. విక్రమ్ ట్రెయిటర్, ఇప్పుడు మేము పదకొండు మందిమే. …",
+   "note": "Ten players were left, not eleven.",
+   "audio": "traitors/s1e2te/ecb8984f3995.wav",
+   "sayFrom": 6,
+   "sayFrames": 143,
+   "frames": 159,
+   "text": "నమ్మలేకపోతున్నాను. విక్రమ్ ట్రెయిటర్, ఇప్పుడు మేము పదకొండు మందిమే. …"
+  },
+  {
+   "kind": "end",
+   "from": 5296,
+   "title": "Two Traitors left. The tower meets again tonight.",
+   "sub": "The lines are the AIs' own. The characters and the edit are ours.",
+   "audio": "traitors/s1e2te/4c171797aa4b.wav",
+   "sayFrom": 6,
+   "sayFrames": 111,
+   "frames": 127,
+   "text": "The lines are the AIs' own. The characters and the edit are ours."
+  }
+ ]
+}

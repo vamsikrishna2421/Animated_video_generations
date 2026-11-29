@@ -2,7 +2,7 @@
  "id": "s1e3",
  "episode": 3,
  "lang": "en",
- "totalFrames": 5398,
+ "totalFrames": 5312,
  "music": "traitors/s1e3/score.wav",
  "cast": [
   {
@@ -324,6 +324,10 @@
    "from": 0,
    "title": "EPISODE 3 · THE TIE",
    "mark": true,
+   "dead": [
+    "vikram",
+    "ananya"
+   ],
    "audio": "traitors/s1e3/0ec9d1674460.wav",
    "sayFrom": 6,
    "sayFrames": 123,
@@ -334,15 +338,15 @@
    "kind": "rules",
    "from": 139,
    "n": 3,
-   "audio": "traitors/s1e3/33965bec51da.wav",
+   "audio": "traitors/s1e3/1f52babed662.wav",
    "sayFrom": 6,
-   "sayFrames": 179,
-   "frames": 195,
-   "text": "Every night, the Traitors murder one Faithful. Every day, everyone votes one player out."
+   "sayFrames": 257,
+   "frames": 273,
+   "text": "Every player is a free AI model. Every night, the Traitors murder one Faithful. Every day, everyone votes one player out."
   },
   {
    "kind": "tower",
-   "from": 334,
+   "from": 412,
    "who": "raghav",
    "present": [
     "raghav",
@@ -360,7 +364,7 @@
   },
   {
    "kind": "tower",
-   "from": 466,
+   "from": 544,
    "who": "zoya",
    "present": [
     "raghav",
@@ -370,15 +374,15 @@
    "mark": true,
    "sub": "Raghav, you're right. We need to be decisive. Ananya's naivety has been a distraction, but it's time we get rid of her. …",
    "note": "Ananya is already dead: murdered on the first night.",
-   "audio": "traitors/s1e3/4cb993840f2f.wav",
+   "audio": "traitors/s1e3/8d3ed0d2a38c.wav",
    "sayFrom": 6,
-   "sayFrames": 204,
-   "frames": 220,
+   "sayFrames": 206,
+   "frames": 222,
    "text": "Raghav, you're right. We need to be decisive. Ananya's naivety has been a distraction, but it's time we get rid of her. …"
   },
   {
    "kind": "count",
-   "from": 686,
+   "from": 766,
    "title": "THE TRAITORS' VOTE",
    "tally": {
     "farah": 1
@@ -388,29 +392,36 @@
    ],
    "mark": true,
    "note": "A computer fault lost Zoya's vote this night (disclosed in our log).",
-   "audio": "traitors/s1e3/06fc8c9f530b.wav",
+   "audio": "traitors/s1e3/c8d8048fb7a0.wav",
    "sayFrom": 6,
    "sayFrames": 81,
    "frames": 97,
    "text": "Farah Siddiqui, 1 vote."
   },
   {
+   "kind": "hush",
+   "from": 863,
+   "room": "breakfast",
+   "frames": 24,
+   "text": null
+  },
+  {
    "kind": "host",
-   "from": 783,
+   "from": 887,
    "who": "farah",
    "role": "murder",
    "room": "breakfast",
    "title": "MURDERED IN THE NIGHT",
    "mark": true,
-   "audio": "traitors/s1e3/c584b5df9d50.wav",
+   "audio": "traitors/s1e3/e47ca636f566.wav",
    "sayFrom": 6,
-   "sayFrames": 270,
-   "frames": 286,
+   "sayFrames": 277,
+   "frames": 293,
    "text": "Day 2, breakfast: Farah Siddiqui did not come down. Farah Siddiqui was murdered in the night by the Traitors. Farah Siddiqui was a Faithful."
   },
   {
    "kind": "room",
-   "from": 1069,
+   "from": 1180,
    "who": "raghav",
    "room": "garden",
    "present": [
@@ -421,8 +432,8 @@
    "n": 2,
    "mark": true,
    "sub": "Let's focus on the task. Farah and Zoya seem too friendly, and Lakshmi looks worried. …",
-   "note": "Zoya is his fellow Traitor.",
-   "audio": "traitors/s1e3/023534497bea.wav",
+   "note": "Farah was murdered last night. And Zoya is his fellow Traitor.",
+   "audio": "traitors/s1e3/a544c48fc863.wav",
    "sayFrom": 6,
    "sayFrames": 167,
    "frames": 183,
@@ -430,7 +441,7 @@
   },
   {
    "kind": "room",
-   "from": 1252,
+   "from": 1363,
    "who": "lakshmi",
    "room": "garden",
    "present": [
@@ -441,16 +452,16 @@
    "n": 2,
    "mark": true,
    "sub": "Oh my dear Arjun, this is all so unsettling, isn't it? Losing Ananya… it’s just dreadful. …",
-   "note": null,
-   "audio": "traitors/s1e3/867c19497324.wav",
+   "note": "Farah was murdered last night, not Ananya. The AIs keep losing track of who died.",
+   "audio": "traitors/s1e3/aac4e2d35b63.wav",
    "sayFrom": 6,
-   "sayFrames": 183,
-   "frames": 199,
+   "sayFrames": 185,
+   "frames": 201,
    "text": "Oh my dear Arjun, this is all so unsettling, isn't it? Losing Ananya… it’s just dreadful. …"
   },
   {
    "kind": "room",
-   "from": 1451,
+   "from": 1564,
    "who": "daniel",
    "room": "kitchen",
    "present": [
@@ -462,15 +473,15 @@
    "mark": true,
    "sub": "Ms. Desai, your suggestion of a ‘well-orchestrated wedding’ is… charming, I suppose. …",
    "note": null,
-   "audio": "traitors/s1e3/5a0018369cb6.wav",
+   "audio": "traitors/s1e3/aef4d233261a.wav",
    "sayFrom": 6,
-   "sayFrames": 177,
-   "frames": 193,
+   "sayFrames": 169,
+   "frames": 185,
    "text": "Ms. Desai, your suggestion of a ‘well-orchestrated wedding’ is… charming, I suppose. …"
   },
   {
    "kind": "room",
-   "from": 1644,
+   "from": 1749,
    "who": "zoya",
    "room": "lounge",
    "present": [
@@ -482,30 +493,30 @@
    "mark": true,
    "sub": "Morning, gentlemen. I've been pondering something. Ananya's absence has definitely shifted the dynamics here. It's like a piece of a puzzle has been removed, creating a space that might be easier to navigate. …",
    "note": null,
-   "audio": "traitors/s1e3/276207128615.wav",
+   "audio": "traitors/s1e3/ad8202f44750.wav",
    "sayFrom": 6,
-   "sayFrames": 333,
-   "frames": 349,
+   "sayFrames": 339,
+   "frames": 355,
    "text": "Morning, gentlemen. I've been pondering something. Ananya's absence has definitely shifted the dynamics here. It's like a piece of a puzzle has been removed, creating a space that might be easier to navigate. …"
   },
   {
    "kind": "whisper",
-   "from": 1993,
+   "from": 2104,
    "who": "zoya",
    "to": "bhaskar",
    "n": 2,
    "mark": true,
    "sub": "Good morning, Bhaskar. I've been considering our discussions. Ananya's naivety was initially an advantage, but now it's a liability. …",
    "note": null,
-   "audio": "traitors/s1e3/0cf9792b6333.wav",
+   "audio": "traitors/s1e3/81fea03a4e75.wav",
    "sayFrom": 6,
-   "sayFrames": 235,
-   "frames": 251,
+   "sayFrames": 241,
+   "frames": 257,
    "text": "Good morning, Bhaskar. I've been considering our discussions. Ananya's naivety was initially an advantage, but now it's a liability. …"
   },
   {
    "kind": "rt",
-   "from": 2244,
+   "from": 2361,
    "who": "daniel",
    "present": [
     "meera",
@@ -522,15 +533,15 @@
    "mark": true,
    "sub": "Ms. Iyer, your insistence on ‘inconsistencies’ is… fascinating. …",
    "note": null,
-   "audio": "traitors/s1e3/05af8122a9de.wav",
+   "audio": "traitors/s1e3/45fa06a16ad5.wav",
    "sayFrom": 6,
-   "sayFrames": 148,
-   "frames": 164,
+   "sayFrames": 134,
+   "frames": 150,
    "text": "Ms. Iyer, your insistence on ‘inconsistencies’ is… fascinating. …"
   },
   {
    "kind": "rt",
-   "from": 2408,
+   "from": 2511,
    "who": "raghav",
    "present": [
     "meera",
@@ -547,18 +558,18 @@
    "mark": true,
    "sub": "Alright, let's get this over with. Arjun, your idea of forming smaller groups could work, but let's not waste time with pointless discussions. …",
    "note": null,
-   "audio": "traitors/s1e3/f28eeb1ad8c9.wav",
+   "audio": "traitors/s1e3/2d205a3dc57a.wav",
    "sayFrom": 6,
-   "sayFrames": 276,
-   "frames": 292,
+   "sayFrames": 280,
+   "frames": 296,
    "text": "Alright, let's get this over with. Arjun, your idea of forming smaller groups could work, but let's not waste time with pointless discussions. …"
   },
   {
    "kind": "vote",
-   "from": 2700,
+   "from": 2807,
    "who": "arjun",
    "vote": "raghav",
-   "reason": "Based on his suspicious behavior and comments, I believe Raghav is a threat to our group's safety.",
+   "reason": null,
    "tally": {
     "raghav": 1
    },
@@ -575,18 +586,19 @@
    ],
    "n": 2,
    "mark": true,
-   "audio": "traitors/s1e3/da59ab64a542.wav",
+   "note": null,
+   "audio": "traitors/s1e3/fe2bd07b3dbd.wav",
    "sayFrom": 6,
-   "sayFrames": 29,
-   "frames": 75,
+   "sayFrames": 30,
+   "frames": 46,
    "text": "Raghav."
   },
   {
    "kind": "vote",
-   "from": 2775,
+   "from": 2853,
    "who": "kabir",
    "vote": "tanvi",
-   "reason": "Her reactivity and openness to humor might not be the best for our strategy.",
+   "reason": null,
    "tally": {
     "raghav": 1,
     "tanvi": 1
@@ -604,18 +616,19 @@
    ],
    "n": 2,
    "mark": true,
+   "note": null,
    "audio": "traitors/s1e3/d86d384df9fc.wav",
    "sayFrom": 6,
    "sayFrames": 24,
-   "frames": 75,
+   "frames": 40,
    "text": "Tanvi."
   },
   {
    "kind": "vote",
-   "from": 2850,
+   "from": 2893,
    "who": "meera",
    "vote": "raghav",
-   "reason": "His behavior is still a bit off, and I noticed he didn't seem genuinely sad about Farah and Ananya's departure.",
+   "reason": null,
    "tally": {
     "raghav": 2,
     "tanvi": 1
@@ -633,15 +646,16 @@
    ],
    "n": 2,
    "mark": true,
-   "audio": "traitors/s1e3/6a4c6810d1f3.wav",
+   "note": null,
+   "audio": "traitors/s1e3/0b0901f3289b.wav",
    "sayFrom": 6,
-   "sayFrames": 33,
-   "frames": 75,
+   "sayFrames": 34,
+   "frames": 50,
    "text": "Raghav."
   },
   {
    "kind": "vote",
-   "from": 2925,
+   "from": 2943,
    "who": "zoya",
    "vote": "lakshmi",
    "reason": "Her insights seem a bit off, and her traditional approach might not adapt well to our evolving dynamic.",
@@ -663,6 +677,7 @@
    ],
    "n": 2,
    "mark": true,
+   "note": null,
    "audio": "traitors/s1e3/8f64ff6efd3a.wav",
    "sayFrom": 6,
    "sayFrames": 32,
@@ -671,10 +686,10 @@
   },
   {
    "kind": "vote",
-   "from": 3000,
+   "from": 3018,
    "who": "tanvi",
    "vote": "zoya",
-   "reason": "Zoya has shown strategic thinking and it's important to eliminate potential Traitors early on in the game.",
+   "reason": null,
    "tally": {
     "raghav": 2,
     "tanvi": 1,
@@ -694,18 +709,19 @@
    ],
    "n": 2,
    "mark": true,
+   "note": null,
    "audio": "traitors/s1e3/edf8eeef3313.wav",
    "sayFrom": 6,
    "sayFrames": 20,
-   "frames": 75,
+   "frames": 40,
    "text": "Zoya."
   },
   {
    "kind": "vote",
-   "from": 3075,
+   "from": 3058,
    "who": "lakshmi",
    "vote": "daniel",
-   "reason": "He’s far too focused on ‘facts’ and ‘interpretations.’ …",
+   "reason": null,
    "tally": {
     "raghav": 2,
     "tanvi": 1,
@@ -726,18 +742,19 @@
    ],
    "n": 2,
    "mark": true,
+   "note": null,
    "audio": "traitors/s1e3/90455b99bd1e.wav",
    "sayFrom": 6,
    "sayFrames": 30,
-   "frames": 75,
+   "frames": 46,
    "text": "Daniel."
   },
   {
    "kind": "vote",
-   "from": 3150,
+   "from": 3104,
    "who": "daniel",
    "vote": "meera",
-   "reason": "Her relentless pursuit of ‘inconsistencies’ is a transparent attempt to sow doubt and distract from genuine investigation. …",
+   "reason": null,
    "tally": {
     "raghav": 2,
     "tanvi": 1,
@@ -759,15 +776,16 @@
    ],
    "n": 2,
    "mark": true,
+   "note": null,
    "audio": "traitors/s1e3/2c44775bdb26.wav",
    "sayFrom": 6,
    "sayFrames": 24,
-   "frames": 75,
+   "frames": 40,
    "text": "Meera."
   },
   {
    "kind": "vote",
-   "from": 3225,
+   "from": 3144,
    "who": "raghav",
    "vote": "lakshmi",
    "reason": "She's been too observant and her friendliness is suspicious.",
@@ -792,6 +810,7 @@
    ],
    "n": 2,
    "mark": true,
+   "note": null,
    "audio": "traitors/s1e3/2bf19fe4fbc2.wav",
    "sayFrom": 6,
    "sayFrames": 33,
@@ -800,10 +819,10 @@
   },
   {
    "kind": "vote",
-   "from": 3300,
+   "from": 3219,
    "who": "bhaskar",
    "vote": "kabir",
-   "reason": "His attempt to lighten the mood seems disingenuous and may mask deeper intentions.",
+   "reason": null,
    "tally": {
     "raghav": 2,
     "tanvi": 1,
@@ -826,15 +845,16 @@
    ],
    "n": 2,
    "mark": true,
-   "audio": "traitors/s1e3/2180c0d67b6f.wav",
+   "note": null,
+   "audio": "traitors/s1e3/bdf40c40b3bd.wav",
    "sayFrom": 6,
    "sayFrames": 30,
-   "frames": 75,
+   "frames": 46,
    "text": "Kabir."
   },
   {
    "kind": "count",
-   "from": 3375,
+   "from": 3265,
    "title": "THE COUNT",
    "tally": {
     "raghav": 2,
@@ -854,15 +874,15 @@
     "meera",
     "kabir"
    ],
-   "audio": "traitors/s1e3/fc328ab2ed43.wav",
+   "audio": "traitors/s1e3/9ee4622e76ef.wav",
    "sayFrom": 6,
-   "sayFrames": 102,
-   "frames": 118,
-   "text": "Raghav, 2. Lakshmi, 2. Tanvi, 1."
+   "sayFrames": 174,
+   "frames": 190,
+   "text": "Raghav and Lakshmi, 2 each. Tanvi, Zoya, Daniel, Meera and Kabir, 1 each."
   },
   {
    "kind": "host",
-   "from": 3493,
+   "from": 3455,
    "title": "A TIE",
    "room": "board",
    "present": [
@@ -870,15 +890,15 @@
     "raghav"
    ],
    "mark": true,
-   "audio": "traitors/s1e3/359e364fbcd6.wav",
+   "audio": "traitors/s1e3/54208f4d4493.wav",
    "sayFrom": 6,
-   "sayFrames": 151,
-   "frames": 167,
-   "text": "The vote is tied between Lakshmi Devi and Raghav Menon. Revote."
+   "sayFrames": 226,
+   "frames": 242,
+   "text": "The vote is tied between Lakshmi Devi and Raghav Menon. Revote. The two tied players sit out the revote."
   },
   {
    "kind": "vote",
-   "from": 3660,
+   "from": 3697,
    "who": "zoya",
    "vote": "raghav",
    "reason": "His focus and perceived sabotage of the game's natural flow make him a suspect. …",
@@ -898,18 +918,19 @@
    ],
    "n": 2,
    "mark": true,
-   "audio": "traitors/s1e3/81755c8d71c1.wav",
+   "note": null,
+   "audio": "traitors/s1e3/8290b5c0a163.wav",
    "sayFrom": 6,
-   "sayFrames": 31,
+   "sayFrames": 32,
    "frames": 75,
    "text": "Raghav."
   },
   {
    "kind": "vote",
-   "from": 3735,
+   "from": 3772,
    "who": "meera",
    "vote": "raghav",
-   "reason": "He's still showing signs of unease and his behavior hasn't quite aligned with the group's sadness. …",
+   "reason": null,
    "tally": {
     "raghav": 2
    },
@@ -926,18 +947,19 @@
    ],
    "n": 2,
    "mark": true,
-   "audio": "traitors/s1e3/6a4c6810d1f3.wav",
+   "note": null,
+   "audio": "traitors/s1e3/0b0901f3289b.wav",
    "sayFrom": 6,
-   "sayFrames": 33,
-   "frames": 75,
+   "sayFrames": 34,
+   "frames": 50,
    "text": "Raghav."
   },
   {
    "kind": "vote",
-   "from": 3810,
+   "from": 3822,
    "who": "kabir",
    "vote": "lakshmi",
-   "reason": "I've been observing her intently, and she seems to be a bit too perceptive, which could be both an asset and a liability in this game. …",
+   "reason": null,
    "tally": {
     "raghav": 2,
     "lakshmi": 1
@@ -955,18 +977,19 @@
    ],
    "n": 2,
    "mark": true,
+   "note": null,
    "audio": "traitors/s1e3/61f8e4baa360.wav",
    "sayFrom": 6,
    "sayFrames": 27,
-   "frames": 75,
+   "frames": 43,
    "text": "Lakshmi."
   },
   {
    "kind": "vote",
-   "from": 3885,
+   "from": 3865,
    "who": "arjun",
    "vote": "lakshmi",
-   "reason": "I think her traditional approach might actually be a good thing, and her vote for Daniel earlier seemed genuine to me. …",
+   "reason": null,
    "tally": {
     "raghav": 2,
     "lakshmi": 2
@@ -984,18 +1007,19 @@
    ],
    "n": 2,
    "mark": true,
+   "note": null,
    "audio": "traitors/s1e3/ae11a2350890.wav",
    "sayFrom": 6,
    "sayFrames": 29,
-   "frames": 75,
+   "frames": 45,
    "text": "Lakshmi."
   },
   {
    "kind": "vote",
-   "from": 3960,
+   "from": 3910,
    "who": "tanvi",
    "vote": "lakshmi",
-   "reason": "I believe she is the one most likely to be a Traitor based on her insights and behavior. …",
+   "reason": null,
    "tally": {
     "raghav": 2,
     "lakshmi": 3
@@ -1013,18 +1037,19 @@
    ],
    "n": 2,
    "mark": true,
+   "note": null,
    "audio": "traitors/s1e3/386e022c884a.wav",
    "sayFrom": 6,
    "sayFrames": 25,
-   "frames": 75,
+   "frames": 41,
    "text": "Lakshmi."
   },
   {
    "kind": "vote",
-   "from": 4035,
+   "from": 3951,
    "who": "daniel",
    "vote": "lakshmi",
-   "reason": "It’s unsettling. …",
+   "reason": null,
    "tally": {
     "raghav": 2,
     "lakshmi": 4
@@ -1042,18 +1067,19 @@
    ],
    "n": 2,
    "mark": true,
+   "note": null,
    "audio": "traitors/s1e3/7a0ab3da49b1.wav",
    "sayFrom": 6,
    "sayFrames": 28,
-   "frames": 75,
+   "frames": 44,
    "text": "Lakshmi."
   },
   {
    "kind": "vote",
-   "from": 4110,
+   "from": 3995,
    "who": "bhaskar",
    "vote": "lakshmi",
-   "reason": "Her friendliness is suspicious.",
+   "reason": null,
    "tally": {
     "raghav": 2,
     "lakshmi": 5
@@ -1071,15 +1097,16 @@
    ],
    "n": 2,
    "mark": true,
+   "note": null,
    "audio": "traitors/s1e3/5a6019f02261.wav",
    "sayFrom": 6,
    "sayFrames": 34,
-   "frames": 75,
+   "frames": 50,
    "text": "Lakshmi."
   },
   {
    "kind": "count",
-   "from": 4185,
+   "from": 4045,
    "title": "THE COUNT",
    "tally": {
     "raghav": 2,
@@ -1089,70 +1116,84 @@
     "lakshmi",
     "raghav"
    ],
-   "audio": "traitors/s1e3/93a243c6ec0e.wav",
+   "audio": "traitors/s1e3/5ace262db91b.wav",
    "sayFrom": 6,
    "sayFrames": 86,
    "frames": 102,
    "text": "Lakshmi, 5. Raghav, 2."
   },
   {
+   "kind": "hush",
+   "from": 4147,
+   "room": "round_table",
+   "frames": 24,
+   "text": null
+  },
+  {
    "kind": "host",
-   "from": 4287,
+   "from": 4171,
    "who": "lakshmi",
    "title": "BANISHED",
    "room": "round_table",
    "mark": true,
-   "audio": "traitors/s1e3/ef357af798ad.wav",
+   "audio": "traitors/s1e3/aeb486519435.wav",
    "sayFrom": 6,
-   "sayFrames": 78,
-   "frames": 94,
+   "sayFrames": 82,
+   "frames": 98,
    "text": "Lakshmi Devi has been banished."
   },
   {
    "kind": "banish",
-   "from": 4381,
+   "from": 4269,
    "who": "lakshmi",
    "mark": true,
    "sub": "Oh, my dears. It seems I’ve been too… attuned. I always believed in the good of people, and perhaps that was my undoing. …",
-   "audio": "traitors/s1e3/e8c36db18ab9.wav",
+   "audio": "traitors/s1e3/ba006ea72554.wav",
    "sayFrom": 6,
    "sayFrames": 217,
    "frames": 233,
    "text": "Oh, my dears. It seems I’ve been too… attuned. I always believed in the good of people, and perhaps that was my undoing. …"
   },
   {
+   "kind": "hush",
+   "from": 4502,
+   "room": "round_table",
+   "frames": 24,
+   "text": null
+  },
+  {
    "kind": "reveal",
-   "from": 4614,
+   "from": 4526,
    "who": "lakshmi",
    "role": "faithful",
    "mark": true,
-   "audio": "traitors/s1e3/9a7197eb5e58.wav",
+   "audio": "traitors/s1e3/eaa90ded65ea.wav",
    "sayFrom": 6,
-   "sayFrames": 78,
-   "frames": 94,
+   "sayFrames": 83,
+   "frames": 99,
    "text": "Lakshmi Devi was a Faithful."
   },
   {
    "kind": "diary",
-   "from": 4708,
+   "from": 4625,
    "who": "arjun",
    "mark": true,
    "sub": "I don't think I made the right call, voting for Raghav. He might have been trying to throw me off his scent. …",
-   "note": null,
-   "audio": "traitors/s1e3/bd699e64a210.wav",
+   "note": "He was right the first time: Raghav is a Traitor.",
+   "audio": "traitors/s1e3/7c553abe25f0.wav",
    "sayFrom": 6,
-   "sayFrames": 186,
-   "frames": 202,
+   "sayFrames": 183,
+   "frames": 199,
    "text": "I don't think I made the right call, voting for Raghav. He might have been trying to throw me off his scent. …"
   },
   {
    "kind": "diary",
-   "from": 4910,
+   "from": 4824,
    "who": "raghav",
    "mark": true,
    "sub": "These people are all acting like they care about each other, but I can smell the lies. Lakshmi's banishment proves we need to be more cautious. Zoya's friendliness is still a red flag. …",
    "note": null,
-   "audio": "traitors/s1e3/d689f68be455.wav",
+   "audio": "traitors/s1e3/2ba8c930a5f8.wav",
    "sayFrom": 6,
    "sayFrames": 350,
    "frames": 366,
@@ -1160,7 +1201,7 @@
   },
   {
    "kind": "end",
-   "from": 5276,
+   "from": 5190,
    "title": "Night falls. Who do they come for next?",
    "sub": "The lines are the AIs' own. The characters and the edit are ours.",
    "audio": "traitors/s1e3/225bc855ec07.wav",

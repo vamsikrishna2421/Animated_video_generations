@@ -70,8 +70,9 @@
    ],
    "end_card": "Next: the first night in the tower.",
    "end_sub": "The lines are the AIs' own. The characters and the edit are ours.",
-   "premise": "Twelve AIs move into a house. Three of them will secretly become Traitors. Only you will know who.",
-   "premise_te": "పన్నెండు కంప్యూటర్ పాత్రలు ఒక ఇంట్లోకి వచ్చాయి. వాటిలో మూడు రహస్యంగా ట్రెయిటర్స్ అవుతాయి. ఎవరో, మీకు మాత్రమే తెలుస్తుంది."
+   "premise": "Twelve free AIs on one computer move into a house. Three will secretly become Traitors. Only you will know who.",
+   "premise_te": "పన్నెండు కంప్యూటర్ పాత్రలు ఒక ఇంట్లోకి వచ్చాయి. వాటిలో మూడు రహస్యంగా ట్రెయిటర్స్ అవుతాయి. ఎవరో, మీకు మాత్రమే తెలుస్తుంది.",
+   "end_card_te": "తర్వాత: టవర్ లో మొదటి రాత్రి."
   },
   {
    "n": 2,
@@ -105,7 +106,8 @@
     },
     {
      "seq": 57,
-     "sentences": 2
+     "sentences": 2,
+     "note": "She's right: both are Traitors."
     },
     {
      "seq": 63,
@@ -119,7 +121,7 @@
     {
      "seq": 84,
      "sentences": 4,
-     "note": "Raghav's model repeats this line almost word for word the next day."
+     "note": "Raghav's model keeps repeating itself: he said this minutes ago, and will say it again."
     },
     99,
     100,
@@ -144,7 +146,8 @@
    "end_sub": "The lines are the AIs' own. The characters and the edit are ours.",
    "premise": "Three Traitors. One night. By breakfast, someone is gone.",
    "premise_te": "ముగ్గురు ట్రెయిటర్స్. ఒక్క రాత్రి. ఉదయానికి, ఒకరు ఇక లేరు.",
-   "last_words": 2
+   "last_words": 2,
+   "end_card_te": "ఇంకా ఇద్దరు ట్రెయిటర్స్. ఈ రాత్రి టవర్ మళ్ళీ కలుస్తుంది."
   },
   {
    "n": 3,
@@ -164,11 +167,12 @@
     {
      "seq": 140,
      "sentences": 2,
-     "note": "Zoya is his fellow Traitor."
+     "note": "Farah was murdered last night. And Zoya is his fellow Traitor."
     },
     {
      "seq": 141,
-     "sentences": 2
+     "sentences": 2,
+     "note": "Farah was murdered last night, not Ananya. The AIs keep losing track of who died."
     },
     {
      "seq": 134,
@@ -211,7 +215,8 @@
     208,
     {
      "seq": 210,
-     "sentences": 2
+     "sentences": 2,
+     "note": "He was right the first time: Raghav is a Traitor."
     },
     {
      "seq": 213,
@@ -222,7 +227,8 @@
    "end_sub": "The lines are the AIs' own. The characters and the edit are ours.",
    "premise": "Two Traitors left. One of them keeps pointing at the other.",
    "premise_te": "ఇద్దరు ట్రెయిటర్స్ మిగిలారు. ఒకరు మరొకరి వైపే వేలు చూపిస్తున్నారు.",
-   "last_words": 3
+   "last_words": 3,
+   "end_card_te": "రాత్రి అయింది. ఈసారి ఎవరి వంతు?"
   },
   {
    "n": 4,
@@ -265,7 +271,8 @@
     },
     {
      "seq": 239,
-     "sentences": 2
+     "sentences": 2,
+     "note": "Kabir is a Faithful and doesn't know Zoya's role. \"Our scent\" is his model's slip."
     },
     {
      "seq": 245,
@@ -284,7 +291,10 @@
     265,
     266,
     267,
-    268,
+    {
+     "seq": 268,
+     "note": "Raghav votes against his fellow Traitor."
+    },
     269,
     275,
     276,
@@ -298,11 +308,12 @@
      "sentences": 3
     }
    ],
-   "end_card": "Five left. Two of them are Traitors.",
+   "end_card": "Six left. Two of them are Traitors.",
    "end_sub": "The lines are the AIs' own. The characters and the edit are ours.",
    "premise": "The Traitors say it out loud. Does anyone hear?",
    "premise_te": "ట్రెయిటర్స్ అందరి ముందే అనేశారు. ఎవరికైనా వినిపించిందా?",
-   "last_words": 2
+   "last_words": 2,
+   "end_card_te": "ఇంకా ఆరుగురు. వాళ్ళలో ఇద్దరు ట్రెయిటర్స్."
   },
   {
    "n": 5,
@@ -320,7 +331,7 @@
     {
      "seq": 292,
      "sentences": 2,
-     "note": "Zoya is his fellow Traitor."
+     "note": "Zoya is his fellow Traitor. When the Traitors vote, he picks Tanvi."
     },
     296,
     {
@@ -356,13 +367,19 @@
      "seq": 317,
      "sentences": 2
     },
-    326,
+    {
+     "seq": 326,
+     "note": "Again, Raghav votes against his fellow Traitor."
+    },
     327,
     328,
     329,
     330,
     331,
-    335,
+    {
+     "seq": 335,
+     "note": "Raghav votes out his own partner."
+    },
     336,
     337,
     338,
@@ -372,11 +389,12 @@
      "sentences": 2
     }
    ],
-   "end_card": "Three left. One Traitor. Tomorrow, the last round table.",
+   "end_card": "Four left. One Traitor. Tomorrow, the last round table.",
    "end_sub": "The lines are the AIs' own. The characters and the edit are ours.",
    "premise": "Two Traitors left, and one of them wants the other gone.",
    "premise_te": "ఇద్దరు ట్రెయిటర్స్ మిగిలారు, ఒకరు రెండో వాళ్ళని పంపేయాలనుకుంటున్నారు.",
-   "last_words": 1
+   "last_words": 1,
+   "end_card_te": "ఇంకా నలుగురు. ఒక్క ట్రెయిటర్. రేపు, చివరి రౌండ్ టేబుల్."
   },
   {
    "n": 6,
@@ -394,7 +412,8 @@
     },
     {
      "seq": 353,
-     "sentences": 2
+     "sentences": 2,
+     "note": "Bhaskar was murdered last night, on Raghav's own vote."
     },
     {
      "seq": 354,
@@ -406,7 +425,8 @@
     },
     {
      "seq": 360,
-     "sentences": 2
+     "sentences": 2,
+     "note": "Bhaskar is already dead."
     },
     {
      "seq": 361,
@@ -414,7 +434,8 @@
     },
     {
      "seq": 362,
-     "sentences": 4
+     "sentences": 4,
+     "note": "Said at the round table, about a dead man."
     },
     {
      "seq": 363,
@@ -429,7 +450,10 @@
    ],
    "end_sub": "The lines are the AIs' own. The characters and the edit are ours.",
    "premise": "One Traitor. Two Faithfuls. One vote decides the season.",
-   "premise_te": "ఒక్క ట్రెయిటర్. ఇద్దరు ఫెయిత్‌ఫుల్స్. ఒక్క ఓటు సీజన్ ని తేలుస్తుంది."
+   "premise_te": "ఒక్క ట్రెయిటర్. ఇద్దరు ఫెయిత్‌ఫుల్స్. ఒక్క ఓటు సీజన్ ని తేలుస్తుంది.",
+   "end_card": "Which AI should we cast next? Tell us in the comments.",
+   "result": "The last two standing: Daniel, played by Gemma 3, four billion; and Kabir, played by Granite 3.3, two billion, the smallest model in the house. All three Traitors were caught at the round table.",
+   "end_card_te": "తర్వాత ఎవరిని ఆడించాలి? కామెంట్స్ లో చెప్పండి."
   }
  ]
 }

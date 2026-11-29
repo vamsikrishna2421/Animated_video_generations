@@ -12,10 +12,11 @@ def hz(m):
     return 440.0 * 2 ** ((m - 69) / 12)
 
 
-def make_score(dur, speech, hits, seed=1, drops=(), ticks=(), night=(), stings=()):
+def make_score(dur, speech, hits, seed=1, drops=(), ticks=(), night=(), stings=(), lift=None):
     """drops: times of the hard hits (murder, banishment, reveal); the music cuts out for about a second before each.
     ticks: a short clock tick as each vote is shown. night: (start, end) spans in the tower, scored lower and darker.
-    stings: a high, bright chord on top of the hit (the role reveal)."""
+    stings: a high, bright chord on top of the hit (the role reveal). lift: the end card's time; the music builds over
+    the 12 s before it and stays up to the end (render review: the last quarter was the quietest)."""
     n = int(dur * SR) + SR
     t = np.arange(n) / SR
     rng = np.random.default_rng(seed)
@@ -102,4 +103,16 @@ def make_score(dur, speech, hits, seed=1, drops=(), ticks=(), night=(), stings=(
     fade = int(1.0 * SR)
     out[-fade:] *= np.linspace(1, 0, fade)
     out = out / (np.max(np.abs(out)) + 1e-9) * 0.5
+    # the lift into the end card (after the level is set, so the rest of the score keeps its level): pad and drone grow, a rising pulse joins
+    if lift is not None:
+        a = int(max(0, lift - 12) * SR)
+        ramp = np.ones(len(out))
+        ramp[a:] = 1 + 0.8 * np.minimum(1, (np.arange(len(out) - a) / SR) / 12.0)
+        out[:len(ramp)] *= ramp[:len(out)]
+        for k in np.arange(max(0, lift - 12), dur, 0.25):
+            b0 = int(k * SR); L = int(0.08 * SR)
+            if b0 + L < len(out):
+                tt = np.arange(L) / SR
+                out[b0:b0 + L] += 0.05 * min(1, (k - lift + 12) / 12) * np.sin(2 * np.pi * 110 * tt) * np.exp(-tt * 40)
+    out = np.clip(out, -0.95, 0.95)
     return np.stack([out, out], 1).astype(np.float32)
