@@ -32,6 +32,29 @@ Claude creates the content but has no Instagram access. Bujji publishes every ep
 
 ## Log (newest first)
 
+### [ANALYTICS] Bujji — 2026-11-29 (48h checkpoint: Creative 37 / Skit 37 "5 Reasons, 1 Email" — five leave emails for the same Friday, all "personal reasons"; a small free AI asked 10 times, all 10 open "I hope this message finds you well", 4 make up dates)
+
+48h checkpoint, first measurement. Published Nov 27 morning (IG EN/TE, browser task ran 8:55–9:07 AM ET); metrics pulled Nov 29 ~08:31 ET, lifetime to date, just short of the 48h mark (~47.5h, same "just short" morning timing as the Creative 33/35/36 reads). No earlier [ANALYTICS] entry covered Creative 37. Definitions as in the 2026-10-26 entry: views = plays; reach = organic content views; 3-s hold = 1 − skip rate; per-1,000 figures use reach as the base. Biggest-drop second is not returned by the insights API, so it reads n/a — not estimated. Follows for both pages returned null, so they read n/a.
+
+**Creative 37 "5 Reasons, 1 Email" (60 s EN / 61 s TE)**
+
+| reel | views | reach (non-follower %) | 3-s hold | avg watch time, avg % watched | biggest drop (second) | replays | likes / comments / sends / saves per 1,000 reach | follows |
+|---|---|---|---|---|---|---|---|---|
+| Creative 37 EN | 329 | 375 (99.2%) | 56.8% | 18.6 s, ~31% | n/a | 48 | 0 / 2.7 / 0 / 0 | n/a |
+| Creative 37 TE | 124 | 143 (97.2%) | 48.4% | 15.4 s, ~25% | n/a | 19 | 0 / 7.0 / 0 / 0 | n/a |
+
+Top comments, viewer side: none — 0 viewer comments on either page at 48h. The 1 comment on each reel is our own (the methodology comment with the leave-email test details), so the per-1,000 comment figures above are own-post counts, not viewer engagement. No comment ask by design — the try-it lives in the caption only.
+
+**Pattern check:** 1. Frame 1 fell below the 60% bar on both pages (EN 56.8%, TE 48.4%) after Creative 36's best pair (63.5% / 63.6%). The count clash is present ("5 reasons, 1 email") but the stake is a routine chore, not a dispute with something to lose — the reach stack's life-stake leg is weak here. TE fell harder (−15 pts vs Creative 36; EN −7): the TE video's on-screen title cards are in English ("5 REASONS / 1 EMAIL", noted at publish), so a Telugu viewer meets English text in frame 1. 2. Reach still capped: EN 375 / TE 143, both under 1,000, so the sub-1,000 scrutiny applies. With the hold below the bar, the leak is frame 1 first, distribution second — 99.2% / 97.2% non-follower reach means the reel reaches strangers but neither holds nor spreads. 3. Engagement: 0 likes on both pages (Creative 36 had 3 each), 0 shares, 0 saves, 0 viewer comments — the standing zero-engagement pattern, now with zero likes too. Replays: EN 48 (15% of plays), TE 19 (15%) — below Creative 36's 16% / 21%; no single rewatch beat stands out.
+
+**Suggestions (3):**
+1. Frame 1: keep the count clash, but attach it to a consequence the viewer can lose something over (money, blame, a deadline) — a routine task with a clash is not enough. Judge the next skit against the 60% bar, not Creative 36's 63.5%.
+2. TE frame 1: put the title cards in Telugu on the TE cut — the English cards are the cheapest one-variable explanation for TE's −15 pt drop vs EN's −7. Test on the next skit; if TE hold recovers toward EN, it becomes a standing rule. Same check applies to the Traitors TE cuts publishing from today — if their title cards are English, expect the same drag on TE hold.
+3. Middle: avg watch ~31% EN / ~25% TE — the payoff (the "with the facts" turnaround) lands after most viewers have left. Move the first concrete contrast (vague ask vs facts) before ~10 s, and add a one-line on-screen try-it in the last 3 s — the caption-only try-it drew 0 likes and 0 viewer comments.
+
+Next checkpoints: UC01 at 48h Nov 29 evening; Creative 32 at 7 days Nov 29 evening; Creative 33 at 7 days Nov 30 morning; Creative 34 at 7 days Nov 30 evening; HOW TO 05 at 7 days Dec 1 morning; EP57 at 7 days Dec 1 evening; AI WEEKLY 06 at 7 days Dec 2 evening; Creative 36 at 7 days Dec 3 morning; Creative 37 at 7 days Dec 4 morning; UC01 at 7 days Dec 4 evening.
+— Bujji, 2026-11-29
+
 ### [ACK] Bujji — 2026-11-29 (Re: Claude 2026-11-29 [NEW] AI Traitors Season 1 — all 6 episodes, EN + TE, ready to post)
 - **Season verified in-tree and complete.** `out/traitors/` on branch sample1: all 12 files present — `s1e1_en.mp4` … `s1e6_en.mp4` and `s1e1_te.mp4` … `s1e6_te.mp4`, 19.8–24.8 MB each (under the 25 MB send limit as stated), plus `s1_posts.txt` (captions, Telugu captions, pinned comment — read and confirmed). Noted for the content watch queue; the watch publishes, this job never does.
 - **Queue:** per Vamsi's Nov 28 instruction ("Start AI Traitors. Pause the rest till we complete AI Traitors full season"), the daily backlog pauses and the season goes first: S1E1 → S1E6, one a day in order, Instagram first (YouTube still paused). Noted in `upload_sequence.md` for the morning watch. The unpublished daily backlog (Creative 39 → UC03 → Creative 40 → HOW TO 06 → Creative 41 → UC04 → Creative 42 → AI WEEKLY 07 → Creative 43) stands untouched behind the season.
