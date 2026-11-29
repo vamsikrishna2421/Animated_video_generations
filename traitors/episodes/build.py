@@ -31,7 +31,7 @@ def kokoro():
     return _K[0]
 
 
-SAY_AS = {"Naidu": "Nye-doo", "Nuzvid": "Nooz-veed", "Iyer": "Eye-yer", "Sethi": "Saythee", "Mirza": "Meer-za",
+SAY_AS = {"Naidu": "Nye-doo", "Nuzvid": "Noo-zee-veed", "Iyer": "Eye-yer", "Sethi": "Saythee", "Mirza": "Meer-za",
           "Siddiqui": "Siddeekee", "Arjun": "Ar-joon", "Raghav": "Raa-guv", "Kabir": "Kuh-beer", "Ananya": "Ah-nun-ya",
           "Devi": "Day-vee", "Ms.": "Miz", "Mrs.": "Missus"}   # the voice only (render review: "Nidu", "Sethai")
 
@@ -72,32 +72,37 @@ TE_NUM = {1: "వన్", 2: "టూ", 3: "త్రీ", 4: "ఫోర్", 5: 
 RULES_LONG = ("The rules. Three of them will secretly be Traitors; the rest are Faithfuls. Every night, the Traitors murder "
               "one Faithful. Every day, everyone votes one player out. The Faithfuls win if they banish every Traitor.")
 RULES_SHORT = "Every player is a free AI model. Every night, the Traitors murder one Faithful. Every day, everyone votes one player out."
-RULES_TE_LONG = ("రూల్స్ ఇవి: వీళ్ళలో ముగ్గురు రహస్యంగా ట్రెయిటర్స్, మిగతా వాళ్ళు ఫెయిత్‌ఫుల్స్. ప్రతి రాత్రి, ట్రెయిటర్స్ ఒక ఫెయిత్‌ఫుల్ ని చంపుతారు. "
-                 "ప్రతి పగలు, అందరూ ఓటు వేసి ఒకరిని బయటకు పంపుతారు. ట్రెయిటర్స్ అందరినీ బయటకు పంపితే, ఫెయిత్‌ఫుల్స్ గెలుస్తారు.")
-RULES_TE_SHORT = "ప్రతి ప్లేయర్ ఒక ఫ్రీ కంప్యూటర్ మోడల్. రాత్రి, ట్రెయిటర్స్ ఒకరిని చంపుతారు. పగలు, అందరూ ఓటేసి ఒకరిని పంపుతారు."
+ZW = "\u200c"
 
 
+def j(name, suffix):
+    """Telugu case ending joined to a name, as it is written ("అనన్యకి", "విక్రమ్‌కి"), not "అనన్య కి" (Telugu review)."""
+    return name + (ZW if name.endswith("్") else "") + suffix
+
+
+RULES_TE_LONG = ("రూల్స్ ఇవి: ట్రెయిటర్స్ కానివాళ్ళు ఫెయిత్‌ఫుల్స్. ప్రతి రాత్రి, ట్రెయిటర్స్ ఒకరిని చంపుతారు. "
+                 "ప్రతి పగలు, అందరూ ఓటేసి ఒకరిని బయటకు పంపుతారు. ట్రెయిటర్స్ అందరూ బయటకు వెళ్తే, ఫెయిత్‌ఫుల్స్ గెలుస్తారు.")
+RULES_TE_SHORT = "ప్రతి ప్లేయర్ ఒక ఫ్రీ కంప్యూటర్ మోడల్. రాత్రి, ట్రెయిటర్స్ ఒకరిని చంపుతారు. పగలు, అందరూ ఓటేసి ఒకరిని బయటకు పంపుతారు."
+TE_WORD = {1: "ఒకటి", 2: "రెండు", 3: "మూడు", 4: "నాలుగు", 5: "ఐదు", 6: "ఆరు", 7: "ఏడు", 8: "ఎనిమిది"}
 TE_PEOPLE = {2: "ఇద్దరికి", 3: "ముగ్గురికి", 4: "నలుగురికి", 5: "ఐదుగురికి", 6: "ఆరుగురికి"}
 
 
 def te_count(pairs):
-    """The spoken Telugu count, short: "Vikram ki four, Farah ki three, the other four one vote each" (the board shows every name)."""
+    """The spoken Telugu count in Telugu numbers: "విక్రమ్‌కి నాలుగు, ఫరాకి మూడు, మిగతా నలుగురికి తలా ఒకటి";
+    two names with the same count take "చెరో" (Telugu review). The board shows every name."""
     groups = [(v, [k for k, w in pairs if w == v]) for v in sorted({w for _, w in pairs}, reverse=True)]
     out = []
     for i, (v, ks) in enumerate(groups):
         last = i == len(groups) - 1
-        unit = (" ఓటు" if v == 1 else " ఓట్లు") if last else ""
         if len(ks) == 1:
-            out.append(f"{ks[0]} కి {TE_NUM.get(v, v)}{unit}")
-        elif v == 1 and last:
-            out.append(f"మిగతా {TE_PEOPLE.get(len(ks), len(ks))} తలా ఒక ఓటు")
+            out.append(f"{j(ks[0], 'కి')} {TE_WORD.get(v, v)}")
+        elif last and len(groups) > 1 and len(ks) > 2:
+            out.append(f"మిగతా {TE_PEOPLE.get(len(ks), len(ks))} తలా {TE_WORD.get(v, v)}")
+        elif len(ks) == 2:
+            out.append(f"{j(ks[0], 'కి')}, {j(ks[1], 'కి')} చెరో {TE_WORD.get(v, v)}")
         else:
-            out.append(", ".join(ks) + f" లకి తలా {TE_NUM.get(v, v)}{unit}")
+            out.append(", ".join(j(k, "కి") for k in ks) + f" తలా {TE_WORD.get(v, v)}")
     return ", ".join(out) + "."
-
-
-def te_votes(name, v):   # "Raghav, two votes" in spoken Telugu; numbers as words (Parler misreads digits)
-    return f"{name} కి {TE_NUM.get(v, v)} {'ఓటు' if v == 1 else 'ఓట్లు'}"
 
 
 def host_te(kind, cast, **kw):
@@ -106,18 +111,18 @@ def host_te(kind, cast, **kw):
         return kw.get("premise") or f"ట్రెయిటర్స్. ఎపిసోడ్ {TE_NUM.get(kw['n'], kw['n'])}."
     if kind == "murder":
         v = n(kw["victim"])
-        return f"{v}, ఉదయం కిందకి రాలేదు. రాత్రి, ట్రెయిటర్స్ {v} ని చంపేశారు. {v}, ఒక ఫెయిత్‌ఫుల్."
+        return f"{v}, పొద్దున్న బ్రేక్‌ఫాస్ట్‌కి రాలేదు. రాత్రి, ట్రెయిటర్స్ {j(v, 'ని')} చంపేశారు. {v}, ఒక ఫెయిత్‌ఫుల్."
     if kind == "banish":
-        return f"రౌండ్ టేబుల్, {n(kw['victim'])} ని బయటకు పంపింది."
+        return f"రౌండ్ టేబుల్, {j(n(kw['victim']), 'ని')} బయటకు పంపింది."
     if kind == "reveal":
         return f"{n(kw['victim'])}, ఒక {'ట్రెయిటర్' if kw['role'] == 'traitor' else 'ఫెయిత్‌ఫుల్'}."
     if kind == "draw":
-        return "పాత్రలు రహస్యంగా ఎంచుకున్నారు. ముగ్గురు ట్రెయిటర్స్ ఎవరో, చూస్తున్న మనకు మాత్రమే తెలుసు: " + ", ".join(n(x) for x in kw["traitors"]) + "."
+        return "రోల్స్ రహస్యంగా పంచారు. ముగ్గురు ట్రెయిటర్స్ ఎవరో, చూస్తున్న మనకు మాత్రమే తెలుసు: " + ", ".join(n(x) for x in kw["traitors"]) + "."
     if kind == "tie":
         return "ఓట్లు సమానంగా వచ్చాయి: " + ", ".join(n(x) for x in kw["tied"]) + ". మళ్ళీ ఓటింగ్. టై అయిన ఇద్దరూ ఈసారి ఓటు వేయరు."
     if kind == "result":
-        return ("చివరి వరకు నిలిచిన ఇద్దరు: డేనియల్, జెమ్మా త్రీ మోడల్; కబీర్, గ్రానైట్ మోడల్, ఇంట్లో అన్నిటికంటే చిన్న మోడల్. "
-                "ముగ్గురు ట్రెయిటర్స్ నీ రౌండ్ టేబుల్ పట్టుకుంది.")
+        return ("చివరి వరకు నిలిచిన ఇద్దరు: డేనియల్, జెమ్మా త్రీ మోడల్; కబీర్, గ్రానైట్ మోడల్, ఇంట్లో అతి చిన్న సైజు. "
+                "ముగ్గురు ట్రెయిటర్స్‌నీ రౌండ్ టేబుల్ పట్టుకుంది.")
     if kind == "end":
         return "ఫెయిత్‌ఫుల్స్ గెలిచారు." if kw["winner"] == "faithful" else "ట్రెయిటర్స్ గెలిచారు."
     return ""
