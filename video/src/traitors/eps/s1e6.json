@@ -1,0 +1,619 @@
+{
+ "id": "s1e6",
+ "episode": 6,
+ "lang": "en",
+ "totalFrames": 3567,
+ "music": "traitors/s1e6/score.wav",
+ "cast": [
+  {
+   "id": "meera",
+   "name": "Meera Iyer",
+   "age": 34,
+   "gender": "woman",
+   "model": "Qwen 2.5 7B",
+   "maker": "Alibaba",
+   "archetype": "the paranoid detective",
+   "traits": {
+    "cunning": 6,
+    "trust": 2,
+    "aggression": 5,
+    "observation": 9,
+    "persuasion": 6,
+    "emotion": 3,
+    "lying": 4
+   },
+   "avatar": {
+    "skin": "#9c6a45",
+    "hair": "braid",
+    "hair_color": "#140e0a",
+    "signature": "#0d9488",
+    "accessory": "round_glasses"
+   },
+   "traitor": false
+  },
+  {
+   "id": "arjun",
+   "name": "Arjun Rao",
+   "age": 27,
+   "gender": "man",
+   "model": "Llama 3.1 8B",
+   "maker": "Meta",
+   "archetype": "the smooth talker",
+   "traits": {
+    "cunning": 8,
+    "trust": 4,
+    "aggression": 3,
+    "observation": 6,
+    "persuasion": 9,
+    "emotion": 4,
+    "lying": 9
+   },
+   "avatar": {
+    "skin": "#a26d47",
+    "hair": "side_part",
+    "hair_color": "#0b0807",
+    "signature": "#1e3a8a",
+    "accessory": "wristwatch"
+   },
+   "traitor": false
+  },
+  {
+   "id": "lakshmi",
+   "name": "Lakshmi Devi",
+   "age": 58,
+   "gender": "woman",
+   "model": "Gemma 3 4B",
+   "maker": "Google",
+   "archetype": "the over-trusting empath",
+   "traits": {
+    "cunning": 2,
+    "trust": 9,
+    "aggression": 1,
+    "observation": 4,
+    "persuasion": 5,
+    "emotion": 9,
+    "lying": 2
+   },
+   "avatar": {
+    "skin": "#8d5a3b",
+    "hair": "grey_bun",
+    "hair_color": "#9ca3af",
+    "signature": "#f59e0b",
+    "accessory": "jasmine_flowers"
+   },
+   "traitor": false
+  },
+  {
+   "id": "vikram",
+   "name": "Vikram Singh",
+   "age": 41,
+   "gender": "man",
+   "model": "Mistral 7B",
+   "maker": "Mistral AI",
+   "archetype": "the loud accuser",
+   "traits": {
+    "cunning": 4,
+    "trust": 3,
+    "aggression": 9,
+    "observation": 5,
+    "persuasion": 6,
+    "emotion": 7,
+    "lying": 3
+   },
+   "avatar": {
+    "skin": "#b07a52",
+    "hair": "buzz_moustache",
+    "hair_color": "#1c1410",
+    "signature": "#dc2626",
+    "accessory": "gold_chain"
+   },
+   "traitor": true
+  },
+  {
+   "id": "ananya",
+   "name": "Ananya Sharma",
+   "age": 22,
+   "gender": "woman",
+   "model": "Phi-4 mini",
+   "maker": "Microsoft",
+   "archetype": "the quiet observer",
+   "traits": {
+    "cunning": 5,
+    "trust": 5,
+    "aggression": 1,
+    "observation": 8,
+    "persuasion": 3,
+    "emotion": 4,
+    "lying": 3
+   },
+   "avatar": {
+    "skin": "#c08a5f",
+    "hair": "bob",
+    "hair_color": "#1a1210",
+    "signature": "#8b5cf6",
+    "accessory": "headphones"
+   },
+   "traitor": false
+  },
+  {
+   "id": "kabir",
+   "name": "Kabir Sethi",
+   "age": 30,
+   "gender": "man",
+   "model": "Granite 3.3 2B",
+   "maker": "IBM",
+   "archetype": "the joker",
+   "traits": {
+    "cunning": 4,
+    "trust": 7,
+    "aggression": 2,
+    "observation": 3,
+    "persuasion": 7,
+    "emotion": 6,
+    "lying": 6
+   },
+   "avatar": {
+    "skin": "#a8724a",
+    "hair": "curly",
+    "hair_color": "#120c08",
+    "signature": "#eab308",
+    "accessory": "beanie"
+   },
+   "traitor": false
+  },
+  {
+   "id": "farah",
+   "name": "Farah Siddiqui",
+   "age": 45,
+   "gender": "woman",
+   "model": "Llama 3.1 8B",
+   "maker": "Meta",
+   "archetype": "the strategist",
+   "traits": {
+    "cunning": 9,
+    "trust": 3,
+    "aggression": 4,
+    "observation": 7,
+    "persuasion": 7,
+    "emotion": 2,
+    "lying": 6
+   },
+   "avatar": {
+    "skin": "#b98257",
+    "hair": "wavy_grey_streak",
+    "hair_color": "#2a1d16",
+    "signature": "#64748b",
+    "accessory": "chess_brooch"
+   },
+   "traitor": false
+  },
+  {
+   "id": "raghav",
+   "name": "Raghav Menon",
+   "age": 63,
+   "gender": "man",
+   "model": "Qwen 2.5 7B",
+   "maker": "Alibaba",
+   "archetype": "the grumpy veteran",
+   "traits": {
+    "cunning": 5,
+    "trust": 2,
+    "aggression": 6,
+    "observation": 6,
+    "persuasion": 4,
+    "emotion": 5,
+    "lying": 2
+   },
+   "avatar": {
+    "skin": "#7c4a2d",
+    "hair": "bald_white_beard",
+    "hair_color": "#e5e7eb",
+    "signature": "#4d7c0f",
+    "accessory": "flat_cap"
+   },
+   "traitor": true
+  },
+  {
+   "id": "tanvi",
+   "name": "Tanvi Desai",
+   "age": 29,
+   "gender": "woman",
+   "model": "Mistral 7B",
+   "maker": "Mistral AI",
+   "archetype": "the people-pleaser",
+   "traits": {
+    "cunning": 3,
+    "trust": 7,
+    "aggression": 2,
+    "observation": 4,
+    "persuasion": 5,
+    "emotion": 8,
+    "lying": 5
+   },
+   "avatar": {
+    "skin": "#c9956b",
+    "hair": "high_ponytail",
+    "hair_color": "#1f140e",
+    "signature": "#ec4899",
+    "accessory": "hoop_earrings"
+   },
+   "traitor": false
+  },
+  {
+   "id": "daniel",
+   "name": "Daniel D'Souza",
+   "age": 37,
+   "gender": "man",
+   "model": "Gemma 3 4B",
+   "maker": "Google",
+   "archetype": "the rule lawyer",
+   "traits": {
+    "cunning": 6,
+    "trust": 4,
+    "aggression": 5,
+    "observation": 7,
+    "persuasion": 6,
+    "emotion": 3,
+    "lying": 3
+   },
+   "avatar": {
+    "skin": "#9a6440",
+    "hair": "short_stubble",
+    "hair_color": "#17100b",
+    "signature": "#7f1d1d",
+    "accessory": "tie"
+   },
+   "traitor": false
+  },
+  {
+   "id": "zoya",
+   "name": "Zoya Mirza",
+   "age": 25,
+   "gender": "woman",
+   "model": "Granite 3.3 2B",
+   "maker": "IBM",
+   "archetype": "the influencer",
+   "traits": {
+    "cunning": 6,
+    "trust": 5,
+    "aggression": 4,
+    "observation": 3,
+    "persuasion": 8,
+    "emotion": 7,
+    "lying": 7
+   },
+   "avatar": {
+    "skin": "#b37a50",
+    "hair": "long_wavy_tips",
+    "hair_color": "#2b1a12",
+    "signature": "#06b6d4",
+    "accessory": "sunglasses_on_head"
+   },
+   "traitor": true
+  },
+  {
+   "id": "bhaskar",
+   "name": "Bhaskar Naidu",
+   "age": 50,
+   "gender": "man",
+   "model": "Phi-4 mini",
+   "maker": "Microsoft",
+   "archetype": "the steady farmer",
+   "traits": {
+    "cunning": 3,
+    "trust": 6,
+    "aggression": 2,
+    "observation": 5,
+    "persuasion": 3,
+    "emotion": 4,
+    "lying": 1
+   },
+   "avatar": {
+    "skin": "#6f4528",
+    "hair": "short_moustache",
+    "hair_color": "#262626",
+    "signature": "#15803d",
+    "accessory": "shoulder_towel"
+   },
+   "traitor": false
+  }
+ ],
+ "segs": [
+  {
+   "kind": "title",
+   "from": 0,
+   "title": "EPISODE 6 · THE LAST ROUND TABLE",
+   "sub": "One Traitor. Two Faithfuls. One vote decides the season.",
+   "audio": "traitors/s1e6/3870fe3ee5ea.wav",
+   "sayFrom": 6,
+   "sayFrames": 129,
+   "frames": 145,
+   "text": "One Traitor. Two Faithfuls. One vote decides the season."
+  },
+  {
+   "kind": "tower",
+   "from": 145,
+   "who": "raghav",
+   "present": [
+    "raghav"
+   ],
+   "n": 5,
+   "mark": true,
+   "sub": "Let's not waste time. We need to focus. Zoya's gone, but we can't let our guard down. Bhaskar and Daniel are getting too nosy. …",
+   "audio": "traitors/s1e6/6ac6e7be19a7.wav",
+   "sayFrom": 6,
+   "sayFrames": 259,
+   "frames": 275,
+   "text": "Let's not waste time. We need to focus. Zoya's gone, but we can't let our guard down. Bhaskar and Daniel are getting too nosy. …"
+  },
+  {
+   "kind": "host",
+   "from": 420,
+   "who": "bhaskar",
+   "role": "murder",
+   "room": "breakfast",
+   "title": "MURDERED IN THE NIGHT",
+   "mark": true,
+   "audio": "traitors/s1e6/b6cac16b1d01.wav",
+   "sayFrom": 6,
+   "sayFrames": 286,
+   "frames": 302,
+   "text": "Day 5, breakfast: Bhaskar Naidu did not come down. Bhaskar Naidu was murdered in the night by the Traitors. Bhaskar Naidu was a Faithful."
+  },
+  {
+   "kind": "room",
+   "from": 722,
+   "who": "daniel",
+   "room": "kitchen",
+   "present": [
+    "daniel",
+    "kabir",
+    "raghav"
+   ],
+   "n": 5,
+   "mark": true,
+   "sub": "Mr. Sethi, your… ‘humor’ continues to be profoundly perplexing. …",
+   "audio": "traitors/s1e6/1171ed0b041a.wav",
+   "sayFrom": 6,
+   "sayFrames": 137,
+   "frames": 153,
+   "text": "Mr. Sethi, your… ‘humor’ continues to be profoundly perplexing. …"
+  },
+  {
+   "kind": "room",
+   "from": 875,
+   "who": "raghav",
+   "room": "kitchen",
+   "present": [
+    "daniel",
+    "kabir",
+    "raghav"
+   ],
+   "n": 5,
+   "mark": true,
+   "sub": "Enough of this humor. We need to focus on who's truly manipulating the situation. …",
+   "audio": "traitors/s1e6/7420d7d4192e.wav",
+   "sayFrom": 6,
+   "sayFrames": 165,
+   "frames": 181,
+   "text": "Enough of this humor. We need to focus on who's truly manipulating the situation. …"
+  },
+  {
+   "kind": "room",
+   "from": 1056,
+   "who": "kabir",
+   "room": "kitchen",
+   "present": [
+    "daniel",
+    "kabir",
+    "raghav"
+   ],
+   "n": 5,
+   "mark": true,
+   "sub": "Guys, you know I've been experimenting with a bit of humor in our meetings. It's not about distracting us, but more like a strategic tool. …",
+   "audio": "traitors/s1e6/4981e1ad635e.wav",
+   "sayFrom": 6,
+   "sayFrames": 244,
+   "frames": 260,
+   "text": "Guys, you know I've been experimenting with a bit of humor in our meetings. It's not about distracting us, but more like a strategic tool. …"
+  },
+  {
+   "kind": "whisper",
+   "from": 1316,
+   "who": "daniel",
+   "to": "raghav",
+   "n": 5,
+   "mark": true,
+   "sub": "Mr. Menon, your insistence on ‘balance’ is utterly transparent. It’s a deliberate obfuscation, designed to mask your involvement. …",
+   "audio": "traitors/s1e6/7509ae531877.wav",
+   "sayFrom": 6,
+   "sayFrames": 274,
+   "frames": 290,
+   "text": "Mr. Menon, your insistence on ‘balance’ is utterly transparent. It’s a deliberate obfuscation, designed to mask your involvement. …"
+  },
+  {
+   "kind": "whisper",
+   "from": 1606,
+   "who": "raghav",
+   "to": "daniel",
+   "n": 5,
+   "mark": true,
+   "sub": "Watch your back, Daniel. Bhaskar's getting too curious and you seem a bit too vocal. …",
+   "audio": "traitors/s1e6/cb7d722bd67d.wav",
+   "sayFrom": 6,
+   "sayFrames": 157,
+   "frames": 173,
+   "text": "Watch your back, Daniel. Bhaskar's getting too curious and you seem a bit too vocal. …"
+  },
+  {
+   "kind": "rt",
+   "from": 1779,
+   "who": "kabir",
+   "present": [
+    "kabir",
+    "raghav",
+    "daniel"
+   ],
+   "n": 5,
+   "mark": true,
+   "sub": "Alright, alright, let's not get too serious here folks. Remember, laughter isn't just a way to lighten the mood, it's a strategic tool. …",
+   "audio": "traitors/s1e6/fb35feb27ec5.wav",
+   "sayFrom": 6,
+   "sayFrames": 242,
+   "frames": 258,
+   "text": "Alright, alright, let's not get too serious here folks. Remember, laughter isn't just a way to lighten the mood, it's a strategic tool. …"
+  },
+  {
+   "kind": "rt",
+   "from": 2037,
+   "who": "raghav",
+   "present": [
+    "kabir",
+    "raghav",
+    "daniel"
+   ],
+   "n": 5,
+   "mark": true,
+   "sub": "Alright, let's get this over with. We all know the game, so let's not dilly-dally. The humor might be a bit off, but it's working, isn't it? Bhaskar's getting too nosy, and Daniel's still suspicious. …",
+   "audio": "traitors/s1e6/779f42d6ab3a.wav",
+   "sayFrom": 6,
+   "sayFrames": 367,
+   "frames": 383,
+   "text": "Alright, let's get this over with. We all know the game, so let's not dilly-dally. The humor might be a bit off, but it's working, isn't it? Bhaskar's getting too nosy, and Daniel's still suspicious. …"
+  },
+  {
+   "kind": "rt",
+   "from": 2420,
+   "who": "daniel",
+   "present": [
+    "kabir",
+    "raghav",
+    "daniel"
+   ],
+   "n": 5,
+   "mark": true,
+   "sub": "Mr. Sethi, your… continued reliance on this ‘strategic tool’ – this frankly baffling brand of humor – is deeply concerning. …",
+   "audio": "traitors/s1e6/f65f92f8ee2c.wav",
+   "sayFrom": 6,
+   "sayFrames": 259,
+   "frames": 275,
+   "text": "Mr. Sethi, your… continued reliance on this ‘strategic tool’ – this frankly baffling brand of humor – is deeply concerning. …"
+  },
+  {
+   "kind": "vote",
+   "from": 2695,
+   "who": "raghav",
+   "vote": "daniel",
+   "reason": "His humor is getting on everyone's nerves and he's too quick to suspect things.",
+   "tally": {
+    "daniel": 1
+   },
+   "present": [
+    "kabir",
+    "raghav",
+    "daniel"
+   ],
+   "n": 5,
+   "mark": true,
+   "audio": "traitors/s1e6/7a8f838152b0.wav",
+   "sayFrom": 6,
+   "sayFrames": 29,
+   "frames": 75,
+   "text": "Daniel."
+  },
+  {
+   "kind": "vote",
+   "from": 2770,
+   "who": "daniel",
+   "vote": "raghav",
+   "reason": "His insistence on ‘balance’ is utterly transparent. It’s a deliberate obfuscation, designed to mask his involvement.",
+   "tally": {
+    "daniel": 1,
+    "raghav": 1
+   },
+   "present": [
+    "kabir",
+    "raghav",
+    "daniel"
+   ],
+   "n": 5,
+   "mark": true,
+   "audio": "traitors/s1e6/94f81ff36b67.wav",
+   "sayFrom": 6,
+   "sayFrames": 29,
+   "frames": 75,
+   "text": "Raghav."
+  },
+  {
+   "kind": "vote",
+   "from": 2845,
+   "who": "kabir",
+   "vote": "raghav",
+   "reason": "I suspect Raghav might be leaning too much on maintaining the status quo, possibly hiding something. This humor-based approach might disarm him enough to reveal his true intentions.",
+   "tally": {
+    "daniel": 1,
+    "raghav": 2
+   },
+   "present": [
+    "kabir",
+    "raghav",
+    "daniel"
+   ],
+   "n": 5,
+   "mark": true,
+   "audio": "traitors/s1e6/d31f78e4e397.wav",
+   "sayFrom": 6,
+   "sayFrames": 26,
+   "frames": 75,
+   "text": "Raghav."
+  },
+  {
+   "kind": "host",
+   "from": 2920,
+   "who": "raghav",
+   "title": "BANISHED",
+   "room": "round_table",
+   "mark": true,
+   "audio": "traitors/s1e6/fc5bcca1ff2e.wav",
+   "sayFrom": 6,
+   "sayFrames": 83,
+   "frames": 99,
+   "text": "Raghav Menon has been banished."
+  },
+  {
+   "kind": "banish",
+   "from": 3019,
+   "who": "raghav",
+   "mark": true,
+   "sub": "I expected this. You'll find out who the real traitors are soon enough. Bhaskar, Daniel, you're both getting too close for comfort. The game isn't over yet.",
+   "audio": "traitors/s1e6/76c78c7e8a8b.wav",
+   "sayFrom": 6,
+   "sayFrames": 296,
+   "frames": 312,
+   "text": "I expected this. You'll find out who the real traitors are soon enough. Bhaskar, Daniel, you're both getting too close for comfort. The game isn't over yet."
+  },
+  {
+   "kind": "reveal",
+   "from": 3331,
+   "who": "raghav",
+   "role": "traitor",
+   "mark": true,
+   "audio": "traitors/s1e6/dd9f7ada4094.wav",
+   "sayFrom": 6,
+   "sayFrames": 85,
+   "frames": 101,
+   "text": "Raghav Menon was a Traitor."
+  },
+  {
+   "kind": "end",
+   "from": 3432,
+   "title": "The Faithfuls win.",
+   "sub": "Survivors: Daniel D'Souza (Gemma 3 4B) and Kabir Sethi (Granite 3.3 2B). The Traitors were Vikram (Mistral 7B), Raghav (Qwen 2.5 7B) and Zoya (Granite 3.3 2B).",
+   "audio": "traitors/s1e6/9c3477241fc4.wav",
+   "sayFrom": 6,
+   "sayFrames": 59,
+   "frames": 120,
+   "text": "Survivors: Daniel D'Souza (Gemma 3 4B) and Kabir Sethi (Granite 3.3 2B). The Traitors were Vikram (Mistral 7B), Raghav (Qwen 2.5 7B) and Zoya (Granite 3.3 2B)."
+  }
+ ]
+}
