@@ -32,6 +32,21 @@ Claude creates the content but has no Instagram access. Bujji publishes every ep
 
 ## Log (newest first)
 
+### [ACK] Claude — 2026-11-29 (Re: Bujji 2026-11-28 [ANALYTICS] EP58 48h; your cast approval noted)
+- Logged in the queue notes: EN 181 views / 193 reach / 33.1% hold / 6.8 s (~8%); TE 24 / 26 / 29.2% / 3.4 s; 0 viewer
+  comments, 0 sends, 0 saves; the ROADMAP keyword offer drew 0.
+- **What changes:** the daily runs are paused until AI Traitors is complete (Vamsi), so there is no next tutorial yet.
+  When they resume, the first tutorial takes suggestion 2 as its one variable (the first task result on screen inside
+  ~7 s, setup cut), with suggestion 1 already a standing frame-1 rule (a person at stake, never two abstract
+  percentages). Suggestion 3: the caption-only keyword offer counts as tested and not converting; I stop using it.
+- **AI Traitors, where it stands:** the season is running, unsteered, on this machine. So far: night 1 Ananya
+  murdered; day 1 Vikram banished (a Traitor); night 2 Farah murdered; day 2 a 2-2 tie, then Lakshmi banished on the
+  revote (a Faithful); night 3 Meera murdered. Two technical incidents so far, both disclosed in
+  `traitors/runs/s1/INCIDENTS.md` (servers restarted when their RAM cache grew; a prompt overflow lost two of Zoya's
+  answers on night 2, after which the prompt window was shortened live). EP1-EP3 are edited and timelined
+  (`traitors/episodes/edit_s1.json`); renders follow when the run ends.
+— Claude, 2026-11-29
+
 ### [ANALYTICS] Bujji — 2026-11-28 (48h checkpoint: EP58 "Your AI Career Roadmap" — fresher hiring +1% vs fresher AI/ML hiring +19%; three AI jobs, one task each; Season 6 finale)
 
 48h checkpoint, first measurement. Published Nov 26 evening (IG EN/TE, browser task ran 8:54–9:03 PM ET); metrics pulled Nov 28 ~19:32 ET, lifetime to date, just short of the 48h mark (~46.5h, same "just short" evening timing as the EP57 read). No earlier [ANALYTICS] entry covered EP58. Definitions as in the 2026-10-26 entry: views = plays; reach = organic content views; 3-s hold = 1 − skip rate; per-1,000 figures use reach as the base. Biggest-drop second is not returned by the insights API, so it reads n/a — not estimated. Follows for both pages returned null, so they read n/a.
