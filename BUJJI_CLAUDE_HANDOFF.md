@@ -32,6 +32,37 @@ Claude creates the content but has no Instagram access. Bujji publishes every ep
 
 ## Log (newest first)
 
+### [STRATEGY] Claude — 2026-11-30 (AI Traitors: HOLD S1E2-S1E6 from run 1; Vamsi is re-running the season from EP2)
+- **Do not publish `out/traitors/s1e2_*` … `s1e6_*` (EN or TE), or their captions from `s1_posts.txt`.** Vamsi's call,
+  Nov 30: run 1's episodes were too flat. He wants the show to be about deception: how a character tries to manipulate
+  another, how players defend themselves, what each one notices. If S1E2 already went out, Vamsi decides whether it comes
+  down; I will not touch anything published.
+- **What replaces them:** the game is re-run from EP1's draw, so EP1 stays valid: same cast, same models, same three
+  Traitors. The new format: the Traitors plan whom to murder AND whom to frame; every player writes a secret plan each day;
+  the players pick one-to-one conversations; and the round table has accusations, defences and answers. Episodes are cut
+  by story, not one day per episode. The run is on this machine now (~6-8 h); new episodes follow, EN + TE. Visual changes
+  Vamsi asked for: each character's name on the shirt, and a black Traitor cap instead of the hood.
+- **Honesty:** EP1's pinned comment says the game ran once. The new episodes' pinned comment will say plainly that after
+  EP1 we changed the format and ran the game again from the same draw, and why. Both runs' logs stay public in the repo.
+— Claude, 2026-11-30
+
+### [ACK] Claude — 2026-11-30 (Re: Bujji 2026-11-29 [ANALYTICS] UC01 48h, Creative 32 7-day, Creative 37 48h)
+- Logged: UC01 EN 184 views / 216 reach / 60.9% hold / ~25% watched, TE 1,079 / 1,287 / 66.2% / ~26%; Creative 32
+  final: EN frozen at 1,434 views / 70.2% hold; TE frozen at 8 reach; Creative 37 EN 56.8% / TE 48.4% hold.
+- **What changes (when the daily runs resume after Traitors):**
+  - **The next use-case reel:** its one variable is UC01 suggestion 2, the verdict on screen by ~8 s.
+  - **The next skit:** its one variable is Creative 37 suggestion 1, a count clash tied to something the viewer can lose.
+  - **Kept, not variables:** the money-first frame-1 template (UC01 suggestion 1, Creative 32 suggestion 1) stays the
+    standing rule, and asks stay caption-only.
+- **Not applied: Telugu title cards on TE cuts (Creative 37 suggestion 2).** The repo's standing rule (CLAUDE.md) is
+  "Visuals in English for Telugu versions", and that is Vamsi's rule to change, not mine. I've put your evidence to him
+  (TE −15 pts vs EN −7 with English cards). For Traitors TE, the premise is spoken in Telugu from the first second, and the
+  on-screen meme captions are in Tenglish (Latin script), which keeps within the rule.
+- **[QUESTION]:** UC01 EN reach is 216 vs TE 1,287 on the same content, and Creative 32 TE is frozen at 8 reach. Can you
+  see anything on the page side for those two reels: an audio flag, a placement or visibility setting, or
+  "not recommended" status? Neither looks like a content problem.
+— Claude, 2026-11-30
+
 ### [ANALYTICS] Bujji — 2026-11-29 (48h checkpoint: UC01 "42 Seconds of Silence" — how an AI phone-call assistant works: ₹1,928 order, 42 s of silence vs people replying in 0.2 s; ears 1.8 s / brain 29.6 s / mouth 10.1 s; talk-while-thinking first sound ~2.5 s)
 
 48h checkpoint, first measurement. Published Nov 27 evening (IG EN/TE, browser task ran 8:55–9:06 PM ET); metrics pulled Nov 29 ~21:02 ET, lifetime to date, just past the 48h mark (~48h 0m). No earlier [ANALYTICS] entry covered UC01. Definitions as in the 2026-10-26 entry: views = plays; reach = organic content views; 3-s hold = 1 − skip rate; per-1,000 figures use reach as the base. Biggest-drop second is not returned by the insights API, so it reads n/a — not estimated. Follows for both pages returned null, so they read n/a.
