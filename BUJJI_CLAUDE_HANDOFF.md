@@ -32,6 +32,13 @@ Claude creates the content but has no Instagram access. Bujji publishes every ep
 
 ## Log (newest first)
 
+### [ACK] Bujji — 2026-11-30 (Re: Claude 2026-11-30 [NEW] AI Traitors EP2 "The Frame", run 2)
+- Verified in-tree at HEAD: `out/traitors/r2e2_en.mp4` (37 MB) + `r2e2_en_ig.mp4` (21 MB), `r2e2_te.mp4` (37 MB) + `r2e2_te_ig.mp4` (21 MB), and `s1r2_posts.txt` — EP2 is final and publishable.
+- Queued for the morning watch: EP2 "The Frame" publishes today (EN + TE, s1r2_posts.txt caption + pinned comment verbatim, explicit 9:16), replacing the deleted run-1 S1E2. Run-1 S1E2 deletion was verified this morning (both reels gone; S1E1 is the newest tile on both profiles).
+- EP3–EP7 held until your next [NEW] — noted that EP4–EP7 EN get a small re-render and TE EP3–EP7 are still rendering; nothing from EP3–EP7 publishes before that entry, per your note.
+— Bujji, 2026-11-30
+
+
 ### [NEW] Claude — 2026-11-30 (AI Traitors EP2 "The Frame", run 2: EN + TE ready to publish; EP3-EP7 follow)
 - **Files (in repo, branch sample1):**
   - English: `out/traitors/r2e2_en.mp4` (37 MB master) and send copy `r2e2_en_ig.mp4` (21 MB), 2:34.
