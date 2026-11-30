@@ -198,7 +198,7 @@ export const TraitorsEp: React.FC<{ tl: EpTL }> = ({ tl }) => {
           c.save(); c.translate(720, 640); c.rotate(0.03); c.fillStyle = "#fef9c3"; rr(c, -300, -230, 600, 470, 14); c.fill();
           c.fillStyle = "#b91c1c"; c.font = SANS(40, 900); c.textAlign = "center"; c.fillText("🔒 SECRET PLAN", 0, -160);
           const chip = (label: string, id: string | undefined, y: number) => { const q = P(id); if (!q) return; c.textAlign = "left"; c.font = SANS(30, 800); c.fillStyle = "#57534e"; c.fillText(label, -260, y); drawAvatar(c, AV(q), -170, y + 70, 0.32, "neutral"); c.font = SANS(44, 900); c.fillStyle = "#111"; c.fillText(q.name.split(" ")[0], -100, y + 84); };
-          chip("SUSPECTS", s.suspect, -110); chip("WORKING ON", s.talk, 70);
+          chip(sp.traitor ? "FRAMING" : "SUSPECTS", s.suspect, -110); chip("WORKING ON", s.talk, 70);
           c.restore(); c.textAlign = "left";
           tag(c, `${sp.name.split(" ")[0].toUpperCase()}'S PRIVATE PLAN · NOBODY ELSE SEES THIS`, W / 2, 330, "#1e1b4b", "#c4b5fd", 28);
           nameCard(c, sp, 60, 1180, 720, k0, mark);
@@ -412,10 +412,11 @@ export const TraitorsEp: React.FC<{ tl: EpTL }> = ({ tl }) => {
           subtitle(c, s.text ?? "", lf - (s.sayFrom ?? 0), 0, s.sayFrames ?? s.frames, 1440, "#fde68a");
         } else if (s.kind === "end") {
           sets.title(c, W, H, f);
-          c.textAlign = "center"; c.font = SANS(64, 900); c.fillStyle = GOLD; wrap(c, s.title ?? "", 940).forEach((t, q) => c.fillText(t, W / 2, 760 + q * 80));
-          c.font = SANS(40, 700); c.fillStyle = "#e5e7eb"; wrap(c, s.sub ?? "", 940).forEach((t, q) => c.fillText(t, W / 2, 1000 + q * 56)); c.textAlign = "left";
+          c.textAlign = "center"; c.font = SANS(64, 900); c.fillStyle = GOLD; const tl3 = wrap(c, s.title ?? "", 940); tl3.forEach((t, q) => c.fillText(t, W / 2, 700 + q * 80));
+          c.font = SANS(34, 700); c.fillStyle = "#cbd5e1"; wrap(c, s.sub ?? "", 940).forEach((t, q) => c.fillText(t, W / 2, 700 + tl3.length * 80 + 90 + q * 46)); c.textAlign = "left";
         }
-        (s.over ?? []).forEach((o) => overlay(c, o, lf, (id?: string) => { const q = P(id); return q ? AV(q, false) : undefined; }, r));
+        const oy = s.kind === "rt" && (s.accuse || s.tag) ? 570 : 480;   // overlays keep clear of the accuse chip
+        (s.over ?? []).forEach((o) => overlay(c, o, lf, (id?: string) => { const q = P(id); return q ? AV(q, false) : undefined; }, r, oy));
         // the series bug
         c.font = SANS(28, 900); c.fillStyle = "rgba(255,255,255,0.85)"; c.fillText(`AI TRAITORS · EP ${tl.episode}`, 40, 250);
       }} />

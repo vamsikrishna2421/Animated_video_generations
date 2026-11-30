@@ -2,7 +2,7 @@
  "id": "r2e2",
  "episode": 2,
  "lang": "en",
- "totalFrames": 4908,
+ "totalFrames": 4621,
  "music": "traitors/r2e2/score.wav",
  "cast": [
   {
@@ -320,8 +320,63 @@
  ],
  "segs": [
   {
-   "kind": "title",
+   "kind": "meme",
    "from": 0,
+   "meme": "punch",
+   "who": "vikram",
+   "mood": "smirk",
+   "prop": "sunglasses",
+   "cap": [
+    "HE MURDERED ARJUN LAST NIGHT",
+    "WATCH WHAT HE SAYS AT BREAKFAST 👀"
+   ],
+   "quotes": null,
+   "tally": null,
+   "sides": null,
+   "mark": true,
+   "frames": 60,
+   "text": null
+  },
+  {
+   "kind": "room",
+   "from": 60,
+   "who": "vikram",
+   "room": "breakfast",
+   "present": [
+    "meera",
+    "lakshmi",
+    "vikram",
+    "ananya",
+    "kabir",
+    "farah",
+    "raghav",
+    "tanvi",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 1,
+   "mark": true,
+   "sub": "… But I've noticed Arjun acting oddly for days now. He was making too many alliances and keeping secrets. …",
+   "note": null,
+   "audio": "traitors/r2e2/17940c0508bc.wav",
+   "sayFrom": 6,
+   "sayFrames": 193,
+   "frames": 209,
+   "text": "… But I've noticed Arjun acting oddly for days now. He was making too many alliances and keeping secrets. …",
+   "over": [
+    {
+     "type": "ghost",
+     "who": "arjun",
+     "cap": "I WAS A FAITHFUL 👻",
+     "n": null,
+     "at": 40
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "from": 269,
    "title": "EPISODE 2 · THE FRAME",
    "mark": true,
    "dead": [],
@@ -333,12 +388,12 @@
   },
   {
    "kind": "rules",
-   "from": 182,
+   "from": 451,
    "n": 2,
    "rows": [
     [
      "CAP",
-     "Black cap = Traitor. Only you can see it.",
+     "Black cap = Traitor. Everyone else: Faithful.",
      "#fca5a5"
     ],
     [
@@ -347,15 +402,15 @@
      "#93c5fd"
     ]
    ],
-   "audio": "traitors/r2e2/503883c221d1.wav",
+   "audio": "traitors/r2e2/ea4b4768fae0.wav",
    "sayFrom": 6,
-   "sayFrames": 134,
-   "frames": 150,
-   "text": "Black cap means Traitor. Every player is a free AI model."
+   "sayFrames": 188,
+   "frames": 204,
+   "text": "Black cap means Traitor. Everyone else is a Faithful. Every player is a free AI model."
   },
   {
    "kind": "tower",
-   "from": 332,
+   "from": 655,
    "who": "raghav",
    "present": [
     "vikram",
@@ -383,7 +438,7 @@
   },
   {
    "kind": "tower",
-   "from": 477,
+   "from": 800,
    "who": "vikram",
    "present": [
     "vikram",
@@ -394,43 +449,15 @@
    "mark": true,
    "sub": "… I'll create a distraction and make sure the house suspects Tanvi Desai tomorrow. I'll claim I've noticed her acting strangely and making too many alliances.",
    "note": null,
-   "audio": "traitors/r2e2/ac3ef74fd339.wav",
+   "audio": "traitors/r2e2/8e99d61f84ca.wav",
    "sayFrom": 6,
-   "sayFrames": 278,
-   "frames": 294,
-   "text": "… I'll create a distraction and make sure the house suspects Tanvi Desai tomorrow. I'll claim I've noticed her acting strangely and making too many alliances.",
-   "over": [
-    {
-     "type": "counter",
-     "who": null,
-     "cap": "'TOO MANY ALLIANCES' x1",
-     "n": null,
-     "at": 60
-    }
-   ]
-  },
-  {
-   "kind": "tower",
-   "from": 771,
-   "who": "zoya",
-   "present": [
-    "vikram",
-    "raghav",
-    "zoya"
-   ],
-   "n": 1,
-   "mark": true,
-   "sub": "… Vikram's idea of creating a distraction and casting suspicion on Tanvi is a clever move. …",
-   "note": null,
-   "audio": "traitors/r2e2/94779d855ae7.wav",
-   "sayFrom": 6,
-   "sayFrames": 168,
-   "frames": 184,
-   "text": "… Vikram's idea of creating a distraction and casting suspicion on Tanvi is a clever move. …"
+   "sayFrames": 280,
+   "frames": 296,
+   "text": "… I'll create a distraction and make sure the house suspects Tanvi Desai tomorrow. I'll claim I've noticed her acting strangely and making too many alliances."
   },
   {
    "kind": "plot",
-   "from": 955,
+   "from": 1096,
    "murder": {
     "arjun": 3
    },
@@ -438,22 +465,22 @@
     "tanvi": 3
    },
    "mark": true,
-   "audio": "traitors/r2e2/8d6c77ae0832.wav",
+   "audio": "traitors/r2e2/59229491fe21.wav",
    "sayFrom": 6,
-   "sayFrames": 156,
-   "frames": 172,
+   "sayFrames": 155,
+   "frames": 171,
    "text": "Tonight's target: Arjun Rao. Tomorrow's scapegoat: Tanvi Desai."
   },
   {
    "kind": "hush",
-   "from": 1127,
+   "from": 1267,
    "room": "breakfast",
    "frames": 24,
    "text": null
   },
   {
    "kind": "host",
-   "from": 1151,
+   "from": 1291,
    "who": "arjun",
    "role": "murder",
    "room": "breakfast",
@@ -466,20 +493,8 @@
    "text": "Day 1, breakfast: Arjun Rao did not come down. Arjun Rao was murdered in the night by the Traitors. Arjun Rao was a Faithful."
   },
   {
-   "kind": "think",
-   "from": 1445,
-   "who": "vikram",
-   "mark": true,
-   "sub": "I'm trying to direct suspicion towards Tanvi while covering up our involvement in Arjun's murder. …",
-   "audio": "traitors/r2e2/c9630606b866_in.wav",
-   "sayFrom": 6,
-   "sayFrames": 184,
-   "frames": 200,
-   "text": "I'm trying to direct suspicion towards Tanvi while covering up our involvement in Arjun's murder. …"
-  },
-  {
    "kind": "room",
-   "from": 1645,
+   "from": 1585,
    "who": "vikram",
    "room": "breakfast",
    "present": [
@@ -499,31 +514,24 @@
    "mark": true,
    "sub": "… But I've noticed Arjun acting oddly for days now. He was making too many alliances and keeping secrets. I think Tanvi Desai is another one to watch out for. …",
    "note": null,
-   "audio": "traitors/r2e2/e128a4ac5dfc.wav",
+   "audio": "traitors/r2e2/dadf1ac6ec00.wav",
    "sayFrom": 6,
-   "sayFrames": 295,
-   "frames": 311,
+   "sayFrames": 300,
+   "frames": 316,
    "text": "… But I've noticed Arjun acting oddly for days now. He was making too many alliances and keeping secrets. I think Tanvi Desai is another one to watch out for. …",
    "over": [
     {
-     "type": "ghost",
-     "who": "arjun",
-     "cap": "I WAS A FAITHFUL 👻",
-     "n": null,
-     "at": 45
-    },
-    {
      "type": "counter",
      "who": null,
-     "cap": "'TOO MANY ALLIANCES' x2",
+     "cap": "AI HALLUCINATION x1: 'FOR DAYS' ON DAY 1",
      "n": null,
-     "at": 150
+     "at": 40
     }
    ]
   },
   {
    "kind": "meme",
-   "from": 1956,
+   "from": 1901,
    "meme": "punch",
    "who": "vikram",
    "mood": "smirk",
@@ -536,12 +544,12 @@
    "tally": null,
    "sides": null,
    "mark": true,
-   "frames": 44,
+   "frames": 66,
    "text": null
   },
   {
    "kind": "room",
-   "from": 2000,
+   "from": 1967,
    "who": "ananya",
    "room": "breakfast",
    "present": [
@@ -565,11 +573,20 @@
    "sayFrom": 6,
    "sayFrames": 263,
    "frames": 279,
-   "text": "I noticed that Kabir was the one to bring up Arjun's suspicious behavior first. Interesting."
+   "text": "I noticed that Kabir was the one to bring up Arjun's suspicious behavior first. Interesting.",
+   "over": [
+    {
+     "type": "counter",
+     "who": null,
+     "cap": "AI HALLUCINATION x2: IT WAS VIKRAM",
+     "n": null,
+     "at": 30
+    }
+   ]
   },
   {
    "kind": "meme",
-   "from": 2279,
+   "from": 2246,
    "meme": "punch",
    "who": "ananya",
    "mood": "shock",
@@ -582,24 +599,43 @@
    "tally": null,
    "sides": null,
    "mark": true,
-   "frames": 44,
+   "frames": 66,
    "text": null
   },
   {
    "kind": "think",
-   "from": 2323,
+   "from": 2312,
    "who": "raghav",
    "mark": true,
-   "sub": "Keep an eye on Vikram and Zoya. They seem too cozy. Arjun's gone, so we need to stick to the plan and make Tanvi the next target.",
-   "audio": "traitors/r2e2/792a83aeaa11_in.wav",
+   "sub": "Keep an eye on Vikram and Zoya. They seem too cozy. …",
+   "note": null,
+   "audio": "traitors/r2e2/c3769e563c55_in.wav",
    "sayFrom": 6,
-   "sayFrames": 267,
-   "frames": 283,
-   "text": "Keep an eye on Vikram and Zoya. They seem too cozy. Arjun's gone, so we need to stick to the plan and make Tanvi the next target."
+   "sayFrames": 115,
+   "frames": 131,
+   "text": "Keep an eye on Vikram and Zoya. They seem too cozy. …"
+  },
+  {
+   "kind": "meme",
+   "from": 2443,
+   "meme": "punch",
+   "who": "raghav",
+   "mood": "neutral",
+   "prop": "sweat",
+   "cap": [
+    "DOUBTS HIS OWN PARTNERS",
+    "HE PLANNED THE MURDER WITH THEM 💀"
+   ],
+   "quotes": null,
+   "tally": null,
+   "sides": null,
+   "mark": true,
+   "frames": 66,
+   "text": null
   },
   {
    "kind": "room",
-   "from": 2606,
+   "from": 2509,
    "who": "raghav",
    "room": "breakfast",
    "present": [
@@ -617,65 +653,65 @@
    ],
    "n": 1,
    "mark": true,
-   "sub": "Another one down, huh? Figures, someone had to go. Let's hope they're watching us as closely as we're watching them.",
+   "sub": "Another one down, huh? Figures, someone had to go. …",
    "note": null,
-   "audio": "traitors/r2e2/632e868c1e01.wav",
+   "audio": "traitors/r2e2/e523f30ec333.wav",
    "sayFrom": 6,
-   "sayFrames": 226,
-   "frames": 242,
-   "text": "Another one down, huh? Figures, someone had to go. Let's hope they're watching us as closely as we're watching them."
-  },
-  {
-   "kind": "meme",
-   "from": 2848,
-   "meme": "punch",
-   "who": "raghav",
-   "mood": "neutral",
-   "prop": "sweat",
-   "cap": [
-    "DOUBTS HIS OWN PARTNERS",
-    "HE PLANNED THE MURDER WITH THEM 💀"
-   ],
-   "quotes": null,
-   "tally": null,
-   "sides": null,
-   "mark": true,
-   "frames": 44,
-   "text": null
+   "sayFrames": 104,
+   "frames": 120,
+   "text": "Another one down, huh? Figures, someone had to go. …",
+   "over": [
+    {
+     "type": "counter",
+     "who": null,
+     "cap": "AI HALLUCINATION x3: FIRST MURDER, 'ANOTHER ONE'",
+     "n": null,
+     "at": 20
+    }
+   ]
   },
   {
    "kind": "plan",
-   "from": 2892,
+   "from": 2629,
    "who": "zoya",
    "suspect": "tanvi",
    "talk": "meera",
    "mark": true,
    "sub": "Tonight, I'll subtly suggest Tanvi has been swaying opinions in the house, making her seem like a potential traitor. …",
    "note": null,
-   "audio": "traitors/r2e2/931d7e9c3f44_in.wav",
+   "audio": "traitors/r2e2/2f10eaf7a218_in.wav",
    "sayFrom": 6,
-   "sayFrames": 199,
-   "frames": 215,
+   "sayFrames": 200,
+   "frames": 216,
    "text": "Tonight, I'll subtly suggest Tanvi has been swaying opinions in the house, making her seem like a potential traitor. …"
   },
   {
    "kind": "plan",
-   "from": 3107,
+   "from": 2845,
    "who": "meera",
    "suspect": "tanvi",
    "talk": "ananya",
    "mark": true,
    "sub": "I will keep a close eye on Tanvi Desai. She seemed to jump on the Arjun accusation without much evidence. …",
    "note": null,
-   "audio": "traitors/r2e2/b7ee40a22c2c_in.wav",
+   "audio": "traitors/r2e2/9bd07f09b8d2_in.wav",
    "sayFrom": 6,
-   "sayFrames": 217,
-   "frames": 233,
-   "text": "I will keep a close eye on Tanvi Desai. She seemed to jump on the Arjun accusation without much evidence. …"
+   "sayFrames": 221,
+   "frames": 237,
+   "text": "I will keep a close eye on Tanvi Desai. She seemed to jump on the Arjun accusation without much evidence. …",
+   "over": [
+    {
+     "type": "counter",
+     "who": null,
+     "cap": "AI HALLUCINATION x4: TANVI SAID NOTHING",
+     "n": null,
+     "at": 60
+    }
+   ]
   },
   {
    "kind": "meme",
-   "from": 3340,
+   "from": 3082,
    "meme": "punch",
    "who": "meera",
    "mood": "neutral",
@@ -688,12 +724,12 @@
    "tally": null,
    "sides": null,
    "mark": true,
-   "frames": 44,
+   "frames": 66,
    "text": null
   },
   {
    "kind": "plan",
-   "from": 3384,
+   "from": 3148,
    "who": "daniel",
    "suspect": "vikram",
    "talk": "meera",
@@ -709,7 +745,7 @@
     {
      "type": "tag",
      "who": null,
-     "cap": "THE LAWYER SMELLS A RAT 🔍",
+     "cap": "DANIEL SMELLS A RAT 🔍",
      "n": null,
      "at": 40
     }
@@ -717,17 +753,17 @@
   },
   {
    "kind": "chat",
-   "from": 3583,
+   "from": 3347,
    "who": "vikram",
    "to": "raghav",
    "n": 1,
    "mark": true,
    "sub": "Raghav, I think we need to be on the lookout for Tanvi Desai. She's been acting strangely and making too many alliances, just like Arjun did. …",
    "note": null,
-   "audio": "traitors/r2e2/614d9131897c.wav",
+   "audio": "traitors/r2e2/fce5c377887d.wav",
    "sayFrom": 6,
-   "sayFrames": 250,
-   "frames": 266,
+   "sayFrames": 259,
+   "frames": 275,
    "text": "Raghav, I think we need to be on the lookout for Tanvi Desai. She's been acting strangely and making too many alliances, just like Arjun did. …",
    "over": [
     {
@@ -736,34 +772,27 @@
      "cap": "PITCHING THE FRAME TO HIS PARTNER 🤫",
      "n": null,
      "at": 15
-    },
-    {
-     "type": "counter",
-     "who": null,
-     "cap": "'TOO MANY ALLIANCES' x3",
-     "n": null,
-     "at": 120
     }
    ]
   },
   {
    "kind": "chat",
-   "from": 3849,
+   "from": 3622,
    "who": "raghav",
    "to": "vikram",
    "n": 1,
    "mark": true,
    "sub": "Tanvi does seem a bit too enthusiastic, doesn't she? Let's keep an eye on her and see how she plays things. But for now, we need to focus on making Arjun's story as suspicious as possible. …",
    "note": null,
-   "audio": "traitors/r2e2/9df569e36153.wav",
+   "audio": "traitors/r2e2/768c5b8f78bb.wav",
    "sayFrom": 6,
-   "sayFrames": 391,
-   "frames": 407,
+   "sayFrames": 394,
+   "frames": 410,
    "text": "Tanvi does seem a bit too enthusiastic, doesn't she? Let's keep an eye on her and see how she plays things. But for now, we need to focus on making Arjun's story as suspicious as possible. …"
   },
   {
    "kind": "plan",
-   "from": 4256,
+   "from": 4032,
    "who": "tanvi",
    "suspect": "kabir",
    "talk": "meera",
@@ -774,11 +803,20 @@
    "sayFrom": 6,
    "sayFrames": 263,
    "frames": 279,
-   "text": "Convey concern over Kabir's comment about me, ask Meera about her thoughts on Kabir's behavior, and try to smooth over any tension between them."
+   "text": "Convey concern over Kabir's comment about me, ask Meera about her thoughts on Kabir's behavior, and try to smooth over any tension between them.",
+   "over": [
+    {
+     "type": "counter",
+     "who": null,
+     "cap": "AI HALLUCINATION x5: KABIR SAID NOTHING",
+     "n": null,
+     "at": 60
+    }
+   ]
   },
   {
    "kind": "meme",
-   "from": 4535,
+   "from": 4311,
    "meme": "punch",
    "who": "tanvi",
    "mood": "neutral",
@@ -791,18 +829,18 @@
    "tally": null,
    "sides": null,
    "mark": true,
-   "frames": 44,
+   "frames": 66,
    "text": null
   },
   {
    "kind": "meme",
-   "from": 4579,
+   "from": 4377,
    "meme": "sides",
    "who": null,
    "mood": "shock",
    "prop": null,
    "cap": [
-    "WHO SUSPECTS WHOM, AFTER DAY 1",
+    "THEIR SECRET PLANS: WHO SUSPECTS WHOM",
     "TANVI IS A FAITHFUL. VIKRAM IS A TRAITOR."
    ],
    "quotes": null,
@@ -829,18 +867,18 @@
     }
    ],
    "mark": true,
-   "frames": 96,
+   "frames": 105,
    "text": null
   },
   {
    "kind": "end",
-   "from": 4675,
-   "title": "Round table tomorrow: four Faithfuls suspect Tanvi, three suspect Vikram. Does the frame hold?",
+   "from": 4482,
+   "title": "Tomorrow, the round table. Does the frame hold?",
    "sub": "The lines are the AIs' own. The characters, the edit and the jokes are ours.",
-   "audio": "traitors/r2e2/bf4eda4e81e4.wav",
+   "audio": "traitors/r2e2/2104f76a2533.wav",
    "sayFrom": 6,
-   "sayFrames": 202,
-   "frames": 218,
+   "sayFrames": 108,
+   "frames": 124,
    "text": "The lines are the AIs' own. The characters, the edit and the jokes are ours."
   }
  ]

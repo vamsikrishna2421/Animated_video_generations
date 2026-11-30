@@ -6,8 +6,8 @@
    "title": "EPISODE 2 · THE FRAME",
    "premise": "The Traitors' plan: murder one player tonight, and make the house blame another tomorrow.",
    "premise_te": "ట్రెయిటర్స్ ప్లాన్: ఈ రాత్రి ఒకరిని చంపడం, రేపు ఇంకొకరి మీద నింద వేయడం.",
-   "end_card": "Round table tomorrow: four Faithfuls suspect Tanvi, three suspect Vikram. Does the frame hold?",
-   "end_card_te": "రేపు రౌండ్ టేబుల్: నలుగురు ఫెయిత్‌ఫుల్స్ కి తన్వి మీద అనుమానం, ముగ్గురికి విక్రమ్ మీద. ఫ్రేమ్ నిలుస్తుందా?",
+   "end_card": "Tomorrow, the round table. Does the frame hold?",
+   "end_card_te": "రేపు రౌండ్ టేబుల్. ఈ ఫ్రేమ్ నిలుస్తుందా?",
    "end_sub": "The lines are the AIs' own. The characters, the edit and the jokes are ours.",
    "items": [
     {
@@ -27,23 +27,7 @@
     {
      "seq": 6,
      "from": 4,
-     "sentences": 2,
-     "memes": [
-      {
-       "type": "counter",
-       "en": "'TOO MANY ALLIANCES' x1",
-       "te": "'TOO MANY ALLIANCES' x1",
-       "sfx": [
-        "tick"
-       ],
-       "at": 60
-      }
-     ]
-    },
-    {
-     "seq": 8,
-     "from": 3,
-     "sentences": 1
+     "sentences": 2
     },
     {
      "card": "plot",
@@ -56,27 +40,15 @@
      "seq": 27,
      "from": 2,
      "sentences": 3,
-     "think": true,
-     "think_sentences": 1,
      "memes": [
       {
-       "type": "ghost",
-       "who": "arjun",
-       "en": "I WAS A FAITHFUL 👻",
-       "te": "Nenu Faithful ra 👻",
-       "sfx": [
-        "ghost"
-       ],
-       "at": 45
-      },
-      {
        "type": "counter",
-       "en": "'TOO MANY ALLIANCES' x2",
-       "te": "'TOO MANY ALLIANCES' x2",
+       "en": "AI HALLUCINATION x1: 'FOR DAYS' ON DAY 1",
+       "te": "AI HALLUCINATION x1: 'Konni rojulu' — idi Day 1",
        "sfx": [
-        "tick"
+        "buzzer"
        ],
-       "at": 150
+       "at": 40
       },
       {
        "type": "punch",
@@ -101,6 +73,15 @@
      "seq": 29,
      "memes": [
       {
+       "type": "counter",
+       "en": "AI HALLUCINATION x2: IT WAS VIKRAM",
+       "te": "AI HALLUCINATION x2: Annadi Vikram",
+       "sfx": [
+        "buzzer"
+       ],
+       "at": 30
+      },
+      {
        "type": "punch",
        "who": "ananya",
        "mood": "shock",
@@ -120,8 +101,8 @@
      ]
     },
     {
-     "seq": 31,
-     "think": true,
+     "seq": 30,
+     "sentences": 2,
      "memes": [
       {
        "type": "punch",
@@ -143,6 +124,21 @@
      ]
     },
     {
+     "seq": 31,
+     "sentences": 2,
+     "memes": [
+      {
+       "type": "counter",
+       "en": "AI HALLUCINATION x3: FIRST MURDER, 'ANOTHER ONE'",
+       "te": "AI HALLUCINATION x3: Modati murder ki 'inkokaru'",
+       "sfx": [
+        "buzzer"
+       ],
+       "at": 20
+      }
+     ]
+    },
+    {
      "seq": 35,
      "sentences": 1
     },
@@ -150,6 +146,15 @@
      "seq": 42,
      "sentences": 2,
      "memes": [
+      {
+       "type": "counter",
+       "en": "AI HALLUCINATION x4: TANVI SAID NOTHING",
+       "te": "AI HALLUCINATION x4: Tanvi em analedu",
+       "sfx": [
+        "buzzer"
+       ],
+       "at": 60
+      },
       {
        "type": "punch",
        "who": "meera",
@@ -175,8 +180,8 @@
      "memes": [
       {
        "type": "tag",
-       "en": "THE LAWYER SMELLS A RAT 🔍",
-       "te": "Lawyer babu ki doubt 🔍",
+       "en": "DANIEL SMELLS A RAT 🔍",
+       "te": "Daniel ki doubt 🔍",
        "sfx": [
         "ding"
        ],
@@ -196,15 +201,6 @@
         "shing"
        ],
        "at": 15
-      },
-      {
-       "type": "counter",
-       "en": "'TOO MANY ALLIANCES' x3",
-       "te": "'TOO MANY ALLIANCES' x3",
-       "sfx": [
-        "tick"
-       ],
-       "at": 120
       }
      ]
     },
@@ -216,6 +212,15 @@
      "seq": 38,
      "sentences": 1,
      "memes": [
+      {
+       "type": "counter",
+       "en": "AI HALLUCINATION x5: KABIR SAID NOTHING",
+       "te": "AI HALLUCINATION x5: Kabir em analedu",
+       "sfx": [
+        "buzzer"
+       ],
+       "at": 60
+      },
       {
        "type": "punch",
        "who": "tanvi",
@@ -240,13 +245,13 @@
      "memes": [
       {
        "type": "sides",
-       "frames": 96,
+       "frames": 105,
        "en": [
-        "WHO SUSPECTS WHOM, AFTER DAY 1",
+        "THEIR SECRET PLANS: WHO SUSPECTS WHOM",
         "TANVI IS A FAITHFUL. VIKRAM IS A TRAITOR."
        ],
        "te": [
-        "Day 1 tarvata evariki evari meeda doubt",
+        "Secret plans: evariki evari meeda doubt",
         "Tanvi Faithful. Vikram Traitor."
        ],
        "sides": [
@@ -271,8 +276,51 @@
         }
        ],
        "sfx": [
-        "drumroll"
+        "drumroll",
+        "dhin"
        ]
+      }
+     ]
+    }
+   ],
+   "cold_open": [
+    {
+     "card": "meme",
+     "memes": [
+      {
+       "type": "punch",
+       "frames": 60,
+       "who": "vikram",
+       "mood": "smirk",
+       "prop": "sunglasses",
+       "en": [
+        "HE MURDERED ARJUN LAST NIGHT",
+        "WATCH WHAT HE SAYS AT BREAKFAST 👀"
+       ],
+       "te": [
+        "Ninna raatri Arjun ni champadu",
+        "Breakfast lo emantado vinandi 👀"
+       ],
+       "sfx": [
+        "boom"
+       ]
+      }
+     ]
+    },
+    {
+     "seq": 27,
+     "from": 2,
+     "sentences": 2,
+     "memes": [
+      {
+       "type": "ghost",
+       "who": "arjun",
+       "en": "I WAS A FAITHFUL 👻",
+       "te": "Nenu Faithful ra 👻",
+       "sfx": [
+        "ghost"
+       ],
+       "at": 40
       }
      ]
     }

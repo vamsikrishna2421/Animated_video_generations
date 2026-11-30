@@ -44,9 +44,11 @@ def bed(kind, d, rng):
     if kind == "villain":
         t = np.arange(len(out)) / SR
         out += 0.05 * np.sin(2 * np.pi * 55 * t) * (0.8 + 0.2 * np.sin(2 * np.pi * t / 4))
-        notes = [45, 48, 52, 51]
+        notes = [57, 60, 64, 63]   # an octave up from the first cut: phone speakers can play it
         for i, k in enumerate(np.arange(0, d, 0.8)):
-            place(out, pluck(hz(notes[i % 4]), 0.7, 0.6) * 0.28, k)
+            place(out, pluck(hz(notes[i % 4]), 0.7, 0.8) * 0.22, k)
+            place(out, pluck(hz(notes[i % 4] - 12), 0.7, 0.6) * 0.18, k)
+        place(out, pad([57, 60, 63], d, 900, 0.03), 0)
     elif kind == "sneaky":   # tiptoe: low-high staccato plucks, C minor pentatonic, 120 bpm
         seq = [48, 60, 51, 63, 53, 65, 55, 63]
         for i, k in enumerate(np.arange(0, d, 0.25)):

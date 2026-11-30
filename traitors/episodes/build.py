@@ -33,7 +33,7 @@ def kokoro():
 
 SAY_AS = {"Naidu": "Nye-doo", "Nuzvid": "Noo-zee-veed", "Iyer": "Eye-yer", "Sethi": "Saythee", "Mirza": "Meer-za",
           "Siddiqui": "Siddeekee", "Arjun": "Ar-joon", "Raghav": "Raa-guv", "Kabir": "Kuh-beer", "Ananya": "Ah-nun-ya",
-          "Devi": "Day-vee", "Ms.": "Miz", "Mrs.": "Missus"}   # the voice only (render review: "Nidu", "Sethai")
+          "Devi": "Day-vee", "Ms.": "Miz", "Mrs.": "Missus", "Tanvi": "Tun-vee", "Desai": "Day-sigh"}   # the voice only (render review: "Nidu", "Sethai")
 
 
 def speakable(text):

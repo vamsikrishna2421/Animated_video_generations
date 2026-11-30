@@ -19,10 +19,10 @@ from score2 import make_score2  # noqa: E402
 
 ROOT, FPS, LEAD, TAIL, HUSH = B.ROOT, B.FPS, B.LEAD, B.TAIL, B.HUSH
 HOST = B.HOST_VOICE
-BEAT = 44   # frames of a meme beat
+BEAT = 66   # frames of a meme beat (render review: long enough to read both lines)
 BED = {"tower": "villain", "plot": "villain", "chat": "sneaky", "room": "bouncy", "plan": "secret", "think": "secret",
        "rt": "tense", "vote": "drum", "count": "drum", "diary": "soft", "banish": "drama", "reveal": "drama",
-       "title": "tense", "rules": "tense", "end": "rise", "result": "rise", "meme": None, "hush": None, "host": "sad"}
+       "title": "tense", "rules": "tense", "end": "rise", "result": "rise", "meme": "bouncy", "hush": None, "host": "sad"}
 BEATS = ("punch", "split", "crickets", "elevate", "score", "sides")
 
 
@@ -31,12 +31,12 @@ def inner(path):
     out = path.with_name(path.stem + "_in.wav")
     if not out.exists():
         x, sr = sf.read(path)
-        y = sosfilt(butter(2, [260, 3400], btype="band", fs=sr, output="sos"), x)
+        y = sosfilt(butter(2, [200, 5200], btype="band", fs=sr, output="sos"), x)
         e = np.zeros_like(y)
-        for d, g in ((0.08, 0.32), (0.16, 0.16)):
+        for d, g in ((0.07, 0.22), (0.14, 0.1)):
             k = int(d * sr)
             e[k:] += y[:-k] * g
-        sf.write(out, (y + e) * 0.9, sr)
+        sf.write(out, np.clip((y + e) * 1.15, -0.99, 0.99), sr)
     a, sr = sf.read(out)
     return out, len(a) / sr
 
@@ -133,11 +133,14 @@ def main():
         # the cold open: the premise, then the short rules with the cap legend
         first_seq = min(it["seq"] for it in ep["items"] if "seq" in it)
         gone = [x for x in cast if x not in alive_at[first_seq]]
-        add("title", ep["premise"], HOST, frames_min=75, title=ep["title"], mark=True, dead=gone, te_host=ep.get("premise_te"))
-        add("rules", "Black cap means Traitor. Every player is a free AI model.", HOST, frames_min=60, n=n,
-            rows=[["CAP", "Black cap = Traitor. Only you can see it.", "#fca5a5"], ["AI", "Every player is a free AI model.", "#93c5fd"]],
-            te_host="నల్ల టోపీ అంటే ట్రెయిటర్. ప్రతి ప్లేయర్ ఒక ఫ్రీ కంప్యూటర్ మోడల్.")
-        sfx.append((0.0, "dhin", 0.9))
+        items = [dict(x, _cold=True) for x in ep.get("cold_open", [])] + [{"_title": True}] + ep["items"]
+
+        def add_title():
+            add("title", ep["premise"], HOST, frames_min=75, title=ep["title"], mark=True, dead=gone, te_host=ep.get("premise_te"))
+            add("rules", "Black cap means Traitor. Everyone else is a Faithful. Every player is a free AI model.", HOST, frames_min=60, n=n,
+                rows=[["CAP", "Black cap = Traitor. Everyone else: Faithful.", "#fca5a5"], ["AI", "Every player is a free AI model.", "#93c5fd"]],
+                te_host="నల్ల టోపీ అంటే ట్రెయిటర్. మిగతా వాళ్ళు ఫెయిత్‌ఫుల్స్. ప్రతి ప్లేయర్ ఒక ఫ్రీ కంప్యూటర్ మోడల్.")
+            sfx.append((segs[-2]["from"] / FPS, "dhin", 0.9))
         tally = {}
 
         def count(title="THE COUNT"):
@@ -151,7 +154,10 @@ def main():
             add("count", ". ".join(parts) + ".", HOST, title=title, tally=dict(tally), present=[k for k, _ in top], frames_min=60, mark=True,
                 te_host=B.te_count([(cast[k].get("name_te", cast[k]["name"]).split(" ")[0], v) for k, v in top]))
 
-        for it in ep["items"]:
+        for it in items:
+            if it.get("_title"):
+                add_title()
+                continue
             if te and it.get("seq") in ep.get("te_skip", []):
                 continue
             if it.get("card") == "meme":   # a meme beat on its own, not tied to a line

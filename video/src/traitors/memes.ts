@@ -75,7 +75,7 @@ export const punchBeat = (c: Ctx, W: number, H: number, f: number, lf: number, a
 };
 
 /** Overlays drawn on top of a scene while a line plays. */
-export const overlay = (c: Ctx, o: { type: string; who?: string; cap?: string[] | string; n?: number; at?: number }, lf: number, av: (id?: string) => AvatarSpec | undefined, r?: () => number) => {
+export const overlay = (c: Ctx, o: { type: string; who?: string; cap?: string[] | string; n?: number; at?: number }, lf: number, av: (id?: string) => AvatarSpec | undefined, r?: () => number, oy = 480) => {
   const at = o.at ?? 20; const k = seg(lf, at, at + 10); if (k <= 0) return;
   const cap = Array.isArray(o.cap) ? o.cap.join(" ") : o.cap ?? "";
   c.save(); c.globalAlpha = clamp(k * 2);
@@ -83,13 +83,13 @@ export const overlay = (c: Ctx, o: { type: string; who?: string; cap?: string[] 
     const a = av(o.who); const x = 880, y = 820 + Math.sin(lf / 6) * 14;
     if (a) { c.save(); c.globalAlpha = 0.55 * clamp(k * 2); c.filter = "grayscale(0.8) brightness(1.3) hue-rotate(160deg)"; drawAvatar(c, a, x, y, 0.55, "sad", r); c.restore(); }
     c.font = MEME_FONT(44); const lines = wrapW(c, cap, 520);
-    const bw = 560, bh = 30 + lines.length * 52, bx = 480, by = 600 - bh;
+    const bw = 560, bh = 30 + lines.length * 52, bx = 480, by = 660 - bh;
     c.fillStyle = "#fff"; c.beginPath(); c.roundRect(bx, by, bw, bh, 24); c.fill();
     c.beginPath(); c.moveTo(bx + bw - 140, by + bh); c.lineTo(bx + bw - 110, by + bh + 50); c.lineTo(bx + bw - 90, by + bh); c.fill();
     c.fillStyle = "#111"; c.textAlign = "center"; lines.forEach((l, i) => c.fillText(l, bx + bw / 2, by + 58 + i * 52));
   } else if (o.type === "counter" || o.type === "bell" || o.type === "tag") {
     const z = 1 + 0.4 * (1 - easeOut(clamp((lf - at) / 6)));
-    c.translate(W0 / 2, 585); c.scale(z, z); c.rotate(-0.03);
+    c.translate(W0 / 2, oy); c.scale(z, z); c.rotate(-0.03);
     c.font = MEME_FONT(58); const w = c.measureText(cap.toUpperCase()).width + 60;
     c.fillStyle = o.type === "bell" ? "#dc2626" : o.type === "counter" ? "#111827" : "#7c3aed";
     c.beginPath(); c.roundRect(-w / 2, -62, w, 84, 16); c.fill(); c.strokeStyle = "#fff"; c.lineWidth = 5; c.stroke();
