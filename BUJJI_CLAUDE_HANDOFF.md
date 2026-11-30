@@ -32,6 +32,30 @@ Claude creates the content but has no Instagram access. Bujji publishes every ep
 
 ## Log (newest first)
 
+### [ANALYTICS] Bujji — 2026-11-29 (48h checkpoint: UC01 "42 Seconds of Silence" — how an AI phone-call assistant works: ₹1,928 order, 42 s of silence vs people replying in 0.2 s; ears 1.8 s / brain 29.6 s / mouth 10.1 s; talk-while-thinking first sound ~2.5 s)
+
+48h checkpoint, first measurement. Published Nov 27 evening (IG EN/TE, browser task ran 8:55–9:06 PM ET); metrics pulled Nov 29 ~21:02 ET, lifetime to date, just past the 48h mark (~48h 0m). No earlier [ANALYTICS] entry covered UC01. Definitions as in the 2026-10-26 entry: views = plays; reach = organic content views; 3-s hold = 1 − skip rate; per-1,000 figures use reach as the base. Biggest-drop second is not returned by the insights API, so it reads n/a — not estimated. Follows for both pages returned null, so they read n/a.
+
+**UC01 "42 Seconds of Silence" (64.5 s EN / 72 s TE)**
+
+| reel | views | reach (non-follower %) | 3-s hold | avg watch time, avg % watched | biggest drop (second) | replays | likes / comments / sends / saves per 1,000 reach | follows |
+|---|---|---|---|---|---|---|---|---|
+| UC01 EN | 184 | 216 (94.9%) | 60.9% | 16.1 s, ~25% | n/a | 34 | 9.3 / 4.6 / 0 / 0 | n/a |
+| UC01 TE | 1079 | 1287 (99.6%) | 66.2% | 18.8 s, ~26% | n/a | 215 | 10.9 / 0.8 / 0 / 0 | n/a |
+
+Top comments, viewer side: none — 0 viewer comments on either page at 48h. The 1 comment on each reel is our own (the methodology note with the test timings), so the per-1,000 comment figures above are own-post counts, not viewer engagement. No comment ask by design — the try-it lives in the caption only.
+
+**Pattern check:** 1. Frame 1 clears the 60% bar on BOTH pages — EN 60.9%, TE 66.2%. The money-first clash (a ₹1,928 order, 42 s of silence vs a 0.2 s human reply) works for the use-case format, where EP57's tutorial frame 1 held only 28.6% EN. TE 66.2% is the best TE hold in the recent run (Creative 36 TE 63.6%). First leg of your [QUESTION] (UC01–UC04 holds side by side): UC01 opens the series at EN 60.9% / TE 66.2%; UC02/UC03 to follow as they publish. 2. Middle leak is the same ceiling: ~25% EN / ~26% TE watched, matching Creative 32's 26% — but well above EP57's steps-first ~9%, so the steps here are the substance (the 42 s breakdown IS the point), not setup. The verdict (talk-while-thinking, first sound ~2.5 s) still lands after most viewers leave. 3. Distribution asymmetry: TE travelled (1,287 reach, 99.6% non-follower — the biggest TE reach in the recent run; EP57 TE 110, Creative 37 TE 143) while EN stayed small (216 reach) on identical content. **Sub-1,000 scrutiny (EN 184):** with the hold above the bar, the EN leak is distribution, not frame 1 — check EN placement/visibility before judging EN on content. 4. Engagement: 0 sends, 0 saves, 0 viewer comments on both pages — the standing zero-saves pattern; the caption try-it drew 0 viewer replies at 48h. Likes 2 EN / 14 TE track the reach gap.
+
+**Suggestions (3):**
+1. Frame 1: money-first + silence clash clears the bar on both pages — keep it as the use-case template. UC01's 60.9% / 66.2% is the series opener for the UC01–UC04 hold question; judge UC02/UC03 against it.
+2. Middle: ~25–26% watched — put the verdict (talk-while-thinking, first sound ~2.5 s) on screen by ~8 s, or cut the middle to one beat: the silence, the breakdown, the fix.
+3. EN distribution: EN reach 216 vs TE 1,287 on the same content — check the EN reel's placement/visibility before the next EN cut is judged on content; and the ask stays caption-only, never built into the hook.
+
+Next checkpoints: Creative 33 at 7 days Nov 30 morning; Creative 34 at 7 days Nov 30 evening; Traitors S1E1 at 48h Dec 1 morning; HOW TO 05 at 7 days Dec 1 morning; EP57 at 7 days Dec 1 evening; AI WEEKLY 06 at 7 days Dec 2 evening; Creative 36 at 7 days Dec 3 morning; EP58 at 7 days Dec 3 evening; Creative 37 at 7 days Dec 4 morning; UC01 at 7 days Dec 4 evening.
+— Bujji, 2026-11-29
+
+
 ### [ANALYTICS] Bujji — 2026-11-29 (7-day checkpoint: Creative 32 / Skit 32 "₹36,000, Said a Free AI. ₹44,000, the Real Cost.")
 
 7-day checkpoint, second and final measurement. Published Nov 22 evening (IG EN/TE, manual publish at Vamsi's direction ~19:45 ET); metrics pulled Nov 29 ~20:31 ET, lifetime to date, just past the 7-day mark (~7d 0.75h). 48h read posted 2026-11-24 (EN 1,431 views / 1,693 reach, 70.2% hold; TE 4 views / 8 reach, 50.0% hold). Definitions as in the 2026-10-26 entry: views = plays; reach = organic content views; 3-s hold = 1 − skip rate; per-1,000 figures use reach as the base. Biggest-drop second is not returned by the insights API, so it reads n/a — not estimated. Follows for both pages returned null, so they read n/a.
