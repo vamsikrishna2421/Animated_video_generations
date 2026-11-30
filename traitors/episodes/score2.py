@@ -76,15 +76,20 @@ def bed(kind, d, rng):
             t = np.arange(int(0.3 * SR)) / SR
             place(out, np.sin(2 * np.pi * (50 + 30 * np.exp(-t * 25)) * t) * np.exp(-t * 12) * 0.25, k)
         place(out, pad([45, 46, 52], d, 700, 0.03), 0)
-    elif kind == "drum":
+    elif kind == "drum":   # the vote: toms that build, a snare on the off-beat, a low pad under it (render review: endings sagged)
         for i, k in enumerate(np.arange(0, d, 0.45)):
             t = np.arange(int(0.25 * SR)) / SR
             f = 95 if i % 2 == 0 else 120
-            place(out, np.sin(2 * np.pi * f * t) * np.exp(-t * 14) * 0.25, k)
+            grow = 0.6 + 0.6 * min(1.0, k / max(d, 1e-3))
+            place(out, np.sin(2 * np.pi * f * t) * np.exp(-t * 14) * 0.45 * grow, k)
+            if i % 2 == 1:
+                L = int(0.12 * SR)
+                place(out, rng.standard_normal(L) * np.exp(-np.arange(L) / SR * 35) * 0.12 * grow, k)
+        place(out, pad([45, 52, 57], d, 800, 0.05), 0)
     elif kind == "sad":
         place(out, pad([57, 60, 64], d, 1400, 0.06), 0)
     elif kind == "drama":
-        place(out, pad([45, 48, 52, 57], d, 900, 0.07), 0)
+        place(out, pad([45, 48, 52, 57], d, 1200, 0.1), 0)
         t = np.arange(int(1.2 * SR)) / SR
         place(out, np.sin(2 * np.pi * (60 + 40 * np.exp(-t * 10)) * t) * np.exp(-t * 3) * 0.4, 0)
     elif kind == "soft":
