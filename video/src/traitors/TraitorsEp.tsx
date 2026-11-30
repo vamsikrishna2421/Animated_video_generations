@@ -251,7 +251,8 @@ export const TraitorsEp: React.FC<{ tl: EpTL }> = ({ tl }) => {
             (s.sides ?? []).forEach((g, i) => { const y = 440 + i * 400; const k = seg(lf, 6 + i * 14, 18 + i * 14); if (k <= 0) return;
               c.save(); c.globalAlpha = clamp(k * 2); c.fillStyle = "rgba(30,41,59,0.95)"; rr(c, 50, y, W - 100, 360, 24); c.fill(); c.strokeStyle = g.col ?? "#facc15"; c.lineWidth = 6; rr(c, 50, y, W - 100, 360, 24); c.stroke();
               c.font = MEME_FONT(60); c.fillStyle = g.col ?? "#facc15"; c.fillText(g.label.toUpperCase(), 90, y + 80);
-              g.who.forEach((id, j) => { const q = P(id); if (!q) return; const x = 160 + j * 220; drawAvatar(c, AV(q, false), x, y + 190, 0.42, "neutral", r); });
+              const many = g.who.length > 4, sp2 = many ? 118 : 220, zz = many ? 0.27 : 0.42;
+              g.who.forEach((id, j) => { const q = P(id); if (!q) return; const x = (many ? 115 : 160) + j * sp2; drawAvatar(c, AV(q, false), x, y + 190, zz, "neutral", r); });
               c.restore(); });
             if (s.cap && s.cap[1]) memeText(c, s.cap[1], 1330, 70, 980);
           } else if (s.meme === "score") {
@@ -416,7 +417,8 @@ export const TraitorsEp: React.FC<{ tl: EpTL }> = ({ tl }) => {
           c.font = SANS(34, 700); c.fillStyle = "#cbd5e1"; wrap(c, s.sub ?? "", 940).forEach((t, q) => c.fillText(t, W / 2, 700 + tl3.length * 80 + 90 + q * 46)); c.textAlign = "left";
         }
         const oy = s.kind === "rt" && (s.accuse || s.tag) ? 570 : 480;   // overlays keep clear of the accuse chip
-        (s.over ?? []).forEach((o) => overlay(c, o, lf, (id?: string) => { const q = P(id); return q ? AV(q, false) : undefined; }, r, oy));
+        let lane = 0;   // badges stack downwards; the ghost has its own place
+        (s.over ?? []).forEach((o) => { const y = o.type === "ghost" ? oy : oy + 100 * lane; if (o.type !== "ghost") lane++; overlay(c, o, lf, (id?: string) => { const q = P(id); return q ? AV(q, false) : undefined; }, r, y); });
         // the series bug
         c.font = SANS(28, 900); c.fillStyle = "rgba(255,255,255,0.85)"; c.fillText(`AI TRAITORS · EP ${tl.episode}`, 40, 250);
       }} />

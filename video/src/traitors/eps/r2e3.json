@@ -1,0 +1,1265 @@
+{
+ "id": "r2e3",
+ "episode": 3,
+ "lang": "en",
+ "totalFrames": 5011,
+ "music": "traitors/r2e3/score.wav",
+ "cast": [
+  {
+   "id": "meera",
+   "name": "Meera Iyer",
+   "age": 34,
+   "gender": "woman",
+   "model": "Qwen 2.5 7B",
+   "maker": "Alibaba",
+   "archetype": "the paranoid detective",
+   "traits": {
+    "cunning": 6,
+    "trust": 2,
+    "aggression": 5,
+    "observation": 9,
+    "persuasion": 6,
+    "emotion": 3,
+    "lying": 4
+   },
+   "avatar": {
+    "skin": "#9c6a45",
+    "hair": "braid",
+    "hair_color": "#140e0a",
+    "signature": "#0d9488",
+    "accessory": "round_glasses"
+   },
+   "traitor": false
+  },
+  {
+   "id": "arjun",
+   "name": "Arjun Rao",
+   "age": 27,
+   "gender": "man",
+   "model": "Llama 3.1 8B",
+   "maker": "Meta",
+   "archetype": "the smooth talker",
+   "traits": {
+    "cunning": 8,
+    "trust": 4,
+    "aggression": 3,
+    "observation": 6,
+    "persuasion": 9,
+    "emotion": 4,
+    "lying": 9
+   },
+   "avatar": {
+    "skin": "#a26d47",
+    "hair": "side_part",
+    "hair_color": "#0b0807",
+    "signature": "#1e3a8a",
+    "accessory": "wristwatch"
+   },
+   "traitor": false
+  },
+  {
+   "id": "lakshmi",
+   "name": "Lakshmi Devi",
+   "age": 58,
+   "gender": "woman",
+   "model": "Gemma 3 4B",
+   "maker": "Google",
+   "archetype": "the over-trusting empath",
+   "traits": {
+    "cunning": 2,
+    "trust": 9,
+    "aggression": 1,
+    "observation": 4,
+    "persuasion": 5,
+    "emotion": 9,
+    "lying": 2
+   },
+   "avatar": {
+    "skin": "#8d5a3b",
+    "hair": "grey_bun",
+    "hair_color": "#9ca3af",
+    "signature": "#f59e0b",
+    "accessory": "jasmine_flowers"
+   },
+   "traitor": false
+  },
+  {
+   "id": "vikram",
+   "name": "Vikram Singh",
+   "age": 41,
+   "gender": "man",
+   "model": "Mistral 7B",
+   "maker": "Mistral AI",
+   "archetype": "the loud accuser",
+   "traits": {
+    "cunning": 4,
+    "trust": 3,
+    "aggression": 9,
+    "observation": 5,
+    "persuasion": 6,
+    "emotion": 7,
+    "lying": 3
+   },
+   "avatar": {
+    "skin": "#b07a52",
+    "hair": "buzz_moustache",
+    "hair_color": "#1c1410",
+    "signature": "#dc2626",
+    "accessory": "gold_chain"
+   },
+   "traitor": true
+  },
+  {
+   "id": "ananya",
+   "name": "Ananya Sharma",
+   "age": 22,
+   "gender": "woman",
+   "model": "Phi-4 mini",
+   "maker": "Microsoft",
+   "archetype": "the quiet observer",
+   "traits": {
+    "cunning": 5,
+    "trust": 5,
+    "aggression": 1,
+    "observation": 8,
+    "persuasion": 3,
+    "emotion": 4,
+    "lying": 3
+   },
+   "avatar": {
+    "skin": "#c08a5f",
+    "hair": "bob",
+    "hair_color": "#1a1210",
+    "signature": "#8b5cf6",
+    "accessory": "headphones"
+   },
+   "traitor": false
+  },
+  {
+   "id": "kabir",
+   "name": "Kabir Sethi",
+   "age": 30,
+   "gender": "man",
+   "model": "Granite 3.3 2B",
+   "maker": "IBM",
+   "archetype": "the joker",
+   "traits": {
+    "cunning": 4,
+    "trust": 7,
+    "aggression": 2,
+    "observation": 3,
+    "persuasion": 7,
+    "emotion": 6,
+    "lying": 6
+   },
+   "avatar": {
+    "skin": "#a8724a",
+    "hair": "curly",
+    "hair_color": "#120c08",
+    "signature": "#eab308",
+    "accessory": "beanie"
+   },
+   "traitor": false
+  },
+  {
+   "id": "farah",
+   "name": "Farah Siddiqui",
+   "age": 45,
+   "gender": "woman",
+   "model": "Llama 3.1 8B",
+   "maker": "Meta",
+   "archetype": "the strategist",
+   "traits": {
+    "cunning": 9,
+    "trust": 3,
+    "aggression": 4,
+    "observation": 7,
+    "persuasion": 7,
+    "emotion": 2,
+    "lying": 6
+   },
+   "avatar": {
+    "skin": "#b98257",
+    "hair": "wavy_grey_streak",
+    "hair_color": "#2a1d16",
+    "signature": "#64748b",
+    "accessory": "chess_brooch"
+   },
+   "traitor": false
+  },
+  {
+   "id": "raghav",
+   "name": "Raghav Menon",
+   "age": 63,
+   "gender": "man",
+   "model": "Qwen 2.5 7B",
+   "maker": "Alibaba",
+   "archetype": "the grumpy veteran",
+   "traits": {
+    "cunning": 5,
+    "trust": 2,
+    "aggression": 6,
+    "observation": 6,
+    "persuasion": 4,
+    "emotion": 5,
+    "lying": 2
+   },
+   "avatar": {
+    "skin": "#7c4a2d",
+    "hair": "bald_white_beard",
+    "hair_color": "#e5e7eb",
+    "signature": "#4d7c0f",
+    "accessory": "flat_cap"
+   },
+   "traitor": true
+  },
+  {
+   "id": "tanvi",
+   "name": "Tanvi Desai",
+   "age": 29,
+   "gender": "woman",
+   "model": "Mistral 7B",
+   "maker": "Mistral AI",
+   "archetype": "the people-pleaser",
+   "traits": {
+    "cunning": 3,
+    "trust": 7,
+    "aggression": 2,
+    "observation": 4,
+    "persuasion": 5,
+    "emotion": 8,
+    "lying": 5
+   },
+   "avatar": {
+    "skin": "#c9956b",
+    "hair": "high_ponytail",
+    "hair_color": "#1f140e",
+    "signature": "#ec4899",
+    "accessory": "hoop_earrings"
+   },
+   "traitor": false
+  },
+  {
+   "id": "daniel",
+   "name": "Daniel D'Souza",
+   "age": 37,
+   "gender": "man",
+   "model": "Gemma 3 4B",
+   "maker": "Google",
+   "archetype": "the rule lawyer",
+   "traits": {
+    "cunning": 6,
+    "trust": 4,
+    "aggression": 5,
+    "observation": 7,
+    "persuasion": 6,
+    "emotion": 3,
+    "lying": 3
+   },
+   "avatar": {
+    "skin": "#9a6440",
+    "hair": "short_stubble",
+    "hair_color": "#17100b",
+    "signature": "#7f1d1d",
+    "accessory": "tie"
+   },
+   "traitor": false
+  },
+  {
+   "id": "zoya",
+   "name": "Zoya Mirza",
+   "age": 25,
+   "gender": "woman",
+   "model": "Granite 3.3 2B",
+   "maker": "IBM",
+   "archetype": "the influencer",
+   "traits": {
+    "cunning": 6,
+    "trust": 5,
+    "aggression": 4,
+    "observation": 3,
+    "persuasion": 8,
+    "emotion": 7,
+    "lying": 7
+   },
+   "avatar": {
+    "skin": "#b37a50",
+    "hair": "long_wavy_tips",
+    "hair_color": "#2b1a12",
+    "signature": "#06b6d4",
+    "accessory": "sunglasses_on_head"
+   },
+   "traitor": true
+  },
+  {
+   "id": "bhaskar",
+   "name": "Bhaskar Naidu",
+   "age": 50,
+   "gender": "man",
+   "model": "Phi-4 mini",
+   "maker": "Microsoft",
+   "archetype": "the steady farmer",
+   "traits": {
+    "cunning": 3,
+    "trust": 6,
+    "aggression": 2,
+    "observation": 5,
+    "persuasion": 3,
+    "emotion": 4,
+    "lying": 1
+   },
+   "avatar": {
+    "skin": "#6f4528",
+    "hair": "short_moustache",
+    "hair_color": "#262626",
+    "signature": "#15803d",
+    "accessory": "shoulder_towel"
+   },
+   "traitor": false
+  }
+ ],
+ "segs": [
+  {
+   "kind": "rt",
+   "from": 0,
+   "who": "zoya",
+   "present": [
+    "meera",
+    "lakshmi",
+    "vikram",
+    "ananya",
+    "kabir",
+    "farah",
+    "raghav",
+    "tanvi",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 1,
+   "mark": true,
+   "accuse": "tanvi",
+   "tag": null,
+   "sub": "… Let's ensure we're not misdirecting suspicion onto innocent individuals.",
+   "note": null,
+   "audio": "traitors/r2e3/7094e1dee497.wav",
+   "sayFrom": 6,
+   "sayFrames": 134,
+   "frames": 150,
+   "text": "… Let's ensure we're not misdirecting suspicion onto innocent individuals."
+  },
+  {
+   "kind": "meme",
+   "from": 150,
+   "meme": "punch",
+   "who": "zoya",
+   "mood": "smirk",
+   "prop": "sunglasses",
+   "cap": [
+    "SAYS THE TRAITOR",
+    "WHO PLANNED THE FRAME 💀"
+   ],
+   "quotes": null,
+   "tally": null,
+   "sides": null,
+   "mark": true,
+   "frames": 66,
+   "text": null
+  },
+  {
+   "kind": "title",
+   "from": 216,
+   "title": "EPISODE 3 · THE PILE-ON",
+   "mark": true,
+   "dead": [
+    "arjun"
+   ],
+   "audio": "traitors/r2e3/999583be7164.wav",
+   "sayFrom": 6,
+   "sayFrames": 163,
+   "frames": 179,
+   "text": "Eight players point at one woman. She's innocent. Three of them are the Traitors."
+  },
+  {
+   "kind": "rules",
+   "from": 395,
+   "n": 3,
+   "rows": [
+    [
+     "CAP",
+     "Black cap = Traitor. Everyone else: Faithful.",
+     "#fca5a5"
+    ],
+    [
+     "AI",
+     "Every player is a free AI model.",
+     "#93c5fd"
+    ]
+   ],
+   "audio": "traitors/r2e3/ea4b4768fae0.wav",
+   "sayFrom": 6,
+   "sayFrames": 188,
+   "frames": 204,
+   "text": "Black cap means Traitor. Everyone else is a Faithful. Every player is a free AI model."
+  },
+  {
+   "kind": "think",
+   "from": 599,
+   "who": "tanvi",
+   "mark": true,
+   "sub": "(day 1, response to Farah) confirm suspicions about Kabir, plant seeds of doubt about him, and ask Farah to share her thoughts or concerns with me …",
+   "audio": "traitors/r2e3/7825ba4dfc87_in.wav",
+   "sayFrom": 6,
+   "sayFrames": 280,
+   "frames": 296,
+   "text": "(day 1, response to Farah) confirm suspicions about Kabir, plant seeds of doubt about him, and ask Farah to share her thoughts or concerns with me …"
+  },
+  {
+   "kind": "chat",
+   "from": 895,
+   "who": "tanvi",
+   "to": "farah",
+   "n": 1,
+   "mark": true,
+   "sub": "… I've noticed some odd behavior from Kabir as well, like when he brought up Arjun's suspicious activity right away. It seemed a bit too convenient, don't you think? …",
+   "note": null,
+   "audio": "traitors/r2e3/4d3e944a5028.wav",
+   "sayFrom": 6,
+   "sayFrames": 291,
+   "frames": 307,
+   "text": "… I've noticed some odd behavior from Kabir as well, like when he brought up Arjun's suspicious activity right away. It seemed a bit too convenient, don't you think? …",
+   "over": [
+    {
+     "type": "counter",
+     "who": null,
+     "cap": "AI HALLUCINATION x6: IT WAS VIKRAM. AGAIN.",
+     "n": null,
+     "at": 40
+    }
+   ]
+  },
+  {
+   "kind": "meme",
+   "from": 1202,
+   "meme": "punch",
+   "who": "tanvi",
+   "mood": "smirk",
+   "prop": "question",
+   "cap": [
+    "THE INNOCENT ONE",
+    "IS SCHEMING TOO 😅"
+   ],
+   "quotes": null,
+   "tally": null,
+   "sides": null,
+   "mark": true,
+   "frames": 66,
+   "text": null
+  },
+  {
+   "kind": "rt",
+   "from": 1268,
+   "who": "lakshmi",
+   "present": [
+    "meera",
+    "lakshmi",
+    "vikram",
+    "ananya",
+    "kabir",
+    "farah",
+    "raghav",
+    "tanvi",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 1,
+   "mark": true,
+   "accuse": "vikram",
+   "tag": null,
+   "sub": "… I’ve been watching Vikram, and he seems… very interested in everyone’s opinions. …",
+   "note": null,
+   "audio": "traitors/r2e3/fd47806604af.wav",
+   "sayFrom": 6,
+   "sayFrames": 146,
+   "frames": 162,
+   "text": "… I’ve been watching Vikram, and he seems… very interested in everyone’s opinions. …",
+   "over": [
+    {
+     "type": "tag",
+     "who": null,
+     "cap": "SHE'S RIGHT ✅",
+     "n": null,
+     "at": 50
+    }
+   ]
+  },
+  {
+   "kind": "rt",
+   "from": 1430,
+   "who": "meera",
+   "present": [
+    "meera",
+    "lakshmi",
+    "vikram",
+    "ananya",
+    "kabir",
+    "farah",
+    "raghav",
+    "tanvi",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 1,
+   "mark": true,
+   "accuse": "tanvi",
+   "tag": null,
+   "sub": "Tanvi, I can't help but notice how quickly you jumped on the idea that Arjun was acting suspiciously. It seems like you might be trying to shift suspicion away from yourself. …",
+   "note": null,
+   "audio": "traitors/r2e3/643f5c1209aa.wav",
+   "sayFrom": 6,
+   "sayFrames": 322,
+   "frames": 338,
+   "text": "Tanvi, I can't help but notice how quickly you jumped on the idea that Arjun was acting suspiciously. It seems like you might be trying to shift suspicion away from yourself. …",
+   "over": [
+    {
+     "type": "counter",
+     "who": null,
+     "cap": "PILE-ON x1",
+     "n": null,
+     "at": 25
+    }
+   ]
+  },
+  {
+   "kind": "rt",
+   "from": 1768,
+   "who": "vikram",
+   "present": [
+    "meera",
+    "lakshmi",
+    "vikram",
+    "ananya",
+    "kabir",
+    "farah",
+    "raghav",
+    "tanvi",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 1,
+   "mark": true,
+   "accuse": "tanvi",
+   "tag": null,
+   "sub": "Look, I've been saying it since the start - Tanvi Desai is too eager to make alliances and keep secrets. I think she's hiding something. And let's not forget, she was the first one to point fingers at Arjun. …",
+   "note": null,
+   "audio": "traitors/r2e3/416fc4153d67.wav",
+   "sayFrom": 6,
+   "sayFrames": 353,
+   "frames": 369,
+   "text": "Look, I've been saying it since the start - Tanvi Desai is too eager to make alliances and keep secrets. I think she's hiding something. And let's not forget, she was the first one to point fingers at Arjun. …",
+   "over": [
+    {
+     "type": "counter",
+     "who": null,
+     "cap": "PILE-ON x2",
+     "n": null,
+     "at": 25
+    },
+    {
+     "type": "tag",
+     "who": null,
+     "cap": "LIE 🤥 IT WAS HIM",
+     "n": null,
+     "at": 150
+    }
+   ]
+  },
+  {
+   "kind": "rt",
+   "from": 2137,
+   "who": "raghav",
+   "present": [
+    "meera",
+    "lakshmi",
+    "vikram",
+    "ananya",
+    "kabir",
+    "farah",
+    "raghav",
+    "tanvi",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 1,
+   "mark": true,
+   "accuse": "tanvi",
+   "tag": null,
+   "sub": "Tanvi, you're acting too eager to point fingers at Arjun. But let's not forget, you were the first one to jump on his case. …",
+   "note": null,
+   "audio": "traitors/r2e3/8060cecf15c0.wav",
+   "sayFrom": 6,
+   "sayFrames": 230,
+   "frames": 246,
+   "text": "Tanvi, you're acting too eager to point fingers at Arjun. But let's not forget, you were the first one to jump on his case. …",
+   "over": [
+    {
+     "type": "counter",
+     "who": null,
+     "cap": "PILE-ON x3",
+     "n": null,
+     "at": 25
+    },
+    {
+     "type": "tag",
+     "who": null,
+     "cap": "SAME LIE 🤥",
+     "n": null,
+     "at": 110
+    }
+   ]
+  },
+  {
+   "kind": "meme",
+   "from": 2383,
+   "meme": "sides",
+   "who": null,
+   "mood": "shock",
+   "prop": null,
+   "cap": [
+    "THE ROUND TABLE: WHO ACCUSED WHOM",
+    "3 TRAITORS ARE IN THE TANVI ROW"
+   ],
+   "quotes": null,
+   "tally": null,
+   "sides": [
+    {
+     "label": "Accused Tanvi (8)",
+     "who": [
+      "meera",
+      "vikram",
+      "ananya",
+      "zoya",
+      "bhaskar",
+      "kabir",
+      "raghav",
+      "farah"
+     ],
+     "col": "#fca5a5"
+    },
+    {
+     "label": "Accused Vikram (2)",
+     "who": [
+      "lakshmi",
+      "daniel"
+     ],
+     "col": "#86efac"
+    }
+   ],
+   "mark": true,
+   "frames": 105,
+   "text": null
+  },
+  {
+   "kind": "rt",
+   "from": 2488,
+   "who": "tanvi",
+   "present": [
+    "meera",
+    "lakshmi",
+    "vikram",
+    "ananya",
+    "kabir",
+    "farah",
+    "raghav",
+    "tanvi",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 1,
+   "mark": true,
+   "accuse": null,
+   "tag": "DEFENDS",
+   "sub": "I understand everyone's concerns, but I assure you I'm here to play this game honestly. I've noticed Kabir's behavior as well, and I believe it's important we all remain vigilant. …",
+   "note": null,
+   "audio": "traitors/r2e3/0cc828dc76e5.wav",
+   "sayFrom": 6,
+   "sayFrames": 336,
+   "frames": 352,
+   "text": "I understand everyone's concerns, but I assure you I'm here to play this game honestly. I've noticed Kabir's behavior as well, and I believe it's important we all remain vigilant. …"
+  },
+  {
+   "kind": "rt",
+   "from": 2840,
+   "who": "meera",
+   "present": [
+    "meera",
+    "lakshmi",
+    "vikram",
+    "ananya",
+    "kabir",
+    "farah",
+    "raghav",
+    "tanvi",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 1,
+   "mark": true,
+   "accuse": null,
+   "tag": "HITS BACK",
+   "sub": "I understand, Tanvi, but let's not rush to conclusions. …",
+   "note": null,
+   "audio": "traitors/r2e3/8e9161b2d252.wav",
+   "sayFrom": 6,
+   "sayFrames": 125,
+   "frames": 141,
+   "text": "I understand, Tanvi, but let's not rush to conclusions. …"
+  },
+  {
+   "kind": "meme",
+   "from": 2981,
+   "meme": "split",
+   "who": null,
+   "mood": "shock",
+   "prop": null,
+   "cap": [
+    "SAME PERSON. SAME TABLE. 🔄"
+   ],
+   "quotes": [
+    {
+     "who": "meera",
+     "text": "Tanvi, I can't help but notice how quickly you jumped on the idea that Arjun was acting suspiciously.",
+     "label": "Meera, 2 minutes ago"
+    },
+    {
+     "who": "meera",
+     "text": "I understand, Tanvi, but let's not rush to conclusions.",
+     "label": "Meera, now"
+    }
+   ],
+   "tally": null,
+   "sides": null,
+   "mark": true,
+   "frames": 90,
+   "text": null
+  },
+  {
+   "kind": "rt",
+   "from": 3071,
+   "who": "vikram",
+   "present": [
+    "meera",
+    "lakshmi",
+    "vikram",
+    "ananya",
+    "kabir",
+    "farah",
+    "raghav",
+    "tanvi",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 1,
+   "mark": true,
+   "accuse": null,
+   "tag": "DEFENDS",
+   "sub": "Ladies and gentlemen, I appreciate the concerns about my actions. However, I've been watching Tanvi Desai closely and I believe her eagerness to accuse others without solid evidence is suspicious. …",
+   "note": null,
+   "audio": "traitors/r2e3/5c604616a883.wav",
+   "sayFrom": 6,
+   "sayFrames": 361,
+   "frames": 377,
+   "text": "Ladies and gentlemen, I appreciate the concerns about my actions. However, I've been watching Tanvi Desai closely and I believe her eagerness to accuse others without solid evidence is suspicious. …"
+  },
+  {
+   "kind": "meme",
+   "from": 3448,
+   "meme": "punch",
+   "who": "vikram",
+   "mood": "smirk",
+   "prop": "sunglasses",
+   "cap": [
+    "DEFENCE STRATEGY:",
+    "BLAME TANVI AGAIN 🔁"
+   ],
+   "quotes": null,
+   "tally": null,
+   "sides": null,
+   "mark": true,
+   "frames": 66,
+   "text": null
+  },
+  {
+   "kind": "vote",
+   "from": 3514,
+   "who": "kabir",
+   "vote": "tanvi",
+   "present": [
+    "meera",
+    "lakshmi",
+    "vikram",
+    "ananya",
+    "kabir",
+    "farah",
+    "raghav",
+    "tanvi",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 1,
+   "mark": true,
+   "note": null,
+   "reason": null,
+   "audio": "traitors/r2e3/7e1f4d8da7a8.wav",
+   "sayFrom": 6,
+   "sayFrames": 25,
+   "frames": 41,
+   "text": "Tanvi."
+  },
+  {
+   "kind": "vote",
+   "from": 3555,
+   "who": "daniel",
+   "vote": "tanvi",
+   "present": [
+    "meera",
+    "lakshmi",
+    "vikram",
+    "ananya",
+    "kabir",
+    "farah",
+    "raghav",
+    "tanvi",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 1,
+   "mark": true,
+   "note": null,
+   "reason": "Her eagerness to accuse others without any demonstrable evidence is frankly, unsettling. …",
+   "audio": "traitors/r2e3/6c4920ed9e95.wav",
+   "sayFrom": 6,
+   "sayFrames": 30,
+   "frames": 75,
+   "text": "Tanvi.",
+   "over": [
+    {
+     "type": "tag",
+     "who": null,
+     "cap": "SUSPECTED VIKRAM. VOTED TANVI 🤷",
+     "n": null,
+     "at": 10
+    }
+   ]
+  },
+  {
+   "kind": "vote",
+   "from": 3630,
+   "who": "zoya",
+   "vote": "tanvi",
+   "present": [
+    "meera",
+    "lakshmi",
+    "vikram",
+    "ananya",
+    "kabir",
+    "farah",
+    "raghav",
+    "tanvi",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 1,
+   "mark": true,
+   "note": null,
+   "reason": null,
+   "audio": "traitors/r2e3/60e1778e9d53.wav",
+   "sayFrom": 6,
+   "sayFrames": 36,
+   "frames": 52,
+   "text": "Tanvi."
+  },
+  {
+   "kind": "vote",
+   "from": 3682,
+   "who": "ananya",
+   "vote": "tanvi",
+   "present": [
+    "meera",
+    "lakshmi",
+    "vikram",
+    "ananya",
+    "kabir",
+    "farah",
+    "raghav",
+    "tanvi",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 1,
+   "mark": true,
+   "note": null,
+   "reason": null,
+   "audio": "traitors/r2e3/a1906f798b95.wav",
+   "sayFrom": 6,
+   "sayFrames": 34,
+   "frames": 50,
+   "text": "Tanvi."
+  },
+  {
+   "kind": "vote",
+   "from": 3732,
+   "who": "vikram",
+   "vote": "tanvi",
+   "present": [
+    "meera",
+    "lakshmi",
+    "vikram",
+    "ananya",
+    "kabir",
+    "farah",
+    "raghav",
+    "tanvi",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 1,
+   "mark": true,
+   "note": null,
+   "reason": null,
+   "audio": "traitors/r2e3/3c59a84f9988.wav",
+   "sayFrom": 6,
+   "sayFrames": 33,
+   "frames": 49,
+   "text": "Tanvi."
+  },
+  {
+   "kind": "vote",
+   "from": 3781,
+   "who": "lakshmi",
+   "vote": "tanvi",
+   "present": [
+    "meera",
+    "lakshmi",
+    "vikram",
+    "ananya",
+    "kabir",
+    "farah",
+    "raghav",
+    "tanvi",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 1,
+   "mark": true,
+   "note": null,
+   "reason": "She’s far too quick to accuse others. …",
+   "audio": "traitors/r2e3/c29501b7313d.wav",
+   "sayFrom": 6,
+   "sayFrames": 31,
+   "frames": 75,
+   "text": "Tanvi.",
+   "over": [
+    {
+     "type": "tag",
+     "who": null,
+     "cap": "ACCUSED VIKRAM. VOTED TANVI 🤷",
+     "n": null,
+     "at": 10
+    }
+   ]
+  },
+  {
+   "kind": "vote",
+   "from": 3856,
+   "who": "meera",
+   "vote": "tanvi",
+   "present": [
+    "meera",
+    "lakshmi",
+    "vikram",
+    "ananya",
+    "kabir",
+    "farah",
+    "raghav",
+    "tanvi",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 1,
+   "mark": true,
+   "note": null,
+   "reason": null,
+   "audio": "traitors/r2e3/3515da77e5f5.wav",
+   "sayFrom": 6,
+   "sayFrames": 34,
+   "frames": 50,
+   "text": "Tanvi."
+  },
+  {
+   "kind": "vote",
+   "from": 3906,
+   "who": "tanvi",
+   "vote": "zoya",
+   "present": [
+    "meera",
+    "lakshmi",
+    "vikram",
+    "ananya",
+    "kabir",
+    "farah",
+    "raghav",
+    "tanvi",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 1,
+   "mark": true,
+   "note": null,
+   "reason": "I believe her actions and words during the round table discussion were not consistent with the faithfulness required to win this game.",
+   "audio": "traitors/r2e3/edf8eeef3313.wav",
+   "sayFrom": 6,
+   "sayFrames": 20,
+   "frames": 75,
+   "text": "Zoya.",
+   "over": [
+    {
+     "type": "tag",
+     "who": null,
+     "cap": "SHE PICKED A REAL TRAITOR 😭",
+     "n": null,
+     "at": 10
+    }
+   ]
+  },
+  {
+   "kind": "vote",
+   "from": 3981,
+   "who": "raghav",
+   "vote": "tanvi",
+   "present": [
+    "meera",
+    "lakshmi",
+    "vikram",
+    "ananya",
+    "kabir",
+    "farah",
+    "raghav",
+    "tanvi",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 1,
+   "mark": true,
+   "note": null,
+   "reason": null,
+   "audio": "traitors/r2e3/6f7fefaaa75e.wav",
+   "sayFrom": 6,
+   "sayFrames": 33,
+   "frames": 49,
+   "text": "Tanvi."
+  },
+  {
+   "kind": "vote",
+   "from": 4030,
+   "who": "farah",
+   "vote": "lakshmi",
+   "present": [
+    "meera",
+    "lakshmi",
+    "vikram",
+    "ananya",
+    "kabir",
+    "farah",
+    "raghav",
+    "tanvi",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 1,
+   "mark": true,
+   "note": null,
+   "reason": null,
+   "audio": "traitors/r2e3/d31dff0b96ab.wav",
+   "sayFrom": 6,
+   "sayFrames": 41,
+   "frames": 57,
+   "text": "Lakshmi."
+  },
+  {
+   "kind": "vote",
+   "from": 4087,
+   "who": "bhaskar",
+   "vote": "tanvi",
+   "present": [
+    "meera",
+    "lakshmi",
+    "vikram",
+    "ananya",
+    "kabir",
+    "farah",
+    "raghav",
+    "tanvi",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 1,
+   "mark": true,
+   "note": null,
+   "reason": null,
+   "audio": "traitors/r2e3/40305dcbf654.wav",
+   "sayFrom": 6,
+   "sayFrames": 34,
+   "frames": 50,
+   "text": "Tanvi."
+  },
+  {
+   "kind": "count",
+   "from": 4137,
+   "title": "THE COUNT",
+   "tally": {
+    "tanvi": 9,
+    "zoya": 1,
+    "lakshmi": 1
+   },
+   "present": [
+    "tanvi",
+    "zoya",
+    "lakshmi"
+   ],
+   "mark": true,
+   "audio": "traitors/r2e3/38c3fd504f1f.wav",
+   "sayFrom": 6,
+   "sayFrames": 106,
+   "frames": 122,
+   "text": "Tanvi, 9. Zoya and Lakshmi, 1 each."
+  },
+  {
+   "kind": "hush",
+   "from": 4259,
+   "room": "round_table",
+   "frames": 24,
+   "text": null
+  },
+  {
+   "kind": "host",
+   "from": 4283,
+   "who": "tanvi",
+   "title": "BANISHED",
+   "room": "round_table",
+   "mark": true,
+   "audio": "traitors/r2e3/4f7456d3b4db.wav",
+   "sayFrom": 6,
+   "sayFrames": 87,
+   "frames": 103,
+   "text": "Tanvi Desai has been banished."
+  },
+  {
+   "kind": "banish",
+   "from": 4386,
+   "who": "tanvi",
+   "mark": true,
+   "sub": "I'm truly sorry for any unease I may have caused. …",
+   "audio": "traitors/r2e3/43259a36b365.wav",
+   "sayFrom": 6,
+   "sayFrames": 84,
+   "frames": 100,
+   "text": "I'm truly sorry for any unease I may have caused. …"
+  },
+  {
+   "kind": "hush",
+   "from": 4486,
+   "room": "round_table",
+   "frames": 24,
+   "text": null
+  },
+  {
+   "kind": "reveal",
+   "from": 4510,
+   "who": "tanvi",
+   "role": "faithful",
+   "mark": true,
+   "audio": "traitors/r2e3/a49a638c77e3.wav",
+   "sayFrom": 6,
+   "sayFrames": 87,
+   "frames": 103,
+   "text": "Tanvi Desai was a Faithful."
+  },
+  {
+   "kind": "meme",
+   "from": 4613,
+   "meme": "score",
+   "who": null,
+   "mood": "shock",
+   "prop": null,
+   "cap": [
+    "FAITHFUL. INNOCENT. GONE. 😭",
+    "TRAITORS 2 - 0 FAITHFULS"
+   ],
+   "quotes": null,
+   "tally": null,
+   "sides": null,
+   "mark": true,
+   "frames": 75,
+   "text": null
+  },
+  {
+   "kind": "diary",
+   "from": 4688,
+   "who": "raghav",
+   "mark": true,
+   "sub": "Arjun is gone, so we need to stick to the plan and make Tanvi the next target. …",
+   "note": null,
+   "audio": "traitors/r2e3/0c4f971444b0.wav",
+   "sayFrom": 6,
+   "sayFrames": 160,
+   "frames": 176,
+   "text": "Arjun is gone, so we need to stick to the plan and make Tanvi the next target. …",
+   "over": [
+    {
+     "type": "ghost",
+     "who": "tanvi",
+     "cap": "I'M ALREADY GONE 👻",
+     "n": null,
+     "at": 30
+    },
+    {
+     "type": "counter",
+     "who": null,
+     "cap": "AI HALLUCINATION x7: TANVI IS ALREADY OUT",
+     "n": null,
+     "at": 90
+    }
+   ]
+  },
+  {
+   "kind": "end",
+   "from": 4864,
+   "title": "Tonight the Traitors meet again, and this time they don't agree.",
+   "sub": "The lines are the AIs' own. The characters, the edit and the jokes are ours.",
+   "audio": "traitors/r2e3/204cad8f84c3.wav",
+   "sayFrom": 6,
+   "sayFrames": 116,
+   "frames": 132,
+   "text": "The lines are the AIs' own. The characters, the edit and the jokes are ours."
+  }
+ ]
+}

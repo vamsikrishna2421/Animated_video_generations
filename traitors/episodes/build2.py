@@ -214,7 +214,7 @@ def main():
             elif typ == "vote_reveal":
                 tgt = pid_of(e["vote"])
                 tally[tgt] = tally.get(tgt, 0) + 1
-                slow = who in traitors or bool(note) or it.get("slow")
+                slow = (who in traitors or bool(note) or it.get("slow")) and not it.get("fast")
                 anchor = add("vote", first(tgt) + ".", cv(who), who=who, vote=tgt, present=living, n=day, mark=True, frames_min=75 if slow else 40, note=note,
                              reason=(tr_sub.get(f"{e['seq']}r", B.cut(e.get("reason", ""), 1)) if te else B.cut(e.get("reason", ""), 1)) if slow else None)
                 sfx.append(((anchor["from"] + LEAD) / FPS, "tick", 0.6))
