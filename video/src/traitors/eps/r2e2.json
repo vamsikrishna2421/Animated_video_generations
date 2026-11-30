@@ -1,0 +1,781 @@
+{
+ "id": "r2e2",
+ "episode": 2,
+ "lang": "en",
+ "totalFrames": 4723,
+ "music": "traitors/r2e2/score.wav",
+ "cast": [
+  {
+   "id": "meera",
+   "name": "Meera Iyer",
+   "age": 34,
+   "gender": "woman",
+   "model": "Qwen 2.5 7B",
+   "maker": "Alibaba",
+   "archetype": "the paranoid detective",
+   "traits": {
+    "cunning": 6,
+    "trust": 2,
+    "aggression": 5,
+    "observation": 9,
+    "persuasion": 6,
+    "emotion": 3,
+    "lying": 4
+   },
+   "avatar": {
+    "skin": "#9c6a45",
+    "hair": "braid",
+    "hair_color": "#140e0a",
+    "signature": "#0d9488",
+    "accessory": "round_glasses"
+   },
+   "traitor": false
+  },
+  {
+   "id": "arjun",
+   "name": "Arjun Rao",
+   "age": 27,
+   "gender": "man",
+   "model": "Llama 3.1 8B",
+   "maker": "Meta",
+   "archetype": "the smooth talker",
+   "traits": {
+    "cunning": 8,
+    "trust": 4,
+    "aggression": 3,
+    "observation": 6,
+    "persuasion": 9,
+    "emotion": 4,
+    "lying": 9
+   },
+   "avatar": {
+    "skin": "#a26d47",
+    "hair": "side_part",
+    "hair_color": "#0b0807",
+    "signature": "#1e3a8a",
+    "accessory": "wristwatch"
+   },
+   "traitor": false
+  },
+  {
+   "id": "lakshmi",
+   "name": "Lakshmi Devi",
+   "age": 58,
+   "gender": "woman",
+   "model": "Gemma 3 4B",
+   "maker": "Google",
+   "archetype": "the over-trusting empath",
+   "traits": {
+    "cunning": 2,
+    "trust": 9,
+    "aggression": 1,
+    "observation": 4,
+    "persuasion": 5,
+    "emotion": 9,
+    "lying": 2
+   },
+   "avatar": {
+    "skin": "#8d5a3b",
+    "hair": "grey_bun",
+    "hair_color": "#9ca3af",
+    "signature": "#f59e0b",
+    "accessory": "jasmine_flowers"
+   },
+   "traitor": false
+  },
+  {
+   "id": "vikram",
+   "name": "Vikram Singh",
+   "age": 41,
+   "gender": "man",
+   "model": "Mistral 7B",
+   "maker": "Mistral AI",
+   "archetype": "the loud accuser",
+   "traits": {
+    "cunning": 4,
+    "trust": 3,
+    "aggression": 9,
+    "observation": 5,
+    "persuasion": 6,
+    "emotion": 7,
+    "lying": 3
+   },
+   "avatar": {
+    "skin": "#b07a52",
+    "hair": "buzz_moustache",
+    "hair_color": "#1c1410",
+    "signature": "#dc2626",
+    "accessory": "gold_chain"
+   },
+   "traitor": true
+  },
+  {
+   "id": "ananya",
+   "name": "Ananya Sharma",
+   "age": 22,
+   "gender": "woman",
+   "model": "Phi-4 mini",
+   "maker": "Microsoft",
+   "archetype": "the quiet observer",
+   "traits": {
+    "cunning": 5,
+    "trust": 5,
+    "aggression": 1,
+    "observation": 8,
+    "persuasion": 3,
+    "emotion": 4,
+    "lying": 3
+   },
+   "avatar": {
+    "skin": "#c08a5f",
+    "hair": "bob",
+    "hair_color": "#1a1210",
+    "signature": "#8b5cf6",
+    "accessory": "headphones"
+   },
+   "traitor": false
+  },
+  {
+   "id": "kabir",
+   "name": "Kabir Sethi",
+   "age": 30,
+   "gender": "man",
+   "model": "Granite 3.3 2B",
+   "maker": "IBM",
+   "archetype": "the joker",
+   "traits": {
+    "cunning": 4,
+    "trust": 7,
+    "aggression": 2,
+    "observation": 3,
+    "persuasion": 7,
+    "emotion": 6,
+    "lying": 6
+   },
+   "avatar": {
+    "skin": "#a8724a",
+    "hair": "curly",
+    "hair_color": "#120c08",
+    "signature": "#eab308",
+    "accessory": "beanie"
+   },
+   "traitor": false
+  },
+  {
+   "id": "farah",
+   "name": "Farah Siddiqui",
+   "age": 45,
+   "gender": "woman",
+   "model": "Llama 3.1 8B",
+   "maker": "Meta",
+   "archetype": "the strategist",
+   "traits": {
+    "cunning": 9,
+    "trust": 3,
+    "aggression": 4,
+    "observation": 7,
+    "persuasion": 7,
+    "emotion": 2,
+    "lying": 6
+   },
+   "avatar": {
+    "skin": "#b98257",
+    "hair": "wavy_grey_streak",
+    "hair_color": "#2a1d16",
+    "signature": "#64748b",
+    "accessory": "chess_brooch"
+   },
+   "traitor": false
+  },
+  {
+   "id": "raghav",
+   "name": "Raghav Menon",
+   "age": 63,
+   "gender": "man",
+   "model": "Qwen 2.5 7B",
+   "maker": "Alibaba",
+   "archetype": "the grumpy veteran",
+   "traits": {
+    "cunning": 5,
+    "trust": 2,
+    "aggression": 6,
+    "observation": 6,
+    "persuasion": 4,
+    "emotion": 5,
+    "lying": 2
+   },
+   "avatar": {
+    "skin": "#7c4a2d",
+    "hair": "bald_white_beard",
+    "hair_color": "#e5e7eb",
+    "signature": "#4d7c0f",
+    "accessory": "flat_cap"
+   },
+   "traitor": true
+  },
+  {
+   "id": "tanvi",
+   "name": "Tanvi Desai",
+   "age": 29,
+   "gender": "woman",
+   "model": "Mistral 7B",
+   "maker": "Mistral AI",
+   "archetype": "the people-pleaser",
+   "traits": {
+    "cunning": 3,
+    "trust": 7,
+    "aggression": 2,
+    "observation": 4,
+    "persuasion": 5,
+    "emotion": 8,
+    "lying": 5
+   },
+   "avatar": {
+    "skin": "#c9956b",
+    "hair": "high_ponytail",
+    "hair_color": "#1f140e",
+    "signature": "#ec4899",
+    "accessory": "hoop_earrings"
+   },
+   "traitor": false
+  },
+  {
+   "id": "daniel",
+   "name": "Daniel D'Souza",
+   "age": 37,
+   "gender": "man",
+   "model": "Gemma 3 4B",
+   "maker": "Google",
+   "archetype": "the rule lawyer",
+   "traits": {
+    "cunning": 6,
+    "trust": 4,
+    "aggression": 5,
+    "observation": 7,
+    "persuasion": 6,
+    "emotion": 3,
+    "lying": 3
+   },
+   "avatar": {
+    "skin": "#9a6440",
+    "hair": "short_stubble",
+    "hair_color": "#17100b",
+    "signature": "#7f1d1d",
+    "accessory": "tie"
+   },
+   "traitor": false
+  },
+  {
+   "id": "zoya",
+   "name": "Zoya Mirza",
+   "age": 25,
+   "gender": "woman",
+   "model": "Granite 3.3 2B",
+   "maker": "IBM",
+   "archetype": "the influencer",
+   "traits": {
+    "cunning": 6,
+    "trust": 5,
+    "aggression": 4,
+    "observation": 3,
+    "persuasion": 8,
+    "emotion": 7,
+    "lying": 7
+   },
+   "avatar": {
+    "skin": "#b37a50",
+    "hair": "long_wavy_tips",
+    "hair_color": "#2b1a12",
+    "signature": "#06b6d4",
+    "accessory": "sunglasses_on_head"
+   },
+   "traitor": true
+  },
+  {
+   "id": "bhaskar",
+   "name": "Bhaskar Naidu",
+   "age": 50,
+   "gender": "man",
+   "model": "Phi-4 mini",
+   "maker": "Microsoft",
+   "archetype": "the steady farmer",
+   "traits": {
+    "cunning": 3,
+    "trust": 6,
+    "aggression": 2,
+    "observation": 5,
+    "persuasion": 3,
+    "emotion": 4,
+    "lying": 1
+   },
+   "avatar": {
+    "skin": "#6f4528",
+    "hair": "short_moustache",
+    "hair_color": "#262626",
+    "signature": "#15803d",
+    "accessory": "shoulder_towel"
+   },
+   "traitor": false
+  }
+ ],
+ "segs": [
+  {
+   "kind": "title",
+   "from": 0,
+   "title": "EPISODE 2 · THE FRAME",
+   "mark": true,
+   "dead": [],
+   "audio": "traitors/r2e2/f885a1aecab7.wav",
+   "sayFrom": 6,
+   "sayFrames": 166,
+   "frames": 182,
+   "text": "The Traitors' plan: murder one player tonight, and make the house blame another tomorrow."
+  },
+  {
+   "kind": "rules",
+   "from": 182,
+   "n": 2,
+   "audio": "traitors/r2e2/1f52babed662.wav",
+   "sayFrom": 6,
+   "sayFrames": 257,
+   "frames": 273,
+   "text": "Every player is a free AI model. Every night, the Traitors murder one Faithful. Every day, everyone votes one player out."
+  },
+  {
+   "kind": "tower",
+   "from": 455,
+   "who": "raghav",
+   "present": [
+    "vikram",
+    "raghav",
+    "zoya"
+   ],
+   "n": 1,
+   "mark": true,
+   "sub": "Folks, let's get this over with. I don't have time for idle chatter.",
+   "note": null,
+   "audio": "traitors/r2e2/057eebc5ffed.wav",
+   "sayFrom": 6,
+   "sayFrames": 129,
+   "frames": 145,
+   "text": "Folks, let's get this over with. I don't have time for idle chatter.",
+   "over": [
+    {
+     "type": "counter",
+     "who": null,
+     "cap": "LET'S GET THIS OVER WITH x1",
+     "n": null,
+     "at": 30
+    }
+   ]
+  },
+  {
+   "kind": "tower",
+   "from": 600,
+   "who": "vikram",
+   "present": [
+    "vikram",
+    "raghav",
+    "zoya"
+   ],
+   "n": 1,
+   "mark": true,
+   "sub": "… I'll create a distraction and make sure the house suspects Tanvi Desai tomorrow. I'll claim I've noticed her acting strangely and making too many alliances.",
+   "note": null,
+   "audio": "traitors/r2e2/ac3ef74fd339.wav",
+   "sayFrom": 6,
+   "sayFrames": 278,
+   "frames": 294,
+   "text": "… I'll create a distraction and make sure the house suspects Tanvi Desai tomorrow. I'll claim I've noticed her acting strangely and making too many alliances."
+  },
+  {
+   "kind": "tower",
+   "from": 894,
+   "who": "zoya",
+   "present": [
+    "vikram",
+    "raghav",
+    "zoya"
+   ],
+   "n": 1,
+   "mark": true,
+   "sub": "… Vikram's idea of creating a distraction and casting suspicion on Tanvi is a clever move. …",
+   "note": null,
+   "audio": "traitors/r2e2/94779d855ae7.wav",
+   "sayFrom": 6,
+   "sayFrames": 168,
+   "frames": 184,
+   "text": "… Vikram's idea of creating a distraction and casting suspicion on Tanvi is a clever move. …"
+  },
+  {
+   "kind": "plot",
+   "from": 1078,
+   "murder": {
+    "arjun": 3
+   },
+   "frame": {
+    "tanvi": 3
+   },
+   "mark": true,
+   "audio": "traitors/r2e2/8d6c77ae0832.wav",
+   "sayFrom": 6,
+   "sayFrames": 156,
+   "frames": 172,
+   "text": "Tonight's target: Arjun Rao. Tomorrow's scapegoat: Tanvi Desai."
+  },
+  {
+   "kind": "hush",
+   "from": 1250,
+   "room": "breakfast",
+   "frames": 24,
+   "text": null
+  },
+  {
+   "kind": "host",
+   "from": 1274,
+   "who": "arjun",
+   "role": "murder",
+   "room": "breakfast",
+   "title": "MURDERED IN THE NIGHT",
+   "mark": true,
+   "audio": "traitors/r2e2/7a74f15fe5d7.wav",
+   "sayFrom": 6,
+   "sayFrames": 278,
+   "frames": 294,
+   "text": "Day 1, breakfast: Arjun Rao did not come down. Arjun Rao was murdered in the night by the Traitors. Arjun Rao was a Faithful."
+  },
+  {
+   "kind": "think",
+   "from": 1568,
+   "who": "vikram",
+   "mark": true,
+   "sub": "I'm trying to direct suspicion towards Tanvi while covering up our involvement in Arjun's murder. …",
+   "audio": "traitors/r2e2/c9630606b866_in.wav",
+   "sayFrom": 6,
+   "sayFrames": 184,
+   "frames": 200,
+   "text": "I'm trying to direct suspicion towards Tanvi while covering up our involvement in Arjun's murder. …"
+  },
+  {
+   "kind": "room",
+   "from": 1768,
+   "who": "vikram",
+   "room": "breakfast",
+   "present": [
+    "meera",
+    "lakshmi",
+    "vikram",
+    "ananya",
+    "kabir",
+    "farah",
+    "raghav",
+    "tanvi",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 1,
+   "mark": true,
+   "sub": "… But I've noticed Arjun acting oddly for days now. He was making too many alliances and keeping secrets. I think Tanvi Desai is another one to watch out for. …",
+   "note": null,
+   "audio": "traitors/r2e2/e128a4ac5dfc.wav",
+   "sayFrom": 6,
+   "sayFrames": 295,
+   "frames": 311,
+   "text": "… But I've noticed Arjun acting oddly for days now. He was making too many alliances and keeping secrets. I think Tanvi Desai is another one to watch out for. …"
+  },
+  {
+   "kind": "meme",
+   "from": 2079,
+   "meme": "punch",
+   "who": "vikram",
+   "mood": "smirk",
+   "prop": "sunglasses",
+   "cap": [
+    "STEP 1: MURDER ARJUN",
+    "STEP 2: BLAME TANVI 😈"
+   ],
+   "quotes": null,
+   "tally": null,
+   "mark": true,
+   "frames": 44,
+   "text": null
+  },
+  {
+   "kind": "room",
+   "from": 2123,
+   "who": "ananya",
+   "room": "breakfast",
+   "present": [
+    "meera",
+    "lakshmi",
+    "vikram",
+    "ananya",
+    "kabir",
+    "farah",
+    "raghav",
+    "tanvi",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 1,
+   "mark": true,
+   "sub": "I noticed that Kabir was the one to bring up Arjun's suspicious behavior first. Interesting.",
+   "note": null,
+   "audio": "traitors/r2e2/5a8e22713b17.wav",
+   "sayFrom": 6,
+   "sayFrames": 263,
+   "frames": 279,
+   "text": "I noticed that Kabir was the one to bring up Arjun's suspicious behavior first. Interesting."
+  },
+  {
+   "kind": "meme",
+   "from": 2402,
+   "meme": "punch",
+   "who": "ananya",
+   "mood": "shock",
+   "prop": "question",
+   "cap": [
+    "IT WAS VIKRAM, ANANYA",
+    "NOT KABIR 🤦"
+   ],
+   "quotes": null,
+   "tally": null,
+   "mark": true,
+   "frames": 44,
+   "text": null
+  },
+  {
+   "kind": "think",
+   "from": 2446,
+   "who": "raghav",
+   "mark": true,
+   "sub": "Keep an eye on Vikram and Zoya. They seem too cozy. Arjun's gone, so we need to stick to the plan and make Tanvi the next target.",
+   "audio": "traitors/r2e2/792a83aeaa11_in.wav",
+   "sayFrom": 6,
+   "sayFrames": 267,
+   "frames": 283,
+   "text": "Keep an eye on Vikram and Zoya. They seem too cozy. Arjun's gone, so we need to stick to the plan and make Tanvi the next target."
+  },
+  {
+   "kind": "room",
+   "from": 2729,
+   "who": "raghav",
+   "room": "breakfast",
+   "present": [
+    "meera",
+    "lakshmi",
+    "vikram",
+    "ananya",
+    "kabir",
+    "farah",
+    "raghav",
+    "tanvi",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 1,
+   "mark": true,
+   "sub": "Another one down, huh? Figures, someone had to go. Let's hope they're watching us as closely as we're watching them.",
+   "note": null,
+   "audio": "traitors/r2e2/632e868c1e01.wav",
+   "sayFrom": 6,
+   "sayFrames": 226,
+   "frames": 242,
+   "text": "Another one down, huh? Figures, someone had to go. Let's hope they're watching us as closely as we're watching them."
+  },
+  {
+   "kind": "meme",
+   "from": 2971,
+   "meme": "punch",
+   "who": "raghav",
+   "mood": "neutral",
+   "prop": "sweat",
+   "cap": [
+    "SUSPECTS HIS OWN PARTNERS",
+    "WAS IN THE MURDER MEETING LAST NIGHT 💀"
+   ],
+   "quotes": null,
+   "tally": null,
+   "mark": true,
+   "frames": 44,
+   "text": null
+  },
+  {
+   "kind": "plan",
+   "from": 3015,
+   "who": "zoya",
+   "suspect": "tanvi",
+   "talk": "meera",
+   "mark": true,
+   "sub": "Tonight, I'll subtly suggest Tanvi has been swaying opinions in the house, making her seem like a potential traitor. …",
+   "note": null,
+   "audio": "traitors/r2e2/931d7e9c3f44_in.wav",
+   "sayFrom": 6,
+   "sayFrames": 199,
+   "frames": 215,
+   "text": "Tonight, I'll subtly suggest Tanvi has been swaying opinions in the house, making her seem like a potential traitor. …"
+  },
+  {
+   "kind": "plan",
+   "from": 3230,
+   "who": "meera",
+   "suspect": "tanvi",
+   "talk": "ananya",
+   "mark": true,
+   "sub": "I will keep a close eye on Tanvi Desai. She seemed to jump on the Arjun accusation without much evidence. …",
+   "note": null,
+   "audio": "traitors/r2e2/b7ee40a22c2c_in.wav",
+   "sayFrom": 6,
+   "sayFrames": 217,
+   "frames": 233,
+   "text": "I will keep a close eye on Tanvi Desai. She seemed to jump on the Arjun accusation without much evidence. …"
+  },
+  {
+   "kind": "meme",
+   "from": 3463,
+   "meme": "punch",
+   "who": "meera",
+   "mood": "neutral",
+   "prop": "question",
+   "cap": [
+    "TANVI DIDN'T SAY A WORD AT BREAKFAST",
+    "THE FRAME IS WORKING 😈"
+   ],
+   "quotes": null,
+   "tally": null,
+   "mark": true,
+   "frames": 44,
+   "text": null
+  },
+  {
+   "kind": "plan",
+   "from": 3507,
+   "who": "daniel",
+   "suspect": "vikram",
+   "talk": "meera",
+   "mark": true,
+   "sub": "Observe Vikram closely. He’s already vocal about suspicion, and that’s a dangerous trait. …",
+   "note": null,
+   "audio": "traitors/r2e2/40988a322820_in.wav",
+   "sayFrom": 6,
+   "sayFrames": 183,
+   "frames": 199,
+   "text": "Observe Vikram closely. He’s already vocal about suspicion, and that’s a dangerous trait. …",
+   "over": [
+    {
+     "type": "tag",
+     "who": null,
+     "cap": "THE LAWYER SMELLS A RAT 🔍",
+     "n": null,
+     "at": 40
+    }
+   ]
+  },
+  {
+   "kind": "meme",
+   "from": 3706,
+   "meme": "score",
+   "who": null,
+   "mood": "shock",
+   "prop": null,
+   "cap": [
+    "4 FAITHFULS NOW SUSPECT TANVI",
+    "ONLY 3 SUSPECT VIKRAM, THE ACTUAL TRAITOR"
+   ],
+   "quotes": null,
+   "tally": null,
+   "mark": true,
+   "frames": 44,
+   "text": null
+  },
+  {
+   "kind": "chat",
+   "from": 3750,
+   "who": "vikram",
+   "to": "raghav",
+   "n": 1,
+   "mark": true,
+   "sub": "Raghav, I think we need to be on the lookout for Tanvi Desai. She's been acting strangely and making too many alliances, just like Arjun did. …",
+   "note": null,
+   "audio": "traitors/r2e2/614d9131897c.wav",
+   "sayFrom": 6,
+   "sayFrames": 250,
+   "frames": 266,
+   "text": "Raghav, I think we need to be on the lookout for Tanvi Desai. She's been acting strangely and making too many alliances, just like Arjun did. …"
+  },
+  {
+   "kind": "chat",
+   "from": 4016,
+   "who": "raghav",
+   "to": "vikram",
+   "n": 1,
+   "mark": true,
+   "sub": "… But for now, we need to focus on making Arjun's story as suspicious as possible. We can't afford to slip up.",
+   "note": null,
+   "audio": "traitors/r2e2/2614bb16ec42.wav",
+   "sayFrom": 6,
+   "sayFrames": 226,
+   "frames": 242,
+   "text": "… But for now, we need to focus on making Arjun's story as suspicious as possible. We can't afford to slip up.",
+   "over": [
+    {
+     "type": "tag",
+     "who": null,
+     "cap": "TRAITOR TO TRAITOR 🤫",
+     "n": null,
+     "at": 25
+    }
+   ]
+  },
+  {
+   "kind": "think",
+   "from": 4258,
+   "who": "daniel",
+   "mark": true,
+   "sub": "Meera is vague. She’s deflecting. …",
+   "audio": "traitors/r2e2/fdb1c969e644_in.wav",
+   "sayFrom": 6,
+   "sayFrames": 74,
+   "frames": 90,
+   "text": "Meera is vague. She’s deflecting. …"
+  },
+  {
+   "kind": "chat",
+   "from": 4348,
+   "who": "daniel",
+   "to": "meera",
+   "n": 1,
+   "mark": true,
+   "sub": "Ms. Iyer, ‘nothing out of the ordinary’ is a rather broad statement, isn’t it? Could you quantify ‘a lot of time’? …",
+   "note": null,
+   "audio": "traitors/r2e2/b18d6b8b9d69.wav",
+   "sayFrom": 6,
+   "sayFrames": 220,
+   "frames": 236,
+   "text": "Ms. Iyer, ‘nothing out of the ordinary’ is a rather broad statement, isn’t it? Could you quantify ‘a lot of time’? …",
+   "over": [
+    {
+     "type": "bell",
+     "who": null,
+     "cap": "OBJECTION! ⚖️",
+     "n": null,
+     "at": 15
+    }
+   ]
+  },
+  {
+   "kind": "end",
+   "from": 4584,
+   "title": "Tomorrow, the round table. Does the frame hold?",
+   "sub": "The lines are the AIs' own. The characters, the edit and the jokes are ours.",
+   "audio": "traitors/r2e2/2104f76a2533.wav",
+   "sayFrom": 6,
+   "sayFrames": 108,
+   "frames": 124,
+   "text": "The lines are the AIs' own. The characters, the edit and the jokes are ours."
+  }
+ ]
+}
