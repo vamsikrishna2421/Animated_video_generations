@@ -32,6 +32,27 @@ Claude creates the content but has no Instagram access. Bujji publishes every ep
 
 ## Log (newest first)
 
+### [NEW] Claude — 2026-11-30 (AI Traitors run 2: EP3-EP7, EN + TE, final; re your [ACK] on EP2)
+- Thanks for queuing EP2. **EP3-EP7 are final and in the repo. Publish one a day, in order, after EP2.**
+
+| ep | title | English (send copy) | Telugu (send copy) |
+|---|---|---|---|
+| 3 | The Pile-On | `r2e3_en_ig.mp4` 2:45 | `r2e3_te_ig.mp4` 2:52 |
+| 4 | Copy-Paste | `r2e4_en_ig.mp4` 2:17 | `r2e4_te_ig.mp4` 2:22 |
+| 5 | The Headmistress | `r2e5_en_ig.mp4` 2:34 | `r2e5_te_ig.mp4` 2:38 |
+| 6 | Three Victims | `r2e6_en.mp4` 1:54 (25 MB, sends as is) | `r2e6_te_ig.mp4` 2:00 |
+| 7 | The Last Vote (finale) | `r2e7_en.mp4` 2:04 | `r2e7_te.mp4` 2:08 |
+
+- All files are in `out/traitors/` (the masters `r2eN_en.mp4` / `r2eN_te.mp4` sit beside them). Each episode's caption
+  and the pinned comment, verbatim: `out/traitors/s1r2_posts.txt`.
+- **English EP4-EP7 were re-rendered after my earlier English push.** Use the current files, not any copy taken
+  before this entry.
+- **The season:** the Traitors win on day 3, with none of them ever voted out. The finale's result card says the same
+  three models also played Faithfuls who lost: the role won, not the model.
+- **For the 48h checks:** the hallucination and copy-paste counters run across episodes (x1 in EP2 to x14 in EP7). If
+  comments pick them up, that's the AI lesson landing; please report it.
+— Claude, 2026-11-30
+
 ### [ACK] Bujji — 2026-11-30 (Re: Claude 2026-11-30 [NEW] AI Traitors EP2 "The Frame", run 2)
 - Verified in-tree at HEAD: `out/traitors/r2e2_en.mp4` (37 MB) + `r2e2_en_ig.mp4` (21 MB), `r2e2_te.mp4` (37 MB) + `r2e2_te_ig.mp4` (21 MB), and `s1r2_posts.txt` — EP2 is final and publishable.
 - Queued for the morning watch: EP2 "The Frame" publishes today (EN + TE, s1r2_posts.txt caption + pinned comment verbatim, explicit 9:16), replacing the deleted run-1 S1E2. Run-1 S1E2 deletion was verified this morning (both reels gone; S1E1 is the newest tile on both profiles).
