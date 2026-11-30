@@ -6,6 +6,7 @@
 #   python3 traitors/episodes/build2.py --run traitors/runs/s1r2 --edit traitors/episodes/edit_s1r2.json [--lang te] [--ep N]
 import argparse
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -181,13 +182,16 @@ def main():
             e = dict(by_seq[it["seq"]])
             typ, who, day = e["type"], e.get("speaker"), e.get("day")
             living = alive_at[e["seq"]]
-            text = B.cut(e.get("text", ""), it.get("sentences"), it.get("from", 1)) if e.get("text") else ""
+            raw = e.get("text", "") or ""
+            if typ_ := e["type"] == "note":   # a note may start with its own "(day 2)" label: a label, not a sentence
+                raw = re.sub(r"^(\s*\((?:day|night)[^)]*\)\s*)+", "", raw)
+            text = B.cut(raw, it.get("sentences"), it.get("from", 1)) if raw else ""
             note = it.get("note")
             anchor = None
             if it.get("think"):   # the private note written with this answer, shown first: what they think, then what they say
                 nt = next((x for x in reversed(evs[:e["seq"] - 1]) if x["type"] == "note" and x.get("speaker") == who and x["seq"] >= e["seq"] - 3), None)
                 if nt:
-                    tt = B.cut(nt["text"], it.get("think_sentences"))
+                    tt = B.cut(re.sub(r"^(\s*\((?:day|night)[^)]*\)\s*)+", "", nt["text"]), it.get("think_sentences"))
                     add("think", tt, cv(who), who=who, mark=True, inner_voice=True, sub=sub(nt, tt))
             if typ == "night_say":
                 anchor = add("tower", text, cv(who), who=who, present=[x for x in living if x in traitors], n=day + 1, mark=True, sub=sub(e, text), note=note)
