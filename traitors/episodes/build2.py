@@ -23,7 +23,7 @@ BEAT = 44   # frames of a meme beat
 BED = {"tower": "villain", "plot": "villain", "chat": "sneaky", "room": "bouncy", "plan": "secret", "think": "secret",
        "rt": "tense", "vote": "drum", "count": "drum", "diary": "soft", "banish": "drama", "reveal": "drama",
        "title": "tense", "rules": "tense", "end": "rise", "result": "rise", "meme": None, "hush": None, "host": "sad"}
-BEATS = ("punch", "split", "crickets", "elevate", "score")
+BEATS = ("punch", "split", "crickets", "elevate", "score", "sides")
 
 
 def inner(path):
@@ -118,7 +118,7 @@ def main():
             kind = m["type"]
             if kind in BEATS:
                 seg = add("meme", None, None, frames_min=m.get("frames", BEAT), meme=kind, who=m.get("who"), mood=m.get("mood", "shock"),
-                          prop=m.get("prop"), cap=cap(m), quotes=m.get("quotes"), tally=m.get("tally"), mark=True)
+                          prop=m.get("prop"), cap=cap(m), quotes=m.get("quotes"), tally=m.get("tally"), sides=m.get("sides"), mark=True)
                 if m.get("say_en"):   # a filmy punch line in the host's voice
                     seg2 = add("meme", m["say_en"], HOST, frames_min=30, meme="say", who=m.get("who"), cap=None, mark=True,
                                te_host=m.get("say_te"))
@@ -134,7 +134,9 @@ def main():
         first_seq = min(it["seq"] for it in ep["items"] if "seq" in it)
         gone = [x for x in cast if x not in alive_at[first_seq]]
         add("title", ep["premise"], HOST, frames_min=75, title=ep["title"], mark=True, dead=gone, te_host=ep.get("premise_te"))
-        add("rules", B.RULES_SHORT, HOST, frames_min=60, n=n, te_host=B.RULES_TE_SHORT)
+        add("rules", "Black cap means Traitor. Every player is a free AI model.", HOST, frames_min=60, n=n,
+            rows=[["CAP", "Black cap = Traitor. Only you can see it.", "#fca5a5"], ["AI", "Every player is a free AI model.", "#93c5fd"]],
+            te_host="నల్ల టోపీ అంటే ట్రెయిటర్. ప్రతి ప్లేయర్ ఒక ఫ్రీ కంప్యూటర్ మోడల్.")
         sfx.append((0.0, "dhin", 0.9))
         tally = {}
 
@@ -151,6 +153,10 @@ def main():
 
         for it in ep["items"]:
             if te and it.get("seq") in ep.get("te_skip", []):
+                continue
+            if it.get("card") == "meme":   # a meme beat on its own, not tied to a line
+                for m in it.get("memes", []):
+                    meme(m, None)
                 continue
             if "card" in it and it["card"] == "plot":   # the Traitors' plan for a night: murder votes and frame picks
                 night = it["night"]

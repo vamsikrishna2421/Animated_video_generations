@@ -14,7 +14,7 @@ export type Seg = {
   vote?: string; reason?: string; tally?: Record<string, number>; role?: string; title?: string; sub?: string; traitors?: string[]; mark?: boolean;
   dead?: string[]; sayFrom?: number; sayFrames?: number; n?: number; of?: number; winner?: string; note?: string; winners?: string[]; outDay?: Record<string, number>;
   over?: { type: string; who?: string; cap?: string[] | string; n?: number; at?: number }[]; accuse?: string; tag?: string; suspect?: string; talk?: string;
-  murder?: Record<string, number>; frame?: Record<string, number>; meme?: string; mood?: Mood; prop?: Prop; cap?: string[]; quotes?: { who: string; text: string; label?: string }[];
+  murder?: Record<string, number>; frame?: Record<string, number>; meme?: string; mood?: Mood; prop?: Prop; cap?: string[]; quotes?: { who: string; text: string; label?: string }[]; sides?: { label: string; who: string[]; col?: string }[]; rows?: [string, string, string][];
 };
 export type EpTL = { id: string; episode: number; totalFrames: number; music?: string; cast: CastP[]; segs: Seg[]; lang?: string };
 
@@ -245,6 +245,15 @@ export const TraitorsEp: React.FC<{ tl: EpTL }> = ({ tl }) => {
               if (pq) drawAvatar(c, AV(pq, !!pq.traitor), 220, y + 300, 0.55, i ? "smirk" : "talk", r);
               c.font = SANS(44, 800); c.fillStyle = "#fff"; wrap(c, `"${q.text}"`, 560).slice(0, 6).forEach((l, j) => c.fillText(l, 420, y + 170 + j * 56)); c.restore(); });
             if (s.cap) memeText(c, s.cap.join(" "), 1640, 80, 980, "#fde047");
+          } else if (s.meme === "sides") {   // who suspects whom, with faces (render review: show the people behind the numbers)
+            c.fillStyle = "#0f172a"; c.fillRect(0, 0, W, H);
+            if (s.cap) memeText(c, s.cap[0] ?? "", 300, 84, 980, "#fde047");
+            (s.sides ?? []).forEach((g, i) => { const y = 440 + i * 400; const k = seg(lf, 6 + i * 14, 18 + i * 14); if (k <= 0) return;
+              c.save(); c.globalAlpha = clamp(k * 2); c.fillStyle = "rgba(30,41,59,0.95)"; rr(c, 50, y, W - 100, 360, 24); c.fill(); c.strokeStyle = g.col ?? "#facc15"; c.lineWidth = 6; rr(c, 50, y, W - 100, 360, 24); c.stroke();
+              c.font = MEME_FONT(60); c.fillStyle = g.col ?? "#facc15"; c.fillText(g.label.toUpperCase(), 90, y + 80);
+              g.who.forEach((id, j) => { const q = P(id); if (!q) return; const x = 160 + j * 220; drawAvatar(c, AV(q, false), x, y + 190, 0.42, "neutral", r); });
+              c.restore(); });
+            if (s.cap && s.cap[1]) memeText(c, s.cap[1], 1330, 70, 980);
           } else if (s.meme === "score") {
             burst(c, W, H, f, "#1e3a8a", "#172554");
             const tl2 = (s.cap ?? []); memeText(c, tl2[0] ?? "", 520, 120); memeText(c, tl2[1] ?? "", 1200, 90, 980, "#fde047");
@@ -253,7 +262,7 @@ export const TraitorsEp: React.FC<{ tl: EpTL }> = ({ tl }) => {
           sets.board(c, W, H, f);
           tag(c, "THE RULES", W / 2, 380, "#1c1917", GOLD, 40);
           const long = (s.n ?? 0) === 1;
-          const rows: [string, string, string][] = [
+          const rows: [string, string, string][] = s.rows ?? [
             ...(long ? [["3 + 9", "3 secret Traitors. 9 Faithfuls.", "#fca5a5"] as [string, string, string]] : [["AI", "Every player is a free AI model. Black cap = Traitor.", "#93c5fd"] as [string, string, string]]),
             ["NIGHT", "The Traitors murder one Faithful.", "#fca5a5"],
             ["DAY", "Everyone votes one player out.", GOLD],

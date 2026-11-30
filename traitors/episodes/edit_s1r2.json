@@ -6,16 +6,17 @@
    "title": "EPISODE 2 · THE FRAME",
    "premise": "The Traitors' plan: murder one player tonight, and make the house blame another tomorrow.",
    "premise_te": "ట్రెయిటర్స్ ప్లాన్: ఈ రాత్రి ఒకరిని చంపడం, రేపు ఇంకొకరి మీద నింద వేయడం.",
-   "end_card": "Tomorrow, the round table. Does the frame hold?",
-   "end_card_te": "రేపు రౌండ్ టేబుల్. ఈ ఫ్రేమ్ నిలుస్తుందా?",
+   "end_card": "Round table tomorrow: four Faithfuls suspect Tanvi, three suspect Vikram. Does the frame hold?",
+   "end_card_te": "రేపు రౌండ్ టేబుల్: నలుగురు ఫెయిత్‌ఫుల్స్ కి తన్వి మీద అనుమానం, ముగ్గురికి విక్రమ్ మీద. ఫ్రేమ్ నిలుస్తుందా?",
    "end_sub": "The lines are the AIs' own. The characters, the edit and the jokes are ours.",
    "items": [
     {
      "seq": 4,
      "memes": [
       {
-       "type": "counter",
-       "en": "LET'S GET THIS OVER WITH x1",
+       "type": "tag",
+       "en": "MURDER MEETING. HE'S BORED ⏰",
+       "te": "Murder meeting lo kuda bore ⏰",
        "sfx": [
         "tick"
        ],
@@ -26,7 +27,18 @@
     {
      "seq": 6,
      "from": 4,
-     "sentences": 2
+     "sentences": 2,
+     "memes": [
+      {
+       "type": "counter",
+       "en": "'TOO MANY ALLIANCES' x1",
+       "te": "'TOO MANY ALLIANCES' x1",
+       "sfx": [
+        "tick"
+       ],
+       "at": 60
+      }
+     ]
     },
     {
      "seq": 8,
@@ -48,17 +60,36 @@
      "think_sentences": 1,
      "memes": [
       {
+       "type": "ghost",
+       "who": "arjun",
+       "en": "I WAS A FAITHFUL 👻",
+       "te": "Nenu Faithful ra 👻",
+       "sfx": [
+        "ghost"
+       ],
+       "at": 45
+      },
+      {
+       "type": "counter",
+       "en": "'TOO MANY ALLIANCES' x2",
+       "te": "'TOO MANY ALLIANCES' x2",
+       "sfx": [
+        "tick"
+       ],
+       "at": 150
+      },
+      {
        "type": "punch",
        "who": "vikram",
        "mood": "smirk",
        "prop": "sunglasses",
        "en": [
-        "STEP 1: MURDER ARJUN",
-        "STEP 2: BLAME TANVI 😈"
+        "SMEARS THE MAN HE MURDERED",
+        "THEN POINTS AT TANVI 😈"
        ],
        "te": [
-        "Step 1: Arjun ni champu",
-        "Step 2: Tanvi meeda blame 😈"
+        "Champinodi meede ninda",
+        "Tarvata Tanvi vaipu velu 😈"
        ],
        "sfx": [
         "boom"
@@ -98,12 +129,12 @@
        "mood": "neutral",
        "prop": "sweat",
        "en": [
-        "SUSPECTS HIS OWN PARTNERS",
-        "WAS IN THE MURDER MEETING LAST NIGHT 💀"
+        "DOUBTS HIS OWN PARTNERS",
+        "HE PLANNED THE MURDER WITH THEM 💀"
        ],
        "te": [
         "Sontha partners meede doubt",
-        "Ninna raatri murder meeting lo unnadu 💀"
+        "Murder plan vallatho kalisi chesadu 💀"
        ],
        "sfx": [
         "boom"
@@ -125,12 +156,12 @@
        "mood": "neutral",
        "prop": "question",
        "en": [
-        "TANVI DIDN'T SAY A WORD AT BREAKFAST",
-        "THE FRAME IS WORKING 😈"
+        "TANVI SAID NOTHING AT BREAKFAST",
+        "STILL SUSPECT NO. 1 😈"
        ],
        "te": [
-        "Breakfast lo Tanvi okka maata kooda analedu",
-        "Frame work avtondi 😈"
+        "Breakfast lo Tanvi em analedu",
+        "Ayina suspect No. 1 😈"
        ],
        "sfx": [
         "dundun"
@@ -145,62 +176,103 @@
       {
        "type": "tag",
        "en": "THE LAWYER SMELLS A RAT 🔍",
-       "te": "Lawyer babu ki doubt vachindi 🔍",
+       "te": "Lawyer babu ki doubt 🔍",
        "sfx": [
         "ding"
        ],
        "at": 40
-      },
-      {
-       "type": "score",
-       "en": [
-        "4 FAITHFULS NOW SUSPECT TANVI",
-        "ONLY 3 SUSPECT VIKRAM, THE ACTUAL TRAITOR"
-       ],
-       "te": [
-        "4 Faithfuls ki Tanvi meeda doubt",
-        "Asalu Traitor Vikram meeda 3 ki matrame"
-       ],
-       "sfx": [
-        "drumroll"
-       ]
       }
      ]
     },
     {
      "seq": 53,
-     "sentences": 2
-    },
-    {
-     "seq": 55,
-     "from": 3,
      "sentences": 2,
      "memes": [
       {
        "type": "tag",
-       "en": "TRAITOR TO TRAITOR 🤫",
-       "te": "Traitor to Traitor 🤫",
+       "en": "PITCHING THE FRAME TO HIS PARTNER 🤫",
+       "te": "Partner ki frame pitch 🤫",
        "sfx": [
         "shing"
        ],
-       "at": 25
+       "at": 15
+      },
+      {
+       "type": "counter",
+       "en": "'TOO MANY ALLIANCES' x3",
+       "te": "'TOO MANY ALLIANCES' x3",
+       "sfx": [
+        "tick"
+       ],
+       "at": 120
       }
      ]
     },
     {
-     "seq": 49,
-     "sentences": 2,
-     "think": true,
-     "think_sentences": 2,
+     "seq": 55,
+     "sentences": 3
+    },
+    {
+     "seq": 38,
+     "sentences": 1,
      "memes": [
       {
-       "type": "bell",
-       "en": "OBJECTION! ⚖️",
-       "te": "OBJECTION! ⚖️",
-       "sfx": [
-        "gavel"
+       "type": "punch",
+       "who": "tanvi",
+       "mood": "neutral",
+       "prop": "question",
+       "en": [
+        "KABIR NEVER SAID A WORD ABOUT YOU",
+        "IT WAS VIKRAM, TANVI 🤦"
        ],
-       "at": 15
+       "te": [
+        "Kabir nee gurinchi em analedu",
+        "Adi Vikram, Tanvi 🤦"
+       ],
+       "sfx": [
+        "scratch"
+       ]
+      }
+     ]
+    },
+    {
+     "card": "meme",
+     "memes": [
+      {
+       "type": "sides",
+       "frames": 96,
+       "en": [
+        "WHO SUSPECTS WHOM, AFTER DAY 1",
+        "TANVI IS A FAITHFUL. VIKRAM IS A TRAITOR."
+       ],
+       "te": [
+        "Day 1 tarvata evariki evari meeda doubt",
+        "Tanvi Faithful. Vikram Traitor."
+       ],
+       "sides": [
+        {
+         "label": "Suspect Tanvi",
+         "who": [
+          "kabir",
+          "bhaskar",
+          "ananya",
+          "meera"
+         ],
+         "col": "#fca5a5"
+        },
+        {
+         "label": "Suspect Vikram",
+         "who": [
+          "daniel",
+          "lakshmi",
+          "farah"
+         ],
+         "col": "#86efac"
+        }
+       ],
+       "sfx": [
+        "drumroll"
+       ]
       }
      ]
     }
