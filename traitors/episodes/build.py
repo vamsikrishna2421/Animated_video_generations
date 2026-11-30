@@ -376,7 +376,7 @@ def main():
         print(eid, round(total / FPS, 1), "s", len(segs), "segments", flush=True)
         index.append(eid)
     # the composition index: every timeline file present
-    files = sorted(p.stem for p in (ROOT / "video/src/traitors/eps").glob("s1e*.json"))
+    files = sorted(p.stem for p in (ROOT / "video/src/traitors/eps").glob("*.json"))
     lines = ["// Written by traitors/episodes/build.py: every AI Traitors episode timeline.", 'import type { EpTL } from "../TraitorsEp";']
     lines += [f'import t{i} from "./{f}.json";' for i, f in enumerate(files)]
     lines += ["export const episodes: EpTL[] = [" + ", ".join(f"t{i} as unknown as EpTL" for i in range(len(files))) + "];", ""]

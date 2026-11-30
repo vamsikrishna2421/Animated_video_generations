@@ -4,7 +4,7 @@
 // one signature accessory.
 import { Ctx, stroke, circlePts } from "../reel/loop/crayon";
 
-export type AvatarSpec = { skin: string; hair: string; hair_color: string; signature: string; accessory: string };
+export type AvatarSpec = { skin: string; hair: string; hair_color: string; signature: string; accessory: string; label?: string; cap?: boolean };
 export type Mood = "neutral" | "smile" | "talk" | "shock" | "smirk" | "sad" | "angry";
 const INK = "#1f1a17";
 
@@ -53,6 +53,12 @@ export const drawAvatar = (c: Ctx, a: AvatarSpec, x: number, y: number, s: numbe
   // shoulders in the signature colour
   c.fillStyle = a.signature; c.beginPath(); c.moveTo(-60, 110); c.quadraticCurveTo(-190, 130, -200, 300); c.lineTo(200, 300); c.quadraticCurveTo(190, 130, 60, 110); c.closePath(); c.fill();
   c.fillStyle = shade(a.signature, 0.8); c.fillRect(-200, 280, 400, 20);
+  if (a.label) {   // the character's name printed on the shirt
+    const t = a.label.toUpperCase(); let fs = 54; c.font = `900 ${fs}px Arial, sans-serif`;
+    while (c.measureText(t).width > 250 && fs > 24) { fs -= 2; c.font = `900 ${fs}px Arial, sans-serif`; }
+    c.textAlign = "center"; c.lineJoin = "round"; c.lineWidth = 9; c.strokeStyle = shade(a.signature, 0.45); c.strokeText(t, 0, 250);
+    c.fillStyle = "#ffffff"; c.fillText(t, 0, 250); c.textAlign = "left";
+  }
   // neck
   c.fillStyle = shade(a.skin, 0.88); c.fillRect(-34, 70, 68, 60);
   hairBack(c, a.hair, a.hair_color);
@@ -84,12 +90,29 @@ export const drawAvatar = (c: Ctx, a: AvatarSpec, x: number, y: number, s: numbe
   else if (mood === "angry") { c.beginPath(); c.moveTo(-26, my + 4); c.lineTo(26, my + 4); c.stroke(); }
   else { c.beginPath(); c.moveTo(-20, my); c.quadraticCurveTo(0, my + 6, 20, my); c.stroke(); }
   accessory(c, a);
+  if (a.cap) traitorCap(c);
   if (r) stroke(c, circlePts(0, 0, 100, 116), INK, 3, r, { passes: 1, alpha: 0.45 });
+  c.restore();
+};
+
+// The Traitor cap (Vamsi, Nov 30): an audience-only mark like the old hood. A black cap, a red brim and band, and a red
+// villain's mask on the front; it replaces any head accessory (Raghav's flat cap, Zoya's sunglasses on her head).
+const HEADWEAR = ["beanie", "flat_cap", "sunglasses_on_head"];
+const traitorCap = (c: Ctx) => {
+  c.save();
+  c.fillStyle = "#0b0b0f"; c.beginPath(); c.moveTo(-112, -52); c.quadraticCurveTo(-112, -178, 0, -182); c.quadraticCurveTo(112, -178, 112, -52); c.closePath(); c.fill();
+  c.fillStyle = "#dc2626"; c.fillRect(-112, -70, 224, 18);   // band
+  c.beginPath(); c.ellipse(0, -50, 138, 26, 0, 0, Math.PI); c.fill();   // brim
+  c.fillStyle = "#991b1b"; c.beginPath(); c.ellipse(0, -50, 138, 10, 0, 0, Math.PI); c.fill();
+  c.fillStyle = "#dc2626"; c.beginPath();   // the mask emblem
+  c.moveTo(-46, -122); c.quadraticCurveTo(0, -140, 46, -122); c.quadraticCurveTo(50, -98, 22, -96); c.quadraticCurveTo(0, -112, -22, -96); c.quadraticCurveTo(-50, -98, -46, -122); c.fill();
+  c.fillStyle = "#0b0b0f"; [-22, 22].forEach((ex) => { c.beginPath(); c.ellipse(ex, -114, 9, 6, 0, 0, 7); c.fill(); });
   c.restore();
 };
 
 const accessory = (c: Ctx, a: AvatarSpec) => {
   const k = a.accessory;
+  if (a.cap && HEADWEAR.includes(k)) return;
   c.lineCap = "round";
   if (k === "round_glasses") { c.strokeStyle = "#cbd5e1"; c.lineWidth = 6; [-38, 38].forEach((ex) => { c.beginPath(); c.arc(ex, -6, 26, 0, 7); c.stroke(); }); c.beginPath(); c.moveTo(-12, -8); c.lineTo(12, -8); c.stroke(); }
   if (k === "wristwatch") { c.fillStyle = "#f8fafc"; c.beginPath(); c.moveTo(-34, 112); c.lineTo(0, 170); c.lineTo(34, 112); c.closePath(); c.fill();   // a white shirt collar under the blazer

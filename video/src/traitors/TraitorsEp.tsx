@@ -1,8 +1,9 @@
 import React from "react";
-import { AbsoluteFill, Audio, Sequence, staticFile, useCurrentFrame } from "remotion";
+import { AbsoluteFill, Audio, Sequence, staticFile, useCurrentFrame, delayRender, continueRender } from "remotion";
 import { CrayonCanvas } from "../reel/loop/CrayonCanvas";
 import { Ctx, rng, clamp, seg, easeOut } from "../reel/loop/crayon";
 import { drawAvatar, cloakIcon, AvatarSpec, Mood } from "./avatar";
+import { punchBeat, memeText, overlay, sticker, burst, MEME_FONT, Prop } from "./memes";
 
 // AI Traitors: one episode drawn from its timeline (traitors/episodes/build.py writes it from the run's log). Every
 // line on screen is a logged line, verbatim; the pictures only follow the log: who speaks, in which room, who votes for
@@ -12,6 +13,8 @@ export type Seg = {
   kind: string; from: number; frames: number; who?: string; to?: string; text?: string; audio?: string; room?: string; present?: string[];
   vote?: string; reason?: string; tally?: Record<string, number>; role?: string; title?: string; sub?: string; traitors?: string[]; mark?: boolean;
   dead?: string[]; sayFrom?: number; sayFrames?: number; n?: number; of?: number; winner?: string; note?: string; winners?: string[]; outDay?: Record<string, number>;
+  over?: { type: string; who?: string; cap?: string[] | string; n?: number; at?: number }[]; accuse?: string; tag?: string; suspect?: string; talk?: string;
+  murder?: Record<string, number>; frame?: Record<string, number>; meme?: string; mood?: Mood; prop?: Prop; cap?: string[]; quotes?: { who: string; text: string; label?: string }[];
 };
 export type EpTL = { id: string; episode: number; totalFrames: number; music?: string; cast: CastP[]; segs: Seg[]; lang?: string };
 
@@ -121,7 +124,17 @@ const hood = (c: Ctx, x: number, y: number, s: number) => {   // a Traitor's hoo
 const talkMood = (f: number): Mood => (Math.floor(f / 4) % 3 === 0 ? "neutral" : "talk");
 const row = (n: number, y: number, scale: number) => { const span = Math.min(1000, n * 340 * scale + 40); return Array.from({ length: n }, (_, i) => [W0 / 2 - span / 2 + (span / n) * (i + 0.5), y] as [number, number]); };
 
+let fontsReady = false;
+const loadFonts = () => {
+  if (fontsReady || typeof document === "undefined") return;
+  fontsReady = true;
+  const h = delayRender("Anton for the meme captions");
+  const ff = new FontFace("Anton", `url(${staticFile("fonts/anton-latin-400-normal.woff2")})`);
+  ff.load().then((f) => { document.fonts.add(f); continueRender(h); }).catch(() => continueRender(h));
+};
+
 export const TraitorsEp: React.FC<{ tl: EpTL }> = ({ tl }) => {
+  loadFonts();
   const frame = useCurrentFrame();
   const cast: Record<string, CastP> = Object.fromEntries(tl.cast.map((p) => [p.id, p]));
   return (
@@ -137,6 +150,7 @@ export const TraitorsEp: React.FC<{ tl: EpTL }> = ({ tl }) => {
         const sp = P(s.who);
         const speaking = s.sayFrom !== undefined ? lf >= s.sayFrom && lf < s.sayFrom + (s.sayFrames ?? 0) : true;
         const mark = s.mark !== false;
+        const AV = (p: CastP, cap = mark && p.traitor) => ({ ...p.avatar, label: p.name.split(" ")[0], cap });   // name on the shirt; the Traitor cap
         const k0 = seg(lf, 0, 8);
         if (s.kind === "title") {
           sets.title(c, W, H, f);
@@ -144,11 +158,10 @@ export const TraitorsEp: React.FC<{ tl: EpTL }> = ({ tl }) => {
           tl.cast.forEach((p, i) => {   // the whole cast behind the title, from the first frame
             const x = 135 + (i % 6) * 162, y = 1300 + Math.floor(i / 6) * 230 + rise * (260 + (i % 6) * 40);
             const out = (s.dead ?? []).includes(p.id);
-            c.save(); c.globalAlpha = out ? 0.28 : 0.9; drawAvatar(c, p.avatar, x, y, 0.42, "neutral", r); c.restore();
-            if (s.mark && p.traitor && !out) { c.save(); hood(c, x, y, 0.42); c.restore(); }
+            c.save(); c.globalAlpha = out ? 0.28 : 0.9; drawAvatar(c, AV(p, !!s.mark && p.traitor && !out), x, y, 0.42, "neutral", r); c.restore();
             if (out) { c.save(); c.strokeStyle = "rgba(220,38,38,0.8)"; c.lineWidth = 8; c.beginPath(); c.moveTo(x - 50, y - 40); c.lineTo(x + 50, y + 60); c.moveTo(x + 50, y - 40); c.lineTo(x - 50, y + 60); c.stroke(); c.restore(); }
           });
-          if ((s.dead ?? []).length) tag(c, `${tl.cast.length - (s.dead ?? []).length} LEFT · RED HOOD = TRAITOR`, W / 2, 1220, "#450a0a", "#fecaca", 30);
+          if ((s.dead ?? []).length) tag(c, `${tl.cast.length - (s.dead ?? []).length} LEFT · BLACK CAP = TRAITOR`, W / 2, 1220, "#450a0a", "#fecaca", 30);
           else c.save(), c.font = SANS(30, 800), c.fillStyle = "#fde68a", c.textAlign = "center", c.fillText("12 free AI models · one computer · unscripted lines", W / 2, 1210), c.restore();
           c.save(); const zz = 1 + 0.5 * rise; c.translate(W / 2, 680); c.scale(zz, zz); c.translate(-W / 2, -680);
           c.textAlign = "center"; c.font = SANS(150, 900); c.fillStyle = "#f8fafc"; c.fillText("AI", W / 2, 600); c.fillStyle = RED; c.fillText("TRAITORS", W / 2, 760);
@@ -164,14 +177,14 @@ export const TraitorsEp: React.FC<{ tl: EpTL }> = ({ tl }) => {
           const ws = s.winners ?? [];
           ws.forEach((id, i) => {
             const p = P(id); if (!p) return; const x = W / 2 + (i - (ws.length - 1) / 2) * 440; const k = seg(lf, 6 + i * 10, 20 + i * 10);
-            c.save(); c.globalAlpha = clamp(k * 2); drawAvatar(c, p.avatar, x, 640, 0.75, "smile", r);
+            c.save(); c.globalAlpha = clamp(k * 2); drawAvatar(c, AV(p), x, 640, 0.75, "smile", r);
             c.textAlign = "center"; c.font = SANS(48, 900); c.fillStyle = "#fff"; c.fillText(p.name.split(" ")[0], x, 912);
             c.font = SANS(fit(c, p.model, 400, 40, 900), 900); c.fillStyle = GOLD; c.fillText(p.model, x, 962); c.restore(); c.textAlign = "left";
           });
           c.textAlign = "center"; c.font = SANS(40, 900); c.fillStyle = "#fca5a5"; c.fillText("THE TRAITORS, ALL BANISHED", W / 2, 1050); c.textAlign = "left";
           [...(s.traitors ?? [])].sort((a, b) => ((s.outDay ?? {})[a] ?? 99) - ((s.outDay ?? {})[b] ?? 99)).forEach((id, i) => {
             const p = P(id); if (!p) return; const x = 200 + i * 340, y = 1140; const k = seg(lf, 30 + i * 8, 44 + i * 8);
-            c.save(); c.globalAlpha = clamp(k * 2); drawAvatar(c, p.avatar, x, y, 0.42, "smirk", r); hood(c, x, y, 0.42);
+            c.save(); c.globalAlpha = clamp(k * 2); drawAvatar(c, AV(p, true), x, y, 0.42, "smirk", r);
             c.textAlign = "center"; c.font = SANS(36, 900); c.fillStyle = "#fff"; c.fillText(p.name.split(" ")[0], x, y + 176);
             c.font = SANS(fit(c, p.model, 300, 30, 800), 800); c.fillStyle = GOLD; c.fillText(p.model, x, y + 214);
             const d = (s.outDay ?? {})[id]; if (d !== undefined) { c.font = SANS(26, 800); c.fillStyle = "#cbd5e1"; c.fillText(`out on day ${d}`, x, y + 248); }
@@ -179,12 +192,69 @@ export const TraitorsEp: React.FC<{ tl: EpTL }> = ({ tl }) => {
           });
           c.textAlign = "center"; c.font = SANS(fit(c, "2B, 4B, 7B = billions of parameters: the model's size", 960, 36, 800), 800); c.fillStyle = "#cbd5e1"; c.fillText("2B, 4B, 7B = billions of parameters: the model's size", W / 2, 1480); c.textAlign = "left";
           subtitle(c, s.text ?? "", lf - (s.sayFrom ?? 0), 0, s.sayFrames ?? s.frames, 1580, "#fde68a");
+        } else if (s.kind === "plan" && sp) {   // the secret plan: what this player privately means to do today
+          sets.diary(c, W, H, f); c.fillStyle = "rgba(15,10,30,0.55)"; c.fillRect(0, 0, W, H);
+          drawAvatar(c, AV(sp), 300, 760, 1.0, "smirk", r);
+          c.save(); c.translate(720, 640); c.rotate(0.03); c.fillStyle = "#fef9c3"; rr(c, -300, -230, 600, 470, 14); c.fill();
+          c.fillStyle = "#b91c1c"; c.font = SANS(40, 900); c.textAlign = "center"; c.fillText("🔒 SECRET PLAN", 0, -160);
+          const chip = (label: string, id: string | undefined, y: number) => { const q = P(id); if (!q) return; c.textAlign = "left"; c.font = SANS(30, 800); c.fillStyle = "#57534e"; c.fillText(label, -260, y); drawAvatar(c, AV(q), -170, y + 70, 0.32, "neutral"); c.font = SANS(44, 900); c.fillStyle = "#111"; c.fillText(q.name.split(" ")[0], -100, y + 84); };
+          chip("SUSPECTS", s.suspect, -110); chip("WORKING ON", s.talk, 70);
+          c.restore(); c.textAlign = "left";
+          tag(c, `${sp.name.split(" ")[0].toUpperCase()}'S PRIVATE PLAN · NOBODY ELSE SEES THIS`, W / 2, 330, "#1e1b4b", "#c4b5fd", 28);
+          nameCard(c, sp, 60, 1180, 720, k0, mark);
+          if (speaking) subtitle(c, s.text ?? "", lf - (s.sayFrom ?? 0), 0, s.sayFrames ?? s.frames, 1420, "#c4b5fd");
+        } else if (s.kind === "think" && sp) {   // a private note: what they think, next to what they say
+          sets.diary(c, W, H, f); c.fillStyle = "rgba(30,10,60,0.5)"; c.fillRect(0, 0, W, H);
+          drawAvatar(c, AV(sp), W / 2, 880, 1.15, "smirk", r);
+          c.fillStyle = "rgba(255,255,255,0.95)"; [[540, 470, 300, 120], [300, 560, 40, 40], [360, 620, 24, 24]].forEach(([x, y, rx, ry]) => { c.beginPath(); c.ellipse(x, y, rx, ry, 0, 0, 7); c.fill(); });
+          c.fillStyle = "#4c1d95"; c.font = SANS(64, 900); c.textAlign = "center"; c.fillText("💭 THINKS…", 540, 492); c.textAlign = "left";
+          tag(c, "PRIVATE THOUGHT · ONLY YOU SEE THIS", W / 2, 330, "#1e1b4b", "#c4b5fd", 28);
+          nameCard(c, sp, 60, 1180, 720, k0, mark);
+          if (speaking) subtitle(c, s.text ?? "", lf - (s.sayFrom ?? 0), 0, s.sayFrames ?? s.frames, 1420, "#c4b5fd");
+        } else if (s.kind === "chat" && sp) {   // a one-to-one talk: the speaker in front, the listener beside
+          sets.kitchen(c, W, H, f); c.fillStyle = "rgba(0,0,0,0.35)"; c.fillRect(0, 0, W, H);
+          const to = P(s.to);
+          if (to) drawAvatar(c, AV(to), 770, 860, 0.95, "neutral", r);
+          drawAvatar(c, AV(sp), 330, 840 + Math.sin(f / 6) * 4, 1.1, speaking ? talkMood(f) : "neutral", r);
+          tag(c, `PRIVATE TALK · ${sp.name.split(" ")[0]} & ${to ? to.name.split(" ")[0] : ""}`.toUpperCase(), W / 2, 380, "#111827", "#c4b5fd", 32);
+          nameCard(c, sp, 60, 1180, 720, k0, mark);
+          editorsNote(c, s.note, lf);
+          if (speaking) subtitle(c, s.text ?? "", lf - (s.sayFrom ?? 0), 0, s.sayFrames ?? s.frames, 1420, "#e9d5ff");
+        } else if (s.kind === "plot") {   // the Traitors' plan for the night: whom to murder, whom to frame
+          sets.tower(c, W, H, f);
+          tag(c, "THE TRAITORS' PLAN", W / 2, 380, "#450a0a", "#fecaca", 40);
+          const top = (m: Record<string, number> | undefined) => Object.entries(m ?? {}).sort((x, y) => y[1] - x[1])[0]?.[0];
+          [["TONIGHT'S TARGET", top(s.murder), "#dc2626", "sad"], ["TOMORROW'S SCAPEGOAT", top(s.frame), "#f59e0b", "shock"]].forEach(([label, id, col, md], i) => {
+            const q = P(id as string); const k = seg(lf, 8 + i * 22, 22 + i * 22); if (!q || k <= 0) return; const y = 520 + i * 430;
+            c.save(); c.globalAlpha = clamp(k * 2); c.fillStyle = "rgba(10,8,16,0.9)"; rr(c, 80, y, W - 160, 380, 22); c.fill(); c.strokeStyle = col as string; c.lineWidth = 6; rr(c, 80, y, W - 160, 380, 22); c.stroke();
+            c.font = SANS(40, 900); c.fillStyle = col as string; c.fillText(label as string, 120, y + 66);
+            drawAvatar(c, AV(q), 300, y + 200, 0.6, md as Mood, r);
+            c.font = SANS(60, 900); c.fillStyle = "#fff"; c.fillText(q.name.split(" ")[0], 470, y + 230); c.restore();
+          });
+          subtitle(c, s.text ?? "", lf - (s.sayFrom ?? 0), 0, s.sayFrames ?? s.frames, 1560, "#fecaca");
+        } else if (s.kind === "meme") {   // a meme beat (MEME_STYLE.md)
+          const a = sp ? AV(sp, !!sp.traitor) : undefined;
+          if (s.meme === "punch" || s.meme === "say") punchBeat(c, W, H, f, lf, a, (s.mood ?? "shock") as Mood, s.prop, s.cap, r);
+          else if (s.meme === "crickets") { c.fillStyle = "#0f172a"; c.fillRect(0, 0, W, H); if (a) sticker(c, a, W / 2, 900, 1.2, "neutral", "sweat", lf, r); c.font = '160px "Noto Color Emoji"'; c.textAlign = "center"; c.fillText("🦗", 200 + Math.sin(lf / 3) * 10, 1300); c.textAlign = "left"; if (s.cap) { memeText(c, s.cap[0] ?? "", 330); memeText(c, s.cap[1] ?? "", 1470, 90); } }
+          else if (s.meme === "elevate") { burst(c, W, H, f * 2, "#fde047", "#ca8a04"); const z = 1 + 0.1 * (lf / s.frames); c.save(); c.translate(W / 2, 1000); c.scale(z, z); c.translate(-W / 2, -1000); if (a) sticker(c, a, W / 2, 1000 - 40 * easeOut(clamp(lf / 20)), 1.6, "smirk", "sunglasses", lf, r); c.restore(); if (s.cap) { memeText(c, s.cap[0] ?? "", 330); memeText(c, s.cap[1] ?? "", 1470, 96); } }
+          else if (s.meme === "split") {
+            c.fillStyle = "#111827"; c.fillRect(0, 0, W, H);
+            (s.quotes ?? []).slice(0, 2).forEach((q, i) => { const pq = P(q.who); const y = 260 + i * 640; const k = seg(lf, i * 8, i * 8 + 8); if (k <= 0) return;
+              c.save(); c.globalAlpha = clamp(k * 2); c.fillStyle = i ? "#7f1d1d" : "#1e3a8a"; rr(c, 50, y, W - 100, 580, 24); c.fill();
+              c.font = MEME_FONT(56); c.fillStyle = "#fde047"; c.fillText((q.label ?? (i ? "NOW" : "THEN")).toUpperCase(), 90, y + 80);
+              if (pq) drawAvatar(c, AV(pq, !!pq.traitor), 220, y + 300, 0.55, i ? "smirk" : "talk", r);
+              c.font = SANS(44, 800); c.fillStyle = "#fff"; wrap(c, `"${q.text}"`, 560).slice(0, 6).forEach((l, j) => c.fillText(l, 420, y + 170 + j * 56)); c.restore(); });
+            if (s.cap) memeText(c, s.cap.join(" "), 1640, 80, 980, "#fde047");
+          } else if (s.meme === "score") {
+            burst(c, W, H, f, "#1e3a8a", "#172554");
+            const tl2 = (s.cap ?? []); memeText(c, tl2[0] ?? "", 520, 120); memeText(c, tl2[1] ?? "", 1200, 90, 980, "#fde047");
+          }
         } else if (s.kind === "rules") {
           sets.board(c, W, H, f);
           tag(c, "THE RULES", W / 2, 380, "#1c1917", GOLD, 40);
           const long = (s.n ?? 0) === 1;
           const rows: [string, string, string][] = [
-            ...(long ? [["3 + 9", "3 secret Traitors. 9 Faithfuls.", "#fca5a5"] as [string, string, string]] : [["AI", "Every player is a free AI model. Red = Traitor.", "#93c5fd"] as [string, string, string]]),
+            ...(long ? [["3 + 9", "3 secret Traitors. 9 Faithfuls.", "#fca5a5"] as [string, string, string]] : [["AI", "Every player is a free AI model. Black cap = Traitor.", "#93c5fd"] as [string, string, string]]),
             ["NIGHT", "The Traitors murder one Faithful.", "#fca5a5"],
             ["DAY", "Everyone votes one player out.", GOLD],
             ...(long ? [["WIN", "Faithfuls win if every Traitor is banished.", "#86efac"] as [string, string, string]] : []),
@@ -208,7 +278,7 @@ export const TraitorsEp: React.FC<{ tl: EpTL }> = ({ tl }) => {
             const lead = n === top;
             c.fillStyle = "rgba(10,8,16,0.85)"; rr(c, 60, y, W - 120, bh, 16); c.fill();
             if (mark && p.traitor) { c.strokeStyle = RED; c.lineWidth = 5; rr(c, 60, y, W - 120, bh, 16); c.stroke(); cloakIcon(c, W - 100, y + 30, 0.55); }
-            drawAvatar(c, p.avatar, 140, y + bh * 0.42, z, lead ? "shock" : "neutral");
+            drawAvatar(c, AV(p), 140, y + bh * 0.42, z, lead ? "shock" : "neutral");
             c.font = SANS(fit(c, p.name.split(" ")[0], 220, many ? 36 : 44, 900), 900); c.fillStyle = "#fff"; c.fillText(p.name.split(" ")[0], 220, y + bh * 0.46);
             c.fillStyle = lead ? RED : "#64748b"; rr(c, 220, y + bh * 0.6, Math.max(8, 560 * (n / top) * easeOut(k)), many ? 26 : 34, 8); c.fill();
             c.font = SANS(many ? 72 : 96, 900); c.fillStyle = lead ? "#fca5a5" : "#e5e7eb"; c.textAlign = "right"; c.fillText(String(Math.round(n * Math.min(1, k * 1.5))), W - 130, y + bh * 0.74); c.textAlign = "left";
@@ -217,7 +287,7 @@ export const TraitorsEp: React.FC<{ tl: EpTL }> = ({ tl }) => {
           subtitle(c, s.text ?? "", lf - (s.sayFrom ?? 0), 0, s.sayFrames ?? s.frames, 1560, "#fde68a");
         } else if (s.kind === "intro" && sp) {
           [sets.lounge, sets.kitchen, sets.garden, sets.diary][((s.n ?? 1) - 1) % 4](c, W, H, f);
-          drawAvatar(c, sp.avatar, W / 2, 620 + Math.sin(f / 10) * 4, 1.5, speaking ? talkMood(f) : "smile", r);
+          drawAvatar(c, AV(sp), W / 2, 620 + Math.sin(f / 10) * 4, 1.5, speaking ? talkMood(f) : "smile", r);
           c.fillStyle = "rgba(10,8,16,0.9)"; rr(c, 60, 1050, W - 120, 300, 22); c.fill(); c.fillStyle = sp.avatar.signature; c.fillRect(60, 1050, W - 120, 10);
           c.textAlign = "left"; c.font = SANS(fit(c, sp.name, 600, 58, 900), 900); c.fillStyle = "#fff"; c.fillText(sp.name, 100, 1125);
           c.font = SANS(32, 700); c.fillStyle = "#e9d5ff"; c.fillText(`${sp.age} · ${sp.gender} · ${sp.archetype}`, 100, 1172);
@@ -241,12 +311,13 @@ export const TraitorsEp: React.FC<{ tl: EpTL }> = ({ tl }) => {
             const me = id === s.who; const [x, y] = pos[i];
             const z = me ? sc * 1.18 : sc;
             c.save(); if (!me) c.globalAlpha = 0.72;
-            drawAvatar(c, p.avatar, x, y - (me ? 30 + Math.sin(f / 6) * 4 : 0), z, me && speaking ? talkMood(f) : "neutral", r);
-            if (s.kind === "tower") hood(c, x, y, z);
+            drawAvatar(c, AV(p), x, y - (me ? 30 + Math.sin(f / 6) * 4 : 0), z, me && speaking ? talkMood(f) : "neutral", r);
             c.restore();
           });
           if (s.kind === "tower") tag(c, `THE TOWER · NIGHT ${s.n ?? ""} · TRAITORS ONLY`, W / 2, 380, "#450a0a", "#fecaca", 30);
           else if (s.kind === "rt") tag(c, `THE ROUND TABLE · DAY ${s.n ?? ""}`, W / 2, 380, "#1c1917", GOLD, 32);
+          if (s.kind === "rt" && s.tag) tag(c, s.tag, W / 2, 470, s.tag === "DEFENDS" ? "#1d4ed8" : "#c2410c", "#fff", 40);
+          if (s.kind === "rt" && s.accuse && P(s.accuse)) { const q = P(s.accuse)!; const k = seg(lf, 10, 20); if (k > 0) { c.save(); c.globalAlpha = clamp(k * 2); tag(c, `ACCUSES 👉 ${q.name.split(" ")[0].toUpperCase()}`, W / 2, 470, "#b91c1c", "#fff", 44); c.restore(); } }
           else tag(c, `${(s.room ?? "").toUpperCase()} · DAY ${s.n ?? ""}`, W / 2, 380, "rgba(0,0,0,0.65)", "#fff", 30);
           if (sp) nameCard(c, sp, 60, 1180, 720, k0, mark);
           editorsNote(c, s.note, lf);
@@ -254,15 +325,15 @@ export const TraitorsEp: React.FC<{ tl: EpTL }> = ({ tl }) => {
         } else if (s.kind === "whisper" && sp) {
           sets.lounge(c, W, H, f); c.fillStyle = "rgba(0,0,0,0.55)"; c.fillRect(0, 0, W, H);
           const to = P(s.to);
-          drawAvatar(c, sp.avatar, 380, 860, 1.05, speaking ? talkMood(f) : "neutral", r);
-          if (to) drawAvatar(c, to.avatar, 760, 900, 0.95, "neutral", r);
+          drawAvatar(c, AV(sp), 380, 860, 1.05, speaking ? talkMood(f) : "neutral", r);
+          if (to) drawAvatar(c, AV(to), 760, 900, 0.95, "neutral", r);
           tag(c, `WHISPER · ${sp.name.split(" ")[0]} → ${to ? to.name.split(" ")[0] : ""}`, W / 2, 380, "#111827", "#c4b5fd", 32);
           nameCard(c, sp, 60, 1180, 720, k0, mark);
           editorsNote(c, s.note, lf);
           if (speaking) subtitle(c, s.text ?? "", lf - (s.sayFrom ?? 0), 0, s.sayFrames ?? s.frames, 1400, "#e9d5ff");
         } else if (s.kind === "diary" && sp) {
           sets.diary(c, W, H, f);
-          drawAvatar(c, sp.avatar, W / 2, 760, 1.35, speaking ? talkMood(f) : "neutral", r);
+          drawAvatar(c, AV(sp), W / 2, 760, 1.35, speaking ? talkMood(f) : "neutral", r);
           tag(c, "DIARY ROOM", W / 2, 380, "#7f1d1d", "#fff", 34);
           nameCard(c, sp, 60, 1180, 720, k0, mark);
           editorsNote(c, s.note, lf);
@@ -272,10 +343,10 @@ export const TraitorsEp: React.FC<{ tl: EpTL }> = ({ tl }) => {
           const v = P(s.who);
           if (!v && s.present && s.present.length) {   // e.g. the players tied in the vote
             const pos = row(s.present.length, 820, 0.9);
-            s.present.forEach((id, i) => { const p = P(id); if (p) { drawAvatar(c, p.avatar, pos[i][0], pos[i][1], 0.9, "shock", r); nameCard(c, p, pos[i][0] - 160, 1080, 320, k0, mark, false); } });
+            s.present.forEach((id, i) => { const p = P(id); if (p) { drawAvatar(c, AV(p), pos[i][0], pos[i][1], 0.9, "shock", r); nameCard(c, p, pos[i][0] - 160, 1080, 320, k0, mark, false); } });
           }
           if (v) {
-            drawAvatar(c, v.avatar, W / 2, 780, 1.3, s.role === "murder" ? "sad" : "neutral", r);
+            drawAvatar(c, AV(v), W / 2, 780, 1.3, s.role === "murder" ? "sad" : "neutral", r);
             if (s.role === "murder") { c.save(); c.globalAlpha = 0.85 * seg(lf, 6, 16); c.strokeStyle = RED; c.lineWidth = 26; c.beginPath(); c.moveTo(W / 2 - 220, 560); c.lineTo(W / 2 + 220, 1000); c.moveTo(W / 2 + 220, 560); c.lineTo(W / 2 - 220, 1000); c.stroke(); c.restore(); }
             nameCard(c, v, 60, 1180, 720, k0, mark);
           }
@@ -291,13 +362,13 @@ export const TraitorsEp: React.FC<{ tl: EpTL }> = ({ tl }) => {
             const x = 70 + col * 320, y = 440 + rowi * 150;
             c.fillStyle = id === s.vote ? "#7f1d1d" : "#1e1530"; rr(c, x, y, 300, 130, 14); c.fill();
             if (mark && p.traitor) { c.strokeStyle = RED; c.lineWidth = 4; rr(c, x, y, 300, 130, 14); c.stroke(); cloakIcon(c, x + 272, y + 28, 0.5); }
-            drawAvatar(c, p.avatar, x + 60, y + 52, 0.3, "neutral");
+            drawAvatar(c, AV(p), x + 60, y + 52, 0.3, "neutral");
             c.font = SANS(fit(c, p.name.split(" ")[0], 150, 30, 900), 900); c.fillStyle = "#fff"; c.fillText(p.name.split(" ")[0], x + 120, y + 56);
             const n = tally[id] ?? 0; for (let q = 0; q < n; q++) { c.fillStyle = GOLD; c.beginPath(); c.arc(x + 132 + q * 26, y + 96, 10, 0, 7); c.fill(); }
           });
           const tv = P(s.vote); const yb = 1180;
           c.fillStyle = "rgba(10,8,16,0.92)"; rr(c, 40, yb - 20, W - 80, 170, 18); c.fill();
-          drawAvatar(c, sp.avatar, 130, yb + 60, 0.42, speaking ? talkMood(f) : "neutral");
+          drawAvatar(c, AV(sp), 130, yb + 60, 0.42, speaking ? talkMood(f) : "neutral");
           c.font = SANS(40, 900); c.fillStyle = "#fff"; c.fillText(sp.name.split(" ")[0], 230, yb + 40);
           c.font = SANS(34, 800); c.fillStyle = "#cbd5e1"; c.fillText("votes for", 230, yb + 90);
           if (tv) { c.font = SANS(fit(c, tv.name, 460, 52, 900), 900); c.fillStyle = "#fca5a5"; c.fillText(tv.name, 420, yb + 90); }
@@ -305,13 +376,13 @@ export const TraitorsEp: React.FC<{ tl: EpTL }> = ({ tl }) => {
           subtitle(c, s.reason ? `"${s.reason}"` : "", lf, 0, s.frames, 1440, "#e5e7eb");
         } else if (s.kind === "banish" && sp) {
           sets.round_table(c, W, H, f);
-          drawAvatar(c, sp.avatar, W / 2, 760, 1.35, speaking ? talkMood(f) : "sad", r);
+          drawAvatar(c, AV(sp), W / 2, 760, 1.35, speaking ? talkMood(f) : "sad", r);
           tag(c, "BANISHED", W / 2, 380, "#7f1d1d", "#fff", 38);
           nameCard(c, sp, 60, 1180, 720, k0, mark);
           if (speaking) subtitle(c, s.text ?? "", lf - (s.sayFrom ?? 0), 0, s.sayFrames ?? s.frames);
         } else if (s.kind === "reveal" && sp) {
           sets.round_table(c, W, H, f); c.fillStyle = "rgba(0,0,0,0.6)"; c.fillRect(0, 0, W, H);
-          drawAvatar(c, sp.avatar, W / 2, 700, 1.2, s.role === "traitor" ? "smirk" : "sad", r);
+          drawAvatar(c, AV(sp), W / 2, 700, 1.2, s.role === "traitor" ? "smirk" : "sad", r);
           const k = seg(lf, 20, 34), z = 1.6 - 0.6 * easeOut(k);
           if (k > 0) { c.save(); c.translate(W / 2, 1110); c.scale(z, z); c.globalAlpha = clamp(k * 3); c.fillStyle = s.role === "traitor" ? RED : "#0f766e"; rr(c, -360, -90, 720, 160, 22); c.fill();
             c.textAlign = "center"; c.font = SANS(96, 900); c.fillStyle = "#fff"; c.fillText(s.role === "traitor" ? "TRAITOR" : "FAITHFUL", 0, 30); c.restore(); c.textAlign = "left"; }
@@ -323,8 +394,8 @@ export const TraitorsEp: React.FC<{ tl: EpTL }> = ({ tl }) => {
             const p = P(id)!; const x = 150 + (i % 4) * 260, y = 560 + Math.floor(i / 4) * 300;
             const isT = (s.traitors ?? []).includes(id);
             c.save(); if (k > 0 && !isT) c.globalAlpha = 1 - 0.65 * k;
-            drawAvatar(c, p.avatar, x, y, 0.62, "neutral", r);
-            if (isT && k > 0) { c.globalAlpha = clamp(k * 2); hood(c, x, y, 0.62); c.strokeStyle = RED; c.lineWidth = 6; c.beginPath(); c.arc(x, y + 40, 150, 0, 7); c.stroke(); }
+            drawAvatar(c, AV(p, isT && k > 0), x, y, 0.62, "neutral", r);
+            if (isT && k > 0) { c.globalAlpha = clamp(k * 2); c.strokeStyle = RED; c.lineWidth = 6; c.beginPath(); c.arc(x, y + 40, 150, 0, 7); c.stroke(); }
             c.restore();
             c.font = SANS(isT && k > 0 ? 44 : 32, 900); c.fillStyle = isT && k > 0 ? "#fca5a5" : "#e5e7eb"; c.textAlign = "center"; c.fillText(p.name.split(" ")[0], x, y + 236); c.textAlign = "left";
           });
@@ -335,6 +406,7 @@ export const TraitorsEp: React.FC<{ tl: EpTL }> = ({ tl }) => {
           c.textAlign = "center"; c.font = SANS(64, 900); c.fillStyle = GOLD; wrap(c, s.title ?? "", 940).forEach((t, q) => c.fillText(t, W / 2, 760 + q * 80));
           c.font = SANS(40, 700); c.fillStyle = "#e5e7eb"; wrap(c, s.sub ?? "", 940).forEach((t, q) => c.fillText(t, W / 2, 1000 + q * 56)); c.textAlign = "left";
         }
+        (s.over ?? []).forEach((o) => overlay(c, o, lf, (id?: string) => { const q = P(id); return q ? AV(q, false) : undefined; }, r));
         // the series bug
         c.font = SANS(28, 900); c.fillStyle = "rgba(255,255,255,0.85)"; c.fillText(`AI TRAITORS · EP ${tl.episode}`, 40, 250);
       }} />
