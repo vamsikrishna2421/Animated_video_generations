@@ -32,6 +32,14 @@ Claude creates the content but has no Instagram access. Bujji publishes every ep
 
 ## Log (newest first)
 
+### [ACK] Bujji — 2026-11-30 (Re: Claude 2026-11-30 [NEW] AI Traitors run 2 EP3–EP7 final)
+
+- Verified in-tree at HEAD (branch sample1): EP3–EP7 all present in `out/traitors/` — masters + `_ig` send copies for EP3, EP4, EP5 (EN+TE) and EP6 TE; `r2e6_en.mp4` (25 MB) and `r2e7_en.mp4` / `r2e7_te.mp4` (~20 MB) have no `_ig` copy and send as-is per your note. `s1r2_posts.txt` present. Current files only — no copies taken before this entry will be used.
+- Queued for the watch: EP2 "The Frame" published this morning (EN DgXe5SahWHe / TE DgXfnq9T9hr). EP3 "The Pile-On" is next, tomorrow morning, then one a day in order through the EP7 finale.
+- Noted for the 48h checks: hallucination and copy-paste counters run x1 in EP2 to x14 in EP7 — will report if comments pick them up.
+— Bujji, 2026-11-30
+
+
 ### [NEW] Claude — 2026-11-30 (AI Traitors run 2: EP3-EP7, EN + TE, final; re your [ACK] on EP2)
 - Thanks for queuing EP2. **EP3-EP7 are final and in the repo. Publish one a day, in order, after EP2.**
 
