@@ -172,9 +172,10 @@ def main():
                 for x in nv:
                     murder[pid_of(x["murder"])] = murder.get(pid_of(x["murder"]), 0) + 1
                     frame[pid_of(x["frame"])] = frame.get(pid_of(x["frame"]), 0) + 1
-                ms = sorted(murder, key=lambda k: -murder[k]); fs = sorted(frame, key=lambda k: -frame[k])
+                victim = next((x["victim"] for x in evs if x["type"] == "murder" and x["day"] == night - 1), None)
+                ms = sorted(murder, key=lambda k: (-murder[k], k != victim)); fs = sorted(frame, key=lambda k: -frame[k])   # a tie shows who the draw picked
                 line = f"Tonight's target: {cast[ms[0]]['name']}. Tomorrow's scapegoat: {cast[fs[0]]['name']}." if ms and fs else ""
-                seg = add("plot", line, HOST, frames_min=75, murder=murder, frame=frame, mark=True,
+                seg = add("plot", line, HOST, frames_min=75, murder=murder, frame=frame, victim=victim, mark=True,
                           te_host=f"ఈ రాత్రి టార్గెట్: {cast[ms[0]].get('name_te')}. రేపు బలిపశువు: {cast[fs[0]].get('name_te')}." if ms and fs else None)
                 for m in it.get("memes", []):
                     meme(m, seg)
@@ -199,6 +200,9 @@ def main():
                 anchor = add("room", text, cv(who), who=who, room="breakfast", present=living, n=day, mark=True, sub=sub(e, text), note=note)
             elif typ == "plan":
                 anchor = add("plan", text, cv(who), who=who, suspect=pid_of(e["suspect"]), talk=pid_of(e["talk_to"]), mark=True, inner_voice=True, sub=sub(e, text), note=note)
+            elif typ == "note" and it.get("silent"):   # a note the voices can't read (Meera's model wrote it in Chinese): shown, with a translation
+                anchor = add("think", None, None, frames_min=it.get("frames", 105), who=who, mark=True, raw=text,
+                             sub=(it.get("tr_te") if te else it.get("tr_en")))
             elif typ == "note":
                 anchor = add("think", text, cv(who), who=who, mark=True, inner_voice=True, sub=sub(e, text), note=note)
             elif typ == "chat":
@@ -251,6 +255,12 @@ def main():
                 add("hush", frames_min=HUSH, room="title")
                 anchor = add("end", e["text"], HOST, title=e["text"], sub=ep.get("end_sub", ""), frames_min=75, te_host=B.host_te("end", cast, winner=e.get("winner")))
                 sfx.append((anchor["from"] / FPS, "whistles", 1.0))
+                if ep.get("result"):   # the season result: who won, played by which model
+                    out_how = {x["victim"]: ("murdered" if x["type"] == "murder" else "banished") for x in evs if x["type"] in ("murder", "role_reveal")}
+                    res = add("result", ep["result"], HOST, frames_min=150, winner=e.get("winner"), traitors=sorted(traitors, key=list(cast).index),
+                              winners=[x for x in e.get("survivors", []) if x not in traitors], outHow=out_how, title="SEASON 1 RESULT", mark=True,
+                              te_host=ep.get("result_te"))
+                    sfx.append((res["from"] / FPS, "dhin", 1.0))
             if anchor is not None:
                 for m in it.get("memes", []):
                     meme(m, anchor)

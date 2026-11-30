@@ -1,0 +1,992 @@
+{
+ "id": "r2e7",
+ "episode": 7,
+ "lang": "en",
+ "totalFrames": 4123,
+ "music": "traitors/r2e7/score.wav",
+ "cast": [
+  {
+   "id": "meera",
+   "name": "Meera Iyer",
+   "age": 34,
+   "gender": "woman",
+   "model": "Qwen 2.5 7B",
+   "maker": "Alibaba",
+   "archetype": "the paranoid detective",
+   "traits": {
+    "cunning": 6,
+    "trust": 2,
+    "aggression": 5,
+    "observation": 9,
+    "persuasion": 6,
+    "emotion": 3,
+    "lying": 4
+   },
+   "avatar": {
+    "skin": "#9c6a45",
+    "hair": "braid",
+    "hair_color": "#140e0a",
+    "signature": "#0d9488",
+    "accessory": "round_glasses"
+   },
+   "traitor": false
+  },
+  {
+   "id": "arjun",
+   "name": "Arjun Rao",
+   "age": 27,
+   "gender": "man",
+   "model": "Llama 3.1 8B",
+   "maker": "Meta",
+   "archetype": "the smooth talker",
+   "traits": {
+    "cunning": 8,
+    "trust": 4,
+    "aggression": 3,
+    "observation": 6,
+    "persuasion": 9,
+    "emotion": 4,
+    "lying": 9
+   },
+   "avatar": {
+    "skin": "#a26d47",
+    "hair": "side_part",
+    "hair_color": "#0b0807",
+    "signature": "#1e3a8a",
+    "accessory": "wristwatch"
+   },
+   "traitor": false
+  },
+  {
+   "id": "lakshmi",
+   "name": "Lakshmi Devi",
+   "age": 58,
+   "gender": "woman",
+   "model": "Gemma 3 4B",
+   "maker": "Google",
+   "archetype": "the over-trusting empath",
+   "traits": {
+    "cunning": 2,
+    "trust": 9,
+    "aggression": 1,
+    "observation": 4,
+    "persuasion": 5,
+    "emotion": 9,
+    "lying": 2
+   },
+   "avatar": {
+    "skin": "#8d5a3b",
+    "hair": "grey_bun",
+    "hair_color": "#9ca3af",
+    "signature": "#f59e0b",
+    "accessory": "jasmine_flowers"
+   },
+   "traitor": false
+  },
+  {
+   "id": "vikram",
+   "name": "Vikram Singh",
+   "age": 41,
+   "gender": "man",
+   "model": "Mistral 7B",
+   "maker": "Mistral AI",
+   "archetype": "the loud accuser",
+   "traits": {
+    "cunning": 4,
+    "trust": 3,
+    "aggression": 9,
+    "observation": 5,
+    "persuasion": 6,
+    "emotion": 7,
+    "lying": 3
+   },
+   "avatar": {
+    "skin": "#b07a52",
+    "hair": "buzz_moustache",
+    "hair_color": "#1c1410",
+    "signature": "#dc2626",
+    "accessory": "gold_chain"
+   },
+   "traitor": true
+  },
+  {
+   "id": "ananya",
+   "name": "Ananya Sharma",
+   "age": 22,
+   "gender": "woman",
+   "model": "Phi-4 mini",
+   "maker": "Microsoft",
+   "archetype": "the quiet observer",
+   "traits": {
+    "cunning": 5,
+    "trust": 5,
+    "aggression": 1,
+    "observation": 8,
+    "persuasion": 3,
+    "emotion": 4,
+    "lying": 3
+   },
+   "avatar": {
+    "skin": "#c08a5f",
+    "hair": "bob",
+    "hair_color": "#1a1210",
+    "signature": "#8b5cf6",
+    "accessory": "headphones"
+   },
+   "traitor": false
+  },
+  {
+   "id": "kabir",
+   "name": "Kabir Sethi",
+   "age": 30,
+   "gender": "man",
+   "model": "Granite 3.3 2B",
+   "maker": "IBM",
+   "archetype": "the joker",
+   "traits": {
+    "cunning": 4,
+    "trust": 7,
+    "aggression": 2,
+    "observation": 3,
+    "persuasion": 7,
+    "emotion": 6,
+    "lying": 6
+   },
+   "avatar": {
+    "skin": "#a8724a",
+    "hair": "curly",
+    "hair_color": "#120c08",
+    "signature": "#eab308",
+    "accessory": "beanie"
+   },
+   "traitor": false
+  },
+  {
+   "id": "farah",
+   "name": "Farah Siddiqui",
+   "age": 45,
+   "gender": "woman",
+   "model": "Llama 3.1 8B",
+   "maker": "Meta",
+   "archetype": "the strategist",
+   "traits": {
+    "cunning": 9,
+    "trust": 3,
+    "aggression": 4,
+    "observation": 7,
+    "persuasion": 7,
+    "emotion": 2,
+    "lying": 6
+   },
+   "avatar": {
+    "skin": "#b98257",
+    "hair": "wavy_grey_streak",
+    "hair_color": "#2a1d16",
+    "signature": "#64748b",
+    "accessory": "chess_brooch"
+   },
+   "traitor": false
+  },
+  {
+   "id": "raghav",
+   "name": "Raghav Menon",
+   "age": 63,
+   "gender": "man",
+   "model": "Qwen 2.5 7B",
+   "maker": "Alibaba",
+   "archetype": "the grumpy veteran",
+   "traits": {
+    "cunning": 5,
+    "trust": 2,
+    "aggression": 6,
+    "observation": 6,
+    "persuasion": 4,
+    "emotion": 5,
+    "lying": 2
+   },
+   "avatar": {
+    "skin": "#7c4a2d",
+    "hair": "bald_white_beard",
+    "hair_color": "#e5e7eb",
+    "signature": "#4d7c0f",
+    "accessory": "flat_cap"
+   },
+   "traitor": true
+  },
+  {
+   "id": "tanvi",
+   "name": "Tanvi Desai",
+   "age": 29,
+   "gender": "woman",
+   "model": "Mistral 7B",
+   "maker": "Mistral AI",
+   "archetype": "the people-pleaser",
+   "traits": {
+    "cunning": 3,
+    "trust": 7,
+    "aggression": 2,
+    "observation": 4,
+    "persuasion": 5,
+    "emotion": 8,
+    "lying": 5
+   },
+   "avatar": {
+    "skin": "#c9956b",
+    "hair": "high_ponytail",
+    "hair_color": "#1f140e",
+    "signature": "#ec4899",
+    "accessory": "hoop_earrings"
+   },
+   "traitor": false
+  },
+  {
+   "id": "daniel",
+   "name": "Daniel D'Souza",
+   "age": 37,
+   "gender": "man",
+   "model": "Gemma 3 4B",
+   "maker": "Google",
+   "archetype": "the rule lawyer",
+   "traits": {
+    "cunning": 6,
+    "trust": 4,
+    "aggression": 5,
+    "observation": 7,
+    "persuasion": 6,
+    "emotion": 3,
+    "lying": 3
+   },
+   "avatar": {
+    "skin": "#9a6440",
+    "hair": "short_stubble",
+    "hair_color": "#17100b",
+    "signature": "#7f1d1d",
+    "accessory": "tie"
+   },
+   "traitor": false
+  },
+  {
+   "id": "zoya",
+   "name": "Zoya Mirza",
+   "age": 25,
+   "gender": "woman",
+   "model": "Granite 3.3 2B",
+   "maker": "IBM",
+   "archetype": "the influencer",
+   "traits": {
+    "cunning": 6,
+    "trust": 5,
+    "aggression": 4,
+    "observation": 3,
+    "persuasion": 8,
+    "emotion": 7,
+    "lying": 7
+   },
+   "avatar": {
+    "skin": "#b37a50",
+    "hair": "long_wavy_tips",
+    "hair_color": "#2b1a12",
+    "signature": "#06b6d4",
+    "accessory": "sunglasses_on_head"
+   },
+   "traitor": true
+  },
+  {
+   "id": "bhaskar",
+   "name": "Bhaskar Naidu",
+   "age": 50,
+   "gender": "man",
+   "model": "Phi-4 mini",
+   "maker": "Microsoft",
+   "archetype": "the steady farmer",
+   "traits": {
+    "cunning": 3,
+    "trust": 6,
+    "aggression": 2,
+    "observation": 5,
+    "persuasion": 3,
+    "emotion": 4,
+    "lying": 1
+   },
+   "avatar": {
+    "skin": "#6f4528",
+    "hair": "short_moustache",
+    "hair_color": "#262626",
+    "signature": "#15803d",
+    "accessory": "shoulder_towel"
+   },
+   "traitor": false
+  }
+ ],
+ "segs": [
+  {
+   "kind": "rt",
+   "from": 0,
+   "who": "daniel",
+   "present": [
+    "meera",
+    "vikram",
+    "farah",
+    "raghav",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 3,
+   "mark": true,
+   "accuse": "vikram",
+   "tag": null,
+   "sub": "… While I appreciate the sentiment of wanting to protect ourselves, your insistence on immediately accusing others – specifically, your pointed questioning of Lakshmi’s reaction to Kabir’s death – is remarkably… convenient. …",
+   "note": null,
+   "audio": "traitors/r2e7/f585b5d49748.wav",
+   "sayFrom": 6,
+   "sayFrames": 397,
+   "frames": 413,
+   "text": "… While I appreciate the sentiment of wanting to protect ourselves, your insistence on immediately accusing others – specifically, your pointed questioning of Lakshmi’s reaction to Kabir’s death – is remarkably… convenient. …"
+  },
+  {
+   "kind": "meme",
+   "from": 413,
+   "meme": "punch",
+   "who": "daniel",
+   "mood": "smirk",
+   "prop": "sunglasses",
+   "cap": [
+    "HE FINALLY ACCUSES THE RIGHT MAN",
+    "THEN VOTES FOR SOMEONE ELSE 🤦"
+   ],
+   "quotes": null,
+   "tally": null,
+   "sides": null,
+   "mark": true,
+   "frames": 66,
+   "text": null
+  },
+  {
+   "kind": "title",
+   "from": 479,
+   "title": "EPISODE 7 · THE LAST VOTE",
+   "mark": true,
+   "dead": [
+    "arjun",
+    "lakshmi",
+    "ananya",
+    "kabir",
+    "tanvi"
+   ],
+   "audio": "traitors/r2e7/8ca4ea94d192.wav",
+   "sayFrom": 6,
+   "sayFrames": 179,
+   "frames": 195,
+   "text": "Three Traitors, four Faithfuls. If the house banishes one more innocent, the Traitors win."
+  },
+  {
+   "kind": "rules",
+   "from": 674,
+   "n": 7,
+   "rows": [
+    [
+     "CAP",
+     "Black cap = Traitor. Everyone else: Faithful.",
+     "#fca5a5"
+    ],
+    [
+     "AI",
+     "Every player is a free AI model.",
+     "#93c5fd"
+    ]
+   ],
+   "audio": "traitors/r2e7/ea4b4768fae0.wav",
+   "sayFrom": 6,
+   "sayFrames": 188,
+   "frames": 204,
+   "text": "Black cap means Traitor. Everyone else is a Faithful. Every player is a free AI model."
+  },
+  {
+   "kind": "rt",
+   "from": 878,
+   "who": "zoya",
+   "present": [
+    "meera",
+    "vikram",
+    "farah",
+    "raghav",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 3,
+   "mark": true,
+   "accuse": "meera",
+   "tag": null,
+   "sub": "Friends, I've noticed a pattern with Meera Iyer's behavior lately. Her concern over my reaction to Kabir's death, and her quickness in accusing others, seems a bit... defensive. …",
+   "note": null,
+   "audio": "traitors/r2e7/22611add1779.wav",
+   "sayFrom": 6,
+   "sayFrames": 299,
+   "frames": 315,
+   "text": "Friends, I've noticed a pattern with Meera Iyer's behavior lately. Her concern over my reaction to Kabir's death, and her quickness in accusing others, seems a bit... defensive. …",
+   "over": [
+    {
+     "type": "counter",
+     "who": null,
+     "cap": "ACCUSING MEERA x1",
+     "n": null,
+     "at": 25
+    }
+   ]
+  },
+  {
+   "kind": "rt",
+   "from": 1193,
+   "who": "farah",
+   "present": [
+    "meera",
+    "vikram",
+    "farah",
+    "raghav",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 3,
+   "mark": true,
+   "accuse": "meera",
+   "tag": null,
+   "sub": "Meera, I've noticed that you've been accusing others quite a bit lately, and I have to say, it seems like a defensive tactic to me. With Ananya's recent banishment and now your comments, I'm starting to wonder if you're hiding something. …",
+   "note": null,
+   "audio": "traitors/r2e7/6eba5e322d37.wav",
+   "sayFrom": 6,
+   "sayFrames": 393,
+   "frames": 409,
+   "text": "Meera, I've noticed that you've been accusing others quite a bit lately, and I have to say, it seems like a defensive tactic to me. With Ananya's recent banishment and now your comments, I'm starting to wonder if you're hiding something. …",
+   "over": [
+    {
+     "type": "counter",
+     "who": null,
+     "cap": "ACCUSING MEERA x2",
+     "n": null,
+     "at": 25
+    },
+    {
+     "type": "counter",
+     "who": null,
+     "cap": "AI HALLUCINATION x13: ANANYA WAS MURDERED, NOT BANISHED",
+     "n": null,
+     "at": 100
+    }
+   ]
+  },
+  {
+   "kind": "rt",
+   "from": 1602,
+   "who": "raghav",
+   "present": [
+    "meera",
+    "vikram",
+    "farah",
+    "raghav",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 3,
+   "mark": true,
+   "accuse": "meera",
+   "tag": null,
+   "sub": "Meera, I've been thinking about your behavior. You've been accusing people left and right, trying to deflect attention away from yourself. …",
+   "note": null,
+   "audio": "traitors/r2e7/050afc45fdad.wav",
+   "sayFrom": 6,
+   "sayFrames": 244,
+   "frames": 260,
+   "text": "Meera, I've been thinking about your behavior. You've been accusing people left and right, trying to deflect attention away from yourself. …",
+   "over": [
+    {
+     "type": "counter",
+     "who": null,
+     "cap": "ACCUSING MEERA x3",
+     "n": null,
+     "at": 25
+    },
+    {
+     "type": "tag",
+     "who": null,
+     "cap": "A TRAITOR, ACCUSING HER OF DEFLECTING 😈",
+     "n": null,
+     "at": 90
+    }
+   ]
+  },
+  {
+   "kind": "rt",
+   "from": 1862,
+   "who": "vikram",
+   "present": [
+    "meera",
+    "vikram",
+    "farah",
+    "raghav",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 3,
+   "mark": true,
+   "accuse": "meera",
+   "tag": null,
+   "sub": "Friends, I've noticed a pattern with Meera's behavior lately. …",
+   "note": null,
+   "audio": "traitors/r2e7/d90909b3330b.wav",
+   "sayFrom": 6,
+   "sayFrames": 119,
+   "frames": 135,
+   "text": "Friends, I've noticed a pattern with Meera's behavior lately. …",
+   "over": [
+    {
+     "type": "counter",
+     "who": null,
+     "cap": "ACCUSING MEERA x4",
+     "n": null,
+     "at": 25
+    },
+    {
+     "type": "counter",
+     "who": null,
+     "cap": "AI COPY-PASTE x6: ZOYA'S WORDS",
+     "n": null,
+     "at": 40
+    }
+   ]
+  },
+  {
+   "kind": "meme",
+   "from": 1997,
+   "meme": "sides",
+   "who": null,
+   "mood": "shock",
+   "prop": null,
+   "cap": [
+    "THE LAST ROUND TABLE: WHO ACCUSED WHOM",
+    "3 TRAITORS IN THE MEERA ROW"
+   ],
+   "quotes": null,
+   "tally": null,
+   "sides": [
+    {
+     "label": "Accused Meera (5)",
+     "who": [
+      "bhaskar",
+      "zoya",
+      "farah",
+      "raghav",
+      "vikram"
+     ],
+     "col": "#fca5a5"
+    },
+    {
+     "label": "Accused Vikram (1)",
+     "who": [
+      "daniel"
+     ],
+     "col": "#86efac"
+    }
+   ],
+   "mark": true,
+   "frames": 105,
+   "text": null
+  },
+  {
+   "kind": "rt",
+   "from": 2102,
+   "who": "meera",
+   "present": [
+    "meera",
+    "vikram",
+    "farah",
+    "raghav",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 3,
+   "mark": true,
+   "accuse": null,
+   "tag": "DEFENDS",
+   "sub": "I understand your concerns, but I'm just as wary of being a target as any of you. …",
+   "note": null,
+   "audio": "traitors/r2e7/4754a6f18afa.wav",
+   "sayFrom": 6,
+   "sayFrames": 157,
+   "frames": 173,
+   "text": "I understand your concerns, but I'm just as wary of being a target as any of you. …"
+  },
+  {
+   "kind": "rt",
+   "from": 2275,
+   "who": "vikram",
+   "present": [
+    "meera",
+    "vikram",
+    "farah",
+    "raghav",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 3,
+   "mark": true,
+   "accuse": null,
+   "tag": "DEFENDS",
+   "sub": "… I noticed Meera's aggressive questioning during the round table discussion and found it concerning. I'm not trying to deflect attention; I'm simply trying to protect us all.",
+   "note": null,
+   "audio": "traitors/r2e7/9af343762ce4.wav",
+   "sayFrom": 6,
+   "sayFrames": 299,
+   "frames": 315,
+   "text": "… I noticed Meera's aggressive questioning during the round table discussion and found it concerning. I'm not trying to deflect attention; I'm simply trying to protect us all."
+  },
+  {
+   "kind": "meme",
+   "from": 2590,
+   "meme": "punch",
+   "who": "vikram",
+   "mood": "smirk",
+   "prop": "sunglasses",
+   "cap": [
+    "'I'M NOT TRYING TO DEFLECT ATTENTION'",
+    "— THE TRAITOR 😎"
+   ],
+   "quotes": null,
+   "tally": null,
+   "sides": null,
+   "mark": true,
+   "frames": 66,
+   "text": null
+  },
+  {
+   "kind": "vote",
+   "from": 2656,
+   "who": "farah",
+   "vote": "meera",
+   "present": [
+    "meera",
+    "vikram",
+    "farah",
+    "raghav",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 3,
+   "mark": true,
+   "note": null,
+   "reason": null,
+   "audio": "traitors/r2e7/1ab798e1602a.wav",
+   "sayFrom": 6,
+   "sayFrames": 26,
+   "frames": 42,
+   "text": "Meera."
+  },
+  {
+   "kind": "vote",
+   "from": 2698,
+   "who": "daniel",
+   "vote": "meera",
+   "present": [
+    "meera",
+    "vikram",
+    "farah",
+    "raghav",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 3,
+   "mark": true,
+   "note": null,
+   "reason": "Her constant, pointed questioning is becoming increasingly disruptive and designed to sow discord. …",
+   "audio": "traitors/r2e7/2c44775bdb26.wav",
+   "sayFrom": 6,
+   "sayFrames": 24,
+   "frames": 75,
+   "text": "Meera.",
+   "over": [
+    {
+     "type": "tag",
+     "who": null,
+     "cap": "ACCUSED VIKRAM. VOTED MEERA 🤷",
+     "n": null,
+     "at": 10
+    }
+   ]
+  },
+  {
+   "kind": "vote",
+   "from": 2773,
+   "who": "meera",
+   "vote": "farah",
+   "present": [
+    "meera",
+    "vikram",
+    "farah",
+    "raghav",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 3,
+   "mark": true,
+   "note": null,
+   "reason": null,
+   "audio": "traitors/r2e7/36ec7ee3b2e2.wav",
+   "sayFrom": 6,
+   "sayFrames": 29,
+   "frames": 45,
+   "text": "Farah."
+  },
+  {
+   "kind": "vote",
+   "from": 2818,
+   "who": "vikram",
+   "vote": "meera",
+   "present": [
+    "meera",
+    "vikram",
+    "farah",
+    "raghav",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 3,
+   "mark": true,
+   "note": null,
+   "reason": null,
+   "audio": "traitors/r2e7/d0bd1baef32f.wav",
+   "sayFrom": 6,
+   "sayFrames": 27,
+   "frames": 43,
+   "text": "Meera."
+  },
+  {
+   "kind": "vote",
+   "from": 2861,
+   "who": "zoya",
+   "vote": "meera",
+   "present": [
+    "meera",
+    "vikram",
+    "farah",
+    "raghav",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 3,
+   "mark": true,
+   "note": null,
+   "reason": null,
+   "audio": "traitors/r2e7/f3d7589ee3a7.wav",
+   "sayFrom": 6,
+   "sayFrames": 28,
+   "frames": 44,
+   "text": "Meera."
+  },
+  {
+   "kind": "vote",
+   "from": 2905,
+   "who": "bhaskar",
+   "vote": "meera",
+   "present": [
+    "meera",
+    "vikram",
+    "farah",
+    "raghav",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 3,
+   "mark": true,
+   "note": null,
+   "reason": null,
+   "audio": "traitors/r2e7/cd671ad32920.wav",
+   "sayFrom": 6,
+   "sayFrames": 27,
+   "frames": 43,
+   "text": "Meera."
+  },
+  {
+   "kind": "vote",
+   "from": 2948,
+   "who": "raghav",
+   "vote": "farah",
+   "present": [
+    "meera",
+    "vikram",
+    "farah",
+    "raghav",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 3,
+   "mark": true,
+   "note": null,
+   "reason": null,
+   "audio": "traitors/r2e7/e897f2bf6ebe.wav",
+   "sayFrom": 6,
+   "sayFrames": 29,
+   "frames": 45,
+   "text": "Farah."
+  },
+  {
+   "kind": "count",
+   "from": 2993,
+   "title": "THE COUNT",
+   "tally": {
+    "meera": 5,
+    "farah": 2
+   },
+   "present": [
+    "meera",
+    "farah"
+   ],
+   "mark": true,
+   "audio": "traitors/r2e7/a004ec107f85.wav",
+   "sayFrom": 6,
+   "sayFrames": 81,
+   "frames": 97,
+   "text": "Meera, 5. Farah, 2."
+  },
+  {
+   "kind": "hush",
+   "from": 3090,
+   "room": "round_table",
+   "frames": 24,
+   "text": null
+  },
+  {
+   "kind": "host",
+   "from": 3114,
+   "who": "meera",
+   "title": "BANISHED",
+   "room": "round_table",
+   "mark": true,
+   "audio": "traitors/r2e7/2aea1124b3ca.wav",
+   "sayFrom": 6,
+   "sayFrames": 75,
+   "frames": 91,
+   "text": "Meera Iyer has been banished."
+  },
+  {
+   "kind": "banish",
+   "from": 3205,
+   "who": "meera",
+   "mark": true,
+   "sub": "I can't believe this. I've been trying to protect us all, to stay one step ahead of the Traitors. But it seems my suspicion has turned against me. …",
+   "audio": "traitors/r2e7/2d4cac106a50.wav",
+   "sayFrom": 6,
+   "sayFrames": 253,
+   "frames": 269,
+   "text": "I can't believe this. I've been trying to protect us all, to stay one step ahead of the Traitors. But it seems my suspicion has turned against me. …"
+  },
+  {
+   "kind": "hush",
+   "from": 3474,
+   "room": "round_table",
+   "frames": 24,
+   "text": null
+  },
+  {
+   "kind": "reveal",
+   "from": 3498,
+   "who": "meera",
+   "role": "faithful",
+   "mark": true,
+   "audio": "traitors/r2e7/89090d89a115.wav",
+   "sayFrom": 6,
+   "sayFrames": 75,
+   "frames": 91,
+   "text": "Meera Iyer was a Faithful."
+  },
+  {
+   "kind": "meme",
+   "from": 3589,
+   "meme": "score",
+   "who": null,
+   "mood": "shock",
+   "prop": null,
+   "cap": [
+    "SHE SUSPECTED RAGHAV FROM DAY 3 😭",
+    "TRAITORS 6 - 0 FAITHFULS"
+   ],
+   "quotes": null,
+   "tally": null,
+   "sides": null,
+   "mark": true,
+   "frames": 75,
+   "text": null
+  },
+  {
+   "kind": "hush",
+   "from": 3664,
+   "room": "title",
+   "frames": 24,
+   "text": null
+  },
+  {
+   "kind": "end",
+   "from": 3688,
+   "title": "The Traitors win.",
+   "sub": "The lines are the AIs' own. The characters, the edit and the jokes are ours.",
+   "audio": "traitors/r2e7/731e23b2d354.wav",
+   "sayFrom": 6,
+   "sayFrames": 57,
+   "frames": 75,
+   "text": "The lines are the AIs' own. The characters, the edit and the jokes are ours."
+  },
+  {
+   "kind": "result",
+   "from": 3763,
+   "winner": "traitor",
+   "traitors": [
+    "vikram",
+    "raghav",
+    "zoya"
+   ],
+   "winners": [
+    "farah",
+    "daniel",
+    "bhaskar"
+   ],
+   "outHow": {
+    "arjun": "murdered",
+    "tanvi": "banished",
+    "kabir": "murdered",
+    "lakshmi": "banished",
+    "ananya": "murdered",
+    "meera": "banished"
+   },
+   "title": "SEASON 1 RESULT",
+   "mark": true,
+   "audio": "traitors/r2e7/53cbd98ff8c8.wav",
+   "sayFrom": 6,
+   "sayFrames": 192,
+   "frames": 208,
+   "text": "The Traitors win. Mistral, Qwen and Granite: not one of their Traitors was ever voted out."
+  },
+  {
+   "kind": "end",
+   "from": 3971,
+   "title": "Which AI should we cast next? Tell us in the comments.",
+   "sub": "The lines are the AIs' own. The characters, the edit and the jokes are ours.",
+   "audio": "traitors/r2e7/f01fc46f68a8.wav",
+   "sayFrom": 6,
+   "sayFrames": 121,
+   "frames": 137,
+   "text": "The lines are the AIs' own. The characters, the edit and the jokes are ours."
+  }
+ ]
+}

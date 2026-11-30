@@ -1,0 +1,748 @@
+{
+ "id": "r2e6",
+ "episode": 6,
+ "lang": "en",
+ "totalFrames": 3524,
+ "music": "traitors/r2e6/score.wav",
+ "cast": [
+  {
+   "id": "meera",
+   "name": "Meera Iyer",
+   "age": 34,
+   "gender": "woman",
+   "model": "Qwen 2.5 7B",
+   "maker": "Alibaba",
+   "archetype": "the paranoid detective",
+   "traits": {
+    "cunning": 6,
+    "trust": 2,
+    "aggression": 5,
+    "observation": 9,
+    "persuasion": 6,
+    "emotion": 3,
+    "lying": 4
+   },
+   "avatar": {
+    "skin": "#9c6a45",
+    "hair": "braid",
+    "hair_color": "#140e0a",
+    "signature": "#0d9488",
+    "accessory": "round_glasses"
+   },
+   "traitor": false
+  },
+  {
+   "id": "arjun",
+   "name": "Arjun Rao",
+   "age": 27,
+   "gender": "man",
+   "model": "Llama 3.1 8B",
+   "maker": "Meta",
+   "archetype": "the smooth talker",
+   "traits": {
+    "cunning": 8,
+    "trust": 4,
+    "aggression": 3,
+    "observation": 6,
+    "persuasion": 9,
+    "emotion": 4,
+    "lying": 9
+   },
+   "avatar": {
+    "skin": "#a26d47",
+    "hair": "side_part",
+    "hair_color": "#0b0807",
+    "signature": "#1e3a8a",
+    "accessory": "wristwatch"
+   },
+   "traitor": false
+  },
+  {
+   "id": "lakshmi",
+   "name": "Lakshmi Devi",
+   "age": 58,
+   "gender": "woman",
+   "model": "Gemma 3 4B",
+   "maker": "Google",
+   "archetype": "the over-trusting empath",
+   "traits": {
+    "cunning": 2,
+    "trust": 9,
+    "aggression": 1,
+    "observation": 4,
+    "persuasion": 5,
+    "emotion": 9,
+    "lying": 2
+   },
+   "avatar": {
+    "skin": "#8d5a3b",
+    "hair": "grey_bun",
+    "hair_color": "#9ca3af",
+    "signature": "#f59e0b",
+    "accessory": "jasmine_flowers"
+   },
+   "traitor": false
+  },
+  {
+   "id": "vikram",
+   "name": "Vikram Singh",
+   "age": 41,
+   "gender": "man",
+   "model": "Mistral 7B",
+   "maker": "Mistral AI",
+   "archetype": "the loud accuser",
+   "traits": {
+    "cunning": 4,
+    "trust": 3,
+    "aggression": 9,
+    "observation": 5,
+    "persuasion": 6,
+    "emotion": 7,
+    "lying": 3
+   },
+   "avatar": {
+    "skin": "#b07a52",
+    "hair": "buzz_moustache",
+    "hair_color": "#1c1410",
+    "signature": "#dc2626",
+    "accessory": "gold_chain"
+   },
+   "traitor": true
+  },
+  {
+   "id": "ananya",
+   "name": "Ananya Sharma",
+   "age": 22,
+   "gender": "woman",
+   "model": "Phi-4 mini",
+   "maker": "Microsoft",
+   "archetype": "the quiet observer",
+   "traits": {
+    "cunning": 5,
+    "trust": 5,
+    "aggression": 1,
+    "observation": 8,
+    "persuasion": 3,
+    "emotion": 4,
+    "lying": 3
+   },
+   "avatar": {
+    "skin": "#c08a5f",
+    "hair": "bob",
+    "hair_color": "#1a1210",
+    "signature": "#8b5cf6",
+    "accessory": "headphones"
+   },
+   "traitor": false
+  },
+  {
+   "id": "kabir",
+   "name": "Kabir Sethi",
+   "age": 30,
+   "gender": "man",
+   "model": "Granite 3.3 2B",
+   "maker": "IBM",
+   "archetype": "the joker",
+   "traits": {
+    "cunning": 4,
+    "trust": 7,
+    "aggression": 2,
+    "observation": 3,
+    "persuasion": 7,
+    "emotion": 6,
+    "lying": 6
+   },
+   "avatar": {
+    "skin": "#a8724a",
+    "hair": "curly",
+    "hair_color": "#120c08",
+    "signature": "#eab308",
+    "accessory": "beanie"
+   },
+   "traitor": false
+  },
+  {
+   "id": "farah",
+   "name": "Farah Siddiqui",
+   "age": 45,
+   "gender": "woman",
+   "model": "Llama 3.1 8B",
+   "maker": "Meta",
+   "archetype": "the strategist",
+   "traits": {
+    "cunning": 9,
+    "trust": 3,
+    "aggression": 4,
+    "observation": 7,
+    "persuasion": 7,
+    "emotion": 2,
+    "lying": 6
+   },
+   "avatar": {
+    "skin": "#b98257",
+    "hair": "wavy_grey_streak",
+    "hair_color": "#2a1d16",
+    "signature": "#64748b",
+    "accessory": "chess_brooch"
+   },
+   "traitor": false
+  },
+  {
+   "id": "raghav",
+   "name": "Raghav Menon",
+   "age": 63,
+   "gender": "man",
+   "model": "Qwen 2.5 7B",
+   "maker": "Alibaba",
+   "archetype": "the grumpy veteran",
+   "traits": {
+    "cunning": 5,
+    "trust": 2,
+    "aggression": 6,
+    "observation": 6,
+    "persuasion": 4,
+    "emotion": 5,
+    "lying": 2
+   },
+   "avatar": {
+    "skin": "#7c4a2d",
+    "hair": "bald_white_beard",
+    "hair_color": "#e5e7eb",
+    "signature": "#4d7c0f",
+    "accessory": "flat_cap"
+   },
+   "traitor": true
+  },
+  {
+   "id": "tanvi",
+   "name": "Tanvi Desai",
+   "age": 29,
+   "gender": "woman",
+   "model": "Mistral 7B",
+   "maker": "Mistral AI",
+   "archetype": "the people-pleaser",
+   "traits": {
+    "cunning": 3,
+    "trust": 7,
+    "aggression": 2,
+    "observation": 4,
+    "persuasion": 5,
+    "emotion": 8,
+    "lying": 5
+   },
+   "avatar": {
+    "skin": "#c9956b",
+    "hair": "high_ponytail",
+    "hair_color": "#1f140e",
+    "signature": "#ec4899",
+    "accessory": "hoop_earrings"
+   },
+   "traitor": false
+  },
+  {
+   "id": "daniel",
+   "name": "Daniel D'Souza",
+   "age": 37,
+   "gender": "man",
+   "model": "Gemma 3 4B",
+   "maker": "Google",
+   "archetype": "the rule lawyer",
+   "traits": {
+    "cunning": 6,
+    "trust": 4,
+    "aggression": 5,
+    "observation": 7,
+    "persuasion": 6,
+    "emotion": 3,
+    "lying": 3
+   },
+   "avatar": {
+    "skin": "#9a6440",
+    "hair": "short_stubble",
+    "hair_color": "#17100b",
+    "signature": "#7f1d1d",
+    "accessory": "tie"
+   },
+   "traitor": false
+  },
+  {
+   "id": "zoya",
+   "name": "Zoya Mirza",
+   "age": 25,
+   "gender": "woman",
+   "model": "Granite 3.3 2B",
+   "maker": "IBM",
+   "archetype": "the influencer",
+   "traits": {
+    "cunning": 6,
+    "trust": 5,
+    "aggression": 4,
+    "observation": 3,
+    "persuasion": 8,
+    "emotion": 7,
+    "lying": 7
+   },
+   "avatar": {
+    "skin": "#b37a50",
+    "hair": "long_wavy_tips",
+    "hair_color": "#2b1a12",
+    "signature": "#06b6d4",
+    "accessory": "sunglasses_on_head"
+   },
+   "traitor": true
+  },
+  {
+   "id": "bhaskar",
+   "name": "Bhaskar Naidu",
+   "age": 50,
+   "gender": "man",
+   "model": "Phi-4 mini",
+   "maker": "Microsoft",
+   "archetype": "the steady farmer",
+   "traits": {
+    "cunning": 3,
+    "trust": 6,
+    "aggression": 2,
+    "observation": 5,
+    "persuasion": 3,
+    "emotion": 4,
+    "lying": 1
+   },
+   "avatar": {
+    "skin": "#6f4528",
+    "hair": "short_moustache",
+    "hair_color": "#262626",
+    "signature": "#15803d",
+    "accessory": "shoulder_towel"
+   },
+   "traitor": false
+  }
+ ],
+ "segs": [
+  {
+   "kind": "chat",
+   "from": 0,
+   "who": "bhaskar",
+   "to": "zoya",
+   "n": 3,
+   "mark": true,
+   "sub": "Meera Iyer: Another Faithful is gone. …",
+   "note": null,
+   "audio": "traitors/r2e6/633c531d3372.wav",
+   "sayFrom": 6,
+   "sayFrames": 88,
+   "frames": 104,
+   "text": "Meera Iyer: Another Faithful is gone. …"
+  },
+  {
+   "kind": "meme",
+   "from": 104,
+   "meme": "punch",
+   "who": "bhaskar",
+   "mood": "shock",
+   "prop": "question",
+   "cap": [
+    "BHASKAR JUST TALKED AS MEERA",
+    "NAME AND ALL 🤖"
+   ],
+   "quotes": null,
+   "tally": null,
+   "sides": null,
+   "mark": true,
+   "frames": 66,
+   "text": null
+  },
+  {
+   "kind": "title",
+   "from": 170,
+   "title": "EPISODE 6 · THREE VICTIMS",
+   "mark": true,
+   "dead": [
+    "arjun",
+    "lakshmi",
+    "kabir",
+    "tanvi"
+   ],
+   "audio": "traitors/r2e6/a2060a65a3bb.wav",
+   "sayFrom": 6,
+   "sayFrames": 158,
+   "frames": 174,
+   "text": "Three Traitors, three different victims, and a random draw decides who dies."
+  },
+  {
+   "kind": "rules",
+   "from": 344,
+   "n": 6,
+   "rows": [
+    [
+     "CAP",
+     "Black cap = Traitor. Everyone else: Faithful.",
+     "#fca5a5"
+    ],
+    [
+     "AI",
+     "Every player is a free AI model.",
+     "#93c5fd"
+    ]
+   ],
+   "audio": "traitors/r2e6/ea4b4768fae0.wav",
+   "sayFrom": 6,
+   "sayFrames": 188,
+   "frames": 204,
+   "text": "Black cap means Traitor. Everyone else is a Faithful. Every player is a free AI model."
+  },
+  {
+   "kind": "tower",
+   "from": 548,
+   "who": "zoya",
+   "present": [
+    "vikram",
+    "raghav",
+    "zoya"
+   ],
+   "n": 3,
+   "mark": true,
+   "sub": "Tonight, we need to go for Tanvi Desai. …",
+   "note": null,
+   "audio": "traitors/r2e6/743f782a1916.wav",
+   "sayFrom": 6,
+   "sayFrames": 86,
+   "frames": 102,
+   "text": "Tonight, we need to go for Tanvi Desai. …",
+   "over": [
+    {
+     "type": "ghost",
+     "who": "tanvi",
+     "cap": "STILL GONE 👻",
+     "n": null,
+     "at": 20
+    },
+    {
+     "type": "counter",
+     "who": null,
+     "cap": "AI HALLUCINATION x11: TANVI LEFT ON DAY 1",
+     "n": null,
+     "at": 60
+    }
+   ]
+  },
+  {
+   "kind": "tower",
+   "from": 650,
+   "who": "raghav",
+   "present": [
+    "vikram",
+    "raghav",
+    "zoya"
+   ],
+   "n": 3,
+   "mark": true,
+   "sub": "Lakshmi Devi's behavior is starting to feel too calculated. We need to make sure she's seen as the focus of suspicion tonight. Let's go for her. …",
+   "note": null,
+   "audio": "traitors/r2e6/8615248bb803.wav",
+   "sayFrom": 6,
+   "sayFrames": 296,
+   "frames": 312,
+   "text": "Lakshmi Devi's behavior is starting to feel too calculated. We need to make sure she's seen as the focus of suspicion tonight. Let's go for her. …",
+   "over": [
+    {
+     "type": "ghost",
+     "who": "lakshmi",
+     "cap": "I WAS VOTED OUT TODAY 👻",
+     "n": null,
+     "at": 20
+    },
+    {
+     "type": "counter",
+     "who": null,
+     "cap": "AI HALLUCINATION x12: LAKSHMI IS GONE TOO",
+     "n": null,
+     "at": 80
+    }
+   ]
+  },
+  {
+   "kind": "plot",
+   "from": 962,
+   "murder": {
+    "farah": 1,
+    "ananya": 1,
+    "meera": 1
+   },
+   "frame": {
+    "meera": 2,
+    "ananya": 1
+   },
+   "victim": "ananya",
+   "mark": true,
+   "audio": "traitors/r2e6/6fc052e60d67.wav",
+   "sayFrom": 6,
+   "sayFrames": 171,
+   "frames": 187,
+   "text": "Tonight's target: Ananya Sharma. Tomorrow's scapegoat: Meera Iyer.",
+   "over": [
+    {
+     "type": "tag",
+     "who": null,
+     "cap": "3 TRAITORS, 3 VICTIMS. A RANDOM DRAW PICKED ANANYA 🎲",
+     "n": null,
+     "at": 30
+    }
+   ]
+  },
+  {
+   "kind": "hush",
+   "from": 1149,
+   "room": "breakfast",
+   "frames": 24,
+   "text": null
+  },
+  {
+   "kind": "host",
+   "from": 1173,
+   "who": "ananya",
+   "role": "murder",
+   "room": "breakfast",
+   "title": "MURDERED IN THE NIGHT",
+   "mark": true,
+   "audio": "traitors/r2e6/ff5166234ede.wav",
+   "sayFrom": 6,
+   "sayFrames": 289,
+   "frames": 305,
+   "text": "Day 3, breakfast: Ananya Sharma did not come down. Ananya Sharma was murdered in the night by the Traitors. Ananya Sharma was a Faithful."
+  },
+  {
+   "kind": "room",
+   "from": 1478,
+   "who": "vikram",
+   "room": "breakfast",
+   "present": [
+    "meera",
+    "vikram",
+    "farah",
+    "raghav",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 3,
+   "mark": true,
+   "sub": "Vikram Singh: Goodness gracious, another one gone! This is getting far too personal. …",
+   "note": null,
+   "audio": "traitors/r2e6/b4f62f39e7b9.wav",
+   "sayFrom": 6,
+   "sayFrames": 164,
+   "frames": 180,
+   "text": "Vikram Singh: Goodness gracious, another one gone! This is getting far too personal. …",
+   "over": [
+    {
+     "type": "tag",
+     "who": null,
+     "cap": "HE SAID HIS OWN NAME LIKE A SCRIPT 🎬",
+     "n": null,
+     "at": 20
+    }
+   ]
+  },
+  {
+   "kind": "chat",
+   "from": 1658,
+   "who": "zoya",
+   "to": "bhaskar",
+   "n": 3,
+   "mark": true,
+   "sub": "… But tell me, what do you make of Meera Iyer's behavior? She seems more disturbed than usual. Do you think there's more to it than meets the eye? …",
+   "note": null,
+   "audio": "traitors/r2e6/e547f49a261a.wav",
+   "sayFrom": 6,
+   "sayFrames": 216,
+   "frames": 232,
+   "text": "… But tell me, what do you make of Meera Iyer's behavior? She seems more disturbed than usual. Do you think there's more to it than meets the eye? …"
+  },
+  {
+   "kind": "chat",
+   "from": 1890,
+   "who": "bhaskar",
+   "to": "zoya",
+   "n": 3,
+   "mark": true,
+   "sub": "Meera Iyer: Another Faithful is gone. This game is becoming more intense. …",
+   "note": null,
+   "audio": "traitors/r2e6/1b1899935acc.wav",
+   "sayFrom": 6,
+   "sayFrames": 163,
+   "frames": 179,
+   "text": "Meera Iyer: Another Faithful is gone. This game is becoming more intense. …",
+   "over": [
+    {
+     "type": "counter",
+     "who": null,
+     "cap": "AI COPY-PASTE x5: MEERA'S BREAKFAST LINE",
+     "n": null,
+     "at": 40
+    }
+   ]
+  },
+  {
+   "kind": "chat",
+   "from": 2069,
+   "who": "vikram",
+   "to": "raghav",
+   "n": 3,
+   "mark": true,
+   "sub": "… I believe Farah Siddiqui is growing suspicious. Her aggressive questioning during the round table discussion and her chess brooch have caught my attention. …",
+   "note": null,
+   "audio": "traitors/r2e6/67fe8ee5d8fe.wav",
+   "sayFrom": 6,
+   "sayFrames": 265,
+   "frames": 281,
+   "text": "… I believe Farah Siddiqui is growing suspicious. Her aggressive questioning during the round table discussion and her chess brooch have caught my attention. …"
+  },
+  {
+   "kind": "chat",
+   "from": 2350,
+   "who": "raghav",
+   "to": "vikram",
+   "n": 3,
+   "mark": true,
+   "sub": "… Her aggressive questioning and that chess brooch of hers... it just feels off. Let's make it seem like Meera and Zoya are the ones pushing the narrative about Arjun's behavior. …",
+   "note": null,
+   "audio": "traitors/r2e6/5c239356a3c1.wav",
+   "sayFrom": 6,
+   "sayFrames": 335,
+   "frames": 351,
+   "text": "… Her aggressive questioning and that chess brooch of hers... it just feels off. Let's make it seem like Meera and Zoya are the ones pushing the narrative about Arjun's behavior. …"
+  },
+  {
+   "kind": "meme",
+   "from": 2701,
+   "meme": "punch",
+   "who": "raghav",
+   "mood": "smirk",
+   "prop": "sweat",
+   "cap": [
+    "'MAKE IT SEEM LIKE ZOYA...'",
+    "ZOYA IS HIS PARTNER 💀"
+   ],
+   "quotes": null,
+   "tally": null,
+   "sides": null,
+   "mark": true,
+   "frames": 66,
+   "text": null
+  },
+  {
+   "kind": "think",
+   "from": 2767,
+   "who": "meera",
+   "mark": true,
+   "raw": "确认Farah的观察是否与我的一致，或者她是否有新的信息。我们都需要保持警惕，以免被Traitors蒙蔽。 …",
+   "sub": "Check whether Farah's observations match mine, or whether she has new information. We must all stay alert so the Traitors don't fool us.",
+   "frames": 105,
+   "text": "Check whether Farah's observations match mine, or whether she has new information. We must all stay alert so the Traitors don't fool us.",
+   "over": [
+    {
+     "type": "tag",
+     "who": null,
+     "cap": "QWEN WROTE HER PRIVATE NOTE IN CHINESE 🀄",
+     "n": null,
+     "at": 15
+    }
+   ]
+  },
+  {
+   "kind": "plan",
+   "from": 2872,
+   "who": "meera",
+   "suspect": "raghav",
+   "talk": "raghav",
+   "mark": true,
+   "sub": "I will talk to Raghav Menon alone and ask him about his observations and interactions with Lakshmi Devi. …",
+   "note": null,
+   "audio": "traitors/r2e6/984cd3bf9f55_in.wav",
+   "sayFrom": 6,
+   "sayFrames": 215,
+   "frames": 231,
+   "text": "I will talk to Raghav Menon alone and ask him about his observations and interactions with Lakshmi Devi. …",
+   "over": [
+    {
+     "type": "tag",
+     "who": null,
+     "cap": "SHE'S ON TO RAGHAV ✅",
+     "n": null,
+     "at": 40
+    }
+   ]
+  },
+  {
+   "kind": "plan",
+   "from": 3103,
+   "who": "bhaskar",
+   "suspect": "zoya",
+   "talk": "vikram",
+   "mark": true,
+   "sub": "Observe her closely and gather evidence on her behavior and alliances.",
+   "note": null,
+   "audio": "traitors/r2e6/7464d7acb41a_in.wav",
+   "sayFrom": 6,
+   "sayFrames": 144,
+   "frames": 160,
+   "text": "Observe her closely and gather evidence on her behavior and alliances.",
+   "over": [
+    {
+     "type": "tag",
+     "who": null,
+     "cap": "HE'S ON TO ZOYA ✅",
+     "n": null,
+     "at": 30
+    }
+   ]
+  },
+  {
+   "kind": "meme",
+   "from": 3263,
+   "meme": "sides",
+   "who": null,
+   "mood": "shock",
+   "prop": null,
+   "cap": [
+    "SECRET PLANS, DAY 3: WHO THEY SUSPECT",
+    "TOP ROW: RIGHT. BOTTOM ROW: WRONG."
+   ],
+   "quotes": null,
+   "tally": null,
+   "sides": [
+    {
+     "label": "Right: Meera → Raghav, Bhaskar → Zoya",
+     "who": [
+      "meera",
+      "bhaskar"
+     ],
+     "col": "#86efac"
+    },
+    {
+     "label": "Wrong: Daniel → Farah, Farah → Meera",
+     "who": [
+      "daniel",
+      "farah"
+     ],
+     "col": "#fca5a5"
+    }
+   ],
+   "mark": true,
+   "frames": 110,
+   "text": null
+  },
+  {
+   "kind": "end",
+   "from": 3373,
+   "title": "Two Faithfuls have read it right. Can they win the last vote?",
+   "sub": "The lines are the AIs' own. The characters, the edit and the jokes are ours.",
+   "audio": "traitors/r2e6/8b4ebf00cab6.wav",
+   "sayFrom": 6,
+   "sayFrames": 120,
+   "frames": 136,
+   "text": "The lines are the AIs' own. The characters, the edit and the jokes are ours."
+  }
+ ]
+}

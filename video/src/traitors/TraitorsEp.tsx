@@ -14,7 +14,7 @@ export type Seg = {
   vote?: string; reason?: string; tally?: Record<string, number>; role?: string; title?: string; sub?: string; traitors?: string[]; mark?: boolean;
   dead?: string[]; sayFrom?: number; sayFrames?: number; n?: number; of?: number; winner?: string; note?: string; winners?: string[]; outDay?: Record<string, number>;
   over?: { type: string; who?: string; cap?: string[] | string; n?: number; at?: number }[]; accuse?: string; tag?: string; suspect?: string; talk?: string;
-  murder?: Record<string, number>; frame?: Record<string, number>; meme?: string; mood?: Mood; prop?: Prop; cap?: string[]; quotes?: { who: string; text: string; label?: string }[]; sides?: { label: string; who: string[]; col?: string }[]; rows?: [string, string, string][];
+  murder?: Record<string, number>; frame?: Record<string, number>; meme?: string; mood?: Mood; prop?: Prop; cap?: string[]; quotes?: { who: string; text: string; label?: string }[]; sides?: { label: string; who: string[]; col?: string }[]; rows?: [string, string, string][]; raw?: string; outHow?: Record<string, string>;
 };
 export type EpTL = { id: string; episode: number; totalFrames: number; music?: string; cast: CastP[]; segs: Seg[]; lang?: string };
 
@@ -170,6 +170,22 @@ export const TraitorsEp: React.FC<{ tl: EpTL }> = ({ tl }) => {
         } else if (s.kind === "hush") {
           (sets[s.room ?? "board"] ?? sets.board)(c, W, H, f);
           c.fillStyle = `rgba(0,0,0,${0.92 - 0.35 * seg(lf, 0, s.frames)})`; c.fillRect(0, 0, W, H);
+        } else if (s.kind === "result" && s.winner === "traitor") {
+          sets.title(c, W, H, f);
+          tag(c, s.title ?? "SEASON 1 RESULT", W / 2, 330, "#7f1d1d", "#fff", 40);
+          c.textAlign = "center"; c.font = MEME_FONT(96); c.fillStyle = "#fca5a5"; c.fillText("THE TRAITORS WIN", W / 2, 470); c.textAlign = "left";
+          const tr = s.traitors ?? [];
+          tr.forEach((id, i) => { const p = P(id); if (!p) return; const x = 200 + i * 340, y = 660; const k = seg(lf, 6 + i * 10, 20 + i * 10);
+            c.save(); c.globalAlpha = clamp(k * 2); sticker(c, AV(p, true), x, y, 0.55, "smirk", "sunglasses", lf, r);
+            c.textAlign = "center"; c.font = SANS(44, 900); c.fillStyle = "#fff"; c.fillText(p.name.split(" ")[0], x, y + 230);
+            c.font = SANS(fit(c, p.model, 310, 34, 900), 900); c.fillStyle = GOLD; c.fillText(p.model, x, y + 272); c.restore(); c.textAlign = "left"; });
+          c.textAlign = "center"; c.font = SANS(36, 900); c.fillStyle = "#cbd5e1"; c.fillText("THE FAITHFULS THEY GOT RID OF", W / 2, 1050); c.textAlign = "left";
+          const outs = Object.entries(s.outHow ?? {});
+          outs.forEach(([id, how], i) => { const p = P(id); if (!p) return; const x = 130 + i * 164, y = 1170; const k = seg(lf, 40 + i * 5, 50 + i * 5); if (k <= 0) return;
+            c.save(); c.globalAlpha = 0.5 + 0.5 * clamp(k); drawAvatar(c, AV(p, false), x, y, 0.3, "sad", r);
+            c.textAlign = "center"; c.font = SANS(24, 900); c.fillStyle = how === "murdered" ? "#fca5a5" : "#fde68a"; c.fillText(how.toUpperCase(), x, y + 120); c.restore(); c.textAlign = "left"; });
+          c.textAlign = "center"; c.font = SANS(fit(c, "2B, 7B = billions of parameters: the model's size", 960, 34, 800), 800); c.fillStyle = "#cbd5e1"; c.fillText("2B, 7B = billions of parameters: the model's size", W / 2, 1370); c.textAlign = "left";
+          subtitle(c, s.text ?? "", lf - (s.sayFrom ?? 0), 0, s.sayFrames ?? s.frames, 1560, "#fde68a");
         } else if (s.kind === "result") {
           sets.title(c, W, H, f);
           tag(c, s.title ?? "SEASON 1 RESULT", W / 2, 360, "#0f766e", "#fff", 40);
@@ -208,9 +224,13 @@ export const TraitorsEp: React.FC<{ tl: EpTL }> = ({ tl }) => {
           drawAvatar(c, AV(sp), W / 2, 880, 1.15, "smirk", r);
           c.fillStyle = "rgba(255,255,255,0.95)"; [[540, 470, 300, 120], [300, 560, 40, 40], [360, 620, 24, 24]].forEach(([x, y, rx, ry]) => { c.beginPath(); c.ellipse(x, y, rx, ry, 0, 0, 7); c.fill(); });
           c.fillStyle = "#4c1d95"; c.font = SANS(64, 900); c.textAlign = "center"; c.fillText("💭 THINKS…", 540, 492); c.textAlign = "left";
+          if (s.raw && !s.audio) {   // a note shown, not voiced: its own words, then the translation as the subtitle
+            c.fillStyle = "rgba(255,255,255,0.96)"; rr(c, 70, 1360, W - 140, 220, 20); c.fill();
+            c.font = '700 40px "WenQuanYi Zen Hei", "Noto Sans Telugu", Arial'; c.fillStyle = "#111"; wrap(c, s.raw, 880).slice(0, 4).forEach((l, i) => c.fillText(l, 100, 1420 + i * 50));
+          }
           tag(c, "PRIVATE THOUGHT · ONLY YOU SEE THIS", W / 2, 330, "#1e1b4b", "#c4b5fd", 28);
           nameCard(c, sp, 60, 1180, 720, k0, mark);
-          if (speaking) subtitle(c, s.text ?? "", lf - (s.sayFrom ?? 0), 0, s.sayFrames ?? s.frames, 1420, "#c4b5fd");
+          if (speaking) subtitle(c, s.text ?? "", lf - (s.sayFrom ?? 0), 0, s.sayFrames ?? s.frames, s.raw && !s.audio ? 1660 : 1420, "#c4b5fd");
         } else if (s.kind === "chat" && sp) {   // a one-to-one talk: the speaker in front, the listener beside
           sets.kitchen(c, W, H, f); c.fillStyle = "rgba(0,0,0,0.35)"; c.fillRect(0, 0, W, H);
           const to = P(s.to);
@@ -224,7 +244,7 @@ export const TraitorsEp: React.FC<{ tl: EpTL }> = ({ tl }) => {
           sets.tower(c, W, H, f);
           tag(c, "THE TRAITORS' PLAN", W / 2, 380, "#450a0a", "#fecaca", 40);
           const top = (m: Record<string, number> | undefined) => Object.entries(m ?? {}).sort((x, y) => y[1] - x[1])[0]?.[0];
-          [["TONIGHT'S TARGET", top(s.murder), "#dc2626", "sad"], ["TOMORROW'S SCAPEGOAT", top(s.frame), "#f59e0b", "shock"]].forEach(([label, id, col, md], i) => {
+          [["TONIGHT'S TARGET", (s as Seg & { victim?: string }).victim ?? top(s.murder), "#dc2626", "sad"], ["TOMORROW'S SCAPEGOAT", top(s.frame), "#f59e0b", "shock"]].forEach(([label, id, col, md], i) => {
             const q = P(id as string); const k = seg(lf, 8 + i * 22, 22 + i * 22); if (!q || k <= 0) return; const y = 520 + i * 430;
             c.save(); c.globalAlpha = clamp(k * 2); c.fillStyle = "rgba(10,8,16,0.9)"; rr(c, 80, y, W - 160, 380, 22); c.fill(); c.strokeStyle = col as string; c.lineWidth = 6; rr(c, 80, y, W - 160, 380, 22); c.stroke();
             c.font = SANS(40, 900); c.fillStyle = col as string; c.fillText(label as string, 120, y + 66);
