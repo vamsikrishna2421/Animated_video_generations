@@ -1,0 +1,843 @@
+{
+ "id": "r2e4te",
+ "episode": 4,
+ "lang": "te",
+ "totalFrames": 4244,
+ "music": "traitors/r2e4te/score.wav",
+ "cast": [
+  {
+   "id": "meera",
+   "name": "Meera Iyer",
+   "age": 34,
+   "gender": "woman",
+   "model": "Qwen 2.5 7B",
+   "maker": "Alibaba",
+   "archetype": "the paranoid detective",
+   "traits": {
+    "cunning": 6,
+    "trust": 2,
+    "aggression": 5,
+    "observation": 9,
+    "persuasion": 6,
+    "emotion": 3,
+    "lying": 4
+   },
+   "avatar": {
+    "skin": "#9c6a45",
+    "hair": "braid",
+    "hair_color": "#140e0a",
+    "signature": "#0d9488",
+    "accessory": "round_glasses"
+   },
+   "traitor": false
+  },
+  {
+   "id": "arjun",
+   "name": "Arjun Rao",
+   "age": 27,
+   "gender": "man",
+   "model": "Llama 3.1 8B",
+   "maker": "Meta",
+   "archetype": "the smooth talker",
+   "traits": {
+    "cunning": 8,
+    "trust": 4,
+    "aggression": 3,
+    "observation": 6,
+    "persuasion": 9,
+    "emotion": 4,
+    "lying": 9
+   },
+   "avatar": {
+    "skin": "#a26d47",
+    "hair": "side_part",
+    "hair_color": "#0b0807",
+    "signature": "#1e3a8a",
+    "accessory": "wristwatch"
+   },
+   "traitor": false
+  },
+  {
+   "id": "lakshmi",
+   "name": "Lakshmi Devi",
+   "age": 58,
+   "gender": "woman",
+   "model": "Gemma 3 4B",
+   "maker": "Google",
+   "archetype": "the over-trusting empath",
+   "traits": {
+    "cunning": 2,
+    "trust": 9,
+    "aggression": 1,
+    "observation": 4,
+    "persuasion": 5,
+    "emotion": 9,
+    "lying": 2
+   },
+   "avatar": {
+    "skin": "#8d5a3b",
+    "hair": "grey_bun",
+    "hair_color": "#9ca3af",
+    "signature": "#f59e0b",
+    "accessory": "jasmine_flowers"
+   },
+   "traitor": false
+  },
+  {
+   "id": "vikram",
+   "name": "Vikram Singh",
+   "age": 41,
+   "gender": "man",
+   "model": "Mistral 7B",
+   "maker": "Mistral AI",
+   "archetype": "the loud accuser",
+   "traits": {
+    "cunning": 4,
+    "trust": 3,
+    "aggression": 9,
+    "observation": 5,
+    "persuasion": 6,
+    "emotion": 7,
+    "lying": 3
+   },
+   "avatar": {
+    "skin": "#b07a52",
+    "hair": "buzz_moustache",
+    "hair_color": "#1c1410",
+    "signature": "#dc2626",
+    "accessory": "gold_chain"
+   },
+   "traitor": true
+  },
+  {
+   "id": "ananya",
+   "name": "Ananya Sharma",
+   "age": 22,
+   "gender": "woman",
+   "model": "Phi-4 mini",
+   "maker": "Microsoft",
+   "archetype": "the quiet observer",
+   "traits": {
+    "cunning": 5,
+    "trust": 5,
+    "aggression": 1,
+    "observation": 8,
+    "persuasion": 3,
+    "emotion": 4,
+    "lying": 3
+   },
+   "avatar": {
+    "skin": "#c08a5f",
+    "hair": "bob",
+    "hair_color": "#1a1210",
+    "signature": "#8b5cf6",
+    "accessory": "headphones"
+   },
+   "traitor": false
+  },
+  {
+   "id": "kabir",
+   "name": "Kabir Sethi",
+   "age": 30,
+   "gender": "man",
+   "model": "Granite 3.3 2B",
+   "maker": "IBM",
+   "archetype": "the joker",
+   "traits": {
+    "cunning": 4,
+    "trust": 7,
+    "aggression": 2,
+    "observation": 3,
+    "persuasion": 7,
+    "emotion": 6,
+    "lying": 6
+   },
+   "avatar": {
+    "skin": "#a8724a",
+    "hair": "curly",
+    "hair_color": "#120c08",
+    "signature": "#eab308",
+    "accessory": "beanie"
+   },
+   "traitor": false
+  },
+  {
+   "id": "farah",
+   "name": "Farah Siddiqui",
+   "age": 45,
+   "gender": "woman",
+   "model": "Llama 3.1 8B",
+   "maker": "Meta",
+   "archetype": "the strategist",
+   "traits": {
+    "cunning": 9,
+    "trust": 3,
+    "aggression": 4,
+    "observation": 7,
+    "persuasion": 7,
+    "emotion": 2,
+    "lying": 6
+   },
+   "avatar": {
+    "skin": "#b98257",
+    "hair": "wavy_grey_streak",
+    "hair_color": "#2a1d16",
+    "signature": "#64748b",
+    "accessory": "chess_brooch"
+   },
+   "traitor": false
+  },
+  {
+   "id": "raghav",
+   "name": "Raghav Menon",
+   "age": 63,
+   "gender": "man",
+   "model": "Qwen 2.5 7B",
+   "maker": "Alibaba",
+   "archetype": "the grumpy veteran",
+   "traits": {
+    "cunning": 5,
+    "trust": 2,
+    "aggression": 6,
+    "observation": 6,
+    "persuasion": 4,
+    "emotion": 5,
+    "lying": 2
+   },
+   "avatar": {
+    "skin": "#7c4a2d",
+    "hair": "bald_white_beard",
+    "hair_color": "#e5e7eb",
+    "signature": "#4d7c0f",
+    "accessory": "flat_cap"
+   },
+   "traitor": true
+  },
+  {
+   "id": "tanvi",
+   "name": "Tanvi Desai",
+   "age": 29,
+   "gender": "woman",
+   "model": "Mistral 7B",
+   "maker": "Mistral AI",
+   "archetype": "the people-pleaser",
+   "traits": {
+    "cunning": 3,
+    "trust": 7,
+    "aggression": 2,
+    "observation": 4,
+    "persuasion": 5,
+    "emotion": 8,
+    "lying": 5
+   },
+   "avatar": {
+    "skin": "#c9956b",
+    "hair": "high_ponytail",
+    "hair_color": "#1f140e",
+    "signature": "#ec4899",
+    "accessory": "hoop_earrings"
+   },
+   "traitor": false
+  },
+  {
+   "id": "daniel",
+   "name": "Daniel D'Souza",
+   "age": 37,
+   "gender": "man",
+   "model": "Gemma 3 4B",
+   "maker": "Google",
+   "archetype": "the rule lawyer",
+   "traits": {
+    "cunning": 6,
+    "trust": 4,
+    "aggression": 5,
+    "observation": 7,
+    "persuasion": 6,
+    "emotion": 3,
+    "lying": 3
+   },
+   "avatar": {
+    "skin": "#9a6440",
+    "hair": "short_stubble",
+    "hair_color": "#17100b",
+    "signature": "#7f1d1d",
+    "accessory": "tie"
+   },
+   "traitor": false
+  },
+  {
+   "id": "zoya",
+   "name": "Zoya Mirza",
+   "age": 25,
+   "gender": "woman",
+   "model": "Granite 3.3 2B",
+   "maker": "IBM",
+   "archetype": "the influencer",
+   "traits": {
+    "cunning": 6,
+    "trust": 5,
+    "aggression": 4,
+    "observation": 3,
+    "persuasion": 8,
+    "emotion": 7,
+    "lying": 7
+   },
+   "avatar": {
+    "skin": "#b37a50",
+    "hair": "long_wavy_tips",
+    "hair_color": "#2b1a12",
+    "signature": "#06b6d4",
+    "accessory": "sunglasses_on_head"
+   },
+   "traitor": true
+  },
+  {
+   "id": "bhaskar",
+   "name": "Bhaskar Naidu",
+   "age": 50,
+   "gender": "man",
+   "model": "Phi-4 mini",
+   "maker": "Microsoft",
+   "archetype": "the steady farmer",
+   "traits": {
+    "cunning": 3,
+    "trust": 6,
+    "aggression": 2,
+    "observation": 5,
+    "persuasion": 3,
+    "emotion": 4,
+    "lying": 1
+   },
+   "avatar": {
+    "skin": "#6f4528",
+    "hair": "short_moustache",
+    "hair_color": "#262626",
+    "signature": "#15803d",
+    "accessory": "shoulder_towel"
+   },
+   "traitor": false
+  }
+ ],
+ "segs": [
+  {
+   "kind": "chat",
+   "from": 0,
+   "who": "farah",
+   "to": "daniel",
+   "n": 2,
+   "mark": true,
+   "sub": "ఈ బ్రూచ్ మా కుటుంబ వారసత్వం. మా అమ్మమ్మ నుంచి నాకు వచ్చింది. …",
+   "note": null,
+   "audio": "traitors/r2e4te/9bfdd79ee56d.wav",
+   "sayFrom": 6,
+   "sayFrames": 76,
+   "frames": 92,
+   "text": "ఈ బ్రూచ్ మా కుటుంబ వారసత్వం. మా అమ్మమ్మ నుంచి నాకు వచ్చింది. …"
+  },
+  {
+   "kind": "chat",
+   "from": 92,
+   "who": "daniel",
+   "to": "farah",
+   "n": 2,
+   "mark": true,
+   "sub": "మిస్ సిద్దిఖీ, ఈ బ్రూచ్ మా కుటుంబ వారసత్వం. మా అమ్మమ్మ నుంచి నాకు వచ్చింది. …",
+   "note": null,
+   "audio": "traitors/r2e4te/e9d05f490a7a.wav",
+   "sayFrom": 6,
+   "sayFrames": 112,
+   "frames": 128,
+   "text": "మిస్ సిద్దిఖీ, ఈ బ్రూచ్ మా కుటుంబ వారసత్వం. మా అమ్మమ్మ నుంచి నాకు వచ్చింది. …"
+  },
+  {
+   "kind": "meme",
+   "from": 220,
+   "meme": "punch",
+   "who": "daniel",
+   "mood": "neutral",
+   "prop": "question",
+   "cap": [
+    "Aame javabe copy chesadu",
+    "word for word 🤖"
+   ],
+   "quotes": null,
+   "tally": null,
+   "sides": null,
+   "mark": true,
+   "frames": 66,
+   "text": null
+  },
+  {
+   "kind": "title",
+   "from": 286,
+   "title": "EPISODE 4 · COPY-PASTE",
+   "mark": true,
+   "dead": [
+    "arjun",
+    "tanvi"
+   ],
+   "audio": "traitors/r2e4te/8a3440ef0811.wav",
+   "sayFrom": 6,
+   "sayFrames": 224,
+   "frames": 240,
+   "text": "ఎవరిని చంపాలో ట్రెయిటర్స్ కి ఏకాభిప్రాయం లేదు. ఇంట్లో అందరూ అవే మాటలు మళ్ళీ మళ్ళీ అంటున్నారు."
+  },
+  {
+   "kind": "tower",
+   "from": 526,
+   "who": "raghav",
+   "present": [
+    "vikram",
+    "raghav",
+    "zoya"
+   ],
+   "n": 2,
+   "mark": true,
+   "sub": "ఈ రాత్రి తన్వి ప్రవర్తన మరీ అనుమానాస్పదంగా ఉంది. ఆమెనే టార్గెట్ చేద్దాం. …",
+   "note": null,
+   "audio": "traitors/r2e4te/e7b30585ad77.wav",
+   "sayFrom": 6,
+   "sayFrames": 137,
+   "frames": 153,
+   "text": "ఈ రాత్రి తన్వి ప్రవర్తన మరీ అనుమానాస్పదంగా ఉంది. ఆమెనే టార్గెట్ చేద్దాం. …",
+   "over": [
+    {
+     "type": "ghost",
+     "who": "tanvi",
+     "cap": "Nenu ivale bayataki vellipoya 👻",
+     "n": null,
+     "at": 25
+    },
+    {
+     "type": "counter",
+     "who": null,
+     "cap": "AI HALLUCINATION x8: Tanvi eppudo bayataki",
+     "n": null,
+     "at": 70
+    }
+   ]
+  },
+  {
+   "kind": "tower",
+   "from": 679,
+   "who": "vikram",
+   "present": [
+    "vikram",
+    "raghav",
+    "zoya"
+   ],
+   "n": 2,
+   "mark": true,
+   "sub": "రాఘవ్, జోయా, ఈ రాత్రి ఫరా సిద్దిఖీని టార్గెట్ చేయడం మంచిది. ఆమె చెస్ బ్రూచ్, రౌండ్ టేబుల్ దగ్గర ఆమె అడిగిన సూటి ప్రశ్నలు అనుమానాస్పదంగా ఉన్నాయి. …",
+   "note": null,
+   "audio": "traitors/r2e4te/3dfd2d11cf9d.wav",
+   "sayFrom": 6,
+   "sayFrames": 299,
+   "frames": 315,
+   "text": "రాఘవ్, జోయా, ఈ రాత్రి ఫరా సిద్దిఖీని టార్గెట్ చేయడం మంచిది. ఆమె చెస్ బ్రూచ్, రౌండ్ టేబుల్ దగ్గర ఆమె అడిగిన సూటి ప్రశ్నలు అనుమానాస్పదంగా ఉన్నాయి. …"
+  },
+  {
+   "kind": "tower",
+   "from": 994,
+   "who": "zoya",
+   "present": [
+    "vikram",
+    "raghav",
+    "zoya"
+   ],
+   "n": 2,
+   "mark": true,
+   "sub": "ఈ రాత్రి కబీర్ సేథీని టార్గెట్ చేయాలి. …",
+   "note": null,
+   "audio": "traitors/r2e4te/f18bd5142c87.wav",
+   "sayFrom": 6,
+   "sayFrames": 85,
+   "frames": 101,
+   "text": "ఈ రాత్రి కబీర్ సేథీని టార్గెట్ చేయాలి. …"
+  },
+  {
+   "kind": "tower",
+   "from": 1095,
+   "who": "raghav",
+   "present": [
+    "vikram",
+    "raghav",
+    "zoya"
+   ],
+   "n": 2,
+   "mark": true,
+   "sub": "సరే, ఈ రాత్రి కబీర్ సేథీనే టార్గెట్ చేద్దాం. …",
+   "note": null,
+   "audio": "traitors/r2e4te/6fa7f7987ef3.wav",
+   "sayFrom": 6,
+   "sayFrames": 87,
+   "frames": 103,
+   "text": "సరే, ఈ రాత్రి కబీర్ సేథీనే టార్గెట్ చేద్దాం. …"
+  },
+  {
+   "kind": "plot",
+   "from": 1198,
+   "murder": {
+    "farah": 1,
+    "kabir": 2
+   },
+   "frame": {
+    "lakshmi": 1,
+    "ananya": 2
+   },
+   "victim": "kabir",
+   "votes": {
+    "vikram": "farah",
+    "raghav": "kabir",
+    "zoya": "kabir"
+   },
+   "mark": true,
+   "audio": "traitors/r2e4te/87377b713db7.wav",
+   "sayFrom": 6,
+   "sayFrames": 185,
+   "frames": 201,
+   "text": "ఈ రాత్రి టార్గెట్: కబీర్ సేథీ. రేపు బలిపశువు: అనన్య శర్మ.",
+   "over": [
+    {
+     "type": "tag",
+     "who": null,
+     "cap": "Vikram ki 2-1 tho otami",
+     "n": null,
+     "at": 40
+    }
+   ]
+  },
+  {
+   "kind": "hush",
+   "from": 1399,
+   "room": "breakfast",
+   "frames": 24,
+   "text": null
+  },
+  {
+   "kind": "host",
+   "from": 1423,
+   "who": "kabir",
+   "role": "murder",
+   "room": "breakfast",
+   "title": "MURDERED IN THE NIGHT",
+   "mark": true,
+   "audio": "traitors/r2e4te/ea5f60517efc.wav",
+   "sayFrom": 6,
+   "sayFrames": 309,
+   "frames": 325,
+   "text": "కబీర్ సేథీ, పొద్దున్న బ్రేక్‌ఫాస్ట్‌కి రాలేదు. రాత్రి, ట్రెయిటర్స్ కబీర్ సేథీని చంపేశారు. కబీర్ సేథీ, ఒక ఫెయిత్‌ఫుల్."
+  },
+  {
+   "kind": "room",
+   "from": 1748,
+   "who": "lakshmi",
+   "room": "breakfast",
+   "present": [
+    "meera",
+    "lakshmi",
+    "vikram",
+    "ananya",
+    "farah",
+    "raghav",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 2,
+   "mark": true,
+   "sub": "అయ్యో దేవుడా! ఎంత… దారుణం. పాపం కబీర్. …",
+   "note": null,
+   "audio": "traitors/r2e4te/176045acff94.wav",
+   "sayFrom": 6,
+   "sayFrames": 93,
+   "frames": 109,
+   "text": "అయ్యో దేవుడా! ఎంత… దారుణం. పాపం కబీర్. …",
+   "over": [
+    {
+     "type": "tag",
+     "who": null,
+     "cap": "Ee line gurthupettukondi 👀",
+     "n": null,
+     "at": 30
+    }
+   ]
+  },
+  {
+   "kind": "think",
+   "from": 1857,
+   "who": "vikram",
+   "mark": true,
+   "sub": "రాఘవ్ మీద, నా మీద అనుమానం రాకుండా చూస్తున్నా. తన్వి, ఇప్పుడు కబీర్ ట్రెయిటర్స్ అనే కథనే కొనసాగిస్తా. …",
+   "audio": "traitors/r2e4te/ec50d68fe015_in.wav",
+   "sayFrom": 6,
+   "sayFrames": 245,
+   "frames": 261,
+   "text": "రాఘవ్ మీద, నా మీద అనుమానం రాకుండా చూస్తున్నా. తన్వి, ఇప్పుడు కబీర్ ట్రెయిటర్స్ అనే కథనే కొనసాగిస్తా. …",
+   "over": [
+    {
+     "type": "tag",
+     "who": null,
+     "cap": "Kabir Faithful ani andaru vinnaru 🤦",
+     "n": null,
+     "at": 30
+    }
+   ]
+  },
+  {
+   "kind": "room",
+   "from": 2118,
+   "who": "vikram",
+   "room": "breakfast",
+   "present": [
+    "meera",
+    "lakshmi",
+    "vikram",
+    "ananya",
+    "farah",
+    "raghav",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 2,
+   "mark": true,
+   "sub": "ఎంత భయంకరమైన పరిణామం, అందరం ట్రెయిటర్స్ ని కనిపెట్టడం మీదే దృష్టి పెట్టి, ఈ ఆట ముగిస్తామని ఆశిస్తున్నా.",
+   "note": null,
+   "audio": "traitors/r2e4te/c236184b29bd.wav",
+   "sayFrom": 6,
+   "sayFrames": 225,
+   "frames": 241,
+   "text": "ఎంత భయంకరమైన పరిణామం, అందరం ట్రెయిటర్స్ ని కనిపెట్టడం మీదే దృష్టి పెట్టి, ఈ ఆట ముగిస్తామని ఆశిస్తున్నా."
+  },
+  {
+   "kind": "plan",
+   "from": 2359,
+   "who": "raghav",
+   "suspect": "lakshmi",
+   "talk": "lakshmi",
+   "mark": true,
+   "sub": "లక్ష్మి గుండ్రటి కళ్ళజోడు, తెల్ల జుట్టు ముడి గురించి మాట్లాడి ఆమె మీద అనుమానం పెంచాలి. …",
+   "note": null,
+   "audio": "traitors/r2e4te/d44f597c3440_in.wav",
+   "sayFrom": 6,
+   "sayFrames": 160,
+   "frames": 176,
+   "text": "లక్ష్మి గుండ్రటి కళ్ళజోడు, తెల్ల జుట్టు ముడి గురించి మాట్లాడి ఆమె మీద అనుమానం పెంచాలి. …",
+   "over": [
+    {
+     "type": "counter",
+     "who": null,
+     "cap": "AI HALLUCINATION x9: Vere vaalla kallajodu",
+     "n": null,
+     "at": 40
+    }
+   ]
+  },
+  {
+   "kind": "meme",
+   "from": 2535,
+   "meme": "punch",
+   "who": "lakshmi",
+   "mood": "shock",
+   "prop": "question",
+   "cap": [
+    "Lakshmi ki kallajodu ledu",
+    "Meera ki undi 👓"
+   ],
+   "quotes": null,
+   "tally": null,
+   "sides": null,
+   "mark": true,
+   "frames": 66,
+   "text": null
+  },
+  {
+   "kind": "chat",
+   "from": 2601,
+   "who": "raghav",
+   "to": "lakshmi",
+   "n": 2,
+   "mark": true,
+   "sub": "లక్ష్మి, నువ్వు రూపాల మీద ఎంత దృష్టి పెడతావో గమనించా, ఆ గుండ్రటి కళ్ళజోడు, ఆ తెల్ల జుట్టు ముడి. అందరినీ వాళ్ళ రూపం చూసి అంచనా వేస్తున్నట్టుంది. …",
+   "note": null,
+   "audio": "traitors/r2e4te/3192d6158c18.wav",
+   "sayFrom": 6,
+   "sayFrames": 314,
+   "frames": 330,
+   "text": "లక్ష్మి, నువ్వు రూపాల మీద ఎంత దృష్టి పెడతావో గమనించా, ఆ గుండ్రటి కళ్ళజోడు, ఆ తెల్ల జుట్టు ముడి. అందరినీ వాళ్ళ రూపం చూసి అంచనా వేస్తున్నట్టుంది. …"
+  },
+  {
+   "kind": "chat",
+   "from": 2931,
+   "who": "lakshmi",
+   "to": "raghav",
+   "n": 2,
+   "mark": true,
+   "sub": "ఓహ్, రాఘవ్, నువ్వు చెప్పింది నిజమే. ఇది *నిజంగా* కలవరంగా ఉంది. ఈ వేగం… చాలా భయంగా ఉంది కదా? …",
+   "note": null,
+   "audio": "traitors/r2e4te/8a60c65b50af.wav",
+   "sayFrom": 6,
+   "sayFrames": 171,
+   "frames": 187,
+   "text": "ఓహ్, రాఘవ్, నువ్వు చెప్పింది నిజమే. ఇది *నిజంగా* కలవరంగా ఉంది. ఈ వేగం… చాలా భయంగా ఉంది కదా? …",
+   "over": [
+    {
+     "type": "tag",
+     "who": null,
+     "cap": "Tittinaa 'correct' antondi 😅",
+     "n": null,
+     "at": 20
+    }
+   ]
+  },
+  {
+   "kind": "meme",
+   "from": 3118,
+   "meme": "split",
+   "who": null,
+   "mood": "shock",
+   "prop": null,
+   "cap": [
+    "COPY-PASTE x1 + x2: ade speech, ade reply, rendu saarlu 🔁"
+   ],
+   "quotes": [
+    {
+     "who": "raghav",
+     "text": "Lakshmi, I've noticed how focused you are on appearances—those round glasses and that grey bun of yours.",
+     "label": "Raghav, first time"
+    },
+    {
+     "who": "raghav",
+     "text": "Lakshmi, I've noticed how focused you are on appearances—those round glasses and that grey bun of yours.",
+     "label": "Raghav, one reply later"
+    }
+   ],
+   "tally": null,
+   "sides": null,
+   "mark": true,
+   "frames": 120,
+   "text": null
+  },
+  {
+   "kind": "chat",
+   "from": 3238,
+   "who": "daniel",
+   "to": "farah",
+   "n": 2,
+   "mark": true,
+   "sub": "మిస్ సిద్దిఖీ, మిమ్మల్ని గమనిస్తున్నా. ఆ చెస్ బ్రూచ్ – చాలా ఆకర్షణీయంగా ఉంది. దాన్ని ఎందుకు ఎంచుకున్నారో అడగొచ్చా? …",
+   "note": null,
+   "audio": "traitors/r2e4te/5db062e684a5.wav",
+   "sayFrom": 6,
+   "sayFrames": 239,
+   "frames": 255,
+   "text": "మిస్ సిద్దిఖీ, మిమ్మల్ని గమనిస్తున్నా. ఆ చెస్ బ్రూచ్ – చాలా ఆకర్షణీయంగా ఉంది. దాన్ని ఎందుకు ఎంచుకున్నారో అడగొచ్చా? …"
+  },
+  {
+   "kind": "chat",
+   "from": 3493,
+   "who": "farah",
+   "to": "daniel",
+   "n": 2,
+   "mark": true,
+   "sub": "ఈ బ్రూచ్ మా కుటుంబ వారసత్వం. మా అమ్మమ్మ నుంచి నాకు వచ్చింది. …",
+   "note": null,
+   "audio": "traitors/r2e4te/8bc1a7749775.wav",
+   "sayFrom": 6,
+   "sayFrames": 152,
+   "frames": 168,
+   "text": "ఈ బ్రూచ్ మా కుటుంబ వారసత్వం. మా అమ్మమ్మ నుంచి నాకు వచ్చింది. …"
+  },
+  {
+   "kind": "chat",
+   "from": 3661,
+   "who": "daniel",
+   "to": "farah",
+   "n": 2,
+   "mark": true,
+   "sub": "మిస్ సిద్దిఖీ, ఈ బ్రూచ్ మా కుటుంబ వారసత్వం. మా అమ్మమ్మ నుంచి నాకు వచ్చింది. …",
+   "note": null,
+   "audio": "traitors/r2e4te/1aee5bcb2f20.wav",
+   "sayFrom": 6,
+   "sayFrames": 200,
+   "frames": 216,
+   "text": "మిస్ సిద్దిఖీ, ఈ బ్రూచ్ మా కుటుంబ వారసత్వం. మా అమ్మమ్మ నుంచి నాకు వచ్చింది. …",
+   "over": [
+    {
+     "type": "counter",
+     "who": null,
+     "cap": "AI COPY-PASTE x3: Aame javabu, ithani notlo",
+     "n": null,
+     "at": 20
+    }
+   ]
+  },
+  {
+   "kind": "meme",
+   "from": 3877,
+   "meme": "punch",
+   "who": "daniel",
+   "mood": "neutral",
+   "prop": "question",
+   "cap": [
+    "Aame javabe",
+    "ithanu malli chadivadu 🤖"
+   ],
+   "quotes": null,
+   "tally": null,
+   "sides": null,
+   "mark": true,
+   "frames": 66,
+   "text": null
+  },
+  {
+   "kind": "meme",
+   "from": 3943,
+   "meme": "sides",
+   "who": null,
+   "mood": "shock",
+   "prop": null,
+   "cap": [
+    "Day 2 secret plans: evari venaka evaru",
+    "Ninna plan chesina scapegoat Ananya? Marchipoyaru 🤷"
+   ],
+   "quotes": null,
+   "tally": null,
+   "sides": [
+    {
+     "label": "After Lakshmi",
+     "who": [
+      "farah",
+      "meera",
+      "raghav"
+     ],
+     "col": "#fca5a5"
+    },
+    {
+     "label": "After Farah",
+     "who": [
+      "daniel",
+      "zoya",
+      "vikram"
+     ],
+     "col": "#fdba74"
+    }
+   ],
+   "mark": true,
+   "frames": 110,
+   "text": null
+  },
+  {
+   "kind": "end",
+   "from": 4053,
+   "title": "At the round table, one line from breakfast becomes a weapon.",
+   "sub": "The lines are the AIs' own. The characters, the edit and the jokes are ours.",
+   "audio": "traitors/r2e4te/9b9bc72554b9.wav",
+   "sayFrom": 6,
+   "sayFrames": 160,
+   "frames": 176,
+   "text": "రౌండ్ టేబుల్ దగ్గర, బ్రేక్‌ఫాస్ట్ లో అన్న ఒక్క మాటే ఆయుధం అవుతుంది."
+  }
+ ]
+}
