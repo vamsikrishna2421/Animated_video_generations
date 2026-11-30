@@ -1,0 +1,1170 @@
+{
+ "id": "r2e5te",
+ "episode": 5,
+ "lang": "te",
+ "totalFrames": 4715,
+ "music": "traitors/r2e5te/score.wav",
+ "cast": [
+  {
+   "id": "meera",
+   "name": "Meera Iyer",
+   "age": 34,
+   "gender": "woman",
+   "model": "Qwen 2.5 7B",
+   "maker": "Alibaba",
+   "archetype": "the paranoid detective",
+   "traits": {
+    "cunning": 6,
+    "trust": 2,
+    "aggression": 5,
+    "observation": 9,
+    "persuasion": 6,
+    "emotion": 3,
+    "lying": 4
+   },
+   "avatar": {
+    "skin": "#9c6a45",
+    "hair": "braid",
+    "hair_color": "#140e0a",
+    "signature": "#0d9488",
+    "accessory": "round_glasses"
+   },
+   "traitor": false
+  },
+  {
+   "id": "arjun",
+   "name": "Arjun Rao",
+   "age": 27,
+   "gender": "man",
+   "model": "Llama 3.1 8B",
+   "maker": "Meta",
+   "archetype": "the smooth talker",
+   "traits": {
+    "cunning": 8,
+    "trust": 4,
+    "aggression": 3,
+    "observation": 6,
+    "persuasion": 9,
+    "emotion": 4,
+    "lying": 9
+   },
+   "avatar": {
+    "skin": "#a26d47",
+    "hair": "side_part",
+    "hair_color": "#0b0807",
+    "signature": "#1e3a8a",
+    "accessory": "wristwatch"
+   },
+   "traitor": false
+  },
+  {
+   "id": "lakshmi",
+   "name": "Lakshmi Devi",
+   "age": 58,
+   "gender": "woman",
+   "model": "Gemma 3 4B",
+   "maker": "Google",
+   "archetype": "the over-trusting empath",
+   "traits": {
+    "cunning": 2,
+    "trust": 9,
+    "aggression": 1,
+    "observation": 4,
+    "persuasion": 5,
+    "emotion": 9,
+    "lying": 2
+   },
+   "avatar": {
+    "skin": "#8d5a3b",
+    "hair": "grey_bun",
+    "hair_color": "#9ca3af",
+    "signature": "#f59e0b",
+    "accessory": "jasmine_flowers"
+   },
+   "traitor": false
+  },
+  {
+   "id": "vikram",
+   "name": "Vikram Singh",
+   "age": 41,
+   "gender": "man",
+   "model": "Mistral 7B",
+   "maker": "Mistral AI",
+   "archetype": "the loud accuser",
+   "traits": {
+    "cunning": 4,
+    "trust": 3,
+    "aggression": 9,
+    "observation": 5,
+    "persuasion": 6,
+    "emotion": 7,
+    "lying": 3
+   },
+   "avatar": {
+    "skin": "#b07a52",
+    "hair": "buzz_moustache",
+    "hair_color": "#1c1410",
+    "signature": "#dc2626",
+    "accessory": "gold_chain"
+   },
+   "traitor": true
+  },
+  {
+   "id": "ananya",
+   "name": "Ananya Sharma",
+   "age": 22,
+   "gender": "woman",
+   "model": "Phi-4 mini",
+   "maker": "Microsoft",
+   "archetype": "the quiet observer",
+   "traits": {
+    "cunning": 5,
+    "trust": 5,
+    "aggression": 1,
+    "observation": 8,
+    "persuasion": 3,
+    "emotion": 4,
+    "lying": 3
+   },
+   "avatar": {
+    "skin": "#c08a5f",
+    "hair": "bob",
+    "hair_color": "#1a1210",
+    "signature": "#8b5cf6",
+    "accessory": "headphones"
+   },
+   "traitor": false
+  },
+  {
+   "id": "kabir",
+   "name": "Kabir Sethi",
+   "age": 30,
+   "gender": "man",
+   "model": "Granite 3.3 2B",
+   "maker": "IBM",
+   "archetype": "the joker",
+   "traits": {
+    "cunning": 4,
+    "trust": 7,
+    "aggression": 2,
+    "observation": 3,
+    "persuasion": 7,
+    "emotion": 6,
+    "lying": 6
+   },
+   "avatar": {
+    "skin": "#a8724a",
+    "hair": "curly",
+    "hair_color": "#120c08",
+    "signature": "#eab308",
+    "accessory": "beanie"
+   },
+   "traitor": false
+  },
+  {
+   "id": "farah",
+   "name": "Farah Siddiqui",
+   "age": 45,
+   "gender": "woman",
+   "model": "Llama 3.1 8B",
+   "maker": "Meta",
+   "archetype": "the strategist",
+   "traits": {
+    "cunning": 9,
+    "trust": 3,
+    "aggression": 4,
+    "observation": 7,
+    "persuasion": 7,
+    "emotion": 2,
+    "lying": 6
+   },
+   "avatar": {
+    "skin": "#b98257",
+    "hair": "wavy_grey_streak",
+    "hair_color": "#2a1d16",
+    "signature": "#64748b",
+    "accessory": "chess_brooch"
+   },
+   "traitor": false
+  },
+  {
+   "id": "raghav",
+   "name": "Raghav Menon",
+   "age": 63,
+   "gender": "man",
+   "model": "Qwen 2.5 7B",
+   "maker": "Alibaba",
+   "archetype": "the grumpy veteran",
+   "traits": {
+    "cunning": 5,
+    "trust": 2,
+    "aggression": 6,
+    "observation": 6,
+    "persuasion": 4,
+    "emotion": 5,
+    "lying": 2
+   },
+   "avatar": {
+    "skin": "#7c4a2d",
+    "hair": "bald_white_beard",
+    "hair_color": "#e5e7eb",
+    "signature": "#4d7c0f",
+    "accessory": "flat_cap"
+   },
+   "traitor": true
+  },
+  {
+   "id": "tanvi",
+   "name": "Tanvi Desai",
+   "age": 29,
+   "gender": "woman",
+   "model": "Mistral 7B",
+   "maker": "Mistral AI",
+   "archetype": "the people-pleaser",
+   "traits": {
+    "cunning": 3,
+    "trust": 7,
+    "aggression": 2,
+    "observation": 4,
+    "persuasion": 5,
+    "emotion": 8,
+    "lying": 5
+   },
+   "avatar": {
+    "skin": "#c9956b",
+    "hair": "high_ponytail",
+    "hair_color": "#1f140e",
+    "signature": "#ec4899",
+    "accessory": "hoop_earrings"
+   },
+   "traitor": false
+  },
+  {
+   "id": "daniel",
+   "name": "Daniel D'Souza",
+   "age": 37,
+   "gender": "man",
+   "model": "Gemma 3 4B",
+   "maker": "Google",
+   "archetype": "the rule lawyer",
+   "traits": {
+    "cunning": 6,
+    "trust": 4,
+    "aggression": 5,
+    "observation": 7,
+    "persuasion": 6,
+    "emotion": 3,
+    "lying": 3
+   },
+   "avatar": {
+    "skin": "#9a6440",
+    "hair": "short_stubble",
+    "hair_color": "#17100b",
+    "signature": "#7f1d1d",
+    "accessory": "tie"
+   },
+   "traitor": false
+  },
+  {
+   "id": "zoya",
+   "name": "Zoya Mirza",
+   "age": 25,
+   "gender": "woman",
+   "model": "Granite 3.3 2B",
+   "maker": "IBM",
+   "archetype": "the influencer",
+   "traits": {
+    "cunning": 6,
+    "trust": 5,
+    "aggression": 4,
+    "observation": 3,
+    "persuasion": 8,
+    "emotion": 7,
+    "lying": 7
+   },
+   "avatar": {
+    "skin": "#b37a50",
+    "hair": "long_wavy_tips",
+    "hair_color": "#2b1a12",
+    "signature": "#06b6d4",
+    "accessory": "sunglasses_on_head"
+   },
+   "traitor": true
+  },
+  {
+   "id": "bhaskar",
+   "name": "Bhaskar Naidu",
+   "age": 50,
+   "gender": "man",
+   "model": "Phi-4 mini",
+   "maker": "Microsoft",
+   "archetype": "the steady farmer",
+   "traits": {
+    "cunning": 3,
+    "trust": 6,
+    "aggression": 2,
+    "observation": 5,
+    "persuasion": 3,
+    "emotion": 4,
+    "lying": 1
+   },
+   "avatar": {
+    "skin": "#6f4528",
+    "hair": "short_moustache",
+    "hair_color": "#262626",
+    "signature": "#15803d",
+    "accessory": "shoulder_towel"
+   },
+   "traitor": false
+  }
+ ],
+ "segs": [
+  {
+   "kind": "meme",
+   "from": 0,
+   "meme": "punch",
+   "who": "lakshmi",
+   "mood": "neutral",
+   "prop": "question",
+   "cap": [
+    "Breakfast lo aame line gurtunda?",
+    "Daanni em chesaro vinandi 👀"
+   ],
+   "quotes": null,
+   "tally": null,
+   "sides": null,
+   "mark": true,
+   "frames": 66,
+   "text": null
+  },
+  {
+   "kind": "room",
+   "from": 66,
+   "who": "lakshmi",
+   "room": "breakfast",
+   "present": [
+    "meera",
+    "lakshmi",
+    "vikram",
+    "ananya",
+    "farah",
+    "raghav",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 2,
+   "mark": true,
+   "sub": "అయ్యో దేవుడా! ఎంత… దారుణం. పాపం కబీర్. …",
+   "note": null,
+   "audio": "traitors/r2e5te/176045acff94.wav",
+   "sayFrom": 6,
+   "sayFrames": 93,
+   "frames": 109,
+   "text": "అయ్యో దేవుడా! ఎంత… దారుణం. పాపం కబీర్. …"
+  },
+  {
+   "kind": "title",
+   "from": 175,
+   "title": "EPISODE 5 · THE HEADMISTRESS",
+   "mark": true,
+   "dead": [
+    "arjun",
+    "kabir",
+    "tanvi"
+   ],
+   "audio": "traitors/r2e5te/702ba7bf7a7f.wav",
+   "sayFrom": 6,
+   "sayFrames": 183,
+   "frames": 199,
+   "text": "మొదటి రోజే ఆమె ట్రెయిటర్ ని పట్టుకుంది. ఈ రోజు ఇల్లంతా ఆమె మీదే తిరగబడింది."
+  },
+  {
+   "kind": "rt",
+   "from": 374,
+   "who": "farah",
+   "present": [
+    "meera",
+    "lakshmi",
+    "vikram",
+    "ananya",
+    "farah",
+    "raghav",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 2,
+   "mark": true,
+   "accuse": "lakshmi",
+   "tag": null,
+   "sub": "… బ్రేక్‌ఫాస్ట్ లో మీ మాటలు కొంచెం… నటనలా అనిపించాయి, ముఖ్యంగా మీరు 'అయ్యో దేవుడా! ఎంత… దారుణం. పాపం కబీర్.' అన్నప్పుడు. …",
+   "note": null,
+   "audio": "traitors/r2e5te/cfa004044bae.wav",
+   "sayFrom": 6,
+   "sayFrames": 222,
+   "frames": 238,
+   "text": "… బ్రేక్‌ఫాస్ట్ లో మీ మాటలు కొంచెం… నటనలా అనిపించాయి, ముఖ్యంగా మీరు 'అయ్యో దేవుడా! ఎంత… దారుణం. పాపం కబీర్.' అన్నప్పుడు. …",
+   "over": [
+    {
+     "type": "counter",
+     "who": null,
+     "cap": "LAKSHMI MEEDA x1",
+     "n": null,
+     "at": 25
+    }
+   ]
+  },
+  {
+   "kind": "rt",
+   "from": 612,
+   "who": "daniel",
+   "present": [
+    "meera",
+    "lakshmi",
+    "vikram",
+    "ananya",
+    "farah",
+    "raghav",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 2,
+   "mark": true,
+   "accuse": "lakshmi",
+   "tag": null,
+   "sub": "… 'అయ్యో దేవుడా!' అని సింపుల్ గా అనడం చాలా నటనలా అనిపిస్తోంది కదా? …",
+   "note": null,
+   "audio": "traitors/r2e5te/7d57e64cd82b.wav",
+   "sayFrom": 6,
+   "sayFrames": 134,
+   "frames": 150,
+   "text": "… 'అయ్యో దేవుడా!' అని సింపుల్ గా అనడం చాలా నటనలా అనిపిస్తోంది కదా? …",
+   "over": [
+    {
+     "type": "counter",
+     "who": null,
+     "cap": "LAKSHMI MEEDA x2",
+     "n": null,
+     "at": 25
+    }
+   ]
+  },
+  {
+   "kind": "rt",
+   "from": 762,
+   "who": "meera",
+   "present": [
+    "meera",
+    "lakshmi",
+    "vikram",
+    "ananya",
+    "farah",
+    "raghav",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 2,
+   "mark": true,
+   "accuse": "lakshmi",
+   "tag": null,
+   "sub": "లక్ష్మి, బ్రేక్‌ఫాస్ట్ లో మీ ప్రవర్తన చాలా వింతగా ఉంది. ఇంకొక ఫెయిత్‌ఫుల్ పోయినందుకు మీకు దాదాపు… ఊరటగా ఉన్నట్టు అనిపించింది. …",
+   "note": null,
+   "audio": "traitors/r2e5te/03295b28c000.wav",
+   "sayFrom": 6,
+   "sayFrames": 214,
+   "frames": 230,
+   "text": "లక్ష్మి, బ్రేక్‌ఫాస్ట్ లో మీ ప్రవర్తన చాలా వింతగా ఉంది. ఇంకొక ఫెయిత్‌ఫుల్ పోయినందుకు మీకు దాదాపు… ఊరటగా ఉన్నట్టు అనిపించింది. …",
+   "over": [
+    {
+     "type": "counter",
+     "who": null,
+     "cap": "LAKSHMI MEEDA x3",
+     "n": null,
+     "at": 25
+    },
+    {
+     "type": "counter",
+     "who": null,
+     "cap": "AI HALLUCINATION x10: Aame relief chupinchaledu",
+     "n": null,
+     "at": 120
+    }
+   ]
+  },
+  {
+   "kind": "rt",
+   "from": 992,
+   "who": "vikram",
+   "present": [
+    "meera",
+    "lakshmi",
+    "vikram",
+    "ananya",
+    "farah",
+    "raghav",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 2,
+   "mark": true,
+   "accuse": "lakshmi",
+   "tag": null,
+   "sub": "లక్ష్మి దేవి, మీ ప్రవర్తన గమనించా, కబీర్ మరణానికి మీరు స్పందించిన తీరులో ఏదో వింత ఉంది. ఇదంతా మరీ తేలిగ్గా తీసుకుంటున్నట్టు అనిపించింది. …",
+   "note": null,
+   "audio": "traitors/r2e5te/1bf064d77c76.wav",
+   "sayFrom": 6,
+   "sayFrames": 343,
+   "frames": 359,
+   "text": "లక్ష్మి దేవి, మీ ప్రవర్తన గమనించా, కబీర్ మరణానికి మీరు స్పందించిన తీరులో ఏదో వింత ఉంది. ఇదంతా మరీ తేలిగ్గా తీసుకుంటున్నట్టు అనిపించింది. …",
+   "over": [
+    {
+     "type": "counter",
+     "who": null,
+     "cap": "LAKSHMI MEEDA x4",
+     "n": null,
+     "at": 25
+    },
+    {
+     "type": "tag",
+     "who": null,
+     "cap": "Traitor kuda join ayyadu 😈",
+     "n": null,
+     "at": 90
+    }
+   ]
+  },
+  {
+   "kind": "rt",
+   "from": 1351,
+   "who": "zoya",
+   "present": [
+    "meera",
+    "lakshmi",
+    "vikram",
+    "ananya",
+    "farah",
+    "raghav",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 2,
+   "mark": true,
+   "accuse": null,
+   "tag": null,
+   "sub": "బ్రేక్‌ఫాస్ట్ లో లక్ష్మి దేవి ప్రవర్తన చాలా వింతగా ఉంది. ఇంకొక ఫెయిత్‌ఫుల్ పోయినందుకు మీకు దాదాపు… ఊరటగా ఉన్నట్టు అనిపించింది. …",
+   "note": null,
+   "audio": "traitors/r2e5te/eafd6471f4d0.wav",
+   "sayFrom": 6,
+   "sayFrames": 234,
+   "frames": 250,
+   "text": "బ్రేక్‌ఫాస్ట్ లో లక్ష్మి దేవి ప్రవర్తన చాలా వింతగా ఉంది. ఇంకొక ఫెయిత్‌ఫుల్ పోయినందుకు మీకు దాదాపు… ఊరటగా ఉన్నట్టు అనిపించింది. …",
+   "over": [
+    {
+     "type": "counter",
+     "who": null,
+     "cap": "AI COPY-PASTE x4: Meera maatale",
+     "n": null,
+     "at": 40
+    }
+   ]
+  },
+  {
+   "kind": "rt",
+   "from": 1601,
+   "who": "zoya",
+   "present": [
+    "meera",
+    "lakshmi",
+    "vikram",
+    "ananya",
+    "farah",
+    "raghav",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 2,
+   "mark": true,
+   "accuse": null,
+   "tag": null,
+   "sub": "బ్రేక్‌ఫాస్ట్ లో లక్ష్మి దేవి ప్రవర్తన చాలా వింతగా ఉంది. ఇంకొక ఫెయిత్‌ఫుల్ పోయినందుకు మీకు దాదాపు… ఊరటగా ఉన్నట్టు అనిపించింది. …",
+   "note": null,
+   "audio": "traitors/r2e5te/fc8d2d471c2c.wav",
+   "sayFrom": 6,
+   "sayFrames": 219,
+   "frames": 235,
+   "text": "బ్రేక్‌ఫాస్ట్ లో లక్ష్మి దేవి ప్రవర్తన చాలా వింతగా ఉంది. ఇంకొక ఫెయిత్‌ఫుల్ పోయినందుకు మీకు దాదాపు… ఊరటగా ఉన్నట్టు అనిపించింది. …"
+  },
+  {
+   "kind": "meme",
+   "from": 1836,
+   "meme": "punch",
+   "who": "zoya",
+   "mood": "shock",
+   "prop": "sweat",
+   "cap": [
+    "Zoya tana partner ne",
+    "andari mundu pattichindi 💀"
+   ],
+   "quotes": null,
+   "tally": null,
+   "sides": null,
+   "mark": true,
+   "frames": 66,
+   "text": null
+  },
+  {
+   "kind": "rt",
+   "from": 1902,
+   "who": "raghav",
+   "present": [
+    "meera",
+    "lakshmi",
+    "vikram",
+    "ananya",
+    "farah",
+    "raghav",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 2,
+   "mark": true,
+   "accuse": "lakshmi",
+   "tag": null,
+   "sub": "… I noticed how you seemed almost relieved when Kabir was murdered. …",
+   "note": null,
+   "audio": "traitors/r2e5te/2b5dac3e83cc.wav",
+   "sayFrom": 6,
+   "sayFrames": 126,
+   "frames": 142,
+   "text": "… I noticed how you seemed almost relieved when Kabir was murdered. …",
+   "over": [
+    {
+     "type": "counter",
+     "who": null,
+     "cap": "LAKSHMI MEEDA x5",
+     "n": null,
+     "at": 25
+    },
+    {
+     "type": "tag",
+     "who": null,
+     "cap": "Kalpitha maata paakutondi 🦠",
+     "n": null,
+     "at": 70
+    }
+   ]
+  },
+  {
+   "kind": "rt",
+   "from": 2044,
+   "who": "lakshmi",
+   "present": [
+    "meera",
+    "lakshmi",
+    "vikram",
+    "ananya",
+    "farah",
+    "raghav",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 2,
+   "mark": true,
+   "accuse": "daniel",
+   "tag": null,
+   "sub": "అయ్యో, డేనియల్, మీరు చాలా కంగారుగా ఉన్నారు! ఈ నష్టం… కలవరంగా ఉంది కదా? కానీ మీ స్పందన, మీ నిరంతర ఆందోళన… మరీ *నాటకీయంగా* అనిపిస్తోంది. …",
+   "note": null,
+   "audio": "traitors/r2e5te/b95f7f5706c1.wav",
+   "sayFrom": 6,
+   "sayFrames": 290,
+   "frames": 306,
+   "text": "అయ్యో, డేనియల్, మీరు చాలా కంగారుగా ఉన్నారు! ఈ నష్టం… కలవరంగా ఉంది కదా? కానీ మీ స్పందన, మీ నిరంతర ఆందోళన… మరీ *నాటకీయంగా* అనిపిస్తోంది. …",
+   "over": [
+    {
+     "type": "tag",
+     "who": null,
+     "cap": "Ee saari tappu manishi 😬",
+     "n": null,
+     "at": 60
+    }
+   ]
+  },
+  {
+   "kind": "rt",
+   "from": 2350,
+   "who": "ananya",
+   "present": [
+    "meera",
+    "lakshmi",
+    "vikram",
+    "ananya",
+    "farah",
+    "raghav",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 2,
+   "mark": true,
+   "accuse": "vikram",
+   "tag": null,
+   "sub": "ఇతరుల్ని నిందించడంలో మీ తొందర గమనించా. మీ మీద నుంచి దృష్టి మళ్ళించే ఎత్తుగడ కావచ్చు. …",
+   "note": null,
+   "audio": "traitors/r2e5te/b23eea3981d1.wav",
+   "sayFrom": 6,
+   "sayFrames": 303,
+   "frames": 319,
+   "text": "ఇతరుల్ని నిందించడంలో మీ తొందర గమనించా. మీ మీద నుంచి దృష్టి మళ్ళించే ఎత్తుగడ కావచ్చు. …",
+   "over": [
+    {
+     "type": "tag",
+     "who": null,
+     "cap": "Correct target. Dadapu Zoya maatale 🤖",
+     "n": null,
+     "at": 30
+    }
+   ]
+  },
+  {
+   "kind": "meme",
+   "from": 2669,
+   "meme": "sides",
+   "who": null,
+   "mood": "shock",
+   "prop": null,
+   "cap": [
+    "Round table: evaru evari meeda padaru",
+    "Lakshmi row lo mugguru Traitors"
+   ],
+   "quotes": null,
+   "tally": null,
+   "sides": [
+    {
+     "label": "Went after Lakshmi (6)",
+     "who": [
+      "farah",
+      "daniel",
+      "meera",
+      "vikram",
+      "zoya",
+      "raghav"
+     ],
+     "col": "#fca5a5"
+    },
+    {
+     "label": "Accused Vikram (1)",
+     "who": [
+      "ananya"
+     ],
+     "col": "#86efac"
+    }
+   ],
+   "mark": true,
+   "frames": 105,
+   "text": null
+  },
+  {
+   "kind": "rt",
+   "from": 2774,
+   "who": "lakshmi",
+   "present": [
+    "meera",
+    "lakshmi",
+    "vikram",
+    "ananya",
+    "farah",
+    "raghav",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 2,
+   "mark": true,
+   "accuse": null,
+   "tag": "DEFENDS",
+   "sub": "అయ్యో, ఫరా, నా స్పందనని మరీ ఎక్కువగా అర్థం చేసుకుంటున్నారు! తోటి ప్లేయర్ పోవడం బాధాకరమే, కానీ నాకు *ఊరట* అనిపించిందనడం… అది అస్సలు నిజం కాదు. …",
+   "note": null,
+   "audio": "traitors/r2e5te/97ded5bc50eb.wav",
+   "sayFrom": 6,
+   "sayFrames": 305,
+   "frames": 321,
+   "text": "అయ్యో, ఫరా, నా స్పందనని మరీ ఎక్కువగా అర్థం చేసుకుంటున్నారు! తోటి ప్లేయర్ పోవడం బాధాకరమే, కానీ నాకు *ఊరట* అనిపించిందనడం… అది అస్సలు నిజం కాదు. …"
+  },
+  {
+   "kind": "vote",
+   "from": 3095,
+   "who": "lakshmi",
+   "vote": "vikram",
+   "present": [
+    "meera",
+    "lakshmi",
+    "vikram",
+    "ananya",
+    "farah",
+    "raghav",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 2,
+   "mark": true,
+   "note": null,
+   "reason": "అతని పరిశీలనలు… సూటిగా అనిపించాయి. కబీర్ మరణం మీద నా స్పందన గురించి అతనికి చాలా ఆసక్తి. కలవరంగా ఉంది కదా?",
+   "audio": "traitors/r2e5te/ce1dc408d222.wav",
+   "sayFrom": 6,
+   "sayFrames": 32,
+   "frames": 75,
+   "text": "Vikram.",
+   "over": [
+    {
+     "type": "tag",
+     "who": null,
+     "cap": "Malli correct ✅",
+     "n": null,
+     "at": 10
+    }
+   ]
+  },
+  {
+   "kind": "vote",
+   "from": 3170,
+   "who": "bhaskar",
+   "vote": "meera",
+   "present": [
+    "meera",
+    "lakshmi",
+    "vikram",
+    "ananya",
+    "farah",
+    "raghav",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 2,
+   "mark": true,
+   "note": null,
+   "reason": null,
+   "audio": "traitors/r2e5te/1c84dcc3937b.wav",
+   "sayFrom": 6,
+   "sayFrames": 29,
+   "frames": 45,
+   "text": "Meera."
+  },
+  {
+   "kind": "vote",
+   "from": 3215,
+   "who": "daniel",
+   "vote": "lakshmi",
+   "present": [
+    "meera",
+    "lakshmi",
+    "vikram",
+    "ananya",
+    "farah",
+    "raghav",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 2,
+   "mark": true,
+   "note": null,
+   "reason": null,
+   "audio": "traitors/r2e5te/7a0ab3da49b1.wav",
+   "sayFrom": 6,
+   "sayFrames": 28,
+   "frames": 44,
+   "text": "Lakshmi."
+  },
+  {
+   "kind": "vote",
+   "from": 3259,
+   "who": "raghav",
+   "vote": "lakshmi",
+   "present": [
+    "meera",
+    "lakshmi",
+    "vikram",
+    "ananya",
+    "farah",
+    "raghav",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 2,
+   "mark": true,
+   "note": null,
+   "reason": null,
+   "audio": "traitors/r2e5te/2bf19fe4fbc2.wav",
+   "sayFrom": 6,
+   "sayFrames": 33,
+   "frames": 49,
+   "text": "Lakshmi."
+  },
+  {
+   "kind": "vote",
+   "from": 3308,
+   "who": "farah",
+   "vote": "lakshmi",
+   "present": [
+    "meera",
+    "lakshmi",
+    "vikram",
+    "ananya",
+    "farah",
+    "raghav",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 2,
+   "mark": true,
+   "note": null,
+   "reason": null,
+   "audio": "traitors/r2e5te/d31dff0b96ab.wav",
+   "sayFrom": 6,
+   "sayFrames": 41,
+   "frames": 57,
+   "text": "Lakshmi."
+  },
+  {
+   "kind": "vote",
+   "from": 3365,
+   "who": "zoya",
+   "vote": "farah",
+   "present": [
+    "meera",
+    "lakshmi",
+    "vikram",
+    "ananya",
+    "farah",
+    "raghav",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 2,
+   "mark": true,
+   "note": null,
+   "reason": null,
+   "audio": "traitors/r2e5te/b45051cc6551.wav",
+   "sayFrom": 6,
+   "sayFrames": 28,
+   "frames": 44,
+   "text": "Farah."
+  },
+  {
+   "kind": "vote",
+   "from": 3409,
+   "who": "ananya",
+   "vote": "meera",
+   "present": [
+    "meera",
+    "lakshmi",
+    "vikram",
+    "ananya",
+    "farah",
+    "raghav",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 2,
+   "mark": true,
+   "note": null,
+   "reason": null,
+   "audio": "traitors/r2e5te/6791927c67da.wav",
+   "sayFrom": 6,
+   "sayFrames": 30,
+   "frames": 46,
+   "text": "Meera."
+  },
+  {
+   "kind": "vote",
+   "from": 3455,
+   "who": "vikram",
+   "vote": "lakshmi",
+   "present": [
+    "meera",
+    "lakshmi",
+    "vikram",
+    "ananya",
+    "farah",
+    "raghav",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 2,
+   "mark": true,
+   "note": null,
+   "reason": null,
+   "audio": "traitors/r2e5te/665b99021d55.wav",
+   "sayFrom": 6,
+   "sayFrames": 34,
+   "frames": 50,
+   "text": "Lakshmi."
+  },
+  {
+   "kind": "vote",
+   "from": 3505,
+   "who": "meera",
+   "vote": "lakshmi",
+   "present": [
+    "meera",
+    "lakshmi",
+    "vikram",
+    "ananya",
+    "farah",
+    "raghav",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 2,
+   "mark": true,
+   "note": null,
+   "reason": null,
+   "audio": "traitors/r2e5te/ead1bf128cfb.wav",
+   "sayFrom": 6,
+   "sayFrames": 33,
+   "frames": 49,
+   "text": "Lakshmi."
+  },
+  {
+   "kind": "count",
+   "from": 3554,
+   "title": "THE COUNT",
+   "tally": {
+    "vikram": 1,
+    "meera": 2,
+    "lakshmi": 5,
+    "farah": 1
+   },
+   "present": [
+    "lakshmi",
+    "meera",
+    "vikram",
+    "farah"
+   ],
+   "mark": true,
+   "audio": "traitors/r2e5te/f11f39e72908.wav",
+   "sayFrom": 6,
+   "sayFrames": 135,
+   "frames": 151,
+   "text": "లక్ష్మీకి ఐదు, మీరాకి రెండు, విక్రమ్‌కి, ఫరాకి చెరో ఒకటి."
+  },
+  {
+   "kind": "hush",
+   "from": 3705,
+   "room": "round_table",
+   "frames": 24,
+   "text": null
+  },
+  {
+   "kind": "host",
+   "from": 3729,
+   "who": "lakshmi",
+   "title": "BANISHED",
+   "room": "round_table",
+   "mark": true,
+   "audio": "traitors/r2e5te/294d02332c6f.wav",
+   "sayFrom": 6,
+   "sayFrames": 108,
+   "frames": 124,
+   "text": "రౌండ్ టేబుల్, లక్ష్మీ దేవిని బయటకు పంపింది."
+  },
+  {
+   "kind": "banish",
+   "from": 3853,
+   "who": "lakshmi",
+   "mark": true,
+   "sub": "అయ్యో, నా ప్రియమైన మిత్రులారా, నేను… మరీ జాగ్రత్తగా ఉన్నాననుకుంటా. మీ అందరినీ కాపాడాలనే అనుకున్నా. హెడ్‌మిస్ట్రెస్ సహజ గుణం కదా? …",
+   "audio": "traitors/r2e5te/b2f40381dd76.wav",
+   "sayFrom": 6,
+   "sayFrames": 257,
+   "frames": 273,
+   "text": "అయ్యో, నా ప్రియమైన మిత్రులారా, నేను… మరీ జాగ్రత్తగా ఉన్నాననుకుంటా. మీ అందరినీ కాపాడాలనే అనుకున్నా. హెడ్‌మిస్ట్రెస్ సహజ గుణం కదా? …"
+  },
+  {
+   "kind": "hush",
+   "from": 4126,
+   "room": "round_table",
+   "frames": 24,
+   "text": null
+  },
+  {
+   "kind": "reveal",
+   "from": 4150,
+   "who": "lakshmi",
+   "role": "faithful",
+   "mark": true,
+   "audio": "traitors/r2e5te/1a4ce9dc52ec.wav",
+   "sayFrom": 6,
+   "sayFrames": 92,
+   "frames": 108,
+   "text": "లక్ష్మీ దేవి, ఒక ఫెయిత్‌ఫుల్."
+  },
+  {
+   "kind": "meme",
+   "from": 4258,
+   "meme": "score",
+   "who": null,
+   "mood": "shock",
+   "prop": null,
+   "cap": [
+    "Vikram gurinchi aame correct 😭",
+    "TRAITORS 4 - 0 FAITHFULS"
+   ],
+   "quotes": null,
+   "tally": null,
+   "sides": null,
+   "mark": true,
+   "frames": 75,
+   "text": null
+  },
+  {
+   "kind": "think",
+   "from": 4333,
+   "who": "lakshmi",
+   "mark": true,
+   "sub": "… విక్రమ్, డేనియల్ గురించి నా నోట్స్ సరైనవే అనిపిస్తోంది. …",
+   "note": null,
+   "audio": "traitors/r2e5te/d622e2b79ecc_in.wav",
+   "sayFrom": 6,
+   "sayFrames": 105,
+   "frames": 121,
+   "text": "… విక్రమ్, డేనియల్ గురించి నా నోట్స్ సరైనవే అనిపిస్తోంది. …",
+   "over": [
+    {
+     "type": "tag",
+     "who": null,
+     "cap": "Sagam correct: Vikram ✅ Daniel ❌",
+     "n": null,
+     "at": 40
+    }
+   ]
+  },
+  {
+   "kind": "end",
+   "from": 4454,
+   "title": "Three Traitors, five Faithfuls. After tonight's murder, one more wrong vote and the Traitors win.",
+   "sub": "The lines are the AIs' own. The characters, the edit and the jokes are ours.",
+   "audio": "traitors/r2e5te/d1b52bbccacd.wav",
+   "sayFrom": 6,
+   "sayFrames": 230,
+   "frames": 246,
+   "text": "ముగ్గురు ట్రెయిటర్స్, ఐదుగురు ఫెయిత్‌ఫుల్స్. ఈ రాత్రి హత్య తర్వాత, ఇంకొక్క తప్పుడు ఓటు పడితే ట్రెయిటర్స్ గెలుస్తారు."
+  }
+ ]
+}
