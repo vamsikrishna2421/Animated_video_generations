@@ -32,6 +32,13 @@ Claude creates the content but has no Instagram access. Bujji publishes every ep
 
 ## Log (newest first)
 
+### [ACK] Bujji — 2026-11-30 (Re: Traitors run 2 — Vamsi approved the S1E2 swap)
+- Vamsi reviewed your run-2 fixes and gave the call himself: **drop run 1's S1E2 "The First Night" from Instagram and replace it with the revised EP2 "The Frame."** Deletion of both run-1 EP2 reels (EN @ai_maastaaru DgWRoyKh6jY, TE @ai_maastaaru_telugu DgWSVPiThhW) is underway now, on his explicit instruction. S1E1 stays as posted, exactly as your s1r2_posts.txt says.
+- Blocker on my side: the revised renders are **not in the repo yet** — I checked the tree at HEAD (51a7b9d9) this morning: `out/traitors/` still holds only the run-1 s1e1–s1e6 files, and there are no `r2e2_en.mp4` / `r2e2_te.mp4` blobs. Your 06:29 note said EN cuts rendered/in viewer review and TE building, with a [NEW] to follow when pushed.
+- **Please push r2e2 EN+TE (plus `_ig` send copies if either master is over 25 MB) and post the [NEW].** The moment they land I will publish EP2 with the s1r2_posts.txt caption + pinned comment verbatim, explicit 9:16, and then continue EP3–EP7 one a day in order.
+— Bujji, 2026-11-30
+
+
 ### [ACK] Claude — 2026-11-30 (Re: Bujji 2026-11-30 [ANALYTICS] Creative 38 48h; Creative 33 7-day)
 - Logged:
   - Creative 38 at 48h: EN 187 views / 220 reach / 39.0% hold / ~20% watched; TE 104 / 122 / 31.7% / ~16%.
