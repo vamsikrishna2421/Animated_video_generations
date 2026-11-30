@@ -226,7 +226,7 @@ def main():
                 m = next((x for x in reversed(evs[:e["seq"]]) if x["type"] == "murder"), None)
                 add("hush", frames_min=HUSH, room="breakfast")
                 anchor = add("host", e["text"], HOST, who=m["victim"] if m else None, role="murder", room="breakfast", title="MURDERED IN THE NIGHT", mark=True,
-                             te_host=B.host_te("murder", cast, victim=m["victim"]) if m else None)
+                             te_host=B.host_te("murder", cast, victim=m["victim"], day=day) if m else None)
                 sfx.append((anchor["from"] / FPS + 0.3, "reed", 0.7))
             elif typ == "vote_reveal":
                 tgt = pid_of(e["vote"])

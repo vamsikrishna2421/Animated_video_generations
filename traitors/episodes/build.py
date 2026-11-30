@@ -105,13 +105,18 @@ def te_count(pairs):
     return ", ".join(out) + "."
 
 
+TE_DAY = {1: "మొదటి", 2: "రెండో", 3: "మూడో", 4: "నాలుగో", 5: "ఐదో"}
+TE_SHORT = {"lakshmi": "లక్ష్మి"}   # "లక్ష్మీ దేవి" alone can be heard as the goddess (Telugu review)
+
+
 def host_te(kind, cast, **kw):
-    n = lambda pid: cast[pid].get("name_te", cast[pid]["name"])
+    n = lambda pid: TE_SHORT.get(pid) or cast[pid].get("name_te", cast[pid]["name"])
     if kind == "title":
         return kw.get("premise") or f"ట్రెయిటర్స్. ఎపిసోడ్ {TE_NUM.get(kw['n'], kw['n'])}."
     if kind == "murder":
         v = n(kw["victim"])
-        return f"{v}, పొద్దున్న బ్రేక్‌ఫాస్ట్‌కి రాలేదు. రాత్రి, ట్రెయిటర్స్ {j(v, 'ని')} చంపేశారు. {v}, ఒక ఫెయిత్‌ఫుల్."
+        d = f"{TE_DAY[kw['day']]} రోజు, " if kw.get("day") in TE_DAY else ""
+        return f"{d}{v}, పొద్దున్న బ్రేక్‌ఫాస్ట్‌కి రాలేదు. రాత్రి, ట్రెయిటర్స్ {j(v, 'ని')} చంపేశారు. {v}, ఒక ఫెయిత్‌ఫుల్."
     if kind == "banish":
         return f"రౌండ్ టేబుల్, {j(n(kw['victim']), 'ని')} బయటకు పంపింది."
     if kind == "reveal":

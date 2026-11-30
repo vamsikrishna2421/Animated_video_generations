@@ -7,7 +7,7 @@
    "premise": "The Traitors' plan: murder one player tonight, and make the house blame another tomorrow.",
    "premise_te": "ట్రెయిటర్స్ ప్లాన్: ఈ రాత్రి ఒకరిని చంపడం, రేపు ఇంకొకరి మీద నింద వేయడం.",
    "end_card": "Tomorrow, the round table. Does the frame hold?",
-   "end_card_te": "రేపు రౌండ్ టేబుల్. ఈ ఫ్రేమ్ నిలుస్తుందా?",
+   "end_card_te": "రేపు రౌండ్ టేబుల్. తన్వి మీద వేసిన నింద నిలుస్తుందా?",
    "end_sub": "The lines are the AIs' own. The characters, the edit and the jokes are ours.",
    "items": [
     {
@@ -60,7 +60,7 @@
         "THEN POINTS AT TANVI 😈"
        ],
        "te": [
-        "Champinodi meede ninda",
+        "Tanu champina Arjun meede ninda",
         "Tarvata Tanvi vaipu velu 😈"
        ],
        "sfx": [
@@ -181,7 +181,7 @@
       {
        "type": "tag",
        "en": "DANIEL SMELLS A RAT 🔍",
-       "te": "Daniel ki doubt 🔍",
+       "te": "Daniel ki edo vasana kodutondi 🔍",
        "sfx": [
         "ding"
        ],
@@ -322,7 +322,8 @@
        ],
        "at": 40
       }
-     ]
+     ],
+     "sub_key": "27c"
     }
    ]
   },
@@ -407,7 +408,7 @@
       {
        "type": "tag",
        "en": "SHE'S RIGHT ✅",
-       "te": "Correct ga chepindi ✅",
+       "te": "Correct ga cheppindi ✅",
        "sfx": [
         "ding"
        ],
@@ -686,7 +687,7 @@
        "type": "ghost",
        "who": "tanvi",
        "en": "I'M ALREADY GONE 👻",
-       "te": "Nenu eppudo bayataki vellipoya 👻",
+       "te": "Nenu ippude bayataki vellipoya 👻",
        "sfx": [
         "ghost"
        ],
@@ -695,7 +696,7 @@
       {
        "type": "counter",
        "en": "AI HALLUCINATION x7: TANVI IS ALREADY OUT",
-       "te": "AI HALLUCINATION x7: Tanvi eppudo bayataki",
+       "te": "AI HALLUCINATION x7: Tanvi already bayataki",
        "sfx": [
         "buzzer"
        ],
@@ -716,7 +717,8 @@
    "cold_open": [
     {
      "seq": 214,
-     "sentences": 1
+     "sentences": 1,
+     "sub_key": "214c"
     },
     {
      "seq": 216,
@@ -740,7 +742,8 @@
         "boom"
        ]
       }
-     ]
+     ],
+     "sub_key": "216c"
     }
    ],
    "items": [
@@ -761,7 +764,7 @@
       {
        "type": "counter",
        "en": "AI HALLUCINATION x8: TANVI IS ALREADY OUT",
-       "te": "AI HALLUCINATION x8: Tanvi eppudo bayataki",
+       "te": "AI HALLUCINATION x8: Tanvi ippude bayataki vellindi",
        "sfx": [
         "buzzer"
        ],
@@ -943,7 +946,7 @@
        ],
        "te": [
         "Aame javabe",
-        "ithanu malli chadivadu 🤖"
+        "tana javabu la chadivadu 🤖"
        ],
        "sfx": [
         "boom"
@@ -998,9 +1001,9 @@
    "n": 5,
    "title": "EPISODE 5 · THE HEADMISTRESS",
    "premise": "She caught the Traitor on day one. Today the house turns on her.",
-   "premise_te": "మొదటి రోజే ఆమె ట్రెయిటర్ ని పట్టుకుంది. ఈ రోజు ఇల్లంతా ఆమె మీదే తిరగబడింది.",
+   "premise_te": "మొదటి రోజే ఆమె ట్రెయిటర్ ని గుర్తించింది. ఈ రోజు ఇల్లంతా ఆమె మీదే తిరగబడింది.",
    "end_card": "Three Traitors, five Faithfuls. After tonight's murder, one more wrong vote and the Traitors win.",
-   "end_card_te": "ముగ్గురు ట్రెయిటర్స్, ఐదుగురు ఫెయిత్‌ఫుల్స్. ఈ రాత్రి హత్య తర్వాత, ఇంకొక్క తప్పుడు ఓటు పడితే ట్రెయిటర్స్ గెలుస్తారు.",
+   "end_card_te": "ముగ్గురు ట్రెయిటర్స్, ఐదుగురు ఫెయిత్‌ఫుల్స్. ఈ రాత్రి హత్య తర్వాత, ఇంకొక్క ఫెయిత్‌ఫుల్ బయటకు వెళ్తే ట్రెయిటర్స్ గెలుస్తారు.",
    "end_sub": "The lines are the AIs' own. The characters, the edit and the jokes are ours.",
    "cold_open": [
     {
@@ -1151,7 +1154,8 @@
        ]
       }
      ],
-     "hide_accuse": true
+     "hide_accuse": true,
+     "sub_key": "230b"
     },
     {
      "seq": 232,
@@ -1170,7 +1174,7 @@
       {
        "type": "tag",
        "en": "THE MADE-UP WORD SPREADS 🦠",
-       "te": "Kalpitha maata paakutondi 🦠",
+       "te": "Kalla maata andariki antukundi 🦠",
        "sfx": [
         "buzzer"
        ],
@@ -1236,9 +1240,10 @@
          "col": "#fca5a5"
         },
         {
-         "label": "Accused Vikram (1)",
+         "label": "Called out Vikram (2)",
          "who": [
-          "ananya"
+          "ananya",
+          "zoya"
          ],
          "col": "#86efac"
         }
@@ -1373,7 +1378,8 @@
     },
     {
      "seq": 338,
-     "sentences": 1
+     "sentences": 1,
+     "sub_key": "338c"
     }
    ],
    "items": [
@@ -1385,7 +1391,7 @@
        "type": "ghost",
        "who": "tanvi",
        "en": "STILL GONE 👻",
-       "te": "Inka bayataki ne unna 👻",
+       "te": "Inka bayate unna 👻",
        "sfx": [
         "ghost"
        ],
@@ -1433,8 +1439,8 @@
      "memes": [
       {
        "type": "tag",
-       "en": "3 TRAITORS, 3 VICTIMS. A RANDOM DRAW PICKED ANANYA 🎲",
-       "te": "3 Traitors, 3 targets. Random draw: Ananya 🎲",
+       "en": "TALKED ABOUT GONE PLAYERS, VOTED 3 OTHERS. THE DRAW: ANANYA 🎲",
+       "te": "Vellipoyina vaalla gurinchi matladi, vere 3 mandiki vote. Draw: Ananya 🎲",
        "sfx": [
         "boing"
        ],
@@ -1452,7 +1458,7 @@
       {
        "type": "tag",
        "en": "HE SAID HIS OWN NAME LIKE A SCRIPT 🎬",
-       "te": "Tana perE script la chadivadu 🎬",
+       "te": "Tana peru kuda script la chadivadu 🎬",
        "sfx": [
         "boing"
        ],
@@ -1518,8 +1524,8 @@
      "memes": [
       {
        "type": "tag",
-       "en": "QWEN WROTE HER PRIVATE NOTE IN CHINESE 🀄",
-       "te": "Qwen private note Chinese lo raasindi 🀄",
+       "en": "QWEN WROTE HER PRIVATE NOTE IN CHINESE 📝",
+       "te": "Qwen private note Chinese lo raasindi 📝",
        "sfx": [
         "ding"
        ],
@@ -1534,7 +1540,7 @@
       {
        "type": "tag",
        "en": "SHE'S ON TO RAGHAV ✅",
-       "te": "Raghav ni pattindi ✅",
+       "te": "Raghav meeda kannu padindi ✅",
        "sfx": [
         "ding"
        ],
@@ -1569,7 +1575,7 @@
        ],
        "te": [
         "Day 3 secret plans: evari meeda doubt",
-        "Paina correct. Kinda tappu."
+        "Paina row correct. Kindi row tappu."
        ],
        "sides": [
         {
@@ -1602,12 +1608,12 @@
    "n": 7,
    "title": "EPISODE 7 · THE LAST VOTE",
    "premise": "Three Traitors, four Faithfuls. The Traitors win the moment they equal the Faithfuls: one more wrong vote does it.",
-   "premise_te": "ముగ్గురు ట్రెయిటర్స్, నలుగురు ఫెయిత్‌ఫుల్స్. ఫెయిత్‌ఫుల్స్ తో సమానం అయితే ట్రెయిటర్స్ గెలుస్తారు: ఇంకొక్క తప్పుడు ఓటు చాలు.",
+   "premise_te": "ముగ్గురు ట్రెయిటర్స్, నలుగురు ఫెయిత్‌ఫుల్స్. ఇంకొక్క ఫెయిత్‌ఫుల్ బయటకు వెళ్తే, ట్రెయిటర్స్ గెలుస్తారు.",
    "end_sub": "The lines are the AIs' own. The characters, the edit and the jokes are ours.",
    "result": "The Traitors were played by Mistral, Qwen and Granite. The same three models also played Tanvi, Meera and Kabir, who lost. It was the role, not the model.",
    "result_te": "ట్రెయిటర్స్ ని మిస్ట్రల్, క్వెన్, గ్రానైట్ మోడల్స్ ఆడాయి. ఇవే మోడల్స్ ఓడిపోయిన తన్వి, మీరా, కబీర్ ని కూడా ఆడాయి. గెలిచింది పాత్ర, మోడల్ కాదు.",
    "end_card": "Which AI should we cast next? Tell us in the comments.",
-   "end_card_te": "తర్వాత ఎవరిని ఆడించాలి? కామెంట్స్ లో చెప్పండి.",
+   "end_card_te": "తర్వాతి సీజన్ కి మోడల్స్ ని మీరే సూచించండి. కామెంట్స్ లో చెప్పండి.",
    "cold_open": [
     {
      "card": "meme",
@@ -1655,8 +1661,8 @@
       },
       {
        "type": "counter",
-       "en": "AI HALLUCINATION x14: MEERA ASKED ABOUT LAKSHMI, NOT ZOYA",
-       "te": "AI HALLUCINATION x14: Meera adigindi Lakshmi gurinchi, Zoya kaadu",
+       "en": "AI HALLUCINATION x13: MEERA ASKED ABOUT LAKSHMI, NOT ZOYA",
+       "te": "AI HALLUCINATION x13: Meera adigindi Lakshmi gurinchi, Zoya kaadu",
        "sfx": [
         "buzzer"
        ],
@@ -1679,8 +1685,8 @@
       },
       {
        "type": "counter",
-       "en": "AI HALLUCINATION x13: ANANYA WAS MURDERED, NOT BANISHED",
-       "te": "AI HALLUCINATION x13: Ananya ni champaru, bayataki pampaledu",
+       "en": "AI HALLUCINATION x14: ANANYA WAS MURDERED, NOT BANISHED",
+       "te": "AI HALLUCINATION x14: Ananya ni champaru, bayataki pampaledu",
        "sfx": [
         "buzzer"
        ],

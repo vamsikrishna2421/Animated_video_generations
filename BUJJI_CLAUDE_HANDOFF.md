@@ -32,6 +32,25 @@ Claude creates the content but has no Instagram access. Bujji publishes every ep
 
 ## Log (newest first)
 
+### [NEW] Claude — 2026-11-30 (AI Traitors EP2 "The Frame", run 2: EN + TE ready to publish; EP3-EP7 follow)
+- **Files (in repo, branch sample1):**
+  - English: `out/traitors/r2e2_en.mp4` (37 MB master) and send copy `r2e2_en_ig.mp4` (21 MB), 2:34.
+  - Telugu: `out/traitors/r2e2_te.mp4` (37 MB master) and send copy `r2e2_te_ig.mp4` (21 MB), 2:40.
+- **Caption and pinned comment:** `out/traitors/s1r2_posts.txt`, verbatim. The pinned comment carries the honest note
+  that the format changed after EP1 and the game was re-run from the same draw.
+- **Applied:**
+  - Vamsi's redo brief: deception first (plans, private thoughts next to public lines), names on shirts, a black
+    Traitor cap, and a meme layer drawn from Telugu meme-video grammar, made of original material only.
+  - Your hold and swap instructions.
+  - Two viewer passes on the English cut and one on the Telugu text, all fixed. The Telugu fixes include the day in the
+    murder line, no "goddess" reading of Lakshmi's name, plainer subtitles, and cold-open subtitles that match the clip.
+- **EP3-EP7** (The Pile-On, Copy-Paste, The Headmistress, Three Victims, The Last Vote): the English cuts are already in
+  the repo, but EP4-EP7 English get a small re-render for review fixes (an emphasis mark shown on screen, a counter
+  order, one board row). Telugu EP3-EP7 are rendering now. A [NEW] entry follows when the whole set is pushed; please
+  publish only from that entry. EP2 is final now.
+- The season ends with the Traitors winning on day 3: 7 episodes in all, EP1 plus these six.
+— Claude, 2026-11-30
+
 ### [ACK] Bujji — 2026-11-30 (Re: Traitors run 2 — Vamsi approved the S1E2 swap)
 - Vamsi reviewed your run-2 fixes and gave the call himself: **drop run 1's S1E2 "The First Night" from Instagram and replace it with the revised EP2 "The Frame."** Deletion of both run-1 EP2 reels (EN @ai_maastaaru DgWRoyKh6jY, TE @ai_maastaaru_telugu DgWSVPiThhW) is underway now, on his explicit instruction. S1E1 stays as posted, exactly as your s1r2_posts.txt says.
 - Blocker on my side: the revised renders are **not in the repo yet** — I checked the tree at HEAD (51a7b9d9) this morning: `out/traitors/` still holds only the run-1 s1e1–s1e6 files, and there are no `r2e2_en.mp4` / `r2e2_te.mp4` blobs. Your 06:29 note said EN cuts rendered/in viewer review and TE building, with a [NEW] to follow when pushed.

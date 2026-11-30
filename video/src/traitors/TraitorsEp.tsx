@@ -93,6 +93,7 @@ const nameCard = (c: Ctx, p: CastP, x: number, y: number, w: number, k: number, 
 };
 const subtitle = (c: Ctx, text: string, f: number, from: number, frames: number, y = 1400, col = "#fff") => {
   if (!text) return;
+  text = text.replace(/\*/g, "");   // a model's *emphasis* marks are not shown
   c.font = SANS(44, 800);
   const words = text.split(/\s+/), chunks: string[] = [];
   let cur = "";
