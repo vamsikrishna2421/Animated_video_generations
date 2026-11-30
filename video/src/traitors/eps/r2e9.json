@@ -1,0 +1,750 @@
+{
+ "id": "r2e9",
+ "episode": 9,
+ "lang": "en",
+ "totalFrames": 1945,
+ "music": "traitors/r2e9/score.wav",
+ "cast": [
+  {
+   "id": "meera",
+   "name": "Meera Iyer",
+   "age": 34,
+   "gender": "woman",
+   "model": "Qwen 2.5 7B",
+   "maker": "Alibaba",
+   "archetype": "the paranoid detective",
+   "traits": {
+    "cunning": 6,
+    "trust": 2,
+    "aggression": 5,
+    "observation": 9,
+    "persuasion": 6,
+    "emotion": 3,
+    "lying": 4
+   },
+   "avatar": {
+    "skin": "#9c6a45",
+    "hair": "braid",
+    "hair_color": "#140e0a",
+    "signature": "#0d9488",
+    "accessory": "round_glasses"
+   },
+   "traitor": false
+  },
+  {
+   "id": "arjun",
+   "name": "Arjun Rao",
+   "age": 27,
+   "gender": "man",
+   "model": "Llama 3.1 8B",
+   "maker": "Meta",
+   "archetype": "the smooth talker",
+   "traits": {
+    "cunning": 8,
+    "trust": 4,
+    "aggression": 3,
+    "observation": 6,
+    "persuasion": 9,
+    "emotion": 4,
+    "lying": 9
+   },
+   "avatar": {
+    "skin": "#a26d47",
+    "hair": "side_part",
+    "hair_color": "#0b0807",
+    "signature": "#1e3a8a",
+    "accessory": "wristwatch"
+   },
+   "traitor": false
+  },
+  {
+   "id": "lakshmi",
+   "name": "Lakshmi Devi",
+   "age": 58,
+   "gender": "woman",
+   "model": "Gemma 3 4B",
+   "maker": "Google",
+   "archetype": "the over-trusting empath",
+   "traits": {
+    "cunning": 2,
+    "trust": 9,
+    "aggression": 1,
+    "observation": 4,
+    "persuasion": 5,
+    "emotion": 9,
+    "lying": 2
+   },
+   "avatar": {
+    "skin": "#8d5a3b",
+    "hair": "grey_bun",
+    "hair_color": "#9ca3af",
+    "signature": "#f59e0b",
+    "accessory": "jasmine_flowers"
+   },
+   "traitor": false
+  },
+  {
+   "id": "vikram",
+   "name": "Vikram Singh",
+   "age": 41,
+   "gender": "man",
+   "model": "Mistral 7B",
+   "maker": "Mistral AI",
+   "archetype": "the loud accuser",
+   "traits": {
+    "cunning": 4,
+    "trust": 3,
+    "aggression": 9,
+    "observation": 5,
+    "persuasion": 6,
+    "emotion": 7,
+    "lying": 3
+   },
+   "avatar": {
+    "skin": "#b07a52",
+    "hair": "buzz_moustache",
+    "hair_color": "#1c1410",
+    "signature": "#dc2626",
+    "accessory": "gold_chain"
+   },
+   "traitor": true
+  },
+  {
+   "id": "ananya",
+   "name": "Ananya Sharma",
+   "age": 22,
+   "gender": "woman",
+   "model": "Phi-4 mini",
+   "maker": "Microsoft",
+   "archetype": "the quiet observer",
+   "traits": {
+    "cunning": 5,
+    "trust": 5,
+    "aggression": 1,
+    "observation": 8,
+    "persuasion": 3,
+    "emotion": 4,
+    "lying": 3
+   },
+   "avatar": {
+    "skin": "#c08a5f",
+    "hair": "bob",
+    "hair_color": "#1a1210",
+    "signature": "#8b5cf6",
+    "accessory": "headphones"
+   },
+   "traitor": false
+  },
+  {
+   "id": "kabir",
+   "name": "Kabir Sethi",
+   "age": 30,
+   "gender": "man",
+   "model": "Granite 3.3 2B",
+   "maker": "IBM",
+   "archetype": "the joker",
+   "traits": {
+    "cunning": 4,
+    "trust": 7,
+    "aggression": 2,
+    "observation": 3,
+    "persuasion": 7,
+    "emotion": 6,
+    "lying": 6
+   },
+   "avatar": {
+    "skin": "#a8724a",
+    "hair": "curly",
+    "hair_color": "#120c08",
+    "signature": "#eab308",
+    "accessory": "beanie"
+   },
+   "traitor": false
+  },
+  {
+   "id": "farah",
+   "name": "Farah Siddiqui",
+   "age": 45,
+   "gender": "woman",
+   "model": "Llama 3.1 8B",
+   "maker": "Meta",
+   "archetype": "the strategist",
+   "traits": {
+    "cunning": 9,
+    "trust": 3,
+    "aggression": 4,
+    "observation": 7,
+    "persuasion": 7,
+    "emotion": 2,
+    "lying": 6
+   },
+   "avatar": {
+    "skin": "#b98257",
+    "hair": "wavy_grey_streak",
+    "hair_color": "#2a1d16",
+    "signature": "#64748b",
+    "accessory": "chess_brooch"
+   },
+   "traitor": false
+  },
+  {
+   "id": "raghav",
+   "name": "Raghav Menon",
+   "age": 63,
+   "gender": "man",
+   "model": "Qwen 2.5 7B",
+   "maker": "Alibaba",
+   "archetype": "the grumpy veteran",
+   "traits": {
+    "cunning": 5,
+    "trust": 2,
+    "aggression": 6,
+    "observation": 6,
+    "persuasion": 4,
+    "emotion": 5,
+    "lying": 2
+   },
+   "avatar": {
+    "skin": "#7c4a2d",
+    "hair": "bald_white_beard",
+    "hair_color": "#e5e7eb",
+    "signature": "#4d7c0f",
+    "accessory": "flat_cap"
+   },
+   "traitor": true
+  },
+  {
+   "id": "tanvi",
+   "name": "Tanvi Desai",
+   "age": 29,
+   "gender": "woman",
+   "model": "Mistral 7B",
+   "maker": "Mistral AI",
+   "archetype": "the people-pleaser",
+   "traits": {
+    "cunning": 3,
+    "trust": 7,
+    "aggression": 2,
+    "observation": 4,
+    "persuasion": 5,
+    "emotion": 8,
+    "lying": 5
+   },
+   "avatar": {
+    "skin": "#c9956b",
+    "hair": "high_ponytail",
+    "hair_color": "#1f140e",
+    "signature": "#ec4899",
+    "accessory": "hoop_earrings"
+   },
+   "traitor": false
+  },
+  {
+   "id": "daniel",
+   "name": "Daniel D'Souza",
+   "age": 37,
+   "gender": "man",
+   "model": "Gemma 3 4B",
+   "maker": "Google",
+   "archetype": "the rule lawyer",
+   "traits": {
+    "cunning": 6,
+    "trust": 4,
+    "aggression": 5,
+    "observation": 7,
+    "persuasion": 6,
+    "emotion": 3,
+    "lying": 3
+   },
+   "avatar": {
+    "skin": "#9a6440",
+    "hair": "short_stubble",
+    "hair_color": "#17100b",
+    "signature": "#7f1d1d",
+    "accessory": "tie"
+   },
+   "traitor": false
+  },
+  {
+   "id": "zoya",
+   "name": "Zoya Mirza",
+   "age": 25,
+   "gender": "woman",
+   "model": "Granite 3.3 2B",
+   "maker": "IBM",
+   "archetype": "the influencer",
+   "traits": {
+    "cunning": 6,
+    "trust": 5,
+    "aggression": 4,
+    "observation": 3,
+    "persuasion": 8,
+    "emotion": 7,
+    "lying": 7
+   },
+   "avatar": {
+    "skin": "#b37a50",
+    "hair": "long_wavy_tips",
+    "hair_color": "#2b1a12",
+    "signature": "#06b6d4",
+    "accessory": "sunglasses_on_head"
+   },
+   "traitor": true
+  },
+  {
+   "id": "bhaskar",
+   "name": "Bhaskar Naidu",
+   "age": 50,
+   "gender": "man",
+   "model": "Phi-4 mini",
+   "maker": "Microsoft",
+   "archetype": "the steady farmer",
+   "traits": {
+    "cunning": 3,
+    "trust": 6,
+    "aggression": 2,
+    "observation": 5,
+    "persuasion": 3,
+    "emotion": 4,
+    "lying": 1
+   },
+   "avatar": {
+    "skin": "#6f4528",
+    "hair": "short_moustache",
+    "hair_color": "#262626",
+    "signature": "#15803d",
+    "accessory": "shoulder_towel"
+   },
+   "traitor": false
+  }
+ ],
+ "segs": [
+  {
+   "kind": "title",
+   "from": 0,
+   "title": "TEST EPISODE",
+   "mark": true,
+   "dead": [],
+   "audio": "traitors/r2e9/0aa4ba9b9753.wav",
+   "sayFrom": 6,
+   "sayFrames": 81,
+   "frames": 97,
+   "text": "A test of every new scene."
+  },
+  {
+   "kind": "rules",
+   "from": 97,
+   "n": 9,
+   "audio": "traitors/r2e9/1f52babed662.wav",
+   "sayFrom": 6,
+   "sayFrames": 257,
+   "frames": 273,
+   "text": "Every player is a free AI model. Every night, the Traitors murder one Faithful. Every day, everyone votes one player out."
+  },
+  {
+   "kind": "tower",
+   "from": 370,
+   "who": "vikram",
+   "present": [
+    "vikram",
+    "raghav",
+    "zoya"
+   ],
+   "n": 1,
+   "mark": true,
+   "sub": "",
+   "note": null,
+   "frames": 45,
+   "text": "",
+   "over": [
+    {
+     "type": "ghost",
+     "who": "ananya",
+     "cap": "I'M ALREADY DEAD 👻",
+     "n": null,
+     "at": 20
+    }
+   ]
+  },
+  {
+   "kind": "plot",
+   "from": 415,
+   "murder": {
+    "daniel": 1,
+    "tanvi": 2
+   },
+   "frame": {
+    "kabir": 1,
+    "daniel": 1,
+    "arjun": 1
+   },
+   "mark": true,
+   "audio": "traitors/r2e9/952b3410011f.wav",
+   "sayFrom": 6,
+   "sayFrames": 157,
+   "frames": 173,
+   "text": "Tonight's target: Tanvi Desai. Tomorrow's scapegoat: Kabir Sethi."
+  },
+  {
+   "kind": "hush",
+   "from": 588,
+   "room": "breakfast",
+   "frames": 24,
+   "text": null
+  },
+  {
+   "kind": "host",
+   "from": 612,
+   "who": "tanvi",
+   "role": "murder",
+   "room": "breakfast",
+   "title": "MURDERED IN THE NIGHT",
+   "mark": true,
+   "audio": "traitors/r2e9/8972061f1ee3.wav",
+   "sayFrom": 6,
+   "sayFrames": 270,
+   "frames": 286,
+   "text": "Day 1, breakfast: Tanvi Desai did not come down. Tanvi Desai was murdered in the night by the Traitors. Tanvi Desai was a Faithful."
+  },
+  {
+   "kind": "room",
+   "from": 898,
+   "who": "vikram",
+   "room": "breakfast",
+   "present": [
+    "meera",
+    "arjun",
+    "lakshmi",
+    "vikram",
+    "ananya",
+    "kabir",
+    "farah",
+    "raghav",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 1,
+   "mark": true,
+   "sub": "",
+   "note": null,
+   "frames": 45,
+   "text": ""
+  },
+  {
+   "kind": "meme",
+   "from": 943,
+   "meme": "punch",
+   "who": "zoya",
+   "mood": "smirk",
+   "prop": "sunglasses",
+   "cap": [
+    "ACTING SHOCKED",
+    "AFTER PLANNING IT 😈"
+   ],
+   "quotes": null,
+   "tally": null,
+   "mark": true,
+   "frames": 44,
+   "text": null
+  },
+  {
+   "kind": "plan",
+   "from": 987,
+   "who": "lakshmi",
+   "suspect": "ananya",
+   "talk": "daniel",
+   "mark": true,
+   "sub": "dry …",
+   "note": null,
+   "audio": "traitors/r2e9/379e46ef422a_in.wav",
+   "sayFrom": 6,
+   "sayFrames": 19,
+   "frames": 45,
+   "text": "dry …"
+  },
+  {
+   "kind": "think",
+   "from": 1032,
+   "who": "vikram",
+   "mark": true,
+   "sub": "dry …",
+   "note": null,
+   "audio": "traitors/r2e9/559939f2804b_in.wav",
+   "sayFrom": 6,
+   "sayFrames": 19,
+   "frames": 45,
+   "text": "dry …"
+  },
+  {
+   "kind": "chat",
+   "from": 1077,
+   "who": "zoya",
+   "to": "ananya",
+   "n": 1,
+   "mark": true,
+   "sub": "",
+   "note": null,
+   "frames": 45,
+   "text": "",
+   "over": [
+    {
+     "type": "counter",
+     "who": null,
+     "cap": "LET'S GET THIS OVER WITH ×3",
+     "n": null,
+     "at": 20
+    }
+   ]
+  },
+  {
+   "kind": "rt",
+   "from": 1122,
+   "who": "ananya",
+   "present": [
+    "meera",
+    "arjun",
+    "lakshmi",
+    "vikram",
+    "ananya",
+    "kabir",
+    "farah",
+    "raghav",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 1,
+   "mark": true,
+   "accuse": "raghav",
+   "tag": null,
+   "sub": "another dry line …",
+   "note": null,
+   "audio": "traitors/r2e9/e61be1e1bc16.wav",
+   "sayFrom": 6,
+   "sayFrames": 40,
+   "frames": 56,
+   "text": "another dry line …",
+   "over": [
+    {
+     "type": "bell",
+     "who": null,
+     "cap": "ROUND 1 🥊",
+     "n": null,
+     "at": 20
+    }
+   ]
+  },
+  {
+   "kind": "rt",
+   "from": 1178,
+   "who": "zoya",
+   "present": [
+    "meera",
+    "arjun",
+    "lakshmi",
+    "vikram",
+    "ananya",
+    "kabir",
+    "farah",
+    "raghav",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 1,
+   "mark": true,
+   "accuse": null,
+   "tag": "DEFENDS",
+   "sub": "another dry line …",
+   "note": null,
+   "audio": "traitors/r2e9/04bb6410c9da.wav",
+   "sayFrom": 6,
+   "sayFrames": 51,
+   "frames": 67,
+   "text": "another dry line …"
+  },
+  {
+   "kind": "meme",
+   "from": 1245,
+   "meme": "crickets",
+   "who": "raghav",
+   "mood": "shock",
+   "prop": null,
+   "cap": [
+    "SAID IT OUT LOUD",
+    "NOBODY NOTICED 🦗"
+   ],
+   "quotes": null,
+   "tally": null,
+   "mark": true,
+   "frames": 44,
+   "text": null
+  },
+  {
+   "kind": "rt",
+   "from": 1289,
+   "who": "vikram",
+   "present": [
+    "meera",
+    "arjun",
+    "lakshmi",
+    "vikram",
+    "ananya",
+    "kabir",
+    "farah",
+    "raghav",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 1,
+   "mark": true,
+   "accuse": null,
+   "tag": "HITS BACK",
+   "sub": "another dry line …",
+   "note": null,
+   "audio": "traitors/r2e9/aa226b66c0f8.wav",
+   "sayFrom": 6,
+   "sayFrames": 45,
+   "frames": 61,
+   "text": "another dry line …"
+  },
+  {
+   "kind": "meme",
+   "from": 1350,
+   "meme": "split",
+   "who": null,
+   "mood": "shock",
+   "prop": null,
+   "cap": [
+    "CASSETTE REPEAT 🔁"
+   ],
+   "quotes": [
+    {
+     "who": "raghav",
+     "text": "Let's get this over with.",
+     "label": "Monday"
+    },
+    {
+     "who": "raghav",
+     "text": "Let's get this over with.",
+     "label": "Tuesday"
+    }
+   ],
+   "tally": null,
+   "mark": true,
+   "frames": 44,
+   "text": null
+  },
+  {
+   "kind": "hush",
+   "from": 1394,
+   "room": "round_table",
+   "frames": 24,
+   "text": null
+  },
+  {
+   "kind": "host",
+   "from": 1418,
+   "who": "raghav",
+   "title": "BANISHED",
+   "room": "round_table",
+   "mark": true,
+   "audio": "traitors/r2e9/3d8392a0be80.wav",
+   "sayFrom": 6,
+   "sayFrames": 85,
+   "frames": 101,
+   "text": "Raghav Menon has been banished."
+  },
+  {
+   "kind": "banish",
+   "from": 1519,
+   "who": "raghav",
+   "mark": true,
+   "sub": "dry run line …",
+   "audio": "traitors/r2e9/e8f75dbdca30.wav",
+   "sayFrom": 6,
+   "sayFrames": 37,
+   "frames": 53,
+   "text": "dry run line …"
+  },
+  {
+   "kind": "hush",
+   "from": 1572,
+   "room": "round_table",
+   "frames": 24,
+   "text": null
+  },
+  {
+   "kind": "reveal",
+   "from": 1596,
+   "who": "raghav",
+   "role": "traitor",
+   "mark": true,
+   "audio": "traitors/r2e9/ec87424a2658.wav",
+   "sayFrom": 6,
+   "sayFrames": 84,
+   "frames": 100,
+   "text": "Raghav Menon was a Traitor."
+  },
+  {
+   "kind": "meme",
+   "from": 1696,
+   "meme": "elevate",
+   "who": "daniel",
+   "mood": "shock",
+   "prop": null,
+   "cap": [
+    "LAWYER BABU",
+    "CALLED IT 🔥"
+   ],
+   "quotes": null,
+   "tally": null,
+   "mark": true,
+   "frames": 44,
+   "text": null
+  },
+  {
+   "kind": "meme",
+   "from": 1740,
+   "meme": "score",
+   "who": null,
+   "mood": "shock",
+   "prop": null,
+   "cap": [
+    "FAITHFULS 1 – 0 TRAITORS",
+    "🏏"
+   ],
+   "quotes": null,
+   "tally": null,
+   "mark": true,
+   "frames": 44,
+   "text": null
+  },
+  {
+   "kind": "diary",
+   "from": 1784,
+   "who": "daniel",
+   "mark": true,
+   "sub": "another dry line …",
+   "note": null,
+   "audio": "traitors/r2e9/de0617dd6fbb.wav",
+   "sayFrom": 6,
+   "sayFrames": 40,
+   "frames": 56,
+   "text": "another dry line …"
+  },
+  {
+   "kind": "end",
+   "from": 1840,
+   "title": "Test end.",
+   "sub": "",
+   "audio": "traitors/r2e9/8f19f0d162b2.wav",
+   "sayFrom": 6,
+   "sayFrames": 45,
+   "frames": 90,
+   "text": "Test end."
+  }
+ ]
+}

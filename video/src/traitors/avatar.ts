@@ -53,12 +53,6 @@ export const drawAvatar = (c: Ctx, a: AvatarSpec, x: number, y: number, s: numbe
   // shoulders in the signature colour
   c.fillStyle = a.signature; c.beginPath(); c.moveTo(-60, 110); c.quadraticCurveTo(-190, 130, -200, 300); c.lineTo(200, 300); c.quadraticCurveTo(190, 130, 60, 110); c.closePath(); c.fill();
   c.fillStyle = shade(a.signature, 0.8); c.fillRect(-200, 280, 400, 20);
-  if (a.label) {   // the character's name printed on the shirt
-    const t = a.label.toUpperCase(); let fs = 54; c.font = `900 ${fs}px Arial, sans-serif`;
-    while (c.measureText(t).width > 250 && fs > 24) { fs -= 2; c.font = `900 ${fs}px Arial, sans-serif`; }
-    c.textAlign = "center"; c.lineJoin = "round"; c.lineWidth = 9; c.strokeStyle = shade(a.signature, 0.45); c.strokeText(t, 0, 250);
-    c.fillStyle = "#ffffff"; c.fillText(t, 0, 250); c.textAlign = "left";
-  }
   // neck
   c.fillStyle = shade(a.skin, 0.88); c.fillRect(-34, 70, 68, 60);
   hairBack(c, a.hair, a.hair_color);
@@ -91,6 +85,12 @@ export const drawAvatar = (c: Ctx, a: AvatarSpec, x: number, y: number, s: numbe
   else { c.beginPath(); c.moveTo(-20, my); c.quadraticCurveTo(0, my + 6, 20, my); c.stroke(); }
   accessory(c, a);
   if (a.cap) traitorCap(c);
+  if (a.label) {   // the character's name printed on the shirt
+    const t = a.label.toUpperCase(); let fs = 54; c.font = `900 ${fs}px Arial, sans-serif`;
+    while (c.measureText(t).width > 250 && fs > 24) { fs -= 2; c.font = `900 ${fs}px Arial, sans-serif`; }
+    c.textAlign = "center"; c.lineJoin = "round"; c.lineWidth = 9; c.strokeStyle = shade(a.signature, 0.45); c.strokeText(t, 0, 250);
+    c.fillStyle = "#ffffff"; c.fillText(t, 0, 250); c.textAlign = "left";
+  }
   if (r) stroke(c, circlePts(0, 0, 100, 116), INK, 3, r, { passes: 1, alpha: 0.45 });
   c.restore();
 };

@@ -134,3 +134,28 @@ hash), `tie_break`, `notebook` (each update, private), `retry`, `error`. Alongsi
 About 300-400 model turns for the season. A 7-8B model takes about 30-60 s per turn on these 4 cores, a 2-4B model 10-20
 s; the six model servers are loaded and unloaded to stay inside 16 GB. Estimate: 4-6 hours for the full run, then the
 episodes. The daily reels are paused until the season is complete (Vamsi, Nov 28).
+
+## 10. Run 2 (Nov 30): the season re-run from the draw
+- **Why:** after the first edit Vamsi judged the episodes flat. The show should be about deception: how one character
+  tries to manipulate another, how players defend themselves, what each notices. Run 1 gave every player one line per
+  phase and no back-and-forth, and its private notes were never logged, so there was almost nothing of that to cut.
+- **What is kept:** the cast, the models, the voices, the arrivals (EP1) and run 1's published role draw (Vikram, Raghav,
+  Zoya). Run 2 starts from there (`traitors/engine/game2.py --from traitors/runs/s1`), so EP1 stays valid.
+- **What is new each day:**
+  - **Night:** the Traitors plan in the tower, then each votes on whom to murder and whom to frame.
+  - **Breakfast:** the living Traitors and two Faithfuls react to the murder out loud.
+  - **Secret plan:** every player picks a suspect and someone to talk to, and writes a plan. It is private and logged.
+  - **One-to-one talks:** up to four, paired by the players' own picks, two exchanges each way.
+  - **Round table:** each player may accuse someone; the two most-accused defend themselves; the first accuser answers.
+  - **Then** the vote, last words and the role reveal, as before, and evening diaries for the Traitors and two Faithfuls.
+  - **Every private note is logged now.**
+- **Rules for both runs:** the run goes once, unsteered. The environment holds only rules, phase prompts and fixed host
+  lines. The rules now also say how each side wins (blend in and steer suspicion; catch lies and defend with facts). Both
+  sides get the same guidance.
+- **Disclosure:** run 1's EP2-EP6 are withdrawn. The new episodes say that the format changed after EP1 and the game was
+  re-run from the same draw. Both runs' logs are public: `traitors/runs/s1/` and `traitors/runs/s1r2/`.
+- **The edit** (`build2.py`, `edit_s1r2.json`):
+  - Episodes are cut by story, not one day each.
+  - Plans and notes sit next to the public lines, voiced as the character's inner voice.
+  - The meme layer (MEME_STYLE.md) sits on top.
+  - Each character's name is on the shirt, and the Traitors wear a black cap (an audience-only mark, like the old hood).

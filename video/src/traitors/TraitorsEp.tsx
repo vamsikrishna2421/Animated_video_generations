@@ -316,9 +316,9 @@ export const TraitorsEp: React.FC<{ tl: EpTL }> = ({ tl }) => {
           });
           if (s.kind === "tower") tag(c, `THE TOWER · NIGHT ${s.n ?? ""} · TRAITORS ONLY`, W / 2, 380, "#450a0a", "#fecaca", 30);
           else if (s.kind === "rt") tag(c, `THE ROUND TABLE · DAY ${s.n ?? ""}`, W / 2, 380, "#1c1917", GOLD, 32);
+          else tag(c, `${(s.room ?? "").toUpperCase()} · DAY ${s.n ?? ""}`, W / 2, 380, "rgba(0,0,0,0.65)", "#fff", 30);
           if (s.kind === "rt" && s.tag) tag(c, s.tag, W / 2, 470, s.tag === "DEFENDS" ? "#1d4ed8" : "#c2410c", "#fff", 40);
           if (s.kind === "rt" && s.accuse && P(s.accuse)) { const q = P(s.accuse)!; const k = seg(lf, 10, 20); if (k > 0) { c.save(); c.globalAlpha = clamp(k * 2); tag(c, `ACCUSES 👉 ${q.name.split(" ")[0].toUpperCase()}`, W / 2, 470, "#b91c1c", "#fff", 44); c.restore(); } }
-          else tag(c, `${(s.room ?? "").toUpperCase()} · DAY ${s.n ?? ""}`, W / 2, 380, "rgba(0,0,0,0.65)", "#fff", 30);
           if (sp) nameCard(c, sp, 60, 1180, 720, k0, mark);
           editorsNote(c, s.note, lf);
           if (speaking) subtitle(c, s.text ?? "", lf - (s.sayFrom ?? 0), 0, s.sayFrames ?? s.frames);
