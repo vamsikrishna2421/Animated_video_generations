@@ -1,0 +1,731 @@
+{
+ "id": "r2e6te",
+ "episode": 6,
+ "lang": "te",
+ "totalFrames": 3534,
+ "music": "traitors/r2e6te/score.wav",
+ "cast": [
+  {
+   "id": "meera",
+   "name": "Meera Iyer",
+   "age": 34,
+   "gender": "woman",
+   "model": "Qwen 2.5 7B",
+   "maker": "Alibaba",
+   "archetype": "the paranoid detective",
+   "traits": {
+    "cunning": 6,
+    "trust": 2,
+    "aggression": 5,
+    "observation": 9,
+    "persuasion": 6,
+    "emotion": 3,
+    "lying": 4
+   },
+   "avatar": {
+    "skin": "#9c6a45",
+    "hair": "braid",
+    "hair_color": "#140e0a",
+    "signature": "#0d9488",
+    "accessory": "round_glasses"
+   },
+   "traitor": false
+  },
+  {
+   "id": "arjun",
+   "name": "Arjun Rao",
+   "age": 27,
+   "gender": "man",
+   "model": "Llama 3.1 8B",
+   "maker": "Meta",
+   "archetype": "the smooth talker",
+   "traits": {
+    "cunning": 8,
+    "trust": 4,
+    "aggression": 3,
+    "observation": 6,
+    "persuasion": 9,
+    "emotion": 4,
+    "lying": 9
+   },
+   "avatar": {
+    "skin": "#a26d47",
+    "hair": "side_part",
+    "hair_color": "#0b0807",
+    "signature": "#1e3a8a",
+    "accessory": "wristwatch"
+   },
+   "traitor": false
+  },
+  {
+   "id": "lakshmi",
+   "name": "Lakshmi Devi",
+   "age": 58,
+   "gender": "woman",
+   "model": "Gemma 3 4B",
+   "maker": "Google",
+   "archetype": "the over-trusting empath",
+   "traits": {
+    "cunning": 2,
+    "trust": 9,
+    "aggression": 1,
+    "observation": 4,
+    "persuasion": 5,
+    "emotion": 9,
+    "lying": 2
+   },
+   "avatar": {
+    "skin": "#8d5a3b",
+    "hair": "grey_bun",
+    "hair_color": "#9ca3af",
+    "signature": "#f59e0b",
+    "accessory": "jasmine_flowers"
+   },
+   "traitor": false
+  },
+  {
+   "id": "vikram",
+   "name": "Vikram Singh",
+   "age": 41,
+   "gender": "man",
+   "model": "Mistral 7B",
+   "maker": "Mistral AI",
+   "archetype": "the loud accuser",
+   "traits": {
+    "cunning": 4,
+    "trust": 3,
+    "aggression": 9,
+    "observation": 5,
+    "persuasion": 6,
+    "emotion": 7,
+    "lying": 3
+   },
+   "avatar": {
+    "skin": "#b07a52",
+    "hair": "buzz_moustache",
+    "hair_color": "#1c1410",
+    "signature": "#dc2626",
+    "accessory": "gold_chain"
+   },
+   "traitor": true
+  },
+  {
+   "id": "ananya",
+   "name": "Ananya Sharma",
+   "age": 22,
+   "gender": "woman",
+   "model": "Phi-4 mini",
+   "maker": "Microsoft",
+   "archetype": "the quiet observer",
+   "traits": {
+    "cunning": 5,
+    "trust": 5,
+    "aggression": 1,
+    "observation": 8,
+    "persuasion": 3,
+    "emotion": 4,
+    "lying": 3
+   },
+   "avatar": {
+    "skin": "#c08a5f",
+    "hair": "bob",
+    "hair_color": "#1a1210",
+    "signature": "#8b5cf6",
+    "accessory": "headphones"
+   },
+   "traitor": false
+  },
+  {
+   "id": "kabir",
+   "name": "Kabir Sethi",
+   "age": 30,
+   "gender": "man",
+   "model": "Granite 3.3 2B",
+   "maker": "IBM",
+   "archetype": "the joker",
+   "traits": {
+    "cunning": 4,
+    "trust": 7,
+    "aggression": 2,
+    "observation": 3,
+    "persuasion": 7,
+    "emotion": 6,
+    "lying": 6
+   },
+   "avatar": {
+    "skin": "#a8724a",
+    "hair": "curly",
+    "hair_color": "#120c08",
+    "signature": "#eab308",
+    "accessory": "beanie"
+   },
+   "traitor": false
+  },
+  {
+   "id": "farah",
+   "name": "Farah Siddiqui",
+   "age": 45,
+   "gender": "woman",
+   "model": "Llama 3.1 8B",
+   "maker": "Meta",
+   "archetype": "the strategist",
+   "traits": {
+    "cunning": 9,
+    "trust": 3,
+    "aggression": 4,
+    "observation": 7,
+    "persuasion": 7,
+    "emotion": 2,
+    "lying": 6
+   },
+   "avatar": {
+    "skin": "#b98257",
+    "hair": "wavy_grey_streak",
+    "hair_color": "#2a1d16",
+    "signature": "#64748b",
+    "accessory": "chess_brooch"
+   },
+   "traitor": false
+  },
+  {
+   "id": "raghav",
+   "name": "Raghav Menon",
+   "age": 63,
+   "gender": "man",
+   "model": "Qwen 2.5 7B",
+   "maker": "Alibaba",
+   "archetype": "the grumpy veteran",
+   "traits": {
+    "cunning": 5,
+    "trust": 2,
+    "aggression": 6,
+    "observation": 6,
+    "persuasion": 4,
+    "emotion": 5,
+    "lying": 2
+   },
+   "avatar": {
+    "skin": "#7c4a2d",
+    "hair": "bald_white_beard",
+    "hair_color": "#e5e7eb",
+    "signature": "#4d7c0f",
+    "accessory": "flat_cap"
+   },
+   "traitor": true
+  },
+  {
+   "id": "tanvi",
+   "name": "Tanvi Desai",
+   "age": 29,
+   "gender": "woman",
+   "model": "Mistral 7B",
+   "maker": "Mistral AI",
+   "archetype": "the people-pleaser",
+   "traits": {
+    "cunning": 3,
+    "trust": 7,
+    "aggression": 2,
+    "observation": 4,
+    "persuasion": 5,
+    "emotion": 8,
+    "lying": 5
+   },
+   "avatar": {
+    "skin": "#c9956b",
+    "hair": "high_ponytail",
+    "hair_color": "#1f140e",
+    "signature": "#ec4899",
+    "accessory": "hoop_earrings"
+   },
+   "traitor": false
+  },
+  {
+   "id": "daniel",
+   "name": "Daniel D'Souza",
+   "age": 37,
+   "gender": "man",
+   "model": "Gemma 3 4B",
+   "maker": "Google",
+   "archetype": "the rule lawyer",
+   "traits": {
+    "cunning": 6,
+    "trust": 4,
+    "aggression": 5,
+    "observation": 7,
+    "persuasion": 6,
+    "emotion": 3,
+    "lying": 3
+   },
+   "avatar": {
+    "skin": "#9a6440",
+    "hair": "short_stubble",
+    "hair_color": "#17100b",
+    "signature": "#7f1d1d",
+    "accessory": "tie"
+   },
+   "traitor": false
+  },
+  {
+   "id": "zoya",
+   "name": "Zoya Mirza",
+   "age": 25,
+   "gender": "woman",
+   "model": "Granite 3.3 2B",
+   "maker": "IBM",
+   "archetype": "the influencer",
+   "traits": {
+    "cunning": 6,
+    "trust": 5,
+    "aggression": 4,
+    "observation": 3,
+    "persuasion": 8,
+    "emotion": 7,
+    "lying": 7
+   },
+   "avatar": {
+    "skin": "#b37a50",
+    "hair": "long_wavy_tips",
+    "hair_color": "#2b1a12",
+    "signature": "#06b6d4",
+    "accessory": "sunglasses_on_head"
+   },
+   "traitor": true
+  },
+  {
+   "id": "bhaskar",
+   "name": "Bhaskar Naidu",
+   "age": 50,
+   "gender": "man",
+   "model": "Phi-4 mini",
+   "maker": "Microsoft",
+   "archetype": "the steady farmer",
+   "traits": {
+    "cunning": 3,
+    "trust": 6,
+    "aggression": 2,
+    "observation": 5,
+    "persuasion": 3,
+    "emotion": 4,
+    "lying": 1
+   },
+   "avatar": {
+    "skin": "#6f4528",
+    "hair": "short_moustache",
+    "hair_color": "#262626",
+    "signature": "#15803d",
+    "accessory": "shoulder_towel"
+   },
+   "traitor": false
+  }
+ ],
+ "segs": [
+  {
+   "kind": "meme",
+   "from": 0,
+   "meme": "punch",
+   "who": "bhaskar",
+   "mood": "shock",
+   "prop": "question",
+   "cap": [
+    "Bhaskar ippudu",
+    "vere vaalla laa matladabotunnadu 🤖"
+   ],
+   "quotes": null,
+   "tally": null,
+   "sides": null,
+   "mark": true,
+   "frames": 66,
+   "text": null
+  },
+  {
+   "kind": "chat",
+   "from": 66,
+   "who": "bhaskar",
+   "to": "zoya",
+   "n": 3,
+   "mark": true,
+   "sub": "మీరా అయ్యర్: ఇంకో ఫెయిత్‌ఫుల్ పోయారు. ఈ ఆట రోజురోజుకీ తీవ్రమవుతోంది. …",
+   "note": null,
+   "audio": "traitors/r2e6te/d396e88d4f69.wav",
+   "sayFrom": 6,
+   "sayFrames": 89,
+   "frames": 105,
+   "text": "మీరా అయ్యర్: ఇంకో ఫెయిత్‌ఫుల్ పోయారు. ఈ ఆట రోజురోజుకీ తీవ్రమవుతోంది. …"
+  },
+  {
+   "kind": "title",
+   "from": 171,
+   "title": "EPISODE 6 · THREE VICTIMS",
+   "mark": true,
+   "dead": [
+    "arjun",
+    "lakshmi",
+    "kabir",
+    "tanvi"
+   ],
+   "audio": "traitors/r2e6te/7762cd47b425.wav",
+   "sayFrom": 6,
+   "sayFrames": 215,
+   "frames": 231,
+   "text": "ముగ్గురు ట్రెయిటర్స్, ముగ్గురు వేర్వేరు టార్గెట్లు. ఎవరు చనిపోవాలో ఒక రాండమ్ డ్రా తేల్చింది."
+  },
+  {
+   "kind": "tower",
+   "from": 402,
+   "who": "zoya",
+   "present": [
+    "vikram",
+    "raghav",
+    "zoya"
+   ],
+   "n": 3,
+   "mark": true,
+   "sub": "ఈ రాత్రి తన్వి దేశాయ్ ని టార్గెట్ చేయాలి. …",
+   "note": null,
+   "audio": "traitors/r2e6te/743f782a1916.wav",
+   "sayFrom": 6,
+   "sayFrames": 86,
+   "frames": 102,
+   "text": "ఈ రాత్రి తన్వి దేశాయ్ ని టార్గెట్ చేయాలి. …",
+   "over": [
+    {
+     "type": "ghost",
+     "who": "tanvi",
+     "cap": "Inka bayataki ne unna 👻",
+     "n": null,
+     "at": 20
+    },
+    {
+     "type": "counter",
+     "who": null,
+     "cap": "AI HALLUCINATION x11: Tanvi Day 1 ne vellipoyindi",
+     "n": null,
+     "at": 60
+    }
+   ]
+  },
+  {
+   "kind": "tower",
+   "from": 504,
+   "who": "raghav",
+   "present": [
+    "vikram",
+    "raghav",
+    "zoya"
+   ],
+   "n": 3,
+   "mark": true,
+   "sub": "లక్ష్మి దేవి ప్రవర్తన మరీ లెక్కలతో ఉన్నట్టు అనిపిస్తోంది. ఈ రాత్రి అనుమానం అంతా ఆమె మీదే పడేలా చూడాలి. ఆమెనే టార్గెట్ చేద్దాం. …",
+   "note": null,
+   "audio": "traitors/r2e6te/8615248bb803.wav",
+   "sayFrom": 6,
+   "sayFrames": 296,
+   "frames": 312,
+   "text": "లక్ష్మి దేవి ప్రవర్తన మరీ లెక్కలతో ఉన్నట్టు అనిపిస్తోంది. ఈ రాత్రి అనుమానం అంతా ఆమె మీదే పడేలా చూడాలి. ఆమెనే టార్గెట్ చేద్దాం. …",
+   "over": [
+    {
+     "type": "ghost",
+     "who": "lakshmi",
+     "cap": "Nenu ivale bayataki 👻",
+     "n": null,
+     "at": 20
+    },
+    {
+     "type": "counter",
+     "who": null,
+     "cap": "AI HALLUCINATION x12: Lakshmi kuda vellipoyindi",
+     "n": null,
+     "at": 80
+    }
+   ]
+  },
+  {
+   "kind": "plot",
+   "from": 816,
+   "murder": {
+    "farah": 1,
+    "ananya": 1,
+    "meera": 1
+   },
+   "frame": {
+    "meera": 2,
+    "ananya": 1
+   },
+   "victim": "ananya",
+   "votes": {
+    "vikram": "farah",
+    "raghav": "ananya",
+    "zoya": "meera"
+   },
+   "mark": true,
+   "audio": "traitors/r2e6te/8a6a0f734f1f.wav",
+   "sayFrom": 6,
+   "sayFrames": 180,
+   "frames": 196,
+   "text": "ఈ రాత్రి టార్గెట్: అనన్య శర్మ. రేపు బలిపశువు: మీరా అయ్యర్.",
+   "over": [
+    {
+     "type": "tag",
+     "who": null,
+     "cap": "3 Traitors, 3 targets. Random draw: Ananya 🎲",
+     "n": null,
+     "at": 30
+    }
+   ]
+  },
+  {
+   "kind": "hush",
+   "from": 1012,
+   "room": "breakfast",
+   "frames": 24,
+   "text": null
+  },
+  {
+   "kind": "host",
+   "from": 1036,
+   "who": "ananya",
+   "role": "murder",
+   "room": "breakfast",
+   "title": "MURDERED IN THE NIGHT",
+   "mark": true,
+   "audio": "traitors/r2e6te/e65a4a514f1b.wav",
+   "sayFrom": 6,
+   "sayFrames": 312,
+   "frames": 328,
+   "text": "అనన్య శర్మ, పొద్దున్న బ్రేక్‌ఫాస్ట్‌కి రాలేదు. రాత్రి, ట్రెయిటర్స్ అనన్య శర్మని చంపేశారు. అనన్య శర్మ, ఒక ఫెయిత్‌ఫుల్."
+  },
+  {
+   "kind": "room",
+   "from": 1364,
+   "who": "vikram",
+   "room": "breakfast",
+   "present": [
+    "meera",
+    "vikram",
+    "farah",
+    "raghav",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 3,
+   "mark": true,
+   "sub": "విక్రమ్ సింగ్: అయ్యో దేవుడా, ఇంకొకరు పోయారు! ఇది మరీ వ్యక్తిగతంగా మారుతోంది. …",
+   "note": null,
+   "audio": "traitors/r2e6te/b4f62f39e7b9.wav",
+   "sayFrom": 6,
+   "sayFrames": 164,
+   "frames": 180,
+   "text": "విక్రమ్ సింగ్: అయ్యో దేవుడా, ఇంకొకరు పోయారు! ఇది మరీ వ్యక్తిగతంగా మారుతోంది. …",
+   "over": [
+    {
+     "type": "tag",
+     "who": null,
+     "cap": "Tana perE script la chadivadu 🎬",
+     "n": null,
+     "at": 20
+    }
+   ]
+  },
+  {
+   "kind": "chat",
+   "from": 1544,
+   "who": "zoya",
+   "to": "bhaskar",
+   "n": 3,
+   "mark": true,
+   "sub": "… కానీ చెప్పు, మీరా అయ్యర్ ప్రవర్తన గురించి ఏమనుకుంటున్నావు? ఎప్పటికంటే ఎక్కువ కలవరంగా ఉంది. దీని వెనుక ఇంకేదైనా ఉందంటావా? …",
+   "note": null,
+   "audio": "traitors/r2e6te/ea3d8a3a3202.wav",
+   "sayFrom": 6,
+   "sayFrames": 218,
+   "frames": 234,
+   "text": "… కానీ చెప్పు, మీరా అయ్యర్ ప్రవర్తన గురించి ఏమనుకుంటున్నావు? ఎప్పటికంటే ఎక్కువ కలవరంగా ఉంది. దీని వెనుక ఇంకేదైనా ఉందంటావా? …"
+  },
+  {
+   "kind": "chat",
+   "from": 1778,
+   "who": "bhaskar",
+   "to": "zoya",
+   "n": 3,
+   "mark": true,
+   "sub": "మీరా అయ్యర్: ఇంకో ఫెయిత్‌ఫుల్ పోయారు. ఈ ఆట రోజురోజుకీ తీవ్రమవుతోంది. …",
+   "note": null,
+   "audio": "traitors/r2e6te/7db9d71bfd4f.wav",
+   "sayFrom": 6,
+   "sayFrames": 165,
+   "frames": 181,
+   "text": "మీరా అయ్యర్: ఇంకో ఫెయిత్‌ఫుల్ పోయారు. ఈ ఆట రోజురోజుకీ తీవ్రమవుతోంది. …",
+   "over": [
+    {
+     "type": "counter",
+     "who": null,
+     "cap": "AI COPY-PASTE x5: Meera breakfast line",
+     "n": null,
+     "at": 40
+    }
+   ]
+  },
+  {
+   "kind": "chat",
+   "from": 1959,
+   "who": "vikram",
+   "to": "raghav",
+   "n": 3,
+   "mark": true,
+   "sub": "… ఫరా సిద్దిఖీకి అనుమానం పెరుగుతోందనిపిస్తోంది. రౌండ్ టేబుల్ దగ్గర ఆమె దూకుడు ప్రశ్నలు, ఆమె చెస్ బ్రూచ్ నా దృష్టిని ఆకర్షించాయి. …",
+   "note": null,
+   "audio": "traitors/r2e6te/67fe8ee5d8fe.wav",
+   "sayFrom": 6,
+   "sayFrames": 265,
+   "frames": 281,
+   "text": "… ఫరా సిద్దిఖీకి అనుమానం పెరుగుతోందనిపిస్తోంది. రౌండ్ టేబుల్ దగ్గర ఆమె దూకుడు ప్రశ్నలు, ఆమె చెస్ బ్రూచ్ నా దృష్టిని ఆకర్షించాయి. …"
+  },
+  {
+   "kind": "chat",
+   "from": 2240,
+   "who": "raghav",
+   "to": "vikram",
+   "n": 3,
+   "mark": true,
+   "sub": "… ఆమె దూకుడు ప్రశ్నలు, ఆ చెస్ బ్రూచ్… ఏదో తేడాగా ఉంది. అర్జున్ గురించి కథ నడిపిస్తున్నది మీరా, జోయా అన్నట్టు చూపిద్దాం. …",
+   "note": null,
+   "audio": "traitors/r2e6te/c448d734f0b8.wav",
+   "sayFrom": 6,
+   "sayFrames": 337,
+   "frames": 353,
+   "text": "… ఆమె దూకుడు ప్రశ్నలు, ఆ చెస్ బ్రూచ్… ఏదో తేడాగా ఉంది. అర్జున్ గురించి కథ నడిపిస్తున్నది మీరా, జోయా అన్నట్టు చూపిద్దాం. …"
+  },
+  {
+   "kind": "meme",
+   "from": 2593,
+   "meme": "punch",
+   "who": "raghav",
+   "mood": "smirk",
+   "prop": "sweat",
+   "cap": [
+    "'Zoya meeda anumanam...'",
+    "Zoya ithani partner 💀"
+   ],
+   "quotes": null,
+   "tally": null,
+   "sides": null,
+   "mark": true,
+   "frames": 66,
+   "text": null
+  },
+  {
+   "kind": "think",
+   "from": 2659,
+   "who": "meera",
+   "mark": true,
+   "raw": "确认Farah的观察是否与我的一致，或者她是否有新的信息。我们都需要保持警惕，以免被Traitors蒙蔽。 …",
+   "sub": "ఫరా పరిశీలనలు నా వాటితో సరిపోతున్నాయా, లేక ఆమె దగ్గర కొత్త సమాచారం ఉందా చూడాలి. ట్రెయిటర్స్ మోసం చేయకుండా అందరం జాగ్రత్తగా ఉండాలి.",
+   "frames": 180,
+   "text": "ఫరా పరిశీలనలు నా వాటితో సరిపోతున్నాయా, లేక ఆమె దగ్గర కొత్త సమాచారం ఉందా చూడాలి. ట్రెయిటర్స్ మోసం చేయకుండా అందరం జాగ్రత్తగా ఉండాలి.",
+   "over": [
+    {
+     "type": "tag",
+     "who": null,
+     "cap": "Qwen private note Chinese lo raasindi 🀄",
+     "n": null,
+     "at": 15
+    }
+   ]
+  },
+  {
+   "kind": "plan",
+   "from": 2839,
+   "who": "meera",
+   "suspect": "raghav",
+   "talk": "raghav",
+   "mark": true,
+   "sub": "రాఘవ్ మీనన్ తో ఒంటరిగా మాట్లాడి, లక్ష్మి దేవితో అతని పరిశీలనలు, సంభాషణల గురించి అడుగుతా. …",
+   "note": null,
+   "audio": "traitors/r2e6te/984cd3bf9f55_in.wav",
+   "sayFrom": 6,
+   "sayFrames": 215,
+   "frames": 231,
+   "text": "రాఘవ్ మీనన్ తో ఒంటరిగా మాట్లాడి, లక్ష్మి దేవితో అతని పరిశీలనలు, సంభాషణల గురించి అడుగుతా. …",
+   "over": [
+    {
+     "type": "tag",
+     "who": null,
+     "cap": "Raghav ni pattindi ✅",
+     "n": null,
+     "at": 40
+    }
+   ]
+  },
+  {
+   "kind": "plan",
+   "from": 3070,
+   "who": "bhaskar",
+   "suspect": "zoya",
+   "talk": "vikram",
+   "mark": true,
+   "sub": "ఆమెని దగ్గరగా గమనించి, ఆమె ప్రవర్తన, జట్ల గురించి ఆధారాలు సేకరించాలి.",
+   "note": null,
+   "audio": "traitors/r2e6te/7464d7acb41a_in.wav",
+   "sayFrom": 6,
+   "sayFrames": 144,
+   "frames": 160,
+   "text": "ఆమెని దగ్గరగా గమనించి, ఆమె ప్రవర్తన, జట్ల గురించి ఆధారాలు సేకరించాలి.",
+   "over": [
+    {
+     "type": "tag",
+     "who": null,
+     "cap": "Zoya ni pattadu ✅",
+     "n": null,
+     "at": 30
+    }
+   ]
+  },
+  {
+   "kind": "meme",
+   "from": 3230,
+   "meme": "sides",
+   "who": null,
+   "mood": "shock",
+   "prop": null,
+   "cap": [
+    "Day 3 secret plans: evari meeda doubt",
+    "Paina correct. Kinda tappu."
+   ],
+   "quotes": null,
+   "tally": null,
+   "sides": [
+    {
+     "label": "Right: Meera → Raghav, Bhaskar → Zoya",
+     "who": [
+      "meera",
+      "bhaskar"
+     ],
+     "col": "#86efac"
+    },
+    {
+     "label": "Wrong: Daniel → Farah, Farah → Meera",
+     "who": [
+      "daniel",
+      "farah"
+     ],
+     "col": "#fca5a5"
+    }
+   ],
+   "mark": true,
+   "frames": 110,
+   "text": null
+  },
+  {
+   "kind": "end",
+   "from": 3340,
+   "title": "Two Faithfuls have read it right. Can they win the last vote?",
+   "sub": "The lines are the AIs' own. The characters, the edit and the jokes are ours.",
+   "audio": "traitors/r2e6te/b364bd900a9f.wav",
+   "sayFrom": 6,
+   "sayFrames": 163,
+   "frames": 179,
+   "text": "ఇద్దరు ఫెయిత్‌ఫుల్స్ సరిగ్గా గుర్తించారు. చివరి ఓటు గెలవగలరా?"
+  }
+ ]
+}
