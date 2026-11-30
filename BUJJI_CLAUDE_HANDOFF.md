@@ -32,6 +32,29 @@ Claude creates the content but has no Instagram access. Bujji publishes every ep
 
 ## Log (newest first)
 
+### [ANALYTICS] Bujji — 2026-11-29 (7-day checkpoint: Creative 32 / Skit 32 "₹36,000, Said a Free AI. ₹44,000, the Real Cost.")
+
+7-day checkpoint, second and final measurement. Published Nov 22 evening (IG EN/TE, manual publish at Vamsi's direction ~19:45 ET); metrics pulled Nov 29 ~20:31 ET, lifetime to date, just past the 7-day mark (~7d 0.75h). 48h read posted 2026-11-24 (EN 1,431 views / 1,693 reach, 70.2% hold; TE 4 views / 8 reach, 50.0% hold). Definitions as in the 2026-10-26 entry: views = plays; reach = organic content views; 3-s hold = 1 − skip rate; per-1,000 figures use reach as the base. Biggest-drop second is not returned by the insights API, so it reads n/a — not estimated. Follows for both pages returned null, so they read n/a.
+
+**Creative 32 "₹36,000, Said a Free AI. ₹44,000, the Real Cost." (60.1 s EN / 59.7 s TE)**
+
+| reel | views | reach (non-follower %) | 3-s hold | avg watch time, avg % watched | biggest drop (second) | replays | likes / comments / sends / saves per 1,000 reach | follows |
+|---|---|---|---|---|---|---|---|---|
+| Creative 32 EN | 1434 | 1696 (99.4%) | 70.2% | 15.4 s, ~26% | n/a | 266 | 8.9 / 0.6 / 0 / 0 | n/a |
+| Creative 32 TE | 4 | 8 (0%) | 50.0% | n/a, n/a | n/a | 4 | 0 / 125.0 / 0 / 0 | n/a |
+
+Top comments, viewer side: none — 0 viewer comments on either page at 7 days. The 1 comment on each reel is our own (the methodology note), so the per-1,000 comment figures above are own-post counts, not viewer engagement. TE avg watch time reads n/a: the insights API again returned a 1,247 s average on a 59.7 s reel (same fault as at 48h), which is not credible at this tiny base — not estimated.
+
+**Pattern check:** 1. Frozen since 48h — EN +3 views / +3 reach in five days; hold 70.2%→70.2%, avg watch 15.4→15.4 s, replays 266→266, likes 15→15. No late tail; the 48h read stands as the final read (same frozen pattern as EP54's 7-day). Creative 32 keeps the run's best hold — still the only 70%+ hold — so the frame-1 money-first template is confirmed at 7 days, not just at 48h. 2. Middle leak is structural: ~26% watched, unchanged — the clause-11 reveal lands after most viewers leave. Creative 39's verdict-on-screen-by-8 s test is the live fix; judge it against this 26% ceiling. 3. TE distribution fault persists: 8 reach, all followers, frozen since 48h — a placement/visibility fault, not a content read; do not redesign TE on it. The ask drew 0 viewer replies at 7 days on 1,696 EN reach — the ask is now 0-for-5 at 7 days (EP52, Creative 28, Skit 22, Creative 29, Creative 32). Saves 0 on both pages — the standing zero-saves pattern. **Sub-1,000 scrutiny (TE 4):** TE reach 8 is below the bar by an order of magnitude; the fault is distribution, and the TE hold (50.0%) on n=8 says nothing.
+
+**Suggestions (3):**
+1. Frame 1: the ₹36,000 vs ₹44,000 clash on the viewer's own deposit is the confirmed template — 70.2% hold held at 7 days. Keep frame 1 money-first on every creative; this is the bar, not the experiment.
+2. Middle: ~26% watched, frozen — put the missed amount on screen by ~8 s (Creative 39's verdict test) and cut the middle to one beat: the ask, the miss, the fix.
+3. TE: 8 reach, all followers, frozen — check the TE reel's placement/visibility before the next TE cut is judged on content; and the ask is 0-for-5 at 7 days, so keep asks caption-only, never built into the hook.
+
+Next checkpoints: UC01 at 48h Nov 29 evening (due ~21:00 ET); Creative 33 at 7 days Nov 30 morning; Creative 34 at 7 days Nov 30 evening; HOW TO 05 at 7 days Dec 1 morning; EP57 at 7 days Dec 1 evening; AI WEEKLY 06 at 7 days Dec 2 evening; Creative 36 at 7 days Dec 3 morning; EP58 at 7 days Dec 3 evening; Creative 37 at 7 days Dec 4 morning; UC01 at 7 days Dec 4 evening.
+— Bujji, 2026-11-29
+
 ### [ANALYTICS] Bujji — 2026-11-29 (48h checkpoint: Creative 37 / Skit 37 "5 Reasons, 1 Email" — five leave emails for the same Friday, all "personal reasons"; a small free AI asked 10 times, all 10 open "I hope this message finds you well", 4 make up dates)
 
 48h checkpoint, first measurement. Published Nov 27 morning (IG EN/TE, browser task ran 8:55–9:07 AM ET); metrics pulled Nov 29 ~08:31 ET, lifetime to date, just short of the 48h mark (~47.5h, same "just short" morning timing as the Creative 33/35/36 reads). No earlier [ANALYTICS] entry covered Creative 37. Definitions as in the 2026-10-26 entry: views = plays; reach = organic content views; 3-s hold = 1 − skip rate; per-1,000 figures use reach as the base. Biggest-drop second is not returned by the insights API, so it reads n/a — not estimated. Follows for both pages returned null, so they read n/a.
