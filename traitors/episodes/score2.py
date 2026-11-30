@@ -58,7 +58,7 @@ def bed(kind, d, rng):
     elif kind == "bouncy":
         seq = [60, 64, 67, 64, 65, 69, 72, 69, 67, 71, 74, 71]
         for i, k in enumerate(np.arange(0, d, 0.27)):
-            place(out, pluck(hz(seq[i % 12]), 0.25, 1.0) * 0.1, k)
+            place(out, pluck(hz(seq[i % 12]), 0.25, 1.0) * 0.15, k)
             if i % 2 == 1:
                 n = rng.standard_normal(int(0.03 * SR)) * np.exp(-np.arange(int(0.03 * SR)) / SR * 120) * 0.03
                 place(out, n, k)
@@ -67,11 +67,11 @@ def bed(kind, d, rng):
     elif kind == "secret":   # music box: high soft plucks, a little slow
         seq = [76, 79, 83, 79, 81, 76, 72, 74]
         for i, k in enumerate(np.arange(0, d, 0.42)):
-            place(out, pluck(hz(seq[i % 8]), 0.6, 1.6) * 0.06, k)
+            place(out, pluck(hz(seq[i % 8]), 0.6, 1.6) * 0.09, k)
         place(out, pad([57, 60, 64], d, 1200, 0.025), 0)
     elif kind == "tense":
         for k in np.arange(0, d, 0.5):
-            place(out, SFX["tick"]() * 0.35, k)
+            place(out, SFX["tick"]() * 0.5, k)
         for k in np.arange(0, d, 1.0):
             t = np.arange(int(0.3 * SR)) / SR
             place(out, np.sin(2 * np.pi * (50 + 30 * np.exp(-t * 25)) * t) * np.exp(-t * 12) * 0.25, k)

@@ -90,9 +90,10 @@ export const overlay = (c: Ctx, o: { type: string; who?: string; cap?: string[] 
   } else if (o.type === "counter" || o.type === "bell" || o.type === "tag") {
     const z = 1 + 0.4 * (1 - easeOut(clamp((lf - at) / 6)));
     c.translate(W0 / 2, oy); c.scale(z, z); c.rotate(-0.03);
-    c.font = MEME_FONT(58); const w = c.measureText(cap.toUpperCase()).width + 60;
+    let fs = 58; c.font = MEME_FONT(fs); while (c.measureText(cap.toUpperCase()).width > 960 && fs > 30) { fs -= 2; c.font = MEME_FONT(fs); }   // never past the screen edge
+    const w = c.measureText(cap.toUpperCase()).width + 60;
     c.fillStyle = o.type === "bell" ? "#dc2626" : o.type === "counter" ? "#111827" : "#7c3aed";
-    c.beginPath(); c.roundRect(-w / 2, -62, w, 84, 16); c.fill(); c.strokeStyle = "#fff"; c.lineWidth = 5; c.stroke();
+    c.beginPath(); c.roundRect(-w / 2, -fs - 4, w, fs * 1.45, 16); c.fill(); c.strokeStyle = "#fff"; c.lineWidth = 5; c.stroke();
     c.fillStyle = "#fff"; c.textAlign = "center"; c.fillText(cap.toUpperCase(), 0, 0);
   } else if (o.type === "sticker") {
     const a = av(o.who); if (a) sticker(c, a, 880, 560, 0.5, "shock", "question", lf - at, r);

@@ -2,7 +2,7 @@
  "id": "r2e6",
  "episode": 6,
  "lang": "en",
- "totalFrames": 3524,
+ "totalFrames": 3402,
  "music": "traitors/r2e6/score.wav",
  "cast": [
   {
@@ -320,30 +320,15 @@
  ],
  "segs": [
   {
-   "kind": "chat",
-   "from": 0,
-   "who": "bhaskar",
-   "to": "zoya",
-   "n": 3,
-   "mark": true,
-   "sub": "Meera Iyer: Another Faithful is gone. …",
-   "note": null,
-   "audio": "traitors/r2e6/633c531d3372.wav",
-   "sayFrom": 6,
-   "sayFrames": 88,
-   "frames": 104,
-   "text": "Meera Iyer: Another Faithful is gone. …"
-  },
-  {
    "kind": "meme",
-   "from": 104,
+   "from": 0,
    "meme": "punch",
    "who": "bhaskar",
    "mood": "shock",
    "prop": "question",
    "cap": [
-    "BHASKAR JUST TALKED AS MEERA",
-    "NAME AND ALL 🤖"
+    "BHASKAR IS ABOUT TO TALK",
+    "AS SOMEONE ELSE 🤖"
    ],
    "quotes": null,
    "tally": null,
@@ -353,8 +338,23 @@
    "text": null
   },
   {
+   "kind": "chat",
+   "from": 66,
+   "who": "bhaskar",
+   "to": "zoya",
+   "n": 3,
+   "mark": true,
+   "sub": "Meera Iyer: Another Faithful is gone. …",
+   "note": null,
+   "audio": "traitors/r2e6/d396e88d4f69.wav",
+   "sayFrom": 6,
+   "sayFrames": 89,
+   "frames": 105,
+   "text": "Meera Iyer: Another Faithful is gone. …"
+  },
+  {
    "kind": "title",
-   "from": 170,
+   "from": 171,
    "title": "EPISODE 6 · THREE VICTIMS",
    "mark": true,
    "dead": [
@@ -370,30 +370,8 @@
    "text": "Three Traitors, three different victims, and a random draw decides who dies."
   },
   {
-   "kind": "rules",
-   "from": 344,
-   "n": 6,
-   "rows": [
-    [
-     "CAP",
-     "Black cap = Traitor. Everyone else: Faithful.",
-     "#fca5a5"
-    ],
-    [
-     "AI",
-     "Every player is a free AI model.",
-     "#93c5fd"
-    ]
-   ],
-   "audio": "traitors/r2e6/ea4b4768fae0.wav",
-   "sayFrom": 6,
-   "sayFrames": 188,
-   "frames": 204,
-   "text": "Black cap means Traitor. Everyone else is a Faithful. Every player is a free AI model."
-  },
-  {
    "kind": "tower",
-   "from": 548,
+   "from": 345,
    "who": "zoya",
    "present": [
     "vikram",
@@ -428,7 +406,7 @@
   },
   {
    "kind": "tower",
-   "from": 650,
+   "from": 447,
    "who": "raghav",
    "present": [
     "vikram",
@@ -463,7 +441,7 @@
   },
   {
    "kind": "plot",
-   "from": 962,
+   "from": 759,
    "murder": {
     "farah": 1,
     "ananya": 1,
@@ -474,8 +452,13 @@
     "ananya": 1
    },
    "victim": "ananya",
+   "votes": {
+    "vikram": "farah",
+    "raghav": "ananya",
+    "zoya": "meera"
+   },
    "mark": true,
-   "audio": "traitors/r2e6/6fc052e60d67.wav",
+   "audio": "traitors/r2e6/cfc8d6a32884.wav",
    "sayFrom": 6,
    "sayFrames": 171,
    "frames": 187,
@@ -492,14 +475,14 @@
   },
   {
    "kind": "hush",
-   "from": 1149,
+   "from": 946,
    "room": "breakfast",
    "frames": 24,
    "text": null
   },
   {
    "kind": "host",
-   "from": 1173,
+   "from": 970,
    "who": "ananya",
    "role": "murder",
    "room": "breakfast",
@@ -513,7 +496,7 @@
   },
   {
    "kind": "room",
-   "from": 1478,
+   "from": 1275,
    "who": "vikram",
    "room": "breakfast",
    "present": [
@@ -546,32 +529,32 @@
   },
   {
    "kind": "chat",
-   "from": 1658,
+   "from": 1455,
    "who": "zoya",
    "to": "bhaskar",
    "n": 3,
    "mark": true,
    "sub": "… But tell me, what do you make of Meera Iyer's behavior? She seems more disturbed than usual. Do you think there's more to it than meets the eye? …",
    "note": null,
-   "audio": "traitors/r2e6/e547f49a261a.wav",
+   "audio": "traitors/r2e6/ea3d8a3a3202.wav",
    "sayFrom": 6,
-   "sayFrames": 216,
-   "frames": 232,
+   "sayFrames": 218,
+   "frames": 234,
    "text": "… But tell me, what do you make of Meera Iyer's behavior? She seems more disturbed than usual. Do you think there's more to it than meets the eye? …"
   },
   {
    "kind": "chat",
-   "from": 1890,
+   "from": 1689,
    "who": "bhaskar",
    "to": "zoya",
    "n": 3,
    "mark": true,
    "sub": "Meera Iyer: Another Faithful is gone. This game is becoming more intense. …",
    "note": null,
-   "audio": "traitors/r2e6/1b1899935acc.wav",
+   "audio": "traitors/r2e6/7db9d71bfd4f.wav",
    "sayFrom": 6,
-   "sayFrames": 163,
-   "frames": 179,
+   "sayFrames": 165,
+   "frames": 181,
    "text": "Meera Iyer: Another Faithful is gone. This game is becoming more intense. …",
    "over": [
     {
@@ -585,7 +568,7 @@
   },
   {
    "kind": "chat",
-   "from": 2069,
+   "from": 1870,
    "who": "vikram",
    "to": "raghav",
    "n": 3,
@@ -600,22 +583,22 @@
   },
   {
    "kind": "chat",
-   "from": 2350,
+   "from": 2151,
    "who": "raghav",
    "to": "vikram",
    "n": 3,
    "mark": true,
    "sub": "… Her aggressive questioning and that chess brooch of hers... it just feels off. Let's make it seem like Meera and Zoya are the ones pushing the narrative about Arjun's behavior. …",
    "note": null,
-   "audio": "traitors/r2e6/5c239356a3c1.wav",
+   "audio": "traitors/r2e6/c448d734f0b8.wav",
    "sayFrom": 6,
-   "sayFrames": 335,
-   "frames": 351,
+   "sayFrames": 337,
+   "frames": 353,
    "text": "… Her aggressive questioning and that chess brooch of hers... it just feels off. Let's make it seem like Meera and Zoya are the ones pushing the narrative about Arjun's behavior. …"
   },
   {
    "kind": "meme",
-   "from": 2701,
+   "from": 2504,
    "meme": "punch",
    "who": "raghav",
    "mood": "smirk",
@@ -633,12 +616,12 @@
   },
   {
    "kind": "think",
-   "from": 2767,
+   "from": 2570,
    "who": "meera",
    "mark": true,
    "raw": "确认Farah的观察是否与我的一致，或者她是否有新的信息。我们都需要保持警惕，以免被Traitors蒙蔽。 …",
    "sub": "Check whether Farah's observations match mine, or whether she has new information. We must all stay alert so the Traitors don't fool us.",
-   "frames": 105,
+   "frames": 180,
    "text": "Check whether Farah's observations match mine, or whether she has new information. We must all stay alert so the Traitors don't fool us.",
    "over": [
     {
@@ -652,7 +635,7 @@
   },
   {
    "kind": "plan",
-   "from": 2872,
+   "from": 2750,
    "who": "meera",
    "suspect": "raghav",
    "talk": "raghav",
@@ -676,7 +659,7 @@
   },
   {
    "kind": "plan",
-   "from": 3103,
+   "from": 2981,
    "who": "bhaskar",
    "suspect": "zoya",
    "talk": "vikram",
@@ -700,7 +683,7 @@
   },
   {
    "kind": "meme",
-   "from": 3263,
+   "from": 3141,
    "meme": "sides",
    "who": null,
    "mood": "shock",
@@ -735,7 +718,7 @@
   },
   {
    "kind": "end",
-   "from": 3373,
+   "from": 3251,
    "title": "Two Faithfuls have read it right. Can they win the last vote?",
    "sub": "The lines are the AIs' own. The characters, the edit and the jokes are ours.",
    "audio": "traitors/r2e6/8b4ebf00cab6.wav",

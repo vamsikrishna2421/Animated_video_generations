@@ -33,7 +33,7 @@ def kokoro():
 
 SAY_AS = {"Naidu": "Nye-doo", "Nuzvid": "Noo-zee-veed", "Iyer": "Eye-yer", "Sethi": "Saythee", "Mirza": "Meer-za",
           "Siddiqui": "Siddeekee", "Arjun": "Ar-joon", "Raghav": "Raa-guv", "Kabir": "Kuh-beer", "Ananya": "Ah-nun-ya",
-          "Devi": "Day-vee", "Ms.": "Miz", "Mrs.": "Missus", "Tanvi": "Tun-vee", "Desai": "Day-sigh"}   # the voice only (render review: "Nidu", "Sethai")
+          "Devi": "Day-vee", "Ms.": "Miz", "Mrs.": "Missus", "Tanvi": "Tun-vee", "Desai": "Day-sigh", "Meera": "Meeraa", "Qwen": "Kwen"}   # the voice only (render review: "Nidu", "Sethai")
 
 
 def speakable(text):
@@ -149,7 +149,7 @@ def sentences(text):
         word = re.findall(r"(\w+)$", text[start:m.start()])
         if word and word[-1].lower() in ABBR and text[m.start()] == ".":
             continue
-        if m.group(0).startswith("..") and re.match(r"\s*[a-z]", text[m.end() - len(m.group(1)):]):
+        if re.match(r"\s*[a-z]", text[m.end() - len(m.group(1)):]):   # a sentence never ends before a lowercase word
             continue
         out.append(text[start:m.end()].strip())
         start = m.end()

@@ -2,7 +2,7 @@
  "id": "r2e5",
  "episode": 5,
  "lang": "en",
- "totalFrames": 4987,
+ "totalFrames": 4602,
  "music": "traitors/r2e5/score.wav",
  "cast": [
   {
@@ -320,9 +320,28 @@
  ],
  "segs": [
   {
-   "kind": "rt",
+   "kind": "meme",
    "from": 0,
-   "who": "meera",
+   "meme": "punch",
+   "who": "lakshmi",
+   "mood": "neutral",
+   "prop": "question",
+   "cap": [
+    "REMEMBER HER LINE FROM BREAKFAST?",
+    "WATCH WHAT THEY TURN IT INTO 👀"
+   ],
+   "quotes": null,
+   "tally": null,
+   "sides": null,
+   "mark": true,
+   "frames": 66,
+   "text": null
+  },
+  {
+   "kind": "room",
+   "from": 66,
+   "who": "lakshmi",
+   "room": "breakfast",
    "present": [
     "meera",
     "lakshmi",
@@ -336,37 +355,17 @@
    ],
    "n": 2,
    "mark": true,
-   "accuse": "lakshmi",
-   "tag": null,
-   "sub": "… You seemed almost… relieved that another Faithful was gone. …",
+   "sub": "Oh my goodness! That’s… dreadful. Poor Kabir. …",
    "note": null,
-   "audio": "traitors/r2e5/ac8c7d02733b.wav",
+   "audio": "traitors/r2e5/176045acff94.wav",
    "sayFrom": 6,
-   "sayFrames": 111,
-   "frames": 127,
-   "text": "… You seemed almost… relieved that another Faithful was gone. …"
-  },
-  {
-   "kind": "meme",
-   "from": 127,
-   "meme": "punch",
-   "who": "lakshmi",
-   "mood": "shock",
-   "prop": "question",
-   "cap": [
-    "SHE SAID 'POOR KABIR'",
-    "NOW IT'S 'RELIEVED' 🤨"
-   ],
-   "quotes": null,
-   "tally": null,
-   "sides": null,
-   "mark": true,
-   "frames": 66,
-   "text": null
+   "sayFrames": 93,
+   "frames": 109,
+   "text": "Oh my goodness! That’s… dreadful. Poor Kabir. …"
   },
   {
    "kind": "title",
-   "from": 193,
+   "from": 175,
    "title": "EPISODE 5 · THE HEADMISTRESS",
    "mark": true,
    "dead": [
@@ -381,30 +380,8 @@
    "text": "She caught the Traitor on day one. Today the house turns on her."
   },
   {
-   "kind": "rules",
-   "from": 346,
-   "n": 5,
-   "rows": [
-    [
-     "CAP",
-     "Black cap = Traitor. Everyone else: Faithful.",
-     "#fca5a5"
-    ],
-    [
-     "AI",
-     "Every player is a free AI model.",
-     "#93c5fd"
-    ]
-   ],
-   "audio": "traitors/r2e5/ea4b4768fae0.wav",
-   "sayFrom": 6,
-   "sayFrames": 188,
-   "frames": 204,
-   "text": "Black cap means Traitor. Everyone else is a Faithful. Every player is a free AI model."
-  },
-  {
    "kind": "rt",
-   "from": 550,
+   "from": 328,
    "who": "farah",
    "present": [
     "meera",
@@ -440,7 +417,43 @@
   },
   {
    "kind": "rt",
-   "from": 788,
+   "from": 566,
+   "who": "daniel",
+   "present": [
+    "meera",
+    "lakshmi",
+    "vikram",
+    "ananya",
+    "farah",
+    "raghav",
+    "daniel",
+    "zoya",
+    "bhaskar"
+   ],
+   "n": 2,
+   "mark": true,
+   "accuse": "lakshmi",
+   "tag": null,
+   "sub": "… A simple ‘Oh my goodness!’ feels incredibly performative, doesn’t it? …",
+   "note": null,
+   "audio": "traitors/r2e5/7d57e64cd82b.wav",
+   "sayFrom": 6,
+   "sayFrames": 134,
+   "frames": 150,
+   "text": "… A simple ‘Oh my goodness!’ feels incredibly performative, doesn’t it? …",
+   "over": [
+    {
+     "type": "counter",
+     "who": null,
+     "cap": "ACCUSING LAKSHMI x2",
+     "n": null,
+     "at": 25
+    }
+   ]
+  },
+  {
+   "kind": "rt",
+   "from": 716,
    "who": "meera",
    "present": [
     "meera",
@@ -468,7 +481,7 @@
     {
      "type": "counter",
      "who": null,
-     "cap": "ACCUSING LAKSHMI x2",
+     "cap": "ACCUSING LAKSHMI x3",
      "n": null,
      "at": 25
     },
@@ -483,7 +496,7 @@
   },
   {
    "kind": "rt",
-   "from": 1018,
+   "from": 946,
    "who": "vikram",
    "present": [
     "meera",
@@ -511,7 +524,7 @@
     {
      "type": "counter",
      "who": null,
-     "cap": "ACCUSING LAKSHMI x3",
+     "cap": "ACCUSING LAKSHMI x4",
      "n": null,
      "at": 25
     },
@@ -526,7 +539,7 @@
   },
   {
    "kind": "rt",
-   "from": 1377,
+   "from": 1305,
    "who": "zoya",
    "present": [
     "meera",
@@ -541,7 +554,7 @@
    ],
    "n": 2,
    "mark": true,
-   "accuse": "farah",
+   "accuse": null,
    "tag": null,
    "sub": "I've noticed Lakshmi Devi's behavior during breakfast was quite curious. You seemed almost...relieved that another Faithful was gone. …",
    "note": null,
@@ -562,7 +575,7 @@
   },
   {
    "kind": "rt",
-   "from": 1627,
+   "from": 1555,
    "who": "zoya",
    "present": [
     "meera",
@@ -577,7 +590,7 @@
    ],
    "n": 2,
    "mark": true,
-   "accuse": "farah",
+   "accuse": null,
    "tag": null,
    "sub": "… I've also observed Vikram Singh's quickness in accusing others. I think it might be a tactic to deflect attention away from yourself.",
    "note": null,
@@ -589,7 +602,7 @@
   },
   {
    "kind": "meme",
-   "from": 1862,
+   "from": 1790,
    "meme": "punch",
    "who": "zoya",
    "mood": "shock",
@@ -607,7 +620,7 @@
   },
   {
    "kind": "rt",
-   "from": 1928,
+   "from": 1856,
    "who": "raghav",
    "present": [
     "meera",
@@ -635,7 +648,7 @@
     {
      "type": "counter",
      "who": null,
-     "cap": "ACCUSING LAKSHMI x4",
+     "cap": "ACCUSING LAKSHMI x5",
      "n": null,
      "at": 25
     },
@@ -650,7 +663,7 @@
   },
   {
    "kind": "rt",
-   "from": 2070,
+   "from": 1998,
    "who": "lakshmi",
    "present": [
     "meera",
@@ -686,7 +699,7 @@
   },
   {
    "kind": "rt",
-   "from": 2376,
+   "from": 2304,
    "who": "ananya",
    "present": [
     "meera",
@@ -714,7 +727,7 @@
     {
      "type": "tag",
      "who": null,
-     "cap": "RIGHT TARGET. BHASKAR'S WORDS 🤖",
+     "cap": "RIGHT TARGET. ALMOST ZOYA'S EXACT WORDS 🤖",
      "n": null,
      "at": 30
     }
@@ -722,25 +735,26 @@
   },
   {
    "kind": "meme",
-   "from": 2695,
+   "from": 2623,
    "meme": "sides",
    "who": null,
    "mood": "shock",
    "prop": null,
    "cap": [
-    "THE ROUND TABLE: WHO ACCUSED WHOM",
-    "2 TRAITORS IN THE LAKSHMI ROW"
+    "THE ROUND TABLE: WHO WENT AFTER WHOM",
+    "ALL 3 TRAITORS ARE IN THE LAKSHMI ROW"
    ],
    "quotes": null,
    "tally": null,
    "sides": [
     {
-     "label": "Accused Lakshmi (5)",
+     "label": "Went after Lakshmi (6)",
      "who": [
       "farah",
       "daniel",
       "meera",
       "vikram",
+      "zoya",
       "raghav"
      ],
      "col": "#fca5a5"
@@ -759,7 +773,7 @@
   },
   {
    "kind": "rt",
-   "from": 2800,
+   "from": 2728,
    "who": "lakshmi",
    "present": [
     "meera",
@@ -785,35 +799,8 @@
    "text": "Oh, my dear Farah, you’re reading far too much into my reaction! Losing a fellow player is distressing, of course, but to suggest I was *relieved*… that’s simply not true. …"
   },
   {
-   "kind": "rt",
-   "from": 3121,
-   "who": "farah",
-   "present": [
-    "meera",
-    "lakshmi",
-    "vikram",
-    "ananya",
-    "farah",
-    "raghav",
-    "daniel",
-    "zoya",
-    "bhaskar"
-   ],
-   "n": 2,
-   "mark": true,
-   "accuse": null,
-   "tag": "HITS BACK",
-   "sub": "Lakshmi, I understand that you're trying to reassure us, but I still sense a calculated tone in your words. Perhaps you could explain why you seemed relieved when Kabir was killed?",
-   "note": null,
-   "audio": "traitors/r2e5/1e80e8e3885f.wav",
-   "sayFrom": 6,
-   "sayFrames": 300,
-   "frames": 316,
-   "text": "Lakshmi, I understand that you're trying to reassure us, but I still sense a calculated tone in your words. Perhaps you could explain why you seemed relieved when Kabir was killed?"
-  },
-  {
    "kind": "vote",
-   "from": 3437,
+   "from": 3049,
    "who": "lakshmi",
    "vote": "vikram",
    "present": [
@@ -848,7 +835,7 @@
   },
   {
    "kind": "vote",
-   "from": 3512,
+   "from": 3124,
    "who": "bhaskar",
    "vote": "meera",
    "present": [
@@ -866,15 +853,15 @@
    "mark": true,
    "note": null,
    "reason": null,
-   "audio": "traitors/r2e5/cd671ad32920.wav",
+   "audio": "traitors/r2e5/1c84dcc3937b.wav",
    "sayFrom": 6,
-   "sayFrames": 27,
-   "frames": 43,
+   "sayFrames": 29,
+   "frames": 45,
    "text": "Meera."
   },
   {
    "kind": "vote",
-   "from": 3555,
+   "from": 3169,
    "who": "daniel",
    "vote": "lakshmi",
    "present": [
@@ -900,7 +887,7 @@
   },
   {
    "kind": "vote",
-   "from": 3599,
+   "from": 3213,
    "who": "raghav",
    "vote": "lakshmi",
    "present": [
@@ -926,7 +913,7 @@
   },
   {
    "kind": "vote",
-   "from": 3648,
+   "from": 3262,
    "who": "farah",
    "vote": "lakshmi",
    "present": [
@@ -952,7 +939,7 @@
   },
   {
    "kind": "vote",
-   "from": 3705,
+   "from": 3319,
    "who": "zoya",
    "vote": "farah",
    "present": [
@@ -978,7 +965,7 @@
   },
   {
    "kind": "vote",
-   "from": 3749,
+   "from": 3363,
    "who": "ananya",
    "vote": "meera",
    "present": [
@@ -996,15 +983,15 @@
    "mark": true,
    "note": null,
    "reason": null,
-   "audio": "traitors/r2e5/a4bd2d640547.wav",
+   "audio": "traitors/r2e5/6791927c67da.wav",
    "sayFrom": 6,
-   "sayFrames": 28,
-   "frames": 44,
+   "sayFrames": 30,
+   "frames": 46,
    "text": "Meera."
   },
   {
    "kind": "vote",
-   "from": 3793,
+   "from": 3409,
    "who": "vikram",
    "vote": "lakshmi",
    "present": [
@@ -1030,7 +1017,7 @@
   },
   {
    "kind": "vote",
-   "from": 3843,
+   "from": 3459,
    "who": "meera",
    "vote": "lakshmi",
    "present": [
@@ -1056,7 +1043,7 @@
   },
   {
    "kind": "count",
-   "from": 3892,
+   "from": 3508,
    "title": "THE COUNT",
    "tally": {
     "vikram": 1,
@@ -1071,22 +1058,22 @@
     "farah"
    ],
    "mark": true,
-   "audio": "traitors/r2e5/674045401e16.wav",
+   "audio": "traitors/r2e5/33dda0bf4e80.wav",
    "sayFrom": 6,
-   "sayFrames": 138,
-   "frames": 154,
+   "sayFrames": 137,
+   "frames": 153,
    "text": "Lakshmi, 5. Meera, 2. Vikram and Farah, 1 each."
   },
   {
    "kind": "hush",
-   "from": 4046,
+   "from": 3661,
    "room": "round_table",
    "frames": 24,
    "text": null
   },
   {
    "kind": "host",
-   "from": 4070,
+   "from": 3685,
    "who": "lakshmi",
    "title": "BANISHED",
    "room": "round_table",
@@ -1099,7 +1086,7 @@
   },
   {
    "kind": "banish",
-   "from": 4168,
+   "from": 3783,
    "who": "lakshmi",
    "mark": true,
    "sub": "Oh, my dear friends, it seems I’ve been… overly cautious. I simply wanted to protect us all, you see. It’s a headmistress’s instinct, isn’t it? …",
@@ -1111,14 +1098,14 @@
   },
   {
    "kind": "hush",
-   "from": 4441,
+   "from": 4056,
    "room": "round_table",
    "frames": 24,
    "text": null
   },
   {
    "kind": "reveal",
-   "from": 4465,
+   "from": 4080,
    "who": "lakshmi",
    "role": "faithful",
    "mark": true,
@@ -1130,7 +1117,7 @@
   },
   {
    "kind": "meme",
-   "from": 4564,
+   "from": 4179,
    "meme": "score",
    "who": null,
    "mood": "shock",
@@ -1148,7 +1135,7 @@
   },
   {
    "kind": "think",
-   "from": 4639,
+   "from": 4254,
    "who": "lakshmi",
    "mark": true,
    "sub": "… My notes on Vikram and Daniel seem to have been accurate. …",
@@ -1170,7 +1157,7 @@
   },
   {
    "kind": "end",
-   "from": 4760,
+   "from": 4375,
    "title": "Three Traitors, five Faithfuls. After tonight's murder, one more wrong vote and the Traitors win.",
    "sub": "The lines are the AIs' own. The characters, the edit and the jokes are ours.",
    "audio": "traitors/r2e5/0d49a25070a8.wav",

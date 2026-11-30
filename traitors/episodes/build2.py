@@ -109,8 +109,11 @@ def main():
             vv = cast[pid]["voice_en"]
             return (vv["kokoro"], vv["speed"])
 
-        def sub(e, shown):
-            return tr_sub.get(str(e["seq"]), shown) if te else shown
+        cur = {}
+
+        def sub(e, shown):   # an item may carry its own subtitle key (the same line cut two ways)
+            key = cur.get("sub_key") if cur.get("seq") == e["seq"] and cur.get("sub_key") else str(e["seq"])
+            return tr_sub.get(key, shown) if te else shown
 
         def cap(m):   # a meme caption in this page's language: English, or Tenglish on the Telugu page
             return m.get("te", m.get("en")) if te else m.get("en")
@@ -138,6 +141,8 @@ def main():
 
         def add_title():
             add("title", ep["premise"], HOST, frames_min=75, title=ep["title"], mark=True, dead=gone, te_host=ep.get("premise_te"))
+            if n > 3:   # from EP4 the legend sits in the corner instead (render review)
+                return
             add("rules", "Black cap means Traitor. Everyone else is a Faithful. Every player is a free AI model.", HOST, frames_min=60, n=n,
                 rows=[["CAP", "Black cap = Traitor. Everyone else: Faithful.", "#fca5a5"], ["AI", "Every player is a free AI model.", "#93c5fd"]],
                 te_host="నల్ల టోపీ అంటే ట్రెయిటర్. మిగతా వాళ్ళు ఫెయిత్‌ఫుల్స్. ప్రతి ప్లేయర్ ఒక ఫ్రీ కంప్యూటర్ మోడల్.")
@@ -156,6 +161,7 @@ def main():
                 te_host=B.te_count([(cast[k].get("name_te", cast[k]["name"]).split(" ")[0], v) for k, v in top]))
 
         for it in items:
+            cur.clear(); cur.update(it)
             if it.get("_title"):
                 add_title()
                 continue
@@ -175,7 +181,8 @@ def main():
                 victim = next((x["victim"] for x in evs if x["type"] == "murder" and x["day"] == night - 1), None)
                 ms = sorted(murder, key=lambda k: (-murder[k], k != victim)); fs = sorted(frame, key=lambda k: -frame[k])   # a tie shows who the draw picked
                 line = f"Tonight's target: {cast[ms[0]]['name']}. Tomorrow's scapegoat: {cast[fs[0]]['name']}." if ms and fs else ""
-                seg = add("plot", line, HOST, frames_min=75, murder=murder, frame=frame, victim=victim, mark=True,
+                tv = {x["speaker"]: pid_of(x["murder"]) for x in nv}
+                seg = add("plot", line, HOST, frames_min=90, murder=murder, frame=frame, victim=victim, votes=tv, mark=True,
                           te_host=f"ఈ రాత్రి టార్గెట్: {cast[ms[0]].get('name_te')}. రేపు బలిపశువు: {cast[fs[0]].get('name_te')}." if ms and fs else None)
                 for m in it.get("memes", []):
                     meme(m, seg)
@@ -193,7 +200,9 @@ def main():
                 nt = next((x for x in reversed(evs[:e["seq"] - 1]) if x["type"] == "note" and x.get("speaker") == who and x["seq"] >= e["seq"] - 3), None)
                 if nt:
                     tt = B.cut(re.sub(r"^(\s*\((?:day|night)[^)]*\)\s*)+", "", nt["text"]), it.get("think_sentences"))
-                    add("think", tt, cv(who), who=who, mark=True, inner_voice=True, sub=sub(nt, tt))
+                    th = add("think", tt, cv(who), who=who, mark=True, inner_voice=True, sub=sub(nt, tt))
+                    for m in it.get("think_memes", []):
+                        meme(m, th)
             if typ == "night_say":
                 anchor = add("tower", text, cv(who), who=who, present=[x for x in living if x in traitors], n=day + 1, mark=True, sub=sub(e, text), note=note)
             elif typ == "breakfast_say":
@@ -208,8 +217,8 @@ def main():
             elif typ == "chat":
                 anchor = add("chat", text, cv(who), who=who, to=e["to"], n=day, mark=True, sub=sub(e, text), note=note)
             elif typ in ("rt_say", "defense", "rebuttal"):
-                tag = {"rt_say": None, "defense": "DEFENDS", "rebuttal": "HITS BACK"}[typ]
-                acc = pid_of(e.get("accuse")) if e.get("accuse") not in (None, "nobody") else None
+                tag = it.get("tag") or {"rt_say": None, "defense": "DEFENDS", "rebuttal": "HITS BACK"}[typ]
+                acc = pid_of(e.get("accuse")) if e.get("accuse") not in (None, "nobody") and not it.get("hide_accuse") else None
                 anchor = add("rt", text, cv(who), who=who, present=living, n=day, mark=True, accuse=acc, tag=tag, sub=sub(e, text), note=note)
             elif typ == "diary":
                 anchor = add("diary", text, cv(who), who=who, mark=True, sub=sub(e, text), note=note)
@@ -250,11 +259,14 @@ def main():
                 add("hush", frames_min=HUSH, room="round_table")
                 anchor = add("reveal", f"{cast[rv]['name']} was a {'Traitor' if e['role'] == 'traitor' else 'Faithful'}.", HOST, who=rv, role=e["role"], frames_min=80, mark=True,
                              te_host=B.host_te("reveal", cast, victim=rv, role=e["role"]))
-                sfx.append((anchor["from"] / FPS, "dhin" if e["role"] == "traitor" else "wahwah", 1.0))
+                sfx.append((anchor["from"] / FPS, "boom", 1.0))
+                sfx.append((anchor["from"] / FPS + 0.7, "dhin" if e["role"] == "traitor" else "wahwah", 1.0))
             elif typ == "end":
                 add("hush", frames_min=HUSH, room="title")
                 anchor = add("end", e["text"], HOST, title=e["text"], sub=ep.get("end_sub", ""), frames_min=75, te_host=B.host_te("end", cast, winner=e.get("winner")))
-                sfx.append((anchor["from"] / FPS, "whistles", 1.0))
+                sfx.append((anchor["from"] / FPS, "boom", 1.0))
+                sfx.append((anchor["from"] / FPS + 0.2, "dhin", 1.0))
+                sfx.append((anchor["from"] / FPS + 0.5, "whistles", 1.0))
                 if ep.get("result"):   # the season result: who won, played by which model
                     out_how = {x["victim"]: ("murdered" if x["type"] == "murder" else "banished") for x in evs if x["type"] in ("murder", "role_reveal")}
                     res = add("result", ep["result"], HOST, frames_min=150, winner=e.get("winner"), traitors=sorted(traitors, key=list(cast).index),

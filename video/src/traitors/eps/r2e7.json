@@ -2,7 +2,7 @@
  "id": "r2e7",
  "episode": 7,
  "lang": "en",
- "totalFrames": 4123,
+ "totalFrames": 3706,
  "music": "traitors/r2e7/score.wav",
  "cast": [
   {
@@ -320,9 +320,27 @@
  ],
  "segs": [
   {
-   "kind": "rt",
+   "kind": "meme",
    "from": 0,
-   "who": "daniel",
+   "meme": "punch",
+   "who": "vikram",
+   "mood": "smirk",
+   "prop": "sunglasses",
+   "cap": [
+    "ONE VOTE FROM WINNING,",
+    "THE TRAITOR SAYS: 😎"
+   ],
+   "quotes": null,
+   "tally": null,
+   "sides": null,
+   "mark": true,
+   "frames": 66,
+   "text": null
+  },
+  {
+   "kind": "rt",
+   "from": 66,
+   "who": "vikram",
    "present": [
     "meera",
     "vikram",
@@ -334,37 +352,19 @@
    ],
    "n": 3,
    "mark": true,
-   "accuse": "vikram",
-   "tag": null,
-   "sub": "… While I appreciate the sentiment of wanting to protect ourselves, your insistence on immediately accusing others – specifically, your pointed questioning of Lakshmi’s reaction to Kabir’s death – is remarkably… convenient. …",
+   "accuse": null,
+   "tag": "DEFENDS",
+   "sub": "… I'm not trying to deflect attention; I'm simply trying to protect us all.",
    "note": null,
-   "audio": "traitors/r2e7/f585b5d49748.wav",
+   "audio": "traitors/r2e7/f1b7a374f4bc.wav",
    "sayFrom": 6,
-   "sayFrames": 397,
-   "frames": 413,
-   "text": "… While I appreciate the sentiment of wanting to protect ourselves, your insistence on immediately accusing others – specifically, your pointed questioning of Lakshmi’s reaction to Kabir’s death – is remarkably… convenient. …"
-  },
-  {
-   "kind": "meme",
-   "from": 413,
-   "meme": "punch",
-   "who": "daniel",
-   "mood": "smirk",
-   "prop": "sunglasses",
-   "cap": [
-    "HE FINALLY ACCUSES THE RIGHT MAN",
-    "THEN VOTES FOR SOMEONE ELSE 🤦"
-   ],
-   "quotes": null,
-   "tally": null,
-   "sides": null,
-   "mark": true,
-   "frames": 66,
-   "text": null
+   "sayFrames": 140,
+   "frames": 156,
+   "text": "… I'm not trying to deflect attention; I'm simply trying to protect us all."
   },
   {
    "kind": "title",
-   "from": 479,
+   "from": 222,
    "title": "EPISODE 7 · THE LAST VOTE",
    "mark": true,
    "dead": [
@@ -374,37 +374,15 @@
     "kabir",
     "tanvi"
    ],
-   "audio": "traitors/r2e7/8ca4ea94d192.wav",
+   "audio": "traitors/r2e7/d3a400c979bc.wav",
    "sayFrom": 6,
-   "sayFrames": 179,
-   "frames": 195,
-   "text": "Three Traitors, four Faithfuls. If the house banishes one more innocent, the Traitors win."
-  },
-  {
-   "kind": "rules",
-   "from": 674,
-   "n": 7,
-   "rows": [
-    [
-     "CAP",
-     "Black cap = Traitor. Everyone else: Faithful.",
-     "#fca5a5"
-    ],
-    [
-     "AI",
-     "Every player is a free AI model.",
-     "#93c5fd"
-    ]
-   ],
-   "audio": "traitors/r2e7/ea4b4768fae0.wav",
-   "sayFrom": 6,
-   "sayFrames": 188,
-   "frames": 204,
-   "text": "Black cap means Traitor. Everyone else is a Faithful. Every player is a free AI model."
+   "sayFrames": 211,
+   "frames": 227,
+   "text": "Three Traitors, four Faithfuls. The Traitors win the moment they equal the Faithfuls: one more wrong vote does it."
   },
   {
    "kind": "rt",
-   "from": 878,
+   "from": 449,
    "who": "zoya",
    "present": [
     "meera",
@@ -421,10 +399,10 @@
    "tag": null,
    "sub": "Friends, I've noticed a pattern with Meera Iyer's behavior lately. Her concern over my reaction to Kabir's death, and her quickness in accusing others, seems a bit... defensive. …",
    "note": null,
-   "audio": "traitors/r2e7/22611add1779.wav",
+   "audio": "traitors/r2e7/563787acb58c.wav",
    "sayFrom": 6,
-   "sayFrames": 299,
-   "frames": 315,
+   "sayFrames": 300,
+   "frames": 316,
    "text": "Friends, I've noticed a pattern with Meera Iyer's behavior lately. Her concern over my reaction to Kabir's death, and her quickness in accusing others, seems a bit... defensive. …",
    "over": [
     {
@@ -433,12 +411,19 @@
      "cap": "ACCUSING MEERA x1",
      "n": null,
      "at": 25
+    },
+    {
+     "type": "counter",
+     "who": null,
+     "cap": "AI HALLUCINATION x14: MEERA ASKED ABOUT LAKSHMI, NOT ZOYA",
+     "n": null,
+     "at": 120
     }
    ]
   },
   {
    "kind": "rt",
-   "from": 1193,
+   "from": 765,
    "who": "farah",
    "present": [
     "meera",
@@ -455,10 +440,10 @@
    "tag": null,
    "sub": "Meera, I've noticed that you've been accusing others quite a bit lately, and I have to say, it seems like a defensive tactic to me. With Ananya's recent banishment and now your comments, I'm starting to wonder if you're hiding something. …",
    "note": null,
-   "audio": "traitors/r2e7/6eba5e322d37.wav",
+   "audio": "traitors/r2e7/0d63ca19698c.wav",
    "sayFrom": 6,
-   "sayFrames": 393,
-   "frames": 409,
+   "sayFrames": 395,
+   "frames": 411,
    "text": "Meera, I've noticed that you've been accusing others quite a bit lately, and I have to say, it seems like a defensive tactic to me. With Ananya's recent banishment and now your comments, I'm starting to wonder if you're hiding something. …",
    "over": [
     {
@@ -479,7 +464,7 @@
   },
   {
    "kind": "rt",
-   "from": 1602,
+   "from": 1176,
    "who": "raghav",
    "present": [
     "meera",
@@ -496,7 +481,7 @@
    "tag": null,
    "sub": "Meera, I've been thinking about your behavior. You've been accusing people left and right, trying to deflect attention away from yourself. …",
    "note": null,
-   "audio": "traitors/r2e7/050afc45fdad.wav",
+   "audio": "traitors/r2e7/1323e617767c.wav",
    "sayFrom": 6,
    "sayFrames": 244,
    "frames": 260,
@@ -520,7 +505,7 @@
   },
   {
    "kind": "rt",
-   "from": 1862,
+   "from": 1436,
    "who": "vikram",
    "present": [
     "meera",
@@ -537,10 +522,10 @@
    "tag": null,
    "sub": "Friends, I've noticed a pattern with Meera's behavior lately. …",
    "note": null,
-   "audio": "traitors/r2e7/d90909b3330b.wav",
+   "audio": "traitors/r2e7/2bd2e2817be0.wav",
    "sayFrom": 6,
-   "sayFrames": 119,
-   "frames": 135,
+   "sayFrames": 121,
+   "frames": 137,
    "text": "Friends, I've noticed a pattern with Meera's behavior lately. …",
    "over": [
     {
@@ -561,7 +546,7 @@
   },
   {
    "kind": "meme",
-   "from": 1997,
+   "from": 1573,
    "meme": "sides",
    "who": null,
    "mood": "shock",
@@ -598,7 +583,7 @@
   },
   {
    "kind": "rt",
-   "from": 2102,
+   "from": 1678,
    "who": "meera",
    "present": [
     "meera",
@@ -623,7 +608,7 @@
   },
   {
    "kind": "rt",
-   "from": 2275,
+   "from": 1851,
    "who": "vikram",
    "present": [
     "meera",
@@ -638,35 +623,17 @@
    "mark": true,
    "accuse": null,
    "tag": "DEFENDS",
-   "sub": "… I noticed Meera's aggressive questioning during the round table discussion and found it concerning. I'm not trying to deflect attention; I'm simply trying to protect us all.",
+   "sub": "… I noticed Meera's aggressive questioning during the round table discussion and found it concerning. …",
    "note": null,
-   "audio": "traitors/r2e7/9af343762ce4.wav",
+   "audio": "traitors/r2e7/3bbc492f7cfd.wav",
    "sayFrom": 6,
-   "sayFrames": 299,
-   "frames": 315,
-   "text": "… I noticed Meera's aggressive questioning during the round table discussion and found it concerning. I'm not trying to deflect attention; I'm simply trying to protect us all."
-  },
-  {
-   "kind": "meme",
-   "from": 2590,
-   "meme": "punch",
-   "who": "vikram",
-   "mood": "smirk",
-   "prop": "sunglasses",
-   "cap": [
-    "'I'M NOT TRYING TO DEFLECT ATTENTION'",
-    "— THE TRAITOR 😎"
-   ],
-   "quotes": null,
-   "tally": null,
-   "sides": null,
-   "mark": true,
-   "frames": 66,
-   "text": null
+   "sayFrames": 176,
+   "frames": 192,
+   "text": "… I noticed Meera's aggressive questioning during the round table discussion and found it concerning. …"
   },
   {
    "kind": "vote",
-   "from": 2656,
+   "from": 2043,
    "who": "farah",
    "vote": "meera",
    "present": [
@@ -682,15 +649,15 @@
    "mark": true,
    "note": null,
    "reason": null,
-   "audio": "traitors/r2e7/1ab798e1602a.wav",
+   "audio": "traitors/r2e7/b7798c7dc26d.wav",
    "sayFrom": 6,
-   "sayFrames": 26,
-   "frames": 42,
+   "sayFrames": 34,
+   "frames": 50,
    "text": "Meera."
   },
   {
    "kind": "vote",
-   "from": 2698,
+   "from": 2093,
    "who": "daniel",
    "vote": "meera",
    "present": [
@@ -706,9 +673,9 @@
    "mark": true,
    "note": null,
    "reason": "Her constant, pointed questioning is becoming increasingly disruptive and designed to sow discord. …",
-   "audio": "traitors/r2e7/2c44775bdb26.wav",
+   "audio": "traitors/r2e7/0590bce174f3.wav",
    "sayFrom": 6,
-   "sayFrames": 24,
+   "sayFrames": 25,
    "frames": 75,
    "text": "Meera.",
    "over": [
@@ -723,7 +690,7 @@
   },
   {
    "kind": "vote",
-   "from": 2773,
+   "from": 2168,
    "who": "meera",
    "vote": "farah",
    "present": [
@@ -738,16 +705,25 @@
    "n": 3,
    "mark": true,
    "note": null,
-   "reason": null,
+   "reason": "Her defense of Lakshmi Devi seems rehearsed and suspicious.",
    "audio": "traitors/r2e7/36ec7ee3b2e2.wav",
    "sayFrom": 6,
    "sayFrames": 29,
-   "frames": 45,
-   "text": "Farah."
+   "frames": 75,
+   "text": "Farah.",
+   "over": [
+    {
+     "type": "tag",
+     "who": null,
+     "cap": "SHE VOTED FARAH, NOT RAGHAV 😬",
+     "n": null,
+     "at": 10
+    }
+   ]
   },
   {
    "kind": "vote",
-   "from": 2818,
+   "from": 2243,
    "who": "vikram",
    "vote": "meera",
    "present": [
@@ -763,15 +739,15 @@
    "mark": true,
    "note": null,
    "reason": null,
-   "audio": "traitors/r2e7/d0bd1baef32f.wav",
+   "audio": "traitors/r2e7/6c31687fd647.wav",
    "sayFrom": 6,
-   "sayFrames": 27,
-   "frames": 43,
+   "sayFrames": 28,
+   "frames": 44,
    "text": "Meera."
   },
   {
    "kind": "vote",
-   "from": 2861,
+   "from": 2287,
    "who": "zoya",
    "vote": "meera",
    "present": [
@@ -787,15 +763,15 @@
    "mark": true,
    "note": null,
    "reason": null,
-   "audio": "traitors/r2e7/f3d7589ee3a7.wav",
+   "audio": "traitors/r2e7/38ef6b7aead2.wav",
    "sayFrom": 6,
-   "sayFrames": 28,
-   "frames": 44,
+   "sayFrames": 29,
+   "frames": 45,
    "text": "Meera."
   },
   {
    "kind": "vote",
-   "from": 2905,
+   "from": 2332,
    "who": "bhaskar",
    "vote": "meera",
    "present": [
@@ -810,16 +786,25 @@
    "n": 3,
    "mark": true,
    "note": null,
-   "reason": null,
-   "audio": "traitors/r2e7/cd671ad32920.wav",
+   "reason": "Her aggressive questioning and accusations seem defensive and could be an attempt to deflect attention away from herself.",
+   "audio": "traitors/r2e7/1c84dcc3937b.wav",
    "sayFrom": 6,
-   "sayFrames": 27,
-   "frames": 43,
-   "text": "Meera."
+   "sayFrames": 29,
+   "frames": 75,
+   "text": "Meera.",
+   "over": [
+    {
+     "type": "tag",
+     "who": null,
+     "cap": "SUSPECTED ZOYA. VOTED MEERA 🤷",
+     "n": null,
+     "at": 10
+    }
+   ]
   },
   {
    "kind": "vote",
-   "from": 2948,
+   "from": 2407,
    "who": "raghav",
    "vote": "farah",
    "present": [
@@ -843,7 +828,7 @@
   },
   {
    "kind": "count",
-   "from": 2993,
+   "from": 2452,
    "title": "THE COUNT",
    "tally": {
     "meera": 5,
@@ -854,35 +839,35 @@
     "farah"
    ],
    "mark": true,
-   "audio": "traitors/r2e7/a004ec107f85.wav",
+   "audio": "traitors/r2e7/fbea6da8c423.wav",
    "sayFrom": 6,
-   "sayFrames": 81,
-   "frames": 97,
+   "sayFrames": 84,
+   "frames": 100,
    "text": "Meera, 5. Farah, 2."
   },
   {
    "kind": "hush",
-   "from": 3090,
+   "from": 2552,
    "room": "round_table",
    "frames": 24,
    "text": null
   },
   {
    "kind": "host",
-   "from": 3114,
+   "from": 2576,
    "who": "meera",
    "title": "BANISHED",
    "room": "round_table",
    "mark": true,
-   "audio": "traitors/r2e7/2aea1124b3ca.wav",
+   "audio": "traitors/r2e7/4e3a069226dc.wav",
    "sayFrom": 6,
-   "sayFrames": 75,
-   "frames": 91,
+   "sayFrames": 78,
+   "frames": 94,
    "text": "Meera Iyer has been banished."
   },
   {
    "kind": "banish",
-   "from": 3205,
+   "from": 2670,
    "who": "meera",
    "mark": true,
    "sub": "I can't believe this. I've been trying to protect us all, to stay one step ahead of the Traitors. But it seems my suspicion has turned against me. …",
@@ -894,32 +879,32 @@
   },
   {
    "kind": "hush",
-   "from": 3474,
+   "from": 2939,
    "room": "round_table",
    "frames": 24,
    "text": null
   },
   {
    "kind": "reveal",
-   "from": 3498,
+   "from": 2963,
    "who": "meera",
    "role": "faithful",
    "mark": true,
-   "audio": "traitors/r2e7/89090d89a115.wav",
+   "audio": "traitors/r2e7/9699e8304a17.wav",
    "sayFrom": 6,
-   "sayFrames": 75,
-   "frames": 91,
+   "sayFrames": 79,
+   "frames": 95,
    "text": "Meera Iyer was a Faithful."
   },
   {
    "kind": "meme",
-   "from": 3589,
+   "from": 3058,
    "meme": "score",
    "who": null,
    "mood": "shock",
    "prop": null,
    "cap": [
-    "SHE SUSPECTED RAGHAV FROM DAY 3 😭",
+    "ANOTHER INNOCENT GONE 😭",
     "TRAITORS 6 - 0 FAITHFULS"
    ],
    "quotes": null,
@@ -931,14 +916,14 @@
   },
   {
    "kind": "hush",
-   "from": 3664,
+   "from": 3133,
    "room": "title",
    "frames": 24,
    "text": null
   },
   {
    "kind": "end",
-   "from": 3688,
+   "from": 3157,
    "title": "The Traitors win.",
    "sub": "The lines are the AIs' own. The characters, the edit and the jokes are ours.",
    "audio": "traitors/r2e7/731e23b2d354.wav",
@@ -949,7 +934,7 @@
   },
   {
    "kind": "result",
-   "from": 3763,
+   "from": 3232,
    "winner": "traitor",
    "traitors": [
     "vikram",
@@ -971,15 +956,15 @@
    },
    "title": "SEASON 1 RESULT",
    "mark": true,
-   "audio": "traitors/r2e7/53cbd98ff8c8.wav",
+   "audio": "traitors/r2e7/712c86c4d725.wav",
    "sayFrom": 6,
-   "sayFrames": 192,
-   "frames": 208,
-   "text": "The Traitors win. Mistral, Qwen and Granite: not one of their Traitors was ever voted out."
+   "sayFrames": 306,
+   "frames": 322,
+   "text": "The Traitors were played by Mistral, Qwen and Granite. The same three models also played Tanvi, Meera and Kabir, who lost. It was the role, not the model."
   },
   {
    "kind": "end",
-   "from": 3971,
+   "from": 3554,
    "title": "Which AI should we cast next? Tell us in the comments.",
    "sub": "The lines are the AIs' own. The characters, the edit and the jokes are ours.",
    "audio": "traitors/r2e7/f01fc46f68a8.wav",

@@ -2,7 +2,7 @@
  "id": "r2e4",
  "episode": 4,
  "lang": "en",
- "totalFrames": 4123,
+ "totalFrames": 4101,
  "music": "traitors/r2e4/score.wav",
  "cast": [
   {
@@ -320,36 +320,56 @@
  ],
  "segs": [
   {
-   "kind": "meme",
+   "kind": "chat",
    "from": 0,
-   "meme": "split",
-   "who": null,
-   "mood": "shock",
-   "prop": null,
+   "who": "farah",
+   "to": "daniel",
+   "n": 2,
+   "mark": true,
+   "sub": "The brooch is a family heirloom, actually. …",
+   "note": null,
+   "audio": "traitors/r2e4/9bfdd79ee56d.wav",
+   "sayFrom": 6,
+   "sayFrames": 76,
+   "frames": 92,
+   "text": "The brooch is a family heirloom, actually. …"
+  },
+  {
+   "kind": "chat",
+   "from": 92,
+   "who": "daniel",
+   "to": "farah",
+   "n": 2,
+   "mark": true,
+   "sub": "Ms. Siddiqui, the brooch is a family heirloom, actually. …",
+   "note": null,
+   "audio": "traitors/r2e4/e9d05f490a7a.wav",
+   "sayFrom": 6,
+   "sayFrames": 112,
+   "frames": 128,
+   "text": "Ms. Siddiqui, the brooch is a family heirloom, actually. …"
+  },
+  {
+   "kind": "meme",
+   "from": 220,
+   "meme": "punch",
+   "who": "daniel",
+   "mood": "neutral",
+   "prop": "question",
    "cap": [
-    "AI COPY-PASTE 🤖"
+    "HE JUST COPIED HER ANSWER",
+    "WORD FOR WORD 🤖"
    ],
-   "quotes": [
-    {
-     "who": "farah",
-     "text": "The brooch is a family heirloom, actually. It's been passed down to me from my grandmother.",
-     "label": "Farah"
-    },
-    {
-     "who": "daniel",
-     "text": "Ms. Siddiqui, the brooch is a family heirloom, actually. It's been passed down to me from my grandmother.",
-     "label": "Daniel, seconds later"
-    }
-   ],
+   "quotes": null,
    "tally": null,
    "sides": null,
    "mark": true,
-   "frames": 100,
+   "frames": 66,
    "text": null
   },
   {
    "kind": "title",
-   "from": 100,
+   "from": 286,
    "title": "EPISODE 4 · COPY-PASTE",
    "mark": true,
    "dead": [
@@ -363,49 +383,8 @@
    "text": "The Traitors can't agree on a victim. And the house starts repeating itself, word for word."
   },
   {
-   "kind": "rules",
-   "from": 288,
-   "n": 4,
-   "rows": [
-    [
-     "CAP",
-     "Black cap = Traitor. Everyone else: Faithful.",
-     "#fca5a5"
-    ],
-    [
-     "AI",
-     "Every player is a free AI model.",
-     "#93c5fd"
-    ]
-   ],
-   "audio": "traitors/r2e4/ea4b4768fae0.wav",
-   "sayFrom": 6,
-   "sayFrames": 188,
-   "frames": 204,
-   "text": "Black cap means Traitor. Everyone else is a Faithful. Every player is a free AI model."
-  },
-  {
    "kind": "tower",
-   "from": 492,
-   "who": "zoya",
-   "present": [
-    "vikram",
-    "raghav",
-    "zoya"
-   ],
-   "n": 2,
-   "mark": true,
-   "sub": "Tonight, we need to focus on Ananya Sharma. Her youthful exuberance is infectious, but it also hides a shrewd mind. …",
-   "note": null,
-   "audio": "traitors/r2e4/ee5cbaeac4f5.wav",
-   "sayFrom": 6,
-   "sayFrames": 212,
-   "frames": 228,
-   "text": "Tonight, we need to focus on Ananya Sharma. Her youthful exuberance is infectious, but it also hides a shrewd mind. …"
-  },
-  {
-   "kind": "tower",
-   "from": 720,
+   "from": 474,
    "who": "raghav",
    "present": [
     "vikram",
@@ -440,7 +419,7 @@
   },
   {
    "kind": "tower",
-   "from": 873,
+   "from": 627,
    "who": "vikram",
    "present": [
     "vikram",
@@ -458,8 +437,46 @@
    "text": "Raghav, Zoya, I think it's best if we target Farah Siddiqui tonight. Her chess brooch and the way she asked pointed questions during the round table discussion were suspicious. …"
   },
   {
+   "kind": "tower",
+   "from": 942,
+   "who": "zoya",
+   "present": [
+    "vikram",
+    "raghav",
+    "zoya"
+   ],
+   "n": 2,
+   "mark": true,
+   "sub": "Tonight, we need to target Kabir Sethi. …",
+   "note": null,
+   "audio": "traitors/r2e4/f18bd5142c87.wav",
+   "sayFrom": 6,
+   "sayFrames": 85,
+   "frames": 101,
+   "text": "Tonight, we need to target Kabir Sethi. …"
+  },
+  {
+   "kind": "tower",
+   "from": 1043,
+   "who": "raghav",
+   "present": [
+    "vikram",
+    "raghav",
+    "zoya"
+   ],
+   "n": 2,
+   "mark": true,
+   "sub": "Agreed, let's target Kabir Sethi tonight. …",
+   "note": null,
+   "audio": "traitors/r2e4/6fa7f7987ef3.wav",
+   "sayFrom": 6,
+   "sayFrames": 87,
+   "frames": 103,
+   "text": "Agreed, let's target Kabir Sethi tonight. …"
+  },
+  {
    "kind": "plot",
-   "from": 1188,
+   "from": 1146,
    "murder": {
     "farah": 1,
     "kabir": 2
@@ -469,6 +486,11 @@
     "ananya": 2
    },
    "victim": "kabir",
+   "votes": {
+    "vikram": "farah",
+    "raghav": "kabir",
+    "zoya": "kabir"
+   },
    "mark": true,
    "audio": "traitors/r2e4/48d3d2321d49.wav",
    "sayFrom": 6,
@@ -487,14 +509,14 @@
   },
   {
    "kind": "hush",
-   "from": 1368,
+   "from": 1326,
    "room": "breakfast",
    "frames": 24,
    "text": null
   },
   {
    "kind": "host",
-   "from": 1392,
+   "from": 1350,
    "who": "kabir",
    "role": "murder",
    "room": "breakfast",
@@ -508,7 +530,7 @@
   },
   {
    "kind": "room",
-   "from": 1682,
+   "from": 1640,
    "who": "lakshmi",
    "room": "breakfast",
    "present": [
@@ -543,7 +565,7 @@
   },
   {
    "kind": "think",
-   "from": 1791,
+   "from": 1749,
    "who": "vikram",
    "mark": true,
    "sub": "I'm trying to deflect suspicion from Raghav and myself. I'll continue to push the narrative that Tanvi and now Kabir were the traitors. …",
@@ -551,11 +573,20 @@
    "sayFrom": 6,
    "sayFrames": 245,
    "frames": 261,
-   "text": "I'm trying to deflect suspicion from Raghav and myself. I'll continue to push the narrative that Tanvi and now Kabir were the traitors. …"
+   "text": "I'm trying to deflect suspicion from Raghav and myself. I'll continue to push the narrative that Tanvi and now Kabir were the traitors. …",
+   "over": [
+    {
+     "type": "tag",
+     "who": null,
+     "cap": "EVERYONE HEARD KABIR WAS A FAITHFUL 🤦",
+     "n": null,
+     "at": 30
+    }
+   ]
   },
   {
    "kind": "room",
-   "from": 2052,
+   "from": 2010,
    "who": "vikram",
    "room": "breakfast",
    "present": [
@@ -577,20 +608,11 @@
    "sayFrom": 6,
    "sayFrames": 225,
    "frames": 241,
-   "text": "What a horrifying turn of events, I hope we can all remain focused on identifying the Traitors and bring this game to a close.",
-   "over": [
-    {
-     "type": "tag",
-     "who": null,
-     "cap": "EVERYONE HEARD KABIR WAS A FAITHFUL 🤦",
-     "n": null,
-     "at": 20
-    }
-   ]
+   "text": "What a horrifying turn of events, I hope we can all remain focused on identifying the Traitors and bring this game to a close."
   },
   {
    "kind": "plan",
-   "from": 2293,
+   "from": 2251,
    "who": "raghav",
    "suspect": "lakshmi",
    "talk": "lakshmi",
@@ -614,7 +636,7 @@
   },
   {
    "kind": "meme",
-   "from": 2469,
+   "from": 2427,
    "meme": "punch",
    "who": "lakshmi",
    "mood": "shock",
@@ -632,7 +654,7 @@
   },
   {
    "kind": "chat",
-   "from": 2535,
+   "from": 2493,
    "who": "raghav",
    "to": "lakshmi",
    "n": 2,
@@ -647,7 +669,7 @@
   },
   {
    "kind": "chat",
-   "from": 2865,
+   "from": 2823,
    "who": "lakshmi",
    "to": "raghav",
    "n": 2,
@@ -671,13 +693,13 @@
   },
   {
    "kind": "meme",
-   "from": 3052,
+   "from": 3010,
    "meme": "split",
    "who": null,
    "mood": "shock",
    "prop": null,
    "cap": [
-    "SAME SPEECH. TWICE. SHE REPLIED TWICE, WORD FOR WORD, TOO 🔁"
+    "COPY-PASTE x1 + x2: SAME SPEECH, SAME REPLY, TWICE 🔁"
    ],
    "quotes": [
     {
@@ -694,12 +716,12 @@
    "tally": null,
    "sides": null,
    "mark": true,
-   "frames": 100,
+   "frames": 120,
    "text": null
   },
   {
    "kind": "chat",
-   "from": 3152,
+   "from": 3130,
    "who": "daniel",
    "to": "farah",
    "n": 2,
@@ -714,7 +736,7 @@
   },
   {
    "kind": "chat",
-   "from": 3407,
+   "from": 3385,
    "who": "farah",
    "to": "daniel",
    "n": 2,
@@ -729,7 +751,7 @@
   },
   {
    "kind": "chat",
-   "from": 3575,
+   "from": 3553,
    "who": "daniel",
    "to": "farah",
    "n": 2,
@@ -753,7 +775,7 @@
   },
   {
    "kind": "meme",
-   "from": 3791,
+   "from": 3769,
    "meme": "punch",
    "who": "daniel",
    "mood": "neutral",
@@ -771,14 +793,14 @@
   },
   {
    "kind": "meme",
-   "from": 3857,
+   "from": 3835,
    "meme": "sides",
    "who": null,
    "mood": "shock",
    "prop": null,
    "cap": [
     "SECRET PLANS, DAY 2: WHO THEY'RE AFTER",
-    "LAKSHMI AND FARAH ARE FAITHFULS"
+    "LAST NIGHT'S PLANNED SCAPEGOAT, ANANYA? FORGOTTEN 🤷"
    ],
    "quotes": null,
    "tally": null,
@@ -808,7 +830,7 @@
   },
   {
    "kind": "end",
-   "from": 3967,
+   "from": 3945,
    "title": "At the round table, one line from breakfast becomes a weapon.",
    "sub": "The lines are the AIs' own. The characters, the edit and the jokes are ours.",
    "audio": "traitors/r2e4/7ae03ac8d9f4.wav",

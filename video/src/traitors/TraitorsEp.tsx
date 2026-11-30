@@ -226,7 +226,9 @@ export const TraitorsEp: React.FC<{ tl: EpTL }> = ({ tl }) => {
           c.fillStyle = "#4c1d95"; c.font = SANS(64, 900); c.textAlign = "center"; c.fillText("💭 THINKS…", 540, 492); c.textAlign = "left";
           if (s.raw && !s.audio) {   // a note shown, not voiced: its own words, then the translation as the subtitle
             c.fillStyle = "rgba(255,255,255,0.96)"; rr(c, 70, 1360, W - 140, 220, 20); c.fill();
-            c.font = '700 40px "WenQuanYi Zen Hei", "Noto Sans Telugu", Arial'; c.fillStyle = "#111"; wrap(c, s.raw, 880).slice(0, 4).forEach((l, i) => c.fillText(l, 100, 1420 + i * 50));
+            c.font = '700 40px "WenQuanYi Zen Hei", "Noto Sans Telugu", Arial'; c.fillStyle = "#111";
+            const cj: string[] = []; let cur = ""; for (const ch of Array.from(s.raw)) { if (c.measureText(cur + ch).width > 880) { cj.push(cur); cur = ch; } else cur += ch; } if (cur) cj.push(cur);   // Chinese has no spaces: wrap by character
+            cj.slice(0, 4).forEach((l, i) => c.fillText(l, 100, 1420 + i * 50));
           }
           tag(c, "PRIVATE THOUGHT · ONLY YOU SEE THIS", W / 2, 330, "#1e1b4b", "#c4b5fd", 28);
           nameCard(c, sp, 60, 1180, 720, k0, mark);
@@ -251,6 +253,9 @@ export const TraitorsEp: React.FC<{ tl: EpTL }> = ({ tl }) => {
             drawAvatar(c, AV(q), 300, y + 200, 0.6, md as Mood, r);
             c.font = SANS(60, 900); c.fillStyle = "#fff"; c.fillText(q.name.split(" ")[0], 470, y + 230); c.restore();
           });
+          const votes = (s as Seg & { votes?: Record<string, string> }).votes ?? {};
+          Object.entries(votes).forEach(([t, v], i) => { const a = P(t), b = P(v); if (!a || !b) return; const k = seg(lf, 30 + i * 6, 40 + i * 6); if (k <= 0) return;
+            c.save(); c.globalAlpha = clamp(k * 2); c.font = SANS(34, 900); c.fillStyle = "#fecaca"; c.textAlign = "center"; c.fillText(`${a.name.split(" ")[0].toUpperCase()} VOTED ${b.name.split(" ")[0].toUpperCase()}`, W / 2, 1380 + i * 46); c.restore(); c.textAlign = "left"; });
           subtitle(c, s.text ?? "", lf - (s.sayFrom ?? 0), 0, s.sayFrames ?? s.frames, 1560, "#fecaca");
         } else if (s.kind === "meme") {   // a meme beat (MEME_STYLE.md)
           const a = sp ? AV(sp, !!sp.traitor) : undefined;
@@ -270,7 +275,8 @@ export const TraitorsEp: React.FC<{ tl: EpTL }> = ({ tl }) => {
             if (s.cap) memeText(c, s.cap[0] ?? "", 300, 84, 980, "#fde047");
             (s.sides ?? []).forEach((g, i) => { const y = 440 + i * 400; const k = seg(lf, 6 + i * 14, 18 + i * 14); if (k <= 0) return;
               c.save(); c.globalAlpha = clamp(k * 2); c.fillStyle = "rgba(30,41,59,0.95)"; rr(c, 50, y, W - 100, 360, 24); c.fill(); c.strokeStyle = g.col ?? "#facc15"; c.lineWidth = 6; rr(c, 50, y, W - 100, 360, 24); c.stroke();
-              c.font = MEME_FONT(60); c.fillStyle = g.col ?? "#facc15"; c.fillText(g.label.toUpperCase(), 90, y + 80);
+              let lf2 = 60; c.font = MEME_FONT(lf2); while (c.measureText(g.label.toUpperCase()).width > 900 && lf2 > 30) { lf2 -= 2; c.font = MEME_FONT(lf2); }
+              c.fillStyle = g.col ?? "#facc15"; c.fillText(g.label.toUpperCase(), 90, y + 80);
               const many = g.who.length > 4, sp2 = many ? 118 : 220, zz = many ? 0.27 : 0.42;
               g.who.forEach((id, j) => { const q = P(id); if (!q) return; const x = (many ? 115 : 160) + j * sp2; drawAvatar(c, AV(q, false), x, y + 190, zz, "neutral", r); });
               c.restore(); });
@@ -436,11 +442,11 @@ export const TraitorsEp: React.FC<{ tl: EpTL }> = ({ tl }) => {
           c.textAlign = "center"; c.font = SANS(64, 900); c.fillStyle = GOLD; const tl3 = wrap(c, s.title ?? "", 940); tl3.forEach((t, q) => c.fillText(t, W / 2, 700 + q * 80));
           c.font = SANS(34, 700); c.fillStyle = "#cbd5e1"; wrap(c, s.sub ?? "", 940).forEach((t, q) => c.fillText(t, W / 2, 700 + tl3.length * 80 + 90 + q * 46)); c.textAlign = "left";
         }
-        const oy = s.kind === "rt" && (s.accuse || s.tag) ? 570 : 480;   // overlays keep clear of the accuse chip
+        const oy = s.kind === "rt" && (s.accuse || s.tag) ? 570 : (s.kind === "plan" || s.kind === "think" || s.kind === "vote") ? 1060 : 480;   // overlays keep clear of chips, cards and the vote grid
         let lane = 0;   // badges stack downwards; the ghost has its own place
         (s.over ?? []).forEach((o) => { const y = o.type === "ghost" ? oy : oy + 100 * lane; if (o.type !== "ghost") lane++; overlay(c, o, lf, (id?: string) => { const q = P(id); return q ? AV(q, false) : undefined; }, r, y); });
         // the series bug
-        c.font = SANS(28, 900); c.fillStyle = "rgba(255,255,255,0.85)"; c.fillText(`AI TRAITORS · EP ${tl.episode}`, 40, 250);
+        if (s.kind !== "meme") c.font = SANS(28, 900), c.fillStyle = "rgba(255,255,255,0.85)", c.fillText(`AI TRAITORS · EP ${tl.episode}${tl.id.startsWith("r2") ? "  ·  BLACK CAP = TRAITOR" : ""}`, 40, 250);
       }} />
     </AbsoluteFill>
   );

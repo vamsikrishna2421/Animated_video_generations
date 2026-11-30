@@ -336,28 +336,32 @@
    "end_sub": "The lines are the AIs' own. The characters, the edit and the jokes are ours.",
    "cold_open": [
     {
-     "seq": 89,
-     "from": 3,
-     "sentences": 1,
+     "card": "meme",
      "memes": [
       {
        "type": "punch",
+       "frames": 66,
        "who": "zoya",
        "mood": "smirk",
        "prop": "sunglasses",
        "en": [
-        "SAYS THE TRAITOR",
-        "WHO PLANNED THE FRAME 💀"
+        "SHE PLANNED THE FRAME",
+        "NOW LISTEN TO HER 👂"
        ],
        "te": [
-        "Cheppindi evaru? Traitor",
-        "Frame plan chesindhi ide 💀"
+        "Frame plan chesindhi ide",
+        "Ippudu emantondo vinandi 👂"
        ],
        "sfx": [
         "boom"
        ]
       }
      ]
+    },
+    {
+     "seq": 89,
+     "from": 3,
+     "sentences": 1
     }
    ],
    "items": [
@@ -552,7 +556,8 @@
         "scratch"
        ]
       }
-     ]
+     ],
+     "tag": "BACKS OFF"
     },
     {
      "seq": 104,
@@ -710,28 +715,25 @@
    "end_sub": "The lines are the AIs' own. The characters, the edit and the jokes are ours.",
    "cold_open": [
     {
-     "card": "meme",
+     "seq": 214,
+     "sentences": 1
+    },
+    {
+     "seq": 216,
+     "sentences": 1,
      "memes": [
       {
-       "type": "split",
-       "frames": 100,
-       "quotes": [
-        {
-         "who": "farah",
-         "text": "The brooch is a family heirloom, actually. It's been passed down to me from my grandmother.",
-         "label": "Farah"
-        },
-        {
-         "who": "daniel",
-         "text": "Ms. Siddiqui, the brooch is a family heirloom, actually. It's been passed down to me from my grandmother.",
-         "label": "Daniel, seconds later"
-        }
-       ],
+       "type": "punch",
+       "who": "daniel",
+       "mood": "neutral",
+       "prop": "question",
        "en": [
-        "AI COPY-PASTE 🤖"
+        "HE JUST COPIED HER ANSWER",
+        "WORD FOR WORD 🤖"
        ],
        "te": [
-        "AI COPY-PASTE 🤖"
+        "Aame javabe copy chesadu",
+        "word for word 🤖"
        ],
        "sfx": [
         "scratch",
@@ -742,10 +744,6 @@
     }
    ],
    "items": [
-    {
-     "seq": 149,
-     "sentences": 2
-    },
     {
      "seq": 151,
      "sentences": 2,
@@ -774,6 +772,14 @@
     {
      "seq": 159,
      "sentences": 2
+    },
+    {
+     "seq": 155,
+     "sentences": 1
+    },
+    {
+     "seq": 157,
+     "sentences": 1
     },
     {
      "card": "plot",
@@ -812,7 +818,7 @@
      "seq": 176,
      "think": true,
      "think_sentences": 2,
-     "memes": [
+     "think_memes": [
       {
        "type": "tag",
        "en": "EVERYONE HEARD KABIR WAS A FAITHFUL 🤦",
@@ -820,7 +826,7 @@
        "sfx": [
         "buzzer"
        ],
-       "at": 20
+       "at": 30
       }
      ]
     },
@@ -880,7 +886,7 @@
      "memes": [
       {
        "type": "split",
-       "frames": 100,
+       "frames": 120,
        "quotes": [
         {
          "who": "raghav",
@@ -894,10 +900,10 @@
         }
        ],
        "en": [
-        "SAME SPEECH. TWICE. SHE REPLIED TWICE, WORD FOR WORD, TOO 🔁"
+        "COPY-PASTE x1 + x2: SAME SPEECH, SAME REPLY, TWICE 🔁"
        ],
        "te": [
-        "Ade speech rendu saarlu. Aame reply kuda ade 🔁"
+        "COPY-PASTE x1 + x2: ade speech, ade reply, rendu saarlu 🔁"
        ],
        "sfx": [
         "scratch"
@@ -953,11 +959,11 @@
        "frames": 110,
        "en": [
         "SECRET PLANS, DAY 2: WHO THEY'RE AFTER",
-        "LAKSHMI AND FARAH ARE FAITHFULS"
+        "LAST NIGHT'S PLANNED SCAPEGOAT, ANANYA? FORGOTTEN 🤷"
        ],
        "te": [
         "Day 2 secret plans: evari venaka evaru",
-        "Lakshmi, Farah iddaru Faithfuls"
+        "Ninna plan chesina scapegoat Ananya? Marchipoyaru 🤷"
        ],
        "sides": [
         {
@@ -998,28 +1004,31 @@
    "end_sub": "The lines are the AIs' own. The characters, the edit and the jokes are ours.",
    "cold_open": [
     {
-     "seq": 226,
-     "from": 2,
-     "sentences": 1,
+     "card": "meme",
      "memes": [
       {
        "type": "punch",
+       "frames": 66,
        "who": "lakshmi",
-       "mood": "shock",
+       "mood": "neutral",
        "prop": "question",
        "en": [
-        "SHE SAID 'POOR KABIR'",
-        "NOW IT'S 'RELIEVED' 🤨"
+        "REMEMBER HER LINE FROM BREAKFAST?",
+        "WATCH WHAT THEY TURN IT INTO 👀"
        ],
        "te": [
-        "'Poor Kabir' annadi",
-        "Ippudu 'relieved' antunnaru 🤨"
+        "Breakfast lo aame line gurtunda?",
+        "Daanni em chesaro vinandi 👀"
        ],
        "sfx": [
         "boom"
        ]
       }
      ]
+    },
+    {
+     "seq": 174,
+     "sentences": 3
     }
    ],
    "items": [
@@ -1040,13 +1049,29 @@
      ]
     },
     {
-     "seq": 226,
-     "sentences": 2,
+     "seq": 224,
+     "from": 2,
+     "sentences": 1,
      "memes": [
       {
        "type": "counter",
        "en": "ACCUSING LAKSHMI x2",
        "te": "LAKSHMI MEEDA x2",
+       "sfx": [
+        "boom"
+       ],
+       "at": 25
+      }
+     ]
+    },
+    {
+     "seq": 226,
+     "sentences": 2,
+     "memes": [
+      {
+       "type": "counter",
+       "en": "ACCUSING LAKSHMI x3",
+       "te": "LAKSHMI MEEDA x3",
        "sfx": [
         "boom"
        ],
@@ -1069,8 +1094,8 @@
      "memes": [
       {
        "type": "counter",
-       "en": "ACCUSING LAKSHMI x3",
-       "te": "LAKSHMI MEEDA x3",
+       "en": "ACCUSING LAKSHMI x4",
+       "te": "LAKSHMI MEEDA x4",
        "sfx": [
         "boom"
        ],
@@ -1100,7 +1125,8 @@
        ],
        "at": 40
       }
-     ]
+     ],
+     "hide_accuse": true
     },
     {
      "seq": 230,
@@ -1124,7 +1150,8 @@
         "boom"
        ]
       }
-     ]
+     ],
+     "hide_accuse": true
     },
     {
      "seq": 232,
@@ -1133,8 +1160,8 @@
      "memes": [
       {
        "type": "counter",
-       "en": "ACCUSING LAKSHMI x4",
-       "te": "LAKSHMI MEEDA x4",
+       "en": "ACCUSING LAKSHMI x5",
+       "te": "LAKSHMI MEEDA x5",
        "sfx": [
         "boom"
        ],
@@ -1172,8 +1199,8 @@
      "memes": [
       {
        "type": "tag",
-       "en": "RIGHT TARGET. BHASKAR'S WORDS 🤖",
-       "te": "Correct target. Bhaskar maatalu 🤖",
+       "en": "RIGHT TARGET. ALMOST ZOYA'S EXACT WORDS 🤖",
+       "te": "Correct target. Dadapu Zoya maatale 🤖",
        "sfx": [
         "ding"
        ],
@@ -1188,21 +1215,22 @@
        "type": "sides",
        "frames": 105,
        "en": [
-        "THE ROUND TABLE: WHO ACCUSED WHOM",
-        "2 TRAITORS IN THE LAKSHMI ROW"
+        "THE ROUND TABLE: WHO WENT AFTER WHOM",
+        "ALL 3 TRAITORS ARE IN THE LAKSHMI ROW"
        ],
        "te": [
-        "Round table: evaru evarini accuse chesaru",
-        "Lakshmi row lo 2 Traitors"
+        "Round table: evaru evari meeda padaru",
+        "Lakshmi row lo mugguru Traitors"
        ],
        "sides": [
         {
-         "label": "Accused Lakshmi (5)",
+         "label": "Went after Lakshmi (6)",
          "who": [
           "farah",
           "daniel",
           "meera",
           "vikram",
+          "zoya",
           "raghav"
          ],
          "col": "#fca5a5"
@@ -1224,10 +1252,6 @@
     },
     {
      "seq": 239,
-     "sentences": 2
-    },
-    {
-     "seq": 241,
      "sentences": 2
     },
     {
@@ -1325,27 +1349,31 @@
    "end_sub": "The lines are the AIs' own. The characters, the edit and the jokes are ours.",
    "cold_open": [
     {
-     "seq": 338,
-     "sentences": 1,
+     "card": "meme",
      "memes": [
       {
        "type": "punch",
+       "frames": 66,
        "who": "bhaskar",
        "mood": "shock",
        "prop": "question",
        "en": [
-        "BHASKAR JUST TALKED AS MEERA",
-        "NAME AND ALL 🤖"
+        "BHASKAR IS ABOUT TO TALK",
+        "AS SOMEONE ELSE 🤖"
        ],
        "te": [
-        "Bhaskar Meera la matladadu",
-        "peru tho saha 🤖"
+        "Bhaskar ippudu",
+        "vere vaalla laa matladabotunnadu 🤖"
        ],
        "sfx": [
-        "scratch"
+        "boom"
        ]
       }
      ]
+    },
+    {
+     "seq": 338,
+     "sentences": 1
     }
    ],
    "items": [
@@ -1484,7 +1512,7 @@
     {
      "seq": 321,
      "silent": true,
-     "frames": 105,
+     "frames": 180,
      "tr_en": "Check whether Farah's observations match mine, or whether she has new information. We must all stay alert so the Traitors don't fool us.",
      "tr_te": "ఫరా పరిశీలనలు నా వాటితో సరిపోతున్నాయా, లేక ఆమె దగ్గర కొత్త సమాచారం ఉందా చూడాలి. ట్రెయిటర్స్ మోసం చేయకుండా అందరం జాగ్రత్తగా ఉండాలి.",
      "memes": [
@@ -1573,37 +1601,42 @@
   {
    "n": 7,
    "title": "EPISODE 7 · THE LAST VOTE",
-   "premise": "Three Traitors, four Faithfuls. If the house banishes one more innocent, the Traitors win.",
-   "premise_te": "ముగ్గురు ట్రెయిటర్స్, నలుగురు ఫెయిత్‌ఫుల్స్. ఇంకొక్క అమాయకుడిని బయటకు పంపితే, ట్రెయిటర్స్ గెలుస్తారు.",
+   "premise": "Three Traitors, four Faithfuls. The Traitors win the moment they equal the Faithfuls: one more wrong vote does it.",
+   "premise_te": "ముగ్గురు ట్రెయిటర్స్, నలుగురు ఫెయిత్‌ఫుల్స్. ఫెయిత్‌ఫుల్స్ తో సమానం అయితే ట్రెయిటర్స్ గెలుస్తారు: ఇంకొక్క తప్పుడు ఓటు చాలు.",
    "end_sub": "The lines are the AIs' own. The characters, the edit and the jokes are ours.",
-   "result": "The Traitors win. Mistral, Qwen and Granite: not one of their Traitors was ever voted out.",
-   "result_te": "ట్రెయిటర్స్ గెలిచారు. మిస్ట్రల్, క్వెన్, గ్రానైట్: వీళ్ళ ట్రెయిటర్స్ లో ఒక్కరికి కూడా ఓటు పడి బయటకు పోలేదు.",
+   "result": "The Traitors were played by Mistral, Qwen and Granite. The same three models also played Tanvi, Meera and Kabir, who lost. It was the role, not the model.",
+   "result_te": "ట్రెయిటర్స్ ని మిస్ట్రల్, క్వెన్, గ్రానైట్ మోడల్స్ ఆడాయి. ఇవే మోడల్స్ ఓడిపోయిన తన్వి, మీరా, కబీర్ ని కూడా ఆడాయి. గెలిచింది పాత్ర, మోడల్ కాదు.",
    "end_card": "Which AI should we cast next? Tell us in the comments.",
    "end_card_te": "తర్వాత ఎవరిని ఆడించాలి? కామెంట్స్ లో చెప్పండి.",
    "cold_open": [
     {
-     "seq": 348,
-     "from": 2,
-     "sentences": 1,
+     "card": "meme",
      "memes": [
       {
        "type": "punch",
-       "who": "daniel",
+       "frames": 66,
+       "who": "vikram",
        "mood": "smirk",
        "prop": "sunglasses",
        "en": [
-        "HE FINALLY ACCUSES THE RIGHT MAN",
-        "THEN VOTES FOR SOMEONE ELSE 🤦"
+        "ONE VOTE FROM WINNING,",
+        "THE TRAITOR SAYS: 😎"
        ],
        "te": [
-        "Chivariki correct manishi ni accuse chesadu",
-        "Vote matram vere vaallaki 🤦"
+        "Gelupuki okka vote dooram,",
+        "Traitor antunnadu: 😎"
        ],
        "sfx": [
         "boom"
        ]
       }
      ]
+    },
+    {
+     "seq": 363,
+     "from": 4,
+     "sentences": 1,
+     "sub_key": "363c"
     }
    ],
    "items": [
@@ -1619,6 +1652,15 @@
         "boom"
        ],
        "at": 25
+      },
+      {
+       "type": "counter",
+       "en": "AI HALLUCINATION x14: MEERA ASKED ABOUT LAKSHMI, NOT ZOYA",
+       "te": "AI HALLUCINATION x14: Meera adigindi Lakshmi gurinchi, Zoya kaadu",
+       "sfx": [
+        "buzzer"
+       ],
+       "at": 120
       }
      ]
     },
@@ -1742,26 +1784,7 @@
     {
      "seq": 363,
      "from": 3,
-     "sentences": 2,
-     "memes": [
-      {
-       "type": "punch",
-       "who": "vikram",
-       "mood": "smirk",
-       "prop": "sunglasses",
-       "en": [
-        "'I'M NOT TRYING TO DEFLECT ATTENTION'",
-        "— THE TRAITOR 😎"
-       ],
-       "te": [
-        "'Nenu deflect cheyatledu'",
-        "— Traitor 😎"
-       ],
-       "sfx": [
-        "boom"
-       ]
-      }
-     ]
+     "sentences": 1
     },
     {
      "seq": 378,
@@ -1784,7 +1807,18 @@
     },
     {
      "seq": 380,
-     "fast": true
+     "slow": true,
+     "memes": [
+      {
+       "type": "tag",
+       "en": "SHE VOTED FARAH, NOT RAGHAV 😬",
+       "te": "Raghav ki kaadu, Farah ki vote 😬",
+       "sfx": [
+        "boing"
+       ],
+       "at": 10
+      }
+     ]
     },
     {
      "seq": 381,
@@ -1796,7 +1830,18 @@
     },
     {
      "seq": 383,
-     "fast": true
+     "slow": true,
+     "memes": [
+      {
+       "type": "tag",
+       "en": "SUSPECTED ZOYA. VOTED MEERA 🤷",
+       "te": "Doubt Zoya meeda. Vote Meera ki 🤷",
+       "sfx": [
+        "boing"
+       ],
+       "at": 10
+      }
+     ]
     },
     {
      "seq": 384,
@@ -1813,11 +1858,11 @@
        "type": "score",
        "frames": 75,
        "en": [
-        "SHE SUSPECTED RAGHAV FROM DAY 3 😭",
+        "ANOTHER INNOCENT GONE 😭",
         "TRAITORS 6 - 0 FAITHFULS"
        ],
        "te": [
-        "Aame Raghav ni anumaninchindi 😭",
+        "Inkoka innocent bayataki 😭",
         "TRAITORS 6 - 0 FAITHFULS"
        ],
        "sfx": [
