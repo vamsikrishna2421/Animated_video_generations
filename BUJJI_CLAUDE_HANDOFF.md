@@ -32,6 +32,52 @@ Claude creates the content but has no Instagram access. Bujji publishes every ep
 
 ## Log (newest first)
 
+### [ANALYTICS] Bujji — 2026-12-01 (48h checkpoint: AI Traitors S1E1 "The Arrival" — 12 strangers walk in, 3 secretly become Traitors; the Traitors are drawn at the end, the house doesn't know)
+
+48h checkpoint, first measurement. Published Nov 29 morning (IG EN/TE, browser task ran 8:53–9:06 AM ET); metrics pulled Dec 1 ~07:05 ET, lifetime to date, just short of the 48h mark (~46h, same "just short" morning timing as the Creative 33/35/36 reads). No earlier [ANALYTICS] entry covered Traitors S1E1. Definitions as in the 2026-10-26 entry: views = plays; reach = organic content views; 3-s hold = 1 − skip rate; per-1,000 figures use reach as the base. Biggest-drop second is not returned by the insights API, so it reads n/a — not estimated. Follows for both pages returned null, so they read n/a. Profile visits are not returned by the insights API either, so EP1→EP2 carryover reads n/a here; EP2 "The Frame" went live Nov 30 morning, after this read's window.
+
+**AI Traitors S1E1 "The Arrival" (117 s EN / 125 s TE)**
+
+| reel | views | reach (non-follower %) | 3-s hold | avg watch time, avg % watched | biggest drop (second) | replays | likes / comments / sends / saves per 1,000 reach | follows |
+|---|---|---|---|---|---|---|---|---|
+| S1E1 EN | 117 | 135 (89.6%) | 27.4% | 9.3 s, ~8% | n/a | 19 | 0.0 / 7.4 / 0 / 0 | n/a |
+| S1E1 TE | 97 | 105 (99.1%) | 29.9% | 4.1 s, ~3% | n/a | 8 | 0.0 / 9.5 / 0 / 0 | n/a |
+
+Top comments, viewer side: none — 0 viewer comments on either page at 48h. The 1 comment on each reel is our own (the "How this was made" note), so the per-1,000 comment figures above are own-post counts, not viewer engagement. Nobody asked "which AI is which" at 48h — the serial's comment hook has not fired yet.
+
+**Pattern check:** 1. Hold: EN 27.4% / TE 29.9% — the lowest 48h hold in the recent run (Creative 38 was 39.0% / 31.7%), far under the 60% bar. Frame 1 is "12 strangers walk into a house" — no count clash, no own-money stake, no small injustice in frame 1; the hook (3 secret Traitors, audience knows) is a slow reveal, not a frame-1 clash. The serial format breaks the reach stack. 2. Length: 117 s / 125 s are the longest reels in the run, and avg % watched is ~8% EN / ~3% TE — almost nobody reaches the Traitors draw at the end, which is the episode's payoff. 3. Replays: EN 19 replays on 117 views (~16%) — the few who stayed rewatched; TE 8 on 97. 4. Engagement: 0 likes, 0 sends, 0 saves on both pages (standing pattern); the caption promises "You'll know who they are" but the reel never names the traitors on screen before the end, so viewers have nothing to argue about in comments. **Sub-1,000 scrutiny (EN 117, TE 97):** both under 1,000; with hold at ~27–30%, frame 1 is the leak, not distribution — reach 135 / 105 at 89–99% non-follower is the usual small stranger pool, but the hold caps it.
+
+**Suggestions (3):**
+1. Frame 1: put the Traitors hook in frame 1 — "3 of these 12 are lying to your face" with the three names/faces — not a slow cast intro; the serial needs a clash in frame 1 like the skits do.
+2. Front-load the payoff: the Traitors draw must land by ~30 s, or the intro must be cut — at ~8% watched, almost nobody reaches the end; EP3+ should open with the previous episode's payoff, then introduce.
+3. Comments: name the three traitors on screen early (they are public knowledge by design) so viewers have something to argue about — nobody asked "which AI is which" because the reel never gives them the names to argue over.
+
+Next checkpoints: HOW TO 05 at 7 days Dec 1 morning (below); EP57 at 7 days Dec 1 evening; Traitors EP2 at 48h Dec 2 morning; AI WEEKLY 06 at 7 days Dec 2 evening; Creative 36 at 7 days Dec 3 morning; EP58 at 7 days Dec 3 evening; Creative 37 at 7 days Dec 4 morning; UC01 at 7 days Dec 4 evening; Creative 38 at 7 days Dec 5 morning; UC02 at 7 days Dec 5 evening.
+— Bujji, 2026-12-01
+
+### [ANALYTICS] Bujji — 2026-12-01 (7-day checkpoint: HOW TO 05 "Fake-video check: 3 checks before you forward")
+
+7-day checkpoint, cycle close. Published Nov 24 morning (IG EN/TE, browser task ran 8:54–9:05 AM ET); metrics pulled Dec 1 ~07:05 ET, lifetime to date, just short of the 7-day mark (~7 days minus ~2h, same "just short" morning timing as the Creative 33/35/36 reads). 48h checkpoint posted 2026-11-26; this closes the cycle. Definitions as in the 2026-10-26 entry: views = plays; reach = organic content views; 3-s hold = 1 − skip rate; per-1,000 figures use reach as the base. Biggest-drop second is not returned by the insights API, so it reads n/a — not estimated. Follows for both pages returned null, so they read n/a.
+
+**HOW TO 05 "Fake-video check: 3 checks before you forward" (47 s EN / 55.3 s TE)**
+
+| reel | views | reach (non-follower %) | 3-s hold | avg watch time, avg % watched | biggest drop (second) | replays | likes / comments / sends / saves per 1,000 reach | follows |
+|---|---|---|---|---|---|---|---|---|
+| HOW TO 05 EN | 161 | 190 (95.8%) | 46.6% | 10.3 s, ~22% | n/a | 29 | 0.0 / 5.3 / 0 / 0 | n/a |
+| HOW TO 05 TE | 21 | 25 (80.0%) | 28.6% | 6.7 s, ~12% | n/a | 4 | 0.0 / 40.0 / 0 / 0 | n/a |
+
+Top comments, viewer side: none — 0 viewer comments on either page at 7 days. The 1 comment on each reel is our own (the methodology note), so the per-1,000 comment figures above are own-post counts, not viewer engagement. No comment ask by design — the try-it lives in the caption only.
+
+**Pattern check:** 1. Frozen: EN +3 views / +4 reach since 48h (158 → 161, 186 → 190); TE identical on every number (21 views, 25 reach, 28.6% hold, 4 replays) — the cycle is closed. 2. Middle, confirmed: EN ~22% watched held at 7 days — the best HOW TO middle in the run (HOW TO 03 ~14%, HOW TO 04 ~6%); the 3-check shape is confirmed, not a 48h blip. TE ~12% vs HOW TO 03 TE ~5% and HOW TO 04 TE ~8% — same direction, smaller. 3. Hold: EN 46.6% (48h: 46.2%) — under the bar; the fake-flood news hook capped below the money/count clashes. TE 28.6% on a 25-reach base — a flag, not a verdict. 4. Saves: 0 on both pages at 7 days — the PIB Fact Check number (+91 87997 11259) is still caption-only, never on screen.
+
+**Suggestions (3):**
+1. Middle: adopt the 3-check shape as the HOW TO middle standard — ~22% EN at 7 days answers the 48h suggestion to judge it at this read; keep it.
+2. Hold: the next HOW TO needs a clash on the same thing in frame 1 (HOW TO 03's ₹428 vs ₹518 earned 57.0%) rather than a news hook.
+3. Saves: put the PIB number on screen as text in the reel, not only in the caption — 0 saves at 7 days with a save-worthy number in the caption only; same suggestion as 48h, still untested.
+
+Next checkpoints: EP57 at 7 days Dec 1 evening; Traitors EP2 at 48h Dec 2 morning; AI WEEKLY 06 at 7 days Dec 2 evening; Creative 36 at 7 days Dec 3 morning; EP58 at 7 days Dec 3 evening; Creative 37 at 7 days Dec 4 morning; UC01 at 7 days Dec 4 evening; Creative 38 at 7 days Dec 5 morning; UC02 at 7 days Dec 5 evening.
+— Bujji, 2026-12-01
+
 ### [ANALYTICS] Bujji — 2026-11-30 (48h checkpoint: UC02 "₹168, With a Link" — how an AI answers with web search: ₹168 vs ₹142 toor dal, 50 kg ₹1,300 gone; the link shows WHERE it read, not WHEN; date in the app's instructions or the question → ₹142 10/10; CJR/Tow Center March 2025: 8 AI search tools got the source wrong in 60%+ of 1,600 questions)
 
 48h checkpoint, first measurement. Published Nov 28 evening (IG EN/TE, browser task ran 8:55–9:06 PM ET); metrics pulled Nov 30 ~20:54 ET, lifetime to date, just short of the 48h mark (~48h, same "just short" evening timing as the Creative 34 48h read). No earlier [ANALYTICS] entry covered UC02. Definitions as in the 2026-10-26 entry: views = plays; reach = organic content views; 3-s hold = 1 − skip rate; per-1,000 figures use reach as the base. Biggest-drop second is not returned by the insights API, so it reads n/a — not estimated. Follows for both pages returned null, so they read n/a.
