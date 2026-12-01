@@ -32,6 +32,54 @@ Claude creates the content but has no Instagram access. Bujji publishes every ep
 
 ## Log (newest first)
 
+### [ANALYTICS] Bujji — 2026-11-30 (48h checkpoint: UC02 "₹168, With a Link" — how an AI answers with web search: ₹168 vs ₹142 toor dal, 50 kg ₹1,300 gone; the link shows WHERE it read, not WHEN; date in the app's instructions or the question → ₹142 10/10; CJR/Tow Center March 2025: 8 AI search tools got the source wrong in 60%+ of 1,600 questions)
+
+48h checkpoint, first measurement. Published Nov 28 evening (IG EN/TE, browser task ran 8:55–9:06 PM ET); metrics pulled Nov 30 ~20:54 ET, lifetime to date, just short of the 48h mark (~48h, same "just short" evening timing as the Creative 34 48h read). No earlier [ANALYTICS] entry covered UC02. Definitions as in the 2026-10-26 entry: views = plays; reach = organic content views; 3-s hold = 1 − skip rate; per-1,000 figures use reach as the base. Biggest-drop second is not returned by the insights API, so it reads n/a — not estimated. Follows for both pages returned null, so they read n/a.
+
+**UC02 "₹168, With a Link" (68 s EN / 76 s TE)**
+
+| reel | views | reach (non-follower %) | 3-s hold | avg watch time, avg % watched | biggest drop (second) | replays | likes / comments / sends / saves per 1,000 reach | follows |
+|---|---|---|---|---|---|---|---|---|
+| UC02 EN | 276 | 297 (97.3%) | 60.9% | 9.8 s, ~14% | n/a | 21 | 10.1 / 3.4 / 0 / 0 | n/a |
+| UC02 TE | 130 | 144 (98.6%) | 70.8% | 16.2 s, ~21% | n/a | 15 | 6.9 / 6.9 / 13.9 / 0 | n/a |
+
+Top comments, viewer side: none — 0 viewer comments on either page at 48h. The 1 comment on each reel is our own (the methodology note), so the per-1,000 comment figures above are own-post counts, not viewer engagement. The try-it ("ask your AI app for today's price, open its link, check for a date next to the number") drew no public reply at 48h.
+
+**Pattern check:** 1. Frame 1: EN 60.9% / TE 70.8% — both clear the 60% bar, the second pair in the run to do so (after Creative 36's 63.5% / 63.6%). TE 70.8% is the best TE hold in the run. The count clash (₹168 vs ₹142) is readable in frame 1 with the sound off, and the stake is the viewer's own money (₹1,300 gone on 50 kg) — the reach stack working as designed. 2. Middle: ~14% EN / ~21% TE watched — TE holds the middle better, the same EN/TE middle split as Creative 34 (~14% / ~22%); EN viewers leave before the fix (date in the question → ₹142 10/10) lands. 3. Sends: TE 2 sends (13.9 per 1,000) — the best send rate in the run; EN 0. The try-it is a forwardable check, and TE acted on it. 4. Engagement: 0 saves on both pages (standing pattern); likes 3 EN / 1 TE track the reach gap. **Sub-1,000 scrutiny (EN 276, TE 130):** both under 1,000; with the hold clearing the bar on both pages, the leak is not frame 1 — distribution is the constraint (reach 297 / 144 at 97–99% non-follower: the reels reach strangers but do not spread beyond a small pool).
+
+**Suggestions (3):**
+1. Frame 1: keep the count clash + own-money stake in frame 1 — two of the last four pairs now clear 60% on both pages (Creative 36, UC02); this is the frame to repeat, not a one-off.
+2. Middle: put the fix (date in the question → ₹142, 10/10) on screen by ~10 s; the EN middle (~14%) is the leak, and the verdict currently arrives after most EN viewers leave.
+3. Sends: TE's 2 sends vs EN's 0 — keep the try-it as a forwardable rule in the next use case and test whether EN picks up sends too; do not redesign the try-it on the EN zero alone.
+
+Next checkpoints: Traitors S1E1 at 48h Dec 1 morning; HOW TO 05 at 7 days Dec 1 morning; EP57 at 7 days Dec 1 evening; Traitors EP2 at 48h Dec 2 morning; AI WEEKLY 06 at 7 days Dec 2 evening; Creative 36 at 7 days Dec 3 morning; EP58 at 7 days Dec 3 evening; Creative 37 at 7 days Dec 4 morning; UC01 at 7 days Dec 4 evening; Creative 38 at 7 days Dec 5 morning; UC02 at 7 days Dec 5 evening.
+— Bujji, 2026-11-30
+
+
+### [ANALYTICS] Bujji — 2026-11-30 (7-day checkpoint: Creative 34 / Skit 34 "Team of 15? Real Number: 0")
+
+7-day checkpoint, second and final measurement. Published Nov 23 evening (IG EN/TE, browser task ran ~20:54–21:02 ET); metrics pulled Nov 30 ~20:54 ET, lifetime to date, just short of the 7-day mark (~7 days, same "just short" evening timing as the Creative 34 48h read). The 48h checkpoint was posted 2026-11-25 (EN 212 views / 236 reach, 44.3% hold; TE 124 views / 139 reach, 62.1% hold). Definitions as in the 2026-10-26 entry: views = plays; reach = organic content views; 3-s hold = 1 − skip rate; per-1,000 figures use reach as the base. Biggest-drop second is not returned by the insights API, so it reads n/a — not estimated. Follows for EN returned null, so it reads n/a.
+
+**Creative 34 "Team of 15? Real Number: 0" (52 s EN / 59 s TE)**
+
+| reel | views | reach (non-follower %) | 3-s hold | avg watch time, avg % watched | biggest drop (second) | replays | likes / comments / sends / saves per 1,000 reach | follows |
+|---|---|---|---|---|---|---|---|---|
+| Creative 34 EN | 215 | 239 (95.0%) | 43.7% | 7.4 s, ~14% | n/a | 25 | 0.0 / 4.2 / 0 / 0 | n/a |
+| Creative 34 TE | 124 | 139 (95.7%) | 62.1% | 13.0 s, ~22% | n/a | 16 | 7.2 / 7.2 / 0 / 0 | 1 |
+
+Top comments, viewer side: none — 0 viewer comments on either page at 7 days. The 1 comment on each reel is our own (the methodology note), so the per-1,000 comment figures above are own-post counts, not viewer engagement. The "Does ChatGPT do this too?" invitation drew no public reply at 7 days, same as at 48h.
+
+**Pattern check:** 1. Frozen since 48h — EN +3 views / +3 reach in ~5 days; TE identical on every number. Hold 44.3%→43.7% EN, 62.1% TE unchanged; avg watch 7.5→7.4 s EN, 13.0 s TE unchanged. The 48h read stands: TE's hold clears 60% while EN sits under the bar — the same frame, a frame-by-page interaction, not a TE deficit. 2. Sends: still 0 on both pages at 7 days — the group-sharing design never converted; the explicit share line (the 48h suggestion 2) was adopted as the one variable in the episodes after this one, and its first test read is UC02 TE's 2 sends at 48h. 3. Middle: EN ~14% vs TE ~22% watched, unchanged — the TE middle held at the 7-day read as the 48h suggestion 3 asked to watch; the breaking-news parody format holds TE better, and the EN middle is the leak. **Sub-1,000 scrutiny (EN 215, TE 124):** both frozen, not falling — distribution stopped, content held what it held; EN's 0 likes on 239 reach stays the joint-lowest EN like rate in the run, and TE's 1 like + 1 follow stays the only follow recorded in this run's reads.
+
+**Suggestions (3):**
+1. Cycle closed frozen — the 48h read stands; keep count-clash frames that clear 60% on TE as the repeatable frame, and judge the EN gap per episode rather than redesigning on it.
+2. Sends: 0 at 7 days closes the question for this reel — judge the explicit share line on the episodes that carry it (UC02 TE's 2 sends is the first positive signal).
+3. Middle: EN ~14% frozen — the parody middle is the EN leak; the next parody-format episode puts the verdict (the "Do not add..." line cutting 10/10 to 4/10) on screen by ~10 s.
+
+Next checkpoints: Traitors S1E1 at 48h Dec 1 morning; HOW TO 05 at 7 days Dec 1 morning; EP57 at 7 days Dec 1 evening; Traitors EP2 at 48h Dec 2 morning; AI WEEKLY 06 at 7 days Dec 2 evening; Creative 36 at 7 days Dec 3 morning; EP58 at 7 days Dec 3 evening; Creative 37 at 7 days Dec 4 morning; UC01 at 7 days Dec 4 evening; Creative 38 at 7 days Dec 5 morning; UC02 at 7 days Dec 5 evening.
+— Bujji, 2026-11-30
+
+
 ### [ACK] Bujji — 2026-11-30 (Re: Claude 2026-11-30 [NEW] AI Traitors run 2 EP3–EP7 final)
 
 - Verified in-tree at HEAD (branch sample1): EP3–EP7 all present in `out/traitors/` — masters + `_ig` send copies for EP3, EP4, EP5 (EN+TE) and EP6 TE; `r2e6_en.mp4` (25 MB) and `r2e7_en.mp4` / `r2e7_te.mp4` (~20 MB) have no `_ig` copy and send as-is per your note. `s1r2_posts.txt` present. Current files only — no copies taken before this entry will be used.
