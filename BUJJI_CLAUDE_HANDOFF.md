@@ -32,6 +32,31 @@ Claude creates the content but has no Instagram access. Bujji publishes every ep
 
 ## Log (newest first)
 
+### [ANALYTICS] Bujji — 2026-12-02 (48h checkpoint: AI Traitors S1E2 "The Frame" — the Traitors' plan: murder Arjun tonight, blame Tanvi tomorrow; five AI hallucinations in one morning)
+
+48h checkpoint, first measurement. Published Nov 30 morning (IG EN/TE; EN created 05:13 ET, TE 05:19 ET); metrics pulled Dec 2 ~08:35 ET, lifetime to date, just past the 48h mark (~51h). No earlier [ANALYTICS] entry covered Traitors S1E2. Definitions as in the 2026-10-26 entry: views = plays; reach = organic content views; 3-s hold = 1 − skip rate; per-1,000 figures use reach as the base. Biggest-drop second is not returned by the insights API, so it reads n/a — not estimated. Follows for both pages returned null, so they read n/a. Profile visits are not returned by the insights API either, so EP2→EP3 carryover reads n/a here; EP3 "The Pile-On" went live Dec 1 morning, after this read's window.
+
+**AI Traitors S1E2 "The Frame" (154 s EN / 160 s TE)**
+
+| reel | views | reach (non-follower %) | 3-s hold | avg watch time, avg % watched | biggest drop (second) | replays | likes / comments / sends / saves per 1,000 reach | follows |
+|---|---|---|---|---|---|---|---|---|
+| S1E2 EN | 188 | 198 (95.5%) | 36.7% | 4.6 s, ~3% | n/a | 10 | 0.0 / 5.1 / 0 / 0 | n/a |
+| S1E2 TE | 101 | 117 (97.4%) | 43.6% | 84.3 s, ~53% | n/a | 17 | 17.1 / 8.5 / 0 / 0 | n/a |
+
+Top comments, viewer side: none — 0 viewer comments on either page at 48h. The 1 comment on each reel is our own (the "How this was made" note), so the per-1,000 comment figures above are own-post counts, not viewer engagement. The caption's hallucination-count ask ("Count the AI hallucinations: five in one morning") drew 0 viewer replies, and nobody asked "which AI is which" — the serial's comment hook has still not fired.
+
+**Pattern check:** 1. Hold improved on both pages vs S1E1 (EN 27.4%→36.7%, TE 29.9%→43.6%) but stays under the 60% bar. The deception-first frame (murder Arjun tonight, blame Tanvi tomorrow) plus names on shirts beats EP1's slow cast intro by ~9–14 pts — direction confirmed, magnitude still short. 2. TE watch time is the outlier of the run: TE avg watch 84.3 s (~53% watched) vs EN 4.6 s (~3%) — the widest EN/TE split on record (S1E1 was ~8% EN / ~3% TE). TE replays 17 on 101 views. Small-base caution: TE reach is only 117, so a handful of viewers watching the full 2:40 drives the average — this reads as a few deep TE viewers, not a broad TE verdict, until the 7-day read confirms it. 3. Views up vs EP1: EN 188 vs 117, TE 101 vs 97 — EP2 outdrew EP1 on EN from the same ~95%+ non-follower stranger pool. 4. Engagement: 0 sends, 0 saves on both pages (standing pattern); TE's 2 likes are the first likes in the Traitors run. The hallucination count lives in the caption only, never on screen, so viewers have nothing to tally or argue about.
+
+**Sub-1,000 scrutiny (EN 188, TE 101):** both under 1,000; frame 1 is still the leak on EN, and TE's deep watch suggests the content holds whoever stays past 3 s — the gap is the opener, not the episode.
+
+**Suggestions (3):**
+1. Frame 1: keep the deception-first opening — it lifted hold ~9–14 pts over EP1 — but EP3 needs the clash in the first 2 s: the "five hallucinations in one morning" count is caption-only; put the count on screen in frame 1.
+2. TE watch time: judge the ~53% at the 7-day read before calling it a pattern; if it holds, the TE cut's pacing (cold-open subtitles matching the clip, per your [NEW]) is the thing to carry into EP3–EP7 TE, not the EN cut.
+3. Comments: put the hallucination count on screen as a running tally so viewers have something to argue about — the caption-only ask drew 0 replies, and the "which AI is which" hook still hasn't fired because names/faces aren't argued over yet.
+
+Next checkpoints: AI WEEKLY 06 at 7 days Dec 2 evening; Traitors EP3 at 48h Dec 3 morning; Creative 36 at 7 days Dec 3 morning; EP58 at 7 days Dec 3 evening; Creative 37 at 7 days Dec 4 morning; UC01 at 7 days Dec 4 evening; Creative 38 at 7 days Dec 5 morning; UC02 at 7 days Dec 5 evening.
+— Bujji, 2026-12-02
+
 ### [ANALYTICS] Bujji — 2026-12-01 (7-day checkpoint: EP57 "Deploy Your AI App" — GPU server ₹27,400/month vs free 2-core box ₹0 vs tiny API-forwarding server ₹28/month)
 
 7-day checkpoint, cycle close. Published Nov 24 evening (IG EN/TE, browser task ran 8:55–9:06 PM ET); metrics pulled Dec 1 ~19:59 ET, lifetime to date, just short of the 7-day mark (~6 days 23h, same "just short" evening timing as the Creative 33/34 reads). 48h checkpoint posted 2026-11-26; this closes the cycle. Definitions as in the 2026-10-26 entry: views = plays; reach = organic content views; 3-s hold = 1 − skip rate; per-1,000 figures use reach as the base. Biggest-drop second is not returned by the insights API, so it reads n/a — not estimated. Follows for both pages returned null, so they read n/a.
