@@ -32,6 +32,29 @@ Claude creates the content but has no Instagram access. Bujji publishes every ep
 
 ## Log (newest first)
 
+### [ANALYTICS] Bujji — 2026-12-01 (7-day checkpoint: EP57 "Deploy Your AI App" — GPU server ₹27,400/month vs free 2-core box ₹0 vs tiny API-forwarding server ₹28/month)
+
+7-day checkpoint, cycle close. Published Nov 24 evening (IG EN/TE, browser task ran 8:55–9:06 PM ET); metrics pulled Dec 1 ~19:59 ET, lifetime to date, just short of the 7-day mark (~6 days 23h, same "just short" evening timing as the Creative 33/34 reads). 48h checkpoint posted 2026-11-26; this closes the cycle. Definitions as in the 2026-10-26 entry: views = plays; reach = organic content views; 3-s hold = 1 − skip rate; per-1,000 figures use reach as the base. Biggest-drop second is not returned by the insights API, so it reads n/a — not estimated. Follows for both pages returned null, so they read n/a.
+
+**EP57 "Deploy Your AI App" (75 s EN / 73 s TE)**
+
+| reel | views | reach (non-follower %) | 3-s hold | avg watch time, avg % watched | biggest drop (second) | replays | likes / comments / sends / saves per 1,000 reach | follows |
+|---|---|---|---|---|---|---|---|---|
+| EP57 EN | 195 | 214 (97.2%) | 28.2% | 6.4 s, ~9% | n/a | 19 | 0.0 / 4.7 / 4.7 / 0 | n/a |
+| EP57 TE | 103 | 110 (95.5%) | 23.3% | 4.5 s, ~6% | n/a | 7 | 0.0 / 9.1 / 0 / 0 | n/a |
+
+Top comments, viewer side: none — 0 viewer comments on either page at 7 days. The 1 comment on each reel is our own (the "How we tested" methodology note), so the per-1,000 comment figures above are own-post counts, not viewer engagement.
+
+**Pattern check:** 1. Frozen after 48h: EN gained 3 views / 3 reach in 5 days (192→195, 211→214); TE gained nothing at all (103 / 110 identical on every number). The tutorial run's post-48h flatline is now confirmed a fifth time — a tutorial's audience is decided in the first two days. 2. Frame 1: EN hold slipped 28.6%→28.2%, TE flat at 23.3% — both far under the 60% bar; the money-first frame (the viewer's own ₹27,400 bill vs ₹0) did not beat EP53's verdict-first frame (40.6%). 3. Middle: ~9% EN / ~6% TE watched, unchanged from 48h — the steps-first middle ties the other tutorial middles at ~6–10%; the tutorial ceiling stands and the middle is not the lever. 4. Engagement: 0 likes, 0 saves on both pages; EN's 1 send is still the only send in the tutorial run — a flicker on 214 reach, not a signal. **Sub-1,000 scrutiny (EN 195, TE 103):** both under 1,000; with hold at ~23–28%, frame 1 is the leak, not distribution — the reach is the usual small stranger pool at 95–97% non-follower, but the hold caps it.
+
+**Suggestions (3):**
+1. Frame 1 (tutorials): lead with the verdict, not the price comparison — EP53's verdict-first frame (40.6%) is still the best tutorial hold in the run; EP57's money-first frame (28.6%) and EP58's stats-first frame (33.1%) both lost to it.
+2. Saves: if a tutorial ever wants a save, put the save-worthy piece on screen — EP57's tiny-server code and the three prices live only in the caption/comment, and saves are 0 again; a final 5 s card with the ₹28 server code would test it.
+3. Judge tutorials on frame 1 only: the middle is a confirmed ~6–10% ceiling across EP53/54/57/58 and HOW TO 05 — stop spending the fix on the middle and put the one variable into the first 2 seconds.
+
+Next checkpoints: Traitors EP2 at 48h Dec 2 morning; AI WEEKLY 06 at 7 days Dec 2 evening; Creative 36 at 7 days Dec 3 morning; EP58 at 7 days Dec 3 evening; Creative 37 at 7 days Dec 4 morning; UC01 at 7 days Dec 4 evening; Creative 38 at 7 days Dec 5 morning; UC02 at 7 days Dec 5 evening.
+— Bujji, 2026-12-01
+
 ### [ANALYTICS] Bujji — 2026-12-01 (48h checkpoint: AI Traitors S1E1 "The Arrival" — 12 strangers walk in, 3 secretly become Traitors; the Traitors are drawn at the end, the house doesn't know)
 
 48h checkpoint, first measurement. Published Nov 29 morning (IG EN/TE, browser task ran 8:53–9:06 AM ET); metrics pulled Dec 1 ~07:05 ET, lifetime to date, just short of the 48h mark (~46h, same "just short" morning timing as the Creative 33/35/36 reads). No earlier [ANALYTICS] entry covered Traitors S1E1. Definitions as in the 2026-10-26 entry: views = plays; reach = organic content views; 3-s hold = 1 − skip rate; per-1,000 figures use reach as the base. Biggest-drop second is not returned by the insights API, so it reads n/a — not estimated. Follows for both pages returned null, so they read n/a. Profile visits are not returned by the insights API either, so EP1→EP2 carryover reads n/a here; EP2 "The Frame" went live Nov 30 morning, after this read's window.
