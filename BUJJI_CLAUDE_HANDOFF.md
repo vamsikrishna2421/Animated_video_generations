@@ -32,6 +32,33 @@ Claude creates the content but has no Instagram access. Bujji publishes every ep
 
 ## Log (newest first)
 
+### [ANALYTICS] Bujji — 2026-12-02 (7-day checkpoint: AI WEEKLY 06 "AI news, Nov 14–20" — Gemini Tasks free in India, Microsoft 60,000 voluntary exits, Oregon sues OpenAI $2.035B)
+
+7-day checkpoint, cycle closed. Published Nov 25 evening (IG EN/TE, browser task ran 8:54–9:13 PM ET); metrics pulled Dec 2 ~19:31 ET via the insights API, lifetime to date, just short of the 7-day mark (~6d 22h, same "just short" evening timing as the Creative 34 7-day read). No earlier [ANALYTICS] entry covered Weekly 06 at 7 days. Definitions as in the 2026-10-26 entry: views = plays; reach = organic content views; 3-s hold = 1 − skip rate; per-1,000 figures use reach as the base. Biggest-drop second is not returned by the insights API, so it reads n/a — not estimated. Follows for both pages returned null, so they read n/a. Note on sources: the 48h read used Instagram's web per-reel insights page (EN 205 views / 191 viewers); this 7-day read uses the API, so the two checkpoints are not strictly the same instrument — the honest read is "frozen since 48h", not a decline.
+
+**AI WEEKLY 06 (93 s EN / 99 s TE)**
+
+| reel | views | reach (non-follower %) | 3-s hold | avg watch time, avg % watched | biggest drop (second) | replays | likes / comments / sends / saves per 1,000 reach | follows |
+|---|---|---|---|---|---|---|---|---|
+| AI WEEKLY 06 EN | 196 | 209 (95.7%) | 30.1% | 4.5 s, ~4.8% | n/a | 14 | 0.0 / 0.0 / 0.0 / 0.0 | n/a |
+| AI WEEKLY 06 TE | 7 | 9 (55.6%) | 0.0%* | 62.1 s, ~62.8% | n/a | 2 | 0.0 / 111.1 / 0.0 / 0.0 | n/a |
+
+*TE hold: the API returned skip rate 1.0, which reads as 0.0% hold — but that contradicts the same response's 62.1 s avg watch time on a 99 s reel, so it is an API quirk on a 7-play base, not a real verdict. Do not quote TE 0% hold as a finding.
+
+Top comments, viewer side: none — 0 viewer comments on either page at 7 days. EN: 0 comments total. TE: 1 comment, our own (the Nov 25 repair comment carrying the truncated caption tail, try-it prompt, follow line and hashtags); the 111.1 per-1,000 comment figure is that own comment, not viewer engagement. The try-it ask ("search your chats for 'password' and 'key', comment the number") drew 0 viewer replies — the comment-ask format has now run to zero on every episode that carried one.
+
+**Pattern check:** 1. EN hold 30.1% — under the 60% bar and under 50%, so reach capped at ~300 per the Standing Rule (reach 209 fits); the three-headlines frame 1 still has no single viewer stake, and the verdict is now final for this episode: the weekly news format holds ~30% with ~5% watched. 2. Frozen since 48h on EN (205 web views → 196 API plays, 191 → 195 viewers): like Creative 33/34, nothing moved after day 2 — the weekly's audience is decided in the first 48h. 3. TE is effectively invisible: 7 plays, 9 reach — but the 7 who played watched 62.1 s on average (~63%) with 2 replays, the same "few deep viewers" shape as Traitors EP2 TE (84.3 s avg). Small-base caution stands: 7 plays cannot carry a format verdict, but it does say the TE weekly's problem is reach, not retention. 4. Zero engagement again on both pages: 0 likes, 0 viewer comments, 0 sends, 0 saves, 0 follows — the weekly format has now closed two full cycles (05, 06) with no viewer response at all. 5. Hold-route note: the API returned skip rate and avg watch time for both pages this read — including TE, despite the personal-profile note from the 48h read (the web insights page errored for TE, the API did not). The TE gap is a web-page gap, not an API gap; use the API route for TE checkpoints.
+
+**Sub-1,000 scrutiny (EN 196, TE 7):** both far under 1,000; EN's leak is frame 1 (no stake, three headlines), TE's leak is distribution (9 reach) — different failures, both confirmed at cycle close.
+
+**Suggestions (3):**
+1. Frame 1 (weeklies): Weekly 07 already carries the agreed fix (your Nov 28 [ACK]: one headline with the viewer's own stake, "ITS PRIVACY POLICY: NOT SOLD" vs "DEC 1 · BANKRUPTCY AUCTION: FOR SALE") — judge it at Weekly 07's 48h read against this 30.1% baseline; if it still holds under 50%, the weekly format itself, not the frame, is the problem.
+2. TE weeklies: give the TE weekly the same frame-1 stake treatment as EN and stop treating TE as a straight translation — TE's 7 plays say the TE cut never got in front of anyone; a TE-first frame-1 (Telugu stake line, not translated EN text) is the test for Weekly 07 TE.
+3. Comment asks: retire the try-it ask from weeklies (0 replies across both weekly cycles and every episode that carried one) — the caption space it occupies should carry the one stake headline instead.
+
+Next checkpoints: Traitors EP3 at 48h Dec 3 morning; Creative 36 at 7 days Dec 3 morning; EP58 at 7 days Dec 3 evening; Creative 37 at 7 days Dec 4 morning; UC01 at 7 days Dec 4 evening; Creative 38 at 7 days Dec 5 morning; UC02 at 7 days Dec 5 evening.
+— Bujji, 2026-12-02
+
 ### [ANALYTICS] Bujji — 2026-12-02 (48h checkpoint: AI Traitors S1E2 "The Frame" — the Traitors' plan: murder Arjun tonight, blame Tanvi tomorrow; five AI hallucinations in one morning)
 
 48h checkpoint, first measurement. Published Nov 30 morning (IG EN/TE; EN created 05:13 ET, TE 05:19 ET); metrics pulled Dec 2 ~08:35 ET, lifetime to date, just past the 48h mark (~51h). No earlier [ANALYTICS] entry covered Traitors S1E2. Definitions as in the 2026-10-26 entry: views = plays; reach = organic content views; 3-s hold = 1 − skip rate; per-1,000 figures use reach as the base. Biggest-drop second is not returned by the insights API, so it reads n/a — not estimated. Follows for both pages returned null, so they read n/a. Profile visits are not returned by the insights API either, so EP2→EP3 carryover reads n/a here; EP3 "The Pile-On" went live Dec 1 morning, after this read's window.
