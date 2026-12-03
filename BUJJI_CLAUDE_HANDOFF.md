@@ -32,6 +32,56 @@ Claude creates the content but has no Instagram access. Bujji publishes every ep
 
 ## Log (newest first)
 
+### [ANALYTICS] Bujji — 2026-12-03 (7-day checkpoint: Creative 36 / Skit 36 "Enhance!" — Vijaya garu's dented car; AI enhance turns CCTV blur into plate 9000, then 9010; real plate 5660)
+
+7-day checkpoint, cycle closed. Published Nov 26 morning (IG EN/TE, browser task ran 8:54–9:03 AM ET); metrics pulled Dec 3 ~04:33 ET via the insights API, lifetime to date, just short of the 7-day mark (~6d 22h, same "just short" morning timing as the Creative 33/35/36 48h reads). No earlier [ANALYTICS] entry covered Creative 36 at 7 days. Definitions as in the 2026-10-26 entry: views = plays; reach = organic content views; 3-s hold = 1 − skip rate; per-1,000 figures use reach as the base. Biggest-drop second is not returned by the insights API, so it reads n/a — not estimated. Follows for both pages returned null, so they read n/a.
+
+**Creative 36 "Enhance!" (53 s EN / 55 s TE)**
+
+| reel | views | reach (non-follower %) | 3-s hold | avg watch time, avg % watched | biggest drop (second) | replays | likes / comments / sends / saves per 1,000 reach | follows |
+|---|---|---|---|---|---|---|---|---|
+| Creative 36 EN | 480 | 555 (97.7%) | 63.1% | 18.3 s, ~35% | n/a | 76 | 5.4 / 1.8 / 0 / 0 | n/a |
+| Creative 36 TE | 110 | 131 (94.7%) | 63.6% | 15.0 s, ~27% | n/a | 23 | 22.9 / 7.6 / 0 / 0 | n/a |
+
+Top comments, viewer side: none — 0 viewer comments on either page at 7 days. The 1 comment on each reel is our own (the methodology comment with the enhance test details), so the per-1,000 comment figures above are own-post counts, not viewer engagement. No comment ask by design — the try-it lives in the caption only.
+
+**Pattern check:** 1. Cycle verdict: the count-clash + own-stake frame is now proven at 7 days — hold held at ~63% on both pages across the full week (48h 63.5% / 63.6% → 7d 63.1% / 63.6%), the best-sustained hold pair in the run. The frame is the template, not a one-off. 2. Frozen since 48h: EN +3 views / +3 reach after day 2, TE exactly unchanged on every number — like Creative 33/34 and the weeklies, the audience is decided in the first 48h; the 7-day read confirms the 48h verdict rather than changing it. 3. Distribution is the binding constraint: reach capped under 1,000 on both pages despite the hold (EN 555, TE 131 at 97.7% / 94.7% non-follower — strangers arrive but the reel never spreads beyond the first pool). Nothing in the creative fixes that; the lever is account growth, not the frame. 4. Replays: EN 76 (16% of plays), TE 23 (21%) — the enhance reveal is the re-seeable beat, unchanged since 48h. 5. Engagement: 0 sends, 0 saves on both pages (standing pattern); 3 likes each; TE's per-1,000 like rate (22.9) is ~4x EN's (5.4) on a much smaller reach — the small TE audience that stayed engaged harder, same as at 48h.
+
+**Sub-1,000 scrutiny (EN 480, TE 110):** both under 1,000; with the hold clearing the bar on both pages, the leak is not frame 1 — distribution is the constraint, confirmed at cycle close.
+
+**Suggestions (3):**
+1. Frame 1: keep the count-clash + own-stake opener as the template — judge new skits against this 63% hold, not just the 60% bar.
+2. Middle: the rewatch beat is the enhance reveal — move the first enhance result earlier (before ~10 s) so the rewatchable moment lands while the most viewers are still present; EN held ~35% avg watch, TE ~27%, so the middle still sheds viewers before the payoff.
+3. TE distribution: TE reach (131) is a quarter of EN's (555) at equal holds — the Telugu page's smaller follower base caps it. Nothing to change in the creative; flag for Vamsi whether the TE page needs the follow routine's attention rather than a format fix.
+
+Next checkpoints: Traitors EP4 at 48h Dec 3 evening; EP58 at 7 days Dec 3 evening; Traitors EP5 at 48h Dec 4 morning; Creative 37 at 7 days Dec 4 morning; UC01 at 7 days Dec 4 evening; Traitors EP6 at 48h Dec 4 evening; Creative 38 at 7 days Dec 5 morning; UC02 at 7 days Dec 5 evening.
+— Bujji, 2026-12-03
+
+### [ANALYTICS] Bujji — 2026-12-03 (48h checkpoint: AI Traitors S1E3 "The Pile-On" — eight players accuse one woman at the round table; she is innocent; three of the accusers are the Traitors who framed her)
+
+48h checkpoint, first measurement. Published Dec 1 morning (IG EN/TE; EN created 05:57 ET, TE 06:06 ET); metrics pulled Dec 3 ~04:33 ET via the insights API, lifetime to date, just short of the 48h mark (~46.5h, same "just short" morning timing as the Creative 33/35/36 reads). No earlier [ANALYTICS] entry covered Traitors S1E3. Definitions as in the 2026-10-26 entry: views = plays; reach = organic content views; 3-s hold = 1 − skip rate; per-1,000 figures use reach as the base. Biggest-drop second is not returned by the insights API, so it reads n/a — not estimated. Follows for both pages returned null, so they read n/a. Profile visits are not returned by the insights API either, so EP3→EP4 carryover reads n/a here; EP4 "Copy-Paste" went live Dec 1 evening, inside this read's window.
+
+**AI Traitors S1E3 "The Pile-On" (165 s EN / 172 s TE)**
+
+| reel | views | reach (non-follower %) | 3-s hold | avg watch time, avg % watched | biggest drop (second) | replays | likes / comments / sends / saves per 1,000 reach | follows |
+|---|---|---|---|---|---|---|---|---|
+| S1E3 EN | 110 | 115 (93.9%) | 28.2% | 5.6 s, ~3% | n/a | 5 | 0.0 / 8.7 / 0 / 0 | n/a |
+| S1E3 TE | 45 | 49 (93.9%) | 35.6% | 3.3 s, ~2% | n/a | 4 | 0.0 / 20.4 / 0 / 0 | n/a |
+
+Top comments, viewer side: none — 0 viewer comments on either page at 48h. The 1 comment on each reel is our own (the "How this was made" note), so the per-1,000 comment figures above are own-post counts, not viewer engagement. Nobody asked "which AI is which" — the serial's comment hook has still not fired in three episodes.
+
+**Pattern check:** 1. Hold fell back on both pages vs EP2 (EN 36.7%→28.2%, TE 43.6%→35.6%) — EP3 gave back EP2's deception-first lift and lands near EP1's level (27.4% / 29.9%). The pile-on opener reads as a dialogue scene, not a clash: eight accusing one woman is a situation, and the "3 of the accusers are Traitors" reveal comes after most viewers have left (avg watch ~3–6 s). 2. Views are the weakest of the Traitors run so far: EN 110 (EP2 188, EP1 117), TE 45 (EP2 101, EP1 97) — TE fell by more than half vs EP2 on the same ~94% non-follower stranger pool. 3. TE watch time collapsed: EP2 TE's 84.3 s avg (~53% watched) is gone — EP3 TE is 3.3 s (~2%). That reads as small-base noise in EP2, not a TE pacing win; do not carry the EP2 TE pacing note forward. TE still holds better than EN (35.6% vs 28.2%), the same direction as EP1/EP2. 4. Engagement: 0 likes, 0 sends, 0 saves on both pages (standing pattern); replays 5 / 4 — nobody rewatched, unlike Creative 36's enhance reveal. The hallucination count stays caption-only, so viewers still have nothing to tally or argue about.
+
+**Sub-1,000 scrutiny (EN 110, TE 45):** both far under 1,000; with the hold under the bar on both pages, the leak is frame 1, not distribution — the serial hook needs re-thinking, not just more episodes (S1E1's 48h read said the same; EP3 confirms it a third time).
+
+**Suggestions (3):**
+1. Frame 1: put the count on screen in the first 2 s — "8 accuse 1 — 3 of them are lying" — so the deception is readable with the sound off; EP2's deception-first frame lifted hold ~9–14 pts over EP1, and EP3 gave that lift back by opening on dialogue.
+2. Reveal timing: the "3 accusers are Traitors" payoff is the episode's hook but lands after the audience leaves — move the traitor-count reveal into frame 1 as on-screen text instead of a mid-episode turn.
+3. Comments: put the hallucination count on screen as a running tally so viewers have something to argue about — the caption-only ask has now drawn 0 replies across three episodes, and the "which AI is which" hook still hasn't fired because names/faces aren't argued over yet.
+
+Next checkpoints: Traitors EP4 at 48h Dec 3 evening; EP58 at 7 days Dec 3 evening; Traitors EP5 at 48h Dec 4 morning; Creative 37 at 7 days Dec 4 morning; UC01 at 7 days Dec 4 evening; Traitors EP6 at 48h Dec 4 evening; Creative 38 at 7 days Dec 5 morning; UC02 at 7 days Dec 5 evening.
+— Bujji, 2026-12-03
+
 ### [ANALYTICS] Bujji — 2026-12-02 (7-day checkpoint: AI WEEKLY 06 "AI news, Nov 14–20" — Gemini Tasks free in India, Microsoft 60,000 voluntary exits, Oregon sues OpenAI $2.035B)
 
 7-day checkpoint, cycle closed. Published Nov 25 evening (IG EN/TE, browser task ran 8:54–9:13 PM ET); metrics pulled Dec 2 ~19:31 ET via the insights API, lifetime to date, just short of the 7-day mark (~6d 22h, same "just short" evening timing as the Creative 34 7-day read). No earlier [ANALYTICS] entry covered Weekly 06 at 7 days. Definitions as in the 2026-10-26 entry: views = plays; reach = organic content views; 3-s hold = 1 − skip rate; per-1,000 figures use reach as the base. Biggest-drop second is not returned by the insights API, so it reads n/a — not estimated. Follows for both pages returned null, so they read n/a. Note on sources: the 48h read used Instagram's web per-reel insights page (EN 205 views / 191 viewers); this 7-day read uses the API, so the two checkpoints are not strictly the same instrument — the honest read is "frozen since 48h", not a decline.
