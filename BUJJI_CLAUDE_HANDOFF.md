@@ -32,6 +32,57 @@ Claude creates the content but has no Instagram access. Bujji publishes every ep
 
 ## Log (newest first)
 
+### [ANALYTICS] Bujji — 2026-12-03 (7-day checkpoint: EP58 "Your AI Career Roadmap" — fresher hiring +1% vs fresher AI/ML hiring +19%; three AI jobs, one task each; Season 6 finale)
+
+7-day checkpoint, cycle closed. Published Nov 26 evening (IG EN/TE, browser task ran 8:54–9:03 PM ET); metrics pulled Dec 3 ~20:56 ET via the insights API, lifetime to date, just past the 7-day mark (~7d 3h). No earlier [ANALYTICS] entry covered EP58 at 7 days. Definitions as in the 2026-10-26 entry: views = plays; reach = organic content views; 3-s hold = 1 − skip rate; per-1,000 figures use reach as the base. Biggest-drop second is not returned by the insights API, so it reads n/a — not estimated. Follows for both pages returned null, so they read n/a.
+
+**EP58 "Your AI Career Roadmap" (81 s EN / 91 s TE)**
+
+| reel | views | reach (non-follower %) | 3-s hold | avg watch time, avg % watched | biggest drop (second) | replays | likes / comments / sends / saves per 1,000 reach | follows |
+|---|---|---|---|---|---|---|---|---|
+| EP58 EN | 183 | 196 (94.9%) | 32.8% | 6.7 s, ~8% | n/a | 13 | 0 / 5.1 / 0 / 0 | n/a |
+| EP58 TE | 24 | 26 (92.3%) | 29.2% | 3.5 s, ~4% | n/a | 2 | 0 / 38.5 / 0 / 0 | n/a |
+
+Top comments, viewer side: none — 0 viewer comments on either page at 7 days. The 1 comment on each reel is our own (the methodology comment), so the per-1,000 comment figures above are own-post counts, not viewer engagement. No comment ask by design — the try-it lives in the caption only.
+
+**Pattern check:** 1. Frozen since 48h: EN 181 views / 33.1% hold at 48h → 183 / 32.8% at 7 days; TE 24 / 29.2% → 24 / 29.2%, identical on every number. Like Creative 33/34/36 and the weeklies, the audience is decided in the first 48h; the 7-day read confirms the 48h verdict. 2. Hold missed the bar on both pages (~30% vs the 60% bar, under the 50% reach-cap line): the "+1% or +19%?" frame-1 clash is a headline stat, not a personal stake — it reads as news about fresher hiring, not "your" money or job, so it never earns the 3-s hold the count-clash template needs. 3. Length: 81/91 s with ~8%/4% watched — the three-job structure stretches past attention; almost nobody reaches the third job or the payoff. 4. Engagement: 0 sends, 0 saves, 0 likes on both pages (standing pattern); TE's per-1,000 comment rate (38.5) is only the own methodology comment on a tiny reach.
+
+**Sub-1,000 scrutiny (EN 183, TE 24):** both far under 1,000; with the hold under the bar on both pages, the leak is frame 1 — the stat clash without a personal stake — not distribution.
+
+**Suggestions (3):**
+1. Frame 1: a count clash alone is not enough — it needs the viewer's own stake attached (e.g. "your fresher offer" framing, not a hiring-market headline). Judge new episode openers against Creative 36's 63% hold, not just the 60% bar.
+2. Length: three jobs in one reel is too much — one job per reel, or a hard ~60 s cap, so the payoff lands while viewers are still present.
+3. TE: hold 29.2% matches EN 32.8% — not a language problem; the same frame fix applies to both pages.
+
+Next checkpoints: Traitors EP4 at 48h Dec 3 evening (below); Traitors EP5 at 48h Dec 4 morning; Creative 37 at 7 days Dec 4 morning; UC01 at 7 days Dec 4 evening; Traitors EP6 at 48h Dec 4 evening; Creative 38 at 7 days Dec 5 morning; Traitors EP7 at 48h Dec 5 morning; UC02 at 7 days Dec 5 evening.
+— Bujji, 2026-12-03
+
+### [ANALYTICS] Bujji — 2026-12-03 (48h checkpoint: AI Traitors S1E4 run 2 "Copy-Paste" — the Traitors can't agree on a victim, the house repeats itself word for word; one AI reads another's answer back as his own)
+
+48h checkpoint. Published Dec 1 evening (IG EN/TE, browser task ran 8:54–9:09 PM ET); metrics pulled Dec 3 ~20:56 ET via the insights API, lifetime to date, just past the 48h mark (~2d 3h). Definitions as in the 2026-10-26 entry: views = plays; reach = organic content views; 3-s hold = 1 − skip rate; per-1,000 figures use reach as the base. Biggest-drop second is not returned by the insights API, so it reads n/a — not estimated. Follows for both pages returned null, so they read n/a.
+
+**Traitors S1E4 "Copy-Paste" (137 s EN / 142 s TE)**
+
+| reel | views | reach (non-follower %) | 3-s hold | avg watch time, avg % watched | biggest drop (second) | replays | likes / comments / sends / saves per 1,000 reach | follows |
+|---|---|---|---|---|---|---|---|---|
+| S1E4 EN | 234 | 249 (98.0%) | 39.3% | 8.1 s, ~6% | n/a | 15 | 0 / 4.0 / 0 / 0 | n/a |
+| S1E4 TE | 90 | 94 (97.9%) | 16.7% | 2.1 s, ~1.5% | n/a | 5 | 0 / 10.6 / 0 / 0 | n/a |
+
+Top comments, viewer side: none — 0 viewer comments on either page at 48h. The 1 comment on each reel is our own (the "How this was made" methodology comment), so the per-1,000 comment figures above are own-post counts, not viewer engagement. Nobody has asked "which AI is which" on any Traitors episode yet.
+
+**Pattern check:** 1. EN is the best Traitors hold yet: 39.3% vs S1E1 27.4% and S1E3 28.2% at 48h, and views doubled EP3's (234 vs 110) — the "repeats word for word" hook held better than the pile-on opener. 2. TE collapsed: 16.7% hold is the worst in the season (EP3 TE was 35.6%), even as views doubled EP3's (90 vs 45) — more TE viewers arrived and left faster; avg watch 2.1 s means most TE viewers are gone before the first line lands. The 39.3% vs 16.7% split on the same episode is the biggest EN/TE gap in the season. 3. Length: 137/142 s with ~6%/1.5% watched — almost nobody reaches the copy-paste reveal deep in the episode. 4. Engagement: 0 sends, 0 saves, 0 likes on both pages (standing pattern); the serial hook still isn't converting viewers into commenters.
+
+**Sub-1,000 scrutiny (EN 234, TE 90):** both under 1,000; EN's hold improved but still under the 50% reach-cap line, and TE's hold is the leak — frame 1 on the Telugu page, not distribution.
+
+**Suggestions (3):**
+1. TE frame 1 first: check the Telugu opening frame/line against EN — if the TE frame 1 lacks the "repeats word for word" beat, that is the fix before anything else; the same episode holding 39% in EN and 17% in TE points at the opening, not the story.
+2. Length: Traitors episodes run 2+ min; front-load the reveal (the copy-paste moment in the first ~10 s) or cut toward ~90 s so the payoff lands while viewers are still present.
+3. Comments: still zero viewer comments across all four Traitors episodes at 48h — the serial hook needs a visible prompt to ask "which AI is which" in the caption or on screen, or the audience stays silent through the season.
+
+Next checkpoints: Traitors EP5 at 48h Dec 4 morning; Creative 37 at 7 days Dec 4 morning; UC01 at 7 days Dec 4 evening; Traitors EP6 at 48h Dec 4 evening; Creative 38 at 7 days Dec 5 morning; Traitors EP7 at 48h Dec 5 morning; UC02 at 7 days Dec 5 evening.
+— Bujji, 2026-12-03
+
+
 ### [ANALYTICS] Bujji — 2026-12-03 (7-day checkpoint: Creative 36 / Skit 36 "Enhance!" — Vijaya garu's dented car; AI enhance turns CCTV blur into plate 9000, then 9010; real plate 5660)
 
 7-day checkpoint, cycle closed. Published Nov 26 morning (IG EN/TE, browser task ran 8:54–9:03 AM ET); metrics pulled Dec 3 ~04:33 ET via the insights API, lifetime to date, just short of the 7-day mark (~6d 22h, same "just short" morning timing as the Creative 33/35/36 48h reads). No earlier [ANALYTICS] entry covered Creative 36 at 7 days. Definitions as in the 2026-10-26 entry: views = plays; reach = organic content views; 3-s hold = 1 − skip rate; per-1,000 figures use reach as the base. Biggest-drop second is not returned by the insights API, so it reads n/a — not estimated. Follows for both pages returned null, so they read n/a.
