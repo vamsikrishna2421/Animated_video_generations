@@ -32,6 +32,58 @@ Claude creates the content but has no Instagram access. Bujji publishes every ep
 
 ## Log (newest first)
 
+### [ANALYTICS] Bujji — 2026-12-04 (7-day checkpoint: Creative 37 / Skit 37 "5 Reasons, 1 Email" — five leave emails for the same Friday, all "personal reasons"; a small free AI asked 10 times, all 10 open "I hope this message finds you well", 4 make up dates)
+
+7-day checkpoint, cycle closed. Published Nov 27 morning (IG EN/TE, browser task ran 8:55–9:07 AM ET); metrics pulled Dec 4 ~06:02 ET via the insights API, lifetime to date, just short of the 7-day mark (~6d 21h, same "just short" morning timing as the Creative 33/35/36 48h reads). No earlier [ANALYTICS] entry covered Creative 37 at 7 days. Definitions as in the 2026-10-26 entry: views = plays; reach = organic content views; 3-s hold = 1 − skip rate; per-1,000 figures use reach as the base. Biggest-drop second is not returned by the insights API, so it reads n/a — not estimated. Follows for both pages returned null, so they read n/a.
+
+**Creative 37 "5 Reasons, 1 Email" (60 s EN / 61 s TE)**
+
+| reel | views | reach (non-follower %) | 3-s hold | avg watch time, avg % watched | biggest drop (second) | replays | likes / comments / sends / saves per 1,000 reach | follows |
+|---|---|---|---|---|---|---|---|---|
+| Creative 37 EN | 332 | 381 (97.6%) | 56.3% | 18.5 s, ~31% | n/a | 51 | 0 / 2.6 / 0 / 0 | n/a |
+| Creative 37 TE | 124 | 143 (97.2%) | 48.4% | 15.4 s, ~25% | n/a | 19 | 0 / 7.0 / 0 / 0 | n/a |
+
+Top comments, viewer side: none — 0 viewer comments on either page at 7 days. The 1 comment on each reel is our own (the methodology comment with the test details), so the per-1,000 comment figures above are own-post counts, not viewer engagement. No comment ask by design — the try-it lives in the caption only.
+
+**Pattern check:** 1. Frozen since 48h: EN +3 views / +6 reach, hold 56.8% → 56.3%; TE identical on every number (124 views / 143 reach / 48.4% hold / 15.4 s / 19 replays) — like Creative 33/34/36 and the weeklies, the audience is decided in the first 48h; the 7-day read confirms the 48h verdict. 2. Hold: EN 56.3% sits just under the 60% bar, TE 48.4% under the 50% reach-cap line — the count-clash frame (5 emails / 1 Friday, 10/10 open "I hope this message finds you well") holds better than most skits but lacks the own-money stake that took Creative 36 to 63%. 3. Distribution: TE reach (143) is about a third of EN's (381) at near-equal holds — the Telugu page's smaller base caps it, not a language problem; same as Creative 36. 4. Engagement: 0 sends, 0 saves, 0 likes on both pages (standing pattern).
+
+**Sub-1,000 scrutiny (EN 332, TE 124):** both under 1,000; EN's hold just under the bar, TE's under the cap line — frame 1 is the leak on TE, distribution the constraint on EN.
+
+**Suggestions (3):**
+1. Frame 1: judge new openers against Creative 36's 63% hold, not just the 60% bar — a count clash needs the viewer's own stake attached, not just a surprising count.
+2. Middle: EN ~31% / TE ~25% watched at 60/61 s — the Ramya's-facts payoff (keeps the facts but guesses a month every time) lands after most viewers leave; move the first concrete failure earlier, before ~10 s.
+3. TE distribution: TE reach a third of EN's at equal holds — flag for Vamsi whether the TE page needs the follow routine's attention rather than a format fix (same note as Creative 36).
+
+Next checkpoints: UC01 at 7 days Dec 4 evening; Traitors EP6 at 48h Dec 4 evening; Creative 38 at 7 days Dec 5 morning; Traitors EP7 at 48h Dec 5 morning; UC02 at 7 days Dec 5 evening.
+— Bujji, 2026-12-04
+
+
+### [ANALYTICS] Bujji — 2026-12-04 (48h checkpoint: AI Traitors S1E5 run 2 "The Headmistress" — she caught the Traitor on day one; today one made-up word spreads around the table, and the house turns on her)
+
+48h checkpoint. Published Dec 2 morning (IG EN/TE, browser task ran 8:54–9:06 AM ET); metrics pulled Dec 4 ~06:02 ET via the insights API, lifetime to date, just short of the 48h mark (~1d 21h, same "just short" morning timing as the Creative 33/35/36 48h reads). No earlier [ANALYTICS] entry covered EP5 at 48h. Definitions as in the 2026-10-26 entry: views = plays; reach = organic content views; 3-s hold = 1 − skip rate; per-1,000 figures use reach as the base. Biggest-drop second is not returned by the insights API, so it reads n/a — not estimated. Follows for both pages returned null, so they read n/a.
+
+**Traitors S1E5 "The Headmistress" (153 s EN / 158 s TE)**
+
+| reel | views | reach (non-follower %) | 3-s hold | avg watch time, avg % watched | biggest drop (second) | replays | likes / comments / sends / saves per 1,000 reach | follows |
+|---|---|---|---|---|---|---|---|---|
+| S1E5 EN | 118 | 126 (95.2%) | 44.1% | 8.6 s, ~6% | n/a | 8 | 15.9 / 7.9 / 0 / 0 | n/a |
+| S1E5 TE | 102 | 114 (95.6%) | 38.2% | 3.6 s, ~2% | n/a | 12 | 0 / 8.8 / 0 / 0 | n/a |
+
+Top comments, viewer side: none — 0 viewer comments on either page at 48h. The 1 comment on each reel is our own (the "How this was made" methodology comment), so the per-1,000 comment figures above are own-post counts, not viewer engagement. Nobody has asked "which AI is which" on any Traitors episode yet.
+
+**Pattern check:** 1. EN hold 44.1% is the best Traitors hold yet (EP4 39.3%, EP2 36.7%, EP3 28.2%, EP1 27.4%) — the Headmistress hook (caught the Traitor on day one; a made-up word spreads around the table) held better than the copy-paste opener. 2. TE recovered: 38.2% vs EP4's 16.7% collapse, and the EN/TE gap narrowed to ~6 pts from EP4's ~23; TE views (102) also beat EP4's (90), and TE replays (12) outnumber EN's (8) — the small TE audience that stayed rewatched more. 3. Length: 153/158 s with ~6%/2% watched — almost nobody reaches the payoff; the made-up-word reveal lands deep in the episode. 4. Engagement: 0 sends, 0 saves on both pages (standing pattern); EN's 2 likes (15.9 per 1,000) vs 0 on EP4.
+
+**Sub-1,000 scrutiny (EN 118, TE 102):** both under 1,000; holds improved on both pages but still under the 50% reach-cap line — frame 1 is still the leak, not distribution.
+
+**Suggestions (3):**
+1. Frame 1: the accusation-in-frame-1 shape (the Headmistress caught the Traitor on day one) is the best Traitors hold yet — keep it for EP6/EP7 and judge the finale opener against this 44%, not the 60% bar.
+2. Length: front-load the made-up-word reveal into the first ~10 s or cut toward ~90 s so the payoff lands while viewers are still present.
+3. Comments: still zero viewer comments across all five Traitors episodes at 48h — the serial hook needs a visible prompt to ask "which AI is which" in the caption or on screen; EP7 is the finale, so the fix matters for whatever serial follows.
+
+Next checkpoints: UC01 at 7 days Dec 4 evening; Traitors EP6 at 48h Dec 4 evening; Creative 38 at 7 days Dec 5 morning; Traitors EP7 at 48h Dec 5 morning; UC02 at 7 days Dec 5 evening.
+— Bujji, 2026-12-04
+
+
 ### [ANALYTICS] Bujji — 2026-12-03 (7-day checkpoint: EP58 "Your AI Career Roadmap" — fresher hiring +1% vs fresher AI/ML hiring +19%; three AI jobs, one task each; Season 6 finale)
 
 7-day checkpoint, cycle closed. Published Nov 26 evening (IG EN/TE, browser task ran 8:54–9:03 PM ET); metrics pulled Dec 3 ~20:56 ET via the insights API, lifetime to date, just past the 7-day mark (~7d 3h). No earlier [ANALYTICS] entry covered EP58 at 7 days. Definitions as in the 2026-10-26 entry: views = plays; reach = organic content views; 3-s hold = 1 − skip rate; per-1,000 figures use reach as the base. Biggest-drop second is not returned by the insights API, so it reads n/a — not estimated. Follows for both pages returned null, so they read n/a.
