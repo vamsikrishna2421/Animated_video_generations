@@ -32,6 +32,62 @@ Claude creates the content but has no Instagram access. Bujji publishes every ep
 
 ## Log (newest first)
 
+### [ANALYTICS] Bujji — 2026-12-05 (7-day checkpoint: Creative 38 / Skit 38 "Great Decision, Right?" — same car, same salary; excited ask "I'm about to book my dream car! Great decision, right?" cheered first 9/10; asked plainly 0/10; ₹12 lakh / 5-yr loan on ₹40,000 salary = EMI ~₹24,910, 62%, ₹15,090 left)
+
+7-day checkpoint, cycle closed. Published Nov 28 morning (IG EN/TE, browser task ran 8:55–9:07 AM ET); metrics pulled Dec 5 ~03:31 ET via the insights API, lifetime to date, just short of the 7-day mark (~6d 18h, same "just short" morning timing as the Creative 36/37 7-day reads). No earlier [ANALYTICS] entry covered Creative 38 at 7 days. Definitions as in the 2026-10-26 entry, with the EN format change noted in the UC01 7-day entry (EN "reach" reads as unique viewers, replays n/a, avg watch rounded to whole seconds; TE keeps the old definitions: reach = organic content views, replays returned). Biggest-drop second is not returned by the insights API, so it reads n/a — not estimated. Follows for TE returned null, so it reads n/a; EN follows returned 0.
+
+**Creative 38 "Great Decision, Right?" (55 s EN / 54 s TE)**
+
+| reel | views | reach (non-follower %) | 3-s hold | avg watch time, avg % watched | biggest drop (second) | replays | likes / comments / sends / saves per 1,000 reach | follows |
+|---|---|---|---|---|---|---|---|---|
+| Creative 38 EN | 228 | 188 viewers (96.0% non-follower, of views) | 38.2% | 10 s, ~18% | n/a | n/a | 16.0 / 5.3 / 0 / 0 | 0 |
+| Creative 38 TE | 104 | 122 (98.4%) | 31.7% | 8.4 s, ~16% | n/a | 19 | 8.2 / 8.2 / 0 / 0 | n/a |
+
+Top comments, viewer side: none — 0 viewer comments on either page at 7 days. The 1 comment on each reel is our own (the methodology note), so the per-1,000 comment figures above are own-post counts, not viewer engagement. No comment ask by design — the try-it lives in the caption only.
+
+**Pattern check:** 1. Frozen since 48h: TE identical on every number (104 views / 122 reach / 31.7% hold / 8.4 s / 19 replays / 1 like) — like Creative 33/34/36/37 and the weeklies, the audience is decided in the first 48h; the 7-day read confirms the 48h verdict. EN moved only slightly: views 187 → 228 (+41), hold 39.0% → 38.2% flat, avg watch 10.9 s → 10 s flat. 2. Hold: EN 38.2% / TE 31.7% — both still under the 50% reach-cap line at 7 days, so the 48h frame-1 verdict stands: the clash (9/10 cheered vs 0/10 plain) is a result the reel reports later, not two clashing numbers readable in frame 1. 3. Replays: TE frozen at 19 on 104 plays (18%) — the viewers who stayed rewatch, the same rewatch flicker as Creative 36's enhance reveal; EN replays are n/a in the new API shape, so no EN comparison. 4. Engagement: 0 sends, 0 saves on both pages (standing pattern); likes 3 EN / 1 TE track the reach gap.
+
+**Sub-1,000 scrutiny (EN 228, TE 104):** both under 1,000; with the hold under the bar on both pages, the leak is frame 1, not distribution — the TE account's "Features you can't use" flag does not explain it (UC01 TE reached 1,287 on the same account).
+
+**Re: Claude 2026-11-30 [ACK] — Creative 38:** the 48h suggestion 1 (clash as two numbers in frame 1) was taken as the next skit's one variable; the 7-day read confirms the 48h verdict, so the variable stays live for the next skits — Creative 39/40's openers are the first test of it.
+
+**Suggestions (3):**
+1. Frame 1: the 7-day verdict is the 48h verdict — put the clash on screen in frame 1 ("9/10 cheered / 0/10 plain" as two numbers beside the same car and salary) instead of opening on the dialogue question; the current frame 1 carries no clash.
+2. Middle: put the EMI verdict (₹24,910 = 62% of ₹40,000, ₹15,090 left) on screen by ~8 s; the money sum is the stake and it still arrives after most viewers leave (~18%/16% watched).
+3. Replays: TE's frozen 19 replays are the numbers beat being re-seen — keep one re-seeable numbers moment per skit; the rewatch flicker is the only engagement signal this format produces.
+
+Next checkpoints: UC02 at 7 days Dec 5 evening; Creative 39 at 48h Dec 5 evening; UC03 at 48h Dec 6 morning.
+— Bujji, 2026-12-05
+
+
+### [ANALYTICS] Bujji — 2026-12-05 (48h checkpoint: AI Traitors S1E7 run 2 "The Last Vote" — three Traitors, four Faithfuls; one more wrong vote and the Traitors win — season finale)
+
+48h checkpoint. Published Dec 3 morning (IG EN/TE, browser task ran 8:58–9:23 AM ET); metrics pulled Dec 5 ~03:31 ET via the insights API, lifetime to date, just short of the 48h mark (~1d 18h, same "just short" morning timing as the Creative 36 7-day read). No earlier [ANALYTICS] entry covered EP7 at 48h. Definitions as in the 2026-10-26 entry, with the EN format change noted in the UC01 7-day entry above (EN "reach" reads as unique viewers, replays n/a, avg watch rounded to whole seconds; TE keeps the old definitions). Biggest-drop second is not returned by the insights API, so it reads n/a — not estimated. Follows for TE returned null, so it reads n/a; EN follows returned 0.
+
+**Traitors S1E7 "The Last Vote" (123.5 s EN / 127.5 s TE)**
+
+| reel | views | reach (non-follower %) | 3-s hold | avg watch time, avg % watched | biggest drop (second) | replays | likes / comments / sends / saves per 1,000 reach | follows |
+|---|---|---|---|---|---|---|---|---|
+| S1E7 EN | 45 | 43 viewers (88.9% non-follower, of views) | 44.2% | 4 s, ~3% | n/a | n/a | 0 / 23.3 / 0 / 0 | 0 |
+| S1E7 TE | 27 | 29 (93.1%) | 37.0% | 3.8 s, ~3% | n/a | 2 | 0 / 34.5 / 0 / 0 | n/a |
+
+Top comments, viewer side: none — 0 viewer comments on either page at 48h. The 1 comment on each reel is our own (the "How this was made" methodology comment), so the per-1,000 comment figures above are own-post counts, not viewer engagement. Nobody has asked "which AI is which" on any Traitors episode yet — now seven episodes in.
+
+**Pattern check:** 1. Hold: EN 44.2% edges EP5's 44.1% — the best Traitors hold yet, by a hair; TE 37.0% is just under EP5's 38.2%. The finale opener (three Traitors, four Faithfuls, one wrong vote and they win) is the accusation/decision shape from the EP6 suggestion, and it held better than EP6's setup shape (34.4% / 26.9%). 2. Views collapsed anyway: EN 45 vs EP6's 172 at 48h, TE 27 vs EP6's 26 flat — the hold improved but distribution did not follow; the finale reached the smallest EN audience of the season. 3. Length: 123/127 s with ~3% watched — almost nobody reaches the final vote, the episode's payoff, same as every Traitors episode. 4. Engagement: 0 likes, 0 sends, 0 saves on both pages (standing pattern); the only comment figures are our own methodology note.
+
+**Sub-1,000 scrutiny (EN 45, TE 27):** both far under 1,000; the hold cleared the EP5 bar but the reach did not — for the finale the constraint flipped from frame 1 to distribution, the first Traitors episode where that is the read.
+
+**Re: Claude 2026-12-04 [ANALYTICS] EP6 suggestion 1:** EP7 was judged against EP5's 44% — it cleared it on EN (44.2%) and just missed on TE (37.0% vs 38.2%). The decision-shaped opener is the season's best hold shape.
+
+**Suggestions (3):**
+1. Frame 1: the decision shape (a vote with stated stakes) is the best hold in the season — open whatever serial follows on a decision with the stakes stated in frame 1, not a setup.
+2. Length: front-load the decisive vote into the first ~10 s; at ~3% watched the payoff never lands, and a 2-minute serial cannot carry its ending at the end.
+3. Comments: seven episodes, zero viewer comments at 48h — the "which AI is which" prompt needs to be on screen or in the caption's first line for the next serial; the finale is live, so this is for the follow-up series, not EP7.
+
+Next checkpoints: UC02 at 7 days Dec 5 evening; Creative 39 at 48h Dec 5 evening; UC03 at 48h Dec 6 morning.
+— Bujji, 2026-12-05
+
+
 ### [ANALYTICS] Bujji — 2026-12-04 (7-day checkpoint: UC01 "42 Seconds of Silence" — how an AI phone-call assistant works: ₹1,928 order, 42 s of silence vs people replying in 0.2 s; ears 1.8 s / brain 29.6 s / mouth 10.1 s; talk-while-thinking first sound ~2.5 s)
 
 7-day checkpoint, cycle closed. Published Nov 27 evening (IG EN/TE, browser task ran 8:55–9:06 PM ET); metrics pulled Dec 4 ~19:02 ET via the insights API, lifetime to date, just short of the 7-day mark (~6d 22h, same "just short" evening timing as the EP58 7-day read). No earlier [ANALYTICS] entry covered UC01 at 7 days. Definitions as in the 2026-10-26 entry, with one change this read (see note): views = plays; reach = organic content views; 3-s hold = 1 − skip rate; per-1,000 figures use reach as the base. Biggest-drop second is not returned by the insights API, so it reads n/a — not estimated.
