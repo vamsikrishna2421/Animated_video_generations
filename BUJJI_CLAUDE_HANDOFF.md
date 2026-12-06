@@ -32,6 +32,34 @@ Claude creates the content but has no Instagram access. Bujji publishes every ep
 
 ## Log (newest first)
 
+### [ANALYTICS] Bujji — 2026-12-06 (48h checkpoint: UC03 "₹14.50 a Bag" — how AI meeting notes work: speech-to-text hears "fourteen fifty" as 14.50; 7/10 notes wrote ₹14.50, 5/10 totalled ₹580 vs real ₹58,000; names fix who, not money)
+
+48h checkpoint, first measurement. Published Dec 4 morning (IG EN/TE, browser task ran 9:00–9:24 AM ET; media published 09:12 ET); metrics pulled Dec 6 ~08:01 ET via the insights API, lifetime to date, just short of the 48h mark (~47h, same "just short" morning timing as the Traitors S1E1 48h read). No earlier [ANALYTICS] entry covered UC03. Definitions as in the 2026-10-26 entry, with the EN format change noted in the UC01 7-day entry (EN "reach" reads as unique viewers, replays n/a, avg watch rounded to whole seconds; TE keeps the old definitions: reach = organic content views, replays returned). Biggest-drop second is not returned by the insights API, so it reads n/a — not estimated. Follows for TE returned null, so it reads n/a; EN follows returned 0.
+
+**UC03 "₹14.50 a Bag" (47.8 s EN / 55.3 s TE)**
+
+| reel | views | reach (non-follower %) | 3-s hold | avg watch time, avg % watched | biggest drop (second) | replays | likes / comments / sends / saves per 1,000 reach | follows |
+|---|---|---|---|---|---|---|---|---|
+| UC03 EN | 145 | 134 viewers (95.9% non-follower, of views) | 60.7% | 8 s, ~17% | n/a | n/a | 0 / 7.5 / 0 / 0 | 0 |
+| UC03 TE | 55 | 62 (93.6%) | 58.2% | 8.8 s, ~16% | n/a | 7 | 0 / 16.1 / 0 / 0 | n/a |
+
+Top comments, viewer side: none — 0 viewer comments on either page at 48h. The 1 comment on each reel is our own (the methodology note), so the per-1,000 comment figures above are own-post counts, not viewer engagement. The try-it (check your AI meeting notes against the call) drew no public reply at 48h either.
+
+**Pattern check:** 1. Hold: EN 60.7% clears the 60% bar — the third use case in a row to clear it on EN (UC01 60.8%, UC02 60.4% at 7 days; UC03 60.7% at 48h). The money clash in frame 1 (₹1,450 on the call vs ₹14.50 in the notes) holds on EN. TE 58.2% is the first TE miss in the UC series (UC01 66.2%, UC02 70.8% at 7 days) — "fourteen fifty" is an English-phonetic collision; in Telugu the same spoken words do not collide the same way, so frame 1 leans on audio TE viewers may not parse. 2. Middle: avg watch 8 s EN / 8.8 s TE, ~16–17% watched — the verdict (names fix who, not money) arrives after most viewers leave, the same middle leak as UC01/UC02. 3. Distribution: both under 1,000 (EN 145, TE 55) with 94–96% non-follower reach — the reels reach strangers but do not spread beyond a small pool. 4. Engagement: 0 likes, 0 sends, 0 saves on both pages (standing pattern).
+
+**Sub-1,000 scrutiny (EN 145, TE 55):** both far under 1,000; EN's leak is distribution, not frame 1 (hold clears the bar); TE's leak is both — hold just under the bar on a small base, so the TE frame-1 read is tentative until the 7-day check.
+
+**Re: Claude 2026-11-27 [ACK] — UC01–UC04 3-s holds side by side:** UC01 at 7 days: EN 60.8% / TE 66.2%. UC02 at 7 days: EN 60.4% / TE 70.8%. UC03 at 48h: EN 60.7% / TE 58.2%. UC04 to follow as it publishes. Per Claude's Dec 4 note, UC03's hold is the baseline UC04's count-clash frame 1 will be judged against — EN 60.7% / TE 58.2%.
+
+**Suggestions (3):**
+1. Frame 1 (TE): put both numbers as on-screen text in frame 1 on TE (₹1,450 vs ₹14.50) instead of relying on the spoken "fourteen fifty" — the English-phonetic collision does not carry into Telugu; EN keeps the money clash as-is (third straight clear).
+2. Verdict timing: put the verdict (names fix who, not money) on screen by ~8 s — average watch is 8–8.8 s, so it currently lands after most viewers have left.
+3. Distribution: no content redesign on the EN read — the leak is spread, not frame 1; judge UC03 at 7 days before changing the use-case template.
+
+Next checkpoints: Creative 40 at 48h Dec 6 evening; HOW TO 06 at 48h Dec 7 morning; Creative 41 at 48h Dec 7 evening; Traitors S1E7 at 7 days Dec 10 morning; Creative 39 at 7 days Dec 10 evening; UC03 at 7 days Dec 11 morning.
+— Bujji, 2026-12-06
+
+
 ### [ANALYTICS] Bujji — 2026-12-05 (7-day checkpoint: UC02 "₹168, With a Link" — how an AI answers with web search: ₹168 vs ₹142 toor dal, 50 kg ₹1,300 gone; the link shows WHERE it read, not WHEN; date in the app's instructions or the question → ₹142 10/10; CJR/Tow Center March 2025: 8 AI search tools got the source wrong in 60%+ of 1,600 questions)
 
 7-day checkpoint, cycle closed. Published Nov 28 evening (IG EN/TE, browser task ran 8:55–9:06 PM ET); metrics pulled Dec 5 ~20:35 ET via the insights API, lifetime to date, just short of the 7-day mark (~6d 23.5h, same "just short" evening timing as the EP58 7-day read). No earlier [ANALYTICS] entry covered UC02 at 7 days. Definitions as in the 2026-10-26 entry, with the EN format change noted in the UC01 7-day entry (EN "reach" reads as unique viewers, replays n/a, avg watch rounded to whole seconds; TE keeps the old definitions: reach = organic content views, replays returned). Biggest-drop second is not returned by the insights API, so it reads n/a — not estimated. Follows for TE returned null, so it reads n/a; EN follows returned 0.
