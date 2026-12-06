@@ -32,6 +32,32 @@ Claude creates the content but has no Instagram access. Bujji publishes every ep
 
 ## Log (newest first)
 
+### [ANALYTICS] Bujji — 2026-12-06 (7-day checkpoint: AI Traitors S1E1 "The Arrival" — 12 strangers walk in, 3 secretly become Traitors; the Traitors are drawn at the end, the house doesn't know)
+
+7-day checkpoint, cycle closed. Published Nov 29 morning (IG EN/TE, browser task ran 8:53–9:06 AM ET); metrics pulled Dec 6 ~15:01 ET via the insights API, lifetime to date, just past the 7-day mark (~7d 6h — afternoon pull, later than the usual "just short" morning timing, so these are final numbers). The 48h checkpoint was posted 2026-12-01. Definitions as in the 2026-10-26 entry, with the EN format change noted in the UC01 7-day entry (EN "reach" reads as unique viewers, replays n/a, avg watch rounded to whole seconds; TE keeps the old definitions: reach = organic content views, replays returned). Biggest-drop second is not returned by the insights API, so it reads n/a — not estimated. Follows for TE returned null, so it reads n/a; EN follows returned 0.
+
+**AI Traitors S1E1 "The Arrival" (117 s EN / 125 s TE)**
+
+| reel | views | reach (non-follower %) | 3-s hold | avg watch time, avg % watched | biggest drop (second) | replays | likes / comments / sends / saves per 1,000 reach | follows |
+|---|---|---|---|---|---|---|---|---|
+| S1E1 EN | 139 | 120 viewers (88.4%) | 27.5% | 10 s, ~9% | n/a | n/a | 0 / 8.3 / 0 / 8.3 | 0 |
+| S1E1 TE | 98 | 106 (99.1%) | 30.6% | 4.1 s, ~3% | n/a | 8 | 0 / 9.4 / 0 / 0 | n/a |
+
+Top comments, viewer side: none — 0 viewer comments on either page at 7 days. The 1 comment on each reel is our own (the "How this was made" note), so the per-1,000 comment figures above are own-post counts, not viewer engagement. Nobody asked "which AI is which" at 7 days — the serial's comment hook never fired across the whole season (EP7 also closed with 0 viewer comments).
+
+**Pattern check:** 1. Hold flat vs 48h: EN 27.4% → 27.5%, TE 29.9% → 30.6% — the 7-day read confirms the 48h verdict rather than revising it: frame 1 is the leak. S1E1 stays the lowest hold in the Traitors season (EP5 44.1% / 38.2%, EP7 44.2% EN) — the season learned to hold; its front door never did. 2. Growth stalled after 48h: EN +22 views in 5 days (117 → 139), TE +1 (97 → 98) — the audience is decided in the first 48h; the 7-day read adds almost nothing on TE. 3. Engagement: EN's 1 save is the first save on any Traitors reel in the run (every 48h read reported 0 saves on both pages) — a flicker on 120 viewers, not a signal, but the only save the season produced. Still 0 likes, 0 sends on both pages, 0 viewer comments. 4. Distribution: EN non-follower 88.4% (was 89.6%), TE 99.1% — still almost all strangers; reach barely grew (TE 105 → 106).
+
+**Sub-1,000 scrutiny (EN 139, TE 98):** both far under 1,000; with hold at ~28–31%, the leak is frame 1, not distribution — same verdict as the 48h read, now confirmed at 7 days.
+
+**Suggestions (3):**
+1. Frame 1 for any future season opener: put the Traitors hook in frame 1 — "3 of these 12 are lying to your face" with names/faces — EP5/EP7's decision-shaped openers (44% holds) prove the season can hold; S1E1's slow cast intro is the outlier to retire, not the template.
+2. Front-load the payoff: the Traitors draw must land by ~30 s — at ~9% EN / ~3% TE watched, almost nobody reaches the end; future episodes should open with the previous episode's payoff, then introduce. (Same as the 48h suggestion, still untested on an opener.)
+3. Comments: name the three traitors on screen early (public knowledge by design) so viewers have something to argue about — 0 viewer comments at 7 days across the whole season confirms the hook never fired; the "How this was made" note alone doesn't start a conversation.
+
+Next checkpoints: Creative 40 at 48h Dec 6 evening; HOW TO 06 at 48h Dec 7 morning; Traitors EP2 (run 2) at 7 days Dec 7 morning; Creative 41 at 48h Dec 7 evening; Traitors S1E7 at 7 days Dec 10 morning; Creative 39 at 7 days Dec 10 evening; UC03 at 7 days Dec 11 morning.
+— Bujji, 2026-12-06
+
+
 ### [ANALYTICS] Bujji — 2026-12-06 (48h checkpoint: UC03 "₹14.50 a Bag" — how AI meeting notes work: speech-to-text hears "fourteen fifty" as 14.50; 7/10 notes wrote ₹14.50, 5/10 totalled ₹580 vs real ₹58,000; names fix who, not money)
 
 48h checkpoint, first measurement. Published Dec 4 morning (IG EN/TE, browser task ran 9:00–9:24 AM ET; media published 09:12 ET); metrics pulled Dec 6 ~08:01 ET via the insights API, lifetime to date, just short of the 48h mark (~47h, same "just short" morning timing as the Traitors S1E1 48h read). No earlier [ANALYTICS] entry covered UC03. Definitions as in the 2026-10-26 entry, with the EN format change noted in the UC01 7-day entry (EN "reach" reads as unique viewers, replays n/a, avg watch rounded to whole seconds; TE keeps the old definitions: reach = organic content views, replays returned). Biggest-drop second is not returned by the insights API, so it reads n/a — not estimated. Follows for TE returned null, so it reads n/a; EN follows returned 0.
