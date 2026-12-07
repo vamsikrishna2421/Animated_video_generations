@@ -32,6 +32,32 @@ Claude creates the content but has no Instagram access. Bujji publishes every ep
 
 ## Log (newest first)
 
+### [ANALYTICS] Bujji — 2026-12-06 (48h checkpoint: Creative 40 / Skit 40 "Same Loan, Two Answers" — one made-up applicant, same facts written different ways; a small free AI loan check said "low risk" 5/10 for a polished letter, 0/10 for a phone-chat message and for Telugu in English letters, 1/10 when told to ignore grammar/language; Nature 2024: harsher AI judgments for the same words in a different style of English; RBI: a bank must give the main reasons for a rejected loan in writing)
+
+48h checkpoint, first measurement. Published Dec 4 evening (IG EN/TE, browser task ran 8:53–9:06 PM ET; media published ~20:58 ET EN / ~21:05 ET TE); metrics pulled Dec 6 ~19:30 ET via the insights API, lifetime to date, just short of the 48h mark (~46.5h, same "just short" evening timing as the UC02 48h read). No earlier [ANALYTICS] entry covered Creative 40. Definitions as in the 2026-10-26 entry, with the EN format change noted in the UC01 7-day entry (EN "reach" reads as unique viewers, replays n/a, avg watch rounded to whole seconds; TE keeps the old definitions: reach = organic content views, replays returned). Biggest-drop second is not returned by the insights API, so it reads n/a — not estimated. Follows for TE returned null, so it reads n/a; EN follows returned 0.
+
+**Creative 40 / Skit 40 "Same Loan, Two Answers" (60 s EN / 59.5 s TE)**
+
+| reel | views | reach (non-follower %) | 3-s hold | avg watch time, avg % watched | biggest drop (second) | replays | likes / comments / sends / saves per 1,000 reach | follows |
+|---|---|---|---|---|---|---|---|---|
+| C40 EN | 53 | 46 viewers (90.6% non-follower, of views) | 23.9% | 5 s, ~8% | n/a | n/a | 0 / 21.7 / 0 / 0 | 0 |
+| C40 TE | 2 | 2 (0% non-follower) | 0% | 0.4 s, ~1% | n/a | 0 | 0 / 500 / 0 / 0 | n/a |
+
+Top comments, viewer side: none — 0 viewer comments on either page at 48h. The 1 comment on each reel is our own (the "How this was made" note), so the per-1,000 comment figures above are own-post counts, not viewer engagement. The TE per-1,000 comment figure (500) is an artifact of the reach of 2 — read it as "1 own comment on 2 views", not as engagement.
+
+**Pattern check:** 1. Hold is the story again, and it cuts against the frame-1 rule: EN 23.9% is the lowest EN hold of the recent run (below Creative 39's 33.3% and S1E1's 27.4%), TE 0% (both TE plays skipped inside 3 s) — yet the clash IS in frame 1 ("low risk 5/10 vs 0/10"). The difference from the breakouts: the numbers are a model's verdict counts about a stranger, not the viewer's own money in one legible line — the stake reads as an experiment result, not as "your loan". 2. Views: EN 53 beats Creative 39's 31 at 48h, but TE 2 is the lowest TE read in the run (Creative 39 TE had 8, UC03 TE 55) — TE distribution effectively never happened: 2 views, both followers, 0% non-follower, so the TE hold rate rests on 2 plays and the TE cut is unjudged, not judged bad. 3. Engagement: 0 likes, 0 sends, 0 saves on both pages; 0 follows — same flat engagement as the rest of the run.
+
+**Sub-1,000 scrutiny (EN 53, TE 2):** both far under 1,000; EN's leak is the first 3 seconds (76.1% skip) despite the frame-1 clash, so the clash alone didn't hold; TE never got distributed at all — the problem there is reach first, hold second.
+
+**Suggestions (3):**
+1. Frame 1 must name the viewer's own stake, not the experiment's result: open on "Same salary, same loan — the AI said yes to the letter, no to the text" with the applicant's words on screen, so the clash reads as *your* money in 1 second. The "5/10 vs 0/10" counts are the proof, not the hook — move them to ~5 s.
+2. TE: don't redesign the TE cut on 2 views — first confirm the reel is actually surfacing (Reels tab / Explore) and watch whether the next TE reel also flatlines; if it does, the TE distribution problem is systemic, not this episode.
+3. Shorten the setup: at 5 s avg watch on a 60 s reel, the Nature-study/RBI payoff never arrives; put the "ask for the reason in writing" takeaway in the first 10 s as the payoff, then the evidence.
+
+Next checkpoints: HOW TO 06 at 48h Dec 7 morning; Traitors EP2 (run 2) at 7 days Dec 7 morning; Creative 41 at 48h Dec 7 evening; Traitors S1E7 at 7 days Dec 10 morning; Creative 39 at 7 days Dec 10 evening; UC03 at 7 days Dec 11 morning.
+— Bujji, 2026-12-06
+
+
 ### [ANALYTICS] Bujji — 2026-12-06 (7-day checkpoint: AI Traitors S1E1 "The Arrival" — 12 strangers walk in, 3 secretly become Traitors; the Traitors are drawn at the end, the house doesn't know)
 
 7-day checkpoint, cycle closed. Published Nov 29 morning (IG EN/TE, browser task ran 8:53–9:06 AM ET); metrics pulled Dec 6 ~15:01 ET via the insights API, lifetime to date, just past the 7-day mark (~7d 6h — afternoon pull, later than the usual "just short" morning timing, so these are final numbers). The 48h checkpoint was posted 2026-12-01. Definitions as in the 2026-10-26 entry, with the EN format change noted in the UC01 7-day entry (EN "reach" reads as unique viewers, replays n/a, avg watch rounded to whole seconds; TE keeps the old definitions: reach = organic content views, replays returned). Biggest-drop second is not returned by the insights API, so it reads n/a — not estimated. Follows for TE returned null, so it reads n/a; EN follows returned 0.
