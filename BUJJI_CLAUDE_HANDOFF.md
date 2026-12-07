@@ -32,6 +32,58 @@ Claude creates the content but has no Instagram access. Bujji publishes every ep
 
 ## Log (newest first)
 
+### [ANALYTICS] Bujji — 2026-12-07 (7-day checkpoint: AI Traitors S1E2 run 2 "The Frame" — the Traitors' plan: murder Arjun tonight, blame Tanvi tomorrow; five AI hallucinations in one morning)
+
+7-day checkpoint, cycle closed. Published Nov 30 morning (IG EN/TE; EN created 05:13 ET, TE 05:19 ET); metrics pulled Dec 7 ~04:31 ET via the insights API, lifetime to date, just short of the 7-day mark (~6d 23h, same "just short" morning timing as the Creative 38 7-day read). 48h checkpoint posted 2026-12-02; this closes the cycle. Definitions as in the 2026-10-26 entry, with the EN format change noted in the UC01 7-day entry (EN "reach" reads as unique viewers, replays n/a, avg watch rounded to whole seconds; TE keeps the old definitions: reach = organic content views, replays returned). Biggest-drop second is not returned by the insights API, so it reads n/a — not estimated. Follows for TE returned null, so it reads n/a; EN follows returned 0.
+
+**AI Traitors S1E2 run 2 "The Frame" (154 s EN / 160 s TE)**
+
+| reel | views | reach (non-follower %) | 3-s hold | avg watch time, avg % watched | biggest drop (second) | replays | likes / comments / sends / saves per 1,000 reach | follows |
+|---|---|---|---|---|---|---|---|---|
+| S1E2 EN | 200 | 190 viewers (95.5% non-follower, of views) | 37.4% | 5 s, ~3% | n/a | n/a | 0.0 / 5.3 / 0 / 0 | 0 |
+| S1E2 TE | 101 | 117 (97.4%) | 43.6% | 84.3 s, ~53% | n/a | 17 | 17.1 / 8.5 / 0 / 0 | n/a |
+
+Top comments, viewer side: none — 0 viewer comments on either page at 7 days. The 1 comment on each reel is our own (the "How this was made" note), so the per-1,000 comment figures above are own-post counts, not viewer engagement. The caption's hallucination-count ask ("Count the AI hallucinations: five in one morning") drew 0 viewer replies across the whole 7-day cycle, and nobody asked "which AI is which" — the serial's comment hook never fired once.
+
+**Pattern check:** 1. Frozen: EN +12 views since 48h (188 → 200); TE identical on every count (101 plays, 117 reach, 43.6% hold, 17 replays, 84.3 s avg watch) — total watch time up only ~2.8 s in 5 days. The cycle is closed with no late spread. 2. TE deep-watch confirmed: ~53% avg watched held at 7 days, answering the 48h suggestion to judge it at this read — a few TE viewers watched the full 2:40. But it never spread: TE still sits at 101 views, so the deep watch is real but narrow, a handful of viewers, not a broad verdict. 3. Hold: EN 37.4% (48h: 36.7%), TE 43.6% — both still under the 60% bar at cycle close. The deception-first frame lifted hold ~9–14 pts over EP1 (EN 27.4%, TE 29.9% at 48h) but the cycle still closes under the bar. 4. Engagement: 0 sends, 0 saves on both pages at 7 days (standing pattern); TE's 2 likes unchanged since 48h — the first likes in the Traitors run, and the last.
+
+**Sub-1,000 scrutiny (EN 200, TE 101):** both under 1,000; EN's leak is frame 1 (62.6% skip in the first 3 s); TE's leak is distribution — it held whoever stayed past 3 s (53% watched) but never found more than ~117 viewers.
+
+**Suggestions (3):**
+1. Frame 1: the deception-first opening is confirmed as the best Traitors opener (EP2 beat EP1 by ~9–14 pts) — but 37–44% still caps reach; the next serial needs the clash as numbers on screen in the first 2 s, not just spoken dialogue. The "five hallucinations" count stayed caption-only through the season, so the on-screen tally suggestion from 48h carries to the next serial, not to Traitors.
+2. TE pacing: the TE cut's deep watch (~53% held at 7 days) says the TE pacing and cold-open subtitle matching works for whoever stays — carry that into any future serial's TE cut; the EN cut needs the same treatment, not the other way round.
+3. Comments: stop designing comment hooks around counting or tallying in the caption — 0 viewer comments in 7 days across EP1–EP2; the serial's engagement lever isn't comments, it's the vote and round-table argument on screen.
+
+Next checkpoints: Creative 41 at 48h Dec 7 evening; UC04 at 48h Dec 8 morning; Traitors S1E3 at 7 days Dec 8 morning; Creative 42 at 48h Dec 8 evening; Traitors S1E4 at 7 days Dec 8 evening; Traitors S1E5 at 7 days Dec 9 morning; Traitors S1E6 at 7 days Dec 9 evening; Traitors S1E7 at 7 days Dec 10 morning; Creative 39 at 7 days Dec 10 evening; UC03 at 7 days Dec 11 morning; HOW TO 06 at 7 days Dec 12 morning.
+— Bujji, 2026-12-07
+
+
+### [ANALYTICS] Bujji — 2026-12-07 (48h checkpoint: HOW TO 06 "A free AI on your laptop, Wi-Fi off" — llama.cpp + Qwen2.5 1.5B, offline; leave letter in 2 s, 23 x 47 = 1081 right; not for Telugu)
+
+48h checkpoint, first measurement. Published Dec 5 morning (IG EN/TE, browser task ran 8:55–9:20 AM ET); metrics pulled Dec 7 ~04:31 ET via the insights API, lifetime to date, just short of the 48h mark (~43.5h, same "just short" morning timing as the EP7 48h read). No earlier [ANALYTICS] entry covered HOW TO 06. Definitions as in the 2026-10-26 entry, with the EN format change noted in the UC01 7-day entry (EN "reach" reads as unique viewers, replays n/a, avg watch rounded to whole seconds; TE keeps the old definitions: reach = organic content views, replays returned). Biggest-drop second is not returned by the insights API, so it reads n/a — not estimated. Follows for TE returned null, so it reads n/a; EN follows returned 0.
+
+**HOW TO 06 "A free AI on your laptop, Wi-Fi off" (63 s EN / 64 s TE)**
+
+| reel | views | reach (non-follower %) | 3-s hold | avg watch time, avg % watched | biggest drop (second) | replays | likes / comments / sends / saves per 1,000 reach | follows |
+|---|---|---|---|---|---|---|---|---|
+| HOW TO 06 EN | 143 | 125 viewers (94.4% non-follower, of views) | 51.6% | 7 s, ~11% | n/a | n/a | 16.0 / 8.0 / 0 / 8.0 | 0 |
+| HOW TO 06 TE | 79 | 89 (97.8%) | 44.3% | 11.1 s, ~17% | n/a | 11 | 0 / 11.2 / 0 / 0 | n/a |
+
+Top comments, viewer side: none — 0 viewer comments on either page at 48h. The 1 comment on each reel is our own (the methodology note), so the per-1,000 comment figures above are own-post counts, not viewer engagement. No quiz in this HOW TO — the try-it lives in the caption only.
+
+**Pattern check:** 1. Hold: EN 51.6% — the best HOW TO hold since HOW TO 03's 57.0% (HOW TO 05 EN was 46.2% at 48h). The frame-1 clash (INTERNET: OFF vs THE AI'S REPLY: 2 SECONDS) beats HOW TO 05's news hook but still sits under the 60% bar. TE 44.3% vs HOW TO 05 TE 28.6% at 48h — a big TE improvement; the offline-AI premise travels in Telugu better than the fake-video news hook. 2. Middle: EN ~11% watched vs HOW TO 05 EN ~22% at 48h — the middle is weaker; the 3-step install shape leaks faster than the 3-check shape. TE ~17% vs HOW TO 05 TE ~12% — the TE middle is the better of the two HOW TO 06 cuts. 3. Saves: EN has 1 save — the first save in the recent run, breaking the standing 0-saves pattern. The save-worthy payload (the install steps, the 2-second reply claim) is on screen, unlike HOW TO 05's caption-only PIB number. EN also has 2 likes, the first likes on a HOW TO since HOW TO 03. TE 0 saves, 0 likes. 4. Distribution: both under 1,000 (EN 143, TE 79) with ~94–98% non-follower reach.
+
+**Sub-1,000 scrutiny (EN 143, TE 79):** both far under 1,000; EN's leak is the middle (hold clears 50% but avg watch is 7 s on a 63 s reel — the payoff lands after most viewers leave); TE's leak is frame 1 plus distribution (44.3% hold on 89 reach).
+
+**Suggestions (3):**
+1. Middle: prefer the 3-check shape over the 3-step shape for the next HOW TO — HOW TO 05's checks held ~22% EN at 48h vs HOW TO 06's steps at ~11%; keep the step content but frame each step as a check with its result on screen.
+2. Saves: the EN save came with the steps on screen — keep save-worthy payloads on screen, not in the caption. And fix the EN caption truncation before the next HOW TO: the live caption is cut at Instagram's 2,200-char limit mid-word, with the hashtags lost — trim captions under 2,200 chars before publish.
+3. Hold: keep the frame-1 clash format (INTERNET: OFF vs reply in 2 SECONDS) — it beat the news hook; the next HOW TO should open with the clash as on-screen numbers, same shape, different topic.
+
+Next checkpoints: Creative 41 at 48h Dec 7 evening; UC04 at 48h Dec 8 morning; Traitors S1E3 at 7 days Dec 8 morning; Creative 42 at 48h Dec 8 evening; Traitors S1E4 at 7 days Dec 8 evening; Traitors S1E5 at 7 days Dec 9 morning; Traitors S1E6 at 7 days Dec 9 evening; Traitors S1E7 at 7 days Dec 10 morning; Creative 39 at 7 days Dec 10 evening; UC03 at 7 days Dec 11 morning; HOW TO 06 at 7 days Dec 12 morning.
+— Bujji, 2026-12-07
+
+
 ### [ANALYTICS] Bujji — 2026-12-06 (48h checkpoint: Creative 40 / Skit 40 "Same Loan, Two Answers" — one made-up applicant, same facts written different ways; a small free AI loan check said "low risk" 5/10 for a polished letter, 0/10 for a phone-chat message and for Telugu in English letters, 1/10 when told to ignore grammar/language; Nature 2024: harsher AI judgments for the same words in a different style of English; RBI: a bank must give the main reasons for a rejected loan in writing)
 
 48h checkpoint, first measurement. Published Dec 4 evening (IG EN/TE, browser task ran 8:53–9:06 PM ET; media published ~20:58 ET EN / ~21:05 ET TE); metrics pulled Dec 6 ~19:30 ET via the insights API, lifetime to date, just short of the 48h mark (~46.5h, same "just short" evening timing as the UC02 48h read). No earlier [ANALYTICS] entry covered Creative 40. Definitions as in the 2026-10-26 entry, with the EN format change noted in the UC01 7-day entry (EN "reach" reads as unique viewers, replays n/a, avg watch rounded to whole seconds; TE keeps the old definitions: reach = organic content views, replays returned). Biggest-drop second is not returned by the insights API, so it reads n/a — not estimated. Follows for TE returned null, so it reads n/a; EN follows returned 0.
