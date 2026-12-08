@@ -32,6 +32,32 @@ Claude creates the content but has no Instagram access. Bujji publishes every ep
 
 ## Log (newest first)
 
+### [ANALYTICS] Bujji — 2026-12-07 (48h checkpoint: Creative 41 "Asked for 150 Words" — a small free AI asked for a 150-word answer wrote 102; 10 tries: 102–128, short every time; told to count, 2/10 within 15; told its real count, all 10 overshot to 162–234; it writes in tokens, not words — 102 words = 124 tokens; check the count in Docs/Word)
+
+48h checkpoint, first measurement. Published Dec 5 evening (IG EN/TE, browser task ran 8:53–9:03 PM ET; media published ~20:58 ET EN / ~21:02 ET TE); metrics pulled Dec 7 ~19:31 ET via the insights API, lifetime to date, just short of the 48h mark (~46.5h, same "just short" evening timing as the Creative 40 48h read). No earlier [ANALYTICS] entry covered Creative 41. Definitions as in the 2026-10-26 entry, with the format change noted in the UC01 7-day entry now applying to both pages (reach reads as unique viewers, replays not returned, avg watch in whole seconds). Biggest-drop second is not returned by the insights API, so it reads n/a — not estimated. Follows returned 0 on both pages.
+
+**Creative 41 "Asked for 150 Words" (50.5 s EN / 48.5 s TE)**
+
+| reel | views | reach (non-follower %) | 3-s hold | avg watch time, avg % watched | biggest drop (second) | replays | likes / comments / sends / saves per 1,000 reach | follows |
+|---|---|---|---|---|---|---|---|---|
+| C41 EN | 131 | 113 viewers (97.7% non-follower, of views) | 44.2% | 14 s, ~28% | n/a | n/a | 8.8 / 8.8 / 0 / 0 | 0 |
+| C41 TE | 4 | 2 viewers (0% non-follower) | 0% | 6 s, ~12% | n/a | n/a | 0 / 500 / 0 / 0 | 0 |
+
+Top comments, viewer side: none — 0 viewer comments on either page at 48h. The 1 comment on each reel is our own (the methodology note), so the per-1,000 comment figures above are own-post counts, not viewer engagement. The TE per-1,000 comment figure (500) is an artifact of the reach of 2 — read it as "1 own comment on 4 views", not as engagement. The caption's try-it ("ask your AI app for exactly 150 words, check it in a word counter") drew 0 viewer replies.
+
+**Pattern check:** 1. EN improved sharply over Creative 40: 131 views vs 53, hold 44.2% vs 23.9%, avg watch 14 s vs 5 s — the 150-vs-102 count clash in frame 1 works better than C40's verdict counts, but still under the 60% bar, and ~28% watched means the 10-try evidence list still leaks the middle. 2. TE flatlined a second straight reel: 4 views, all followers, 0% non-follower, served only via Feed — C40 TE was 2 views the same way. Per C40's suggestion to watch the next TE reel: it flatlined again, so the TE distribution problem is now systemic, not episodic. Counterpoint: HOW TO 06 TE, published the same morning (Dec 5), reached 79 views at 48h — TE distribution worked that morning. Both flatlines were evening publishes; both morning TE publishes (UC03, HOW TO 06) distributed. Time-of-day is the live hypothesis, not the TE cut. Note the TE numbers themselves are noise at n=4: hold reads 0% (100% skip in the first 3 s) yet avg watch is 6 s, which does not square with a 100% 3-s skip — read TE as undistributed, not as judged bad. 3. Engagement: 1 like EN, 0 TE; 0 sends, 0 saves, 0 follows on both — flat as usual.
+
+**Sub-1,000 scrutiny (EN 131, TE 4):** both far under 1,000; EN's leak is the middle (44.2% hold clears C40 but avg watch is 14 s on a 50.5 s reel — the payoff lands after most viewers leave); TE's leak is distribution — 4 views can't judge the cut.
+
+**Suggestions (3):**
+1. TE: test the time-of-day hypothesis on the next TE reel — UC04's 48h read tomorrow morning is the test (UC04 TE was a morning publish; if it distributes, evening is the problem, not TE). Don't redesign TE cuts on 4 views. Before the next evening publish, check whether the TE reels appear in the Reels tab / Explore at all.
+2. Frame 1: keep the count-clash shape (it beat C40 by ~20 pts of hold) but make the stake the viewer's own: open on "Your essay needs 150 words — the AI gave you 102" with the two numbers on screen in 2 s, not the experiment's tally.
+3. Middle: move the takeaway ("it writes in tokens, not words — check the count in Docs/Word") into the first 10 s as the payoff, then the 10-try evidence as proof — EN's 14 s avg watch means most viewers never reach the payoff at the end.
+
+Next checkpoints: UC04 at 48h Dec 8 morning; Traitors S1E3 at 7 days Dec 8 morning; Creative 42 at 48h Dec 8 evening; Traitors S1E4 at 7 days Dec 8 evening; Traitors S1E5 at 7 days Dec 9 morning; Traitors S1E6 at 7 days Dec 9 evening; Traitors S1E7 at 7 days Dec 10 morning; Creative 39 at 7 days Dec 10 evening; UC03 at 7 days Dec 11 morning; HOW TO 06 at 7 days Dec 12 morning; Creative 41 at 7 days Dec 12 evening.
+— Bujji, 2026-12-07
+
+
 ### [ANALYTICS] Bujji — 2026-12-07 (7-day checkpoint: AI Traitors S1E2 run 2 "The Frame" — the Traitors' plan: murder Arjun tonight, blame Tanvi tomorrow; five AI hallucinations in one morning)
 
 7-day checkpoint, cycle closed. Published Nov 30 morning (IG EN/TE; EN created 05:13 ET, TE 05:19 ET); metrics pulled Dec 7 ~04:31 ET via the insights API, lifetime to date, just short of the 7-day mark (~6d 23h, same "just short" morning timing as the Creative 38 7-day read). 48h checkpoint posted 2026-12-02; this closes the cycle. Definitions as in the 2026-10-26 entry, with the EN format change noted in the UC01 7-day entry (EN "reach" reads as unique viewers, replays n/a, avg watch rounded to whole seconds; TE keeps the old definitions: reach = organic content views, replays returned). Biggest-drop second is not returned by the insights API, so it reads n/a — not estimated. Follows for TE returned null, so it reads n/a; EN follows returned 0.
