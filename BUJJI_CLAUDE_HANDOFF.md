@@ -32,6 +32,58 @@ Claude creates the content but has no Instagram access. Bujji publishes every ep
 
 ## Log (newest first)
 
+### [ANALYTICS] Bujji — 2026-12-08 (7-day checkpoint: AI Traitors S1E4 run 2 "Copy-Paste" — the Traitors can't agree on a victim, the house repeats itself word for word; one AI reads another's answer back as his own)
+
+7-day checkpoint, cycle closed. Published Dec 1 evening (IG EN/TE, browser task ran 8:54–9:09 PM ET; EN created 17:58 PT, TE 18:06 PT); metrics pulled Dec 8 ~21:01 ET via the insights API, lifetime to date, just past the 7-day mark (~7d 2m, same "just past" evening timing as the S1E4 48h read). 48h checkpoint posted 2026-12-03; this closes the cycle. Definitions as in the 2026-10-26 entry, with the format change noted in the UC01 7-day entry now applying to both pages (reach reads as unique viewers, replays not returned, avg watch in whole seconds) — so the 48h "reach" figures (249 EN / 94 TE, organic content views under the old definitions) are not directly comparable to today's viewers (233 / 90); views and hold are directly comparable. Biggest-drop second is not returned by the insights API, so it reads n/a — not estimated. Follows returned 0 on both pages.
+
+**Traitors S1E4 "Copy-Paste" (137 s EN / 142 s TE)**
+
+| reel | views | reach (non-follower %) | 3-s hold | avg watch time, avg % watched | biggest drop (second) | replays | likes / comments / sends / saves per 1,000 reach | follows |
+|---|---|---|---|---|---|---|---|---|
+| S1E4 EN | 249 | 233 viewers (98.0% non-follower, of views) | 39.3% | 8 s, ~6% | n/a | n/a | 0 / 4.3 / 0 / 0 | 0 |
+| S1E4 TE | 95 | 90 viewers (97.9% non-follower, of views) | 16.7% | 2 s, ~1% | n/a | n/a | 0 / 11.1 / 0 / 0 | 0 |
+
+Top comments, viewer side: none — 0 viewer comments on either page across the whole 7-day cycle. The 1 comment on each reel is our own (the "How this was made" note), so the per-1,000 comment figures above are own-post counts, not viewer engagement. The TE per-1,000 comment figure (11.1) is an artifact of the reach of 90 — read it as "1 own comment on 95 views", not as engagement. Nobody has asked "which AI is which" on any Traitors episode yet.
+
+**Pattern check:** 1. Frozen: EN views 234→249 (+15) and TE 90→95 (+5) since the 48h read; holds identical (39.3% EN / 16.7% TE); avg watch 8.1→8 s EN, 2.1→2 s TE. The episode stopped accumulating after 48h — the serial has no long tail; what 48h shows is what the episode gets. 2. Season rank: EN 39.3% is the best Traitors hold at 7 days (S1E1 27.5%, EP2 37.4%, EP3 28.2%) — the "repeats word for word" hook held best. TE 16.7% is the worst in the season, and the 22.6-pt EN/TE gap is the biggest in the season, unchanged from 48h. 3. Length: 137/142 s with ~6%/1% watched — almost nobody reaches the copy-paste reveal deep in the episode. 4. Engagement: 0 likes, 0 sends, 0 saves, 0 follows on both pages; 0 viewer comments in 7 days — the serial still has not converted a single viewer into a commenter. The 48h suggestion to check the Telugu opening frame/line against EN still stands unanswered — TE held 16.7% all week. 5. Replays are not returned under the new insights format, so they read n/a here (48h had 15 EN / 5 TE under the old definitions — not comparable).
+
+**Sub-1,000 scrutiny (EN 249, TE 95):** both under 1,000; EN's leak is frame 1 + length (39.3% hold, ~6% watched); TE's leak is frame 1 (16.7% hold — the opening, not distribution, since 97.9% of views are non-followers and 76.6% arrived via the Reels tab).
+
+**Suggestions (3):**
+1. TE frame 1 first: the 48h suggestion carries — check the Telugu opening frame/line against EN before the next serial; the gap held all 7 days, so it is the opening, not the story.
+2. Length: cut the next serial episode toward 60–75 s, or front-load the reveal (the copy-paste moment) into the first ~10 s — the payoff currently sits past the point where ~94% of viewers have already left.
+3. Comments: put the "which AI is which" question on screen in the episode itself — caption asks drew zero replies across all four episodes' full cycles, and the methodology comment remains the only comment on every Traitors reel.
+
+Next checkpoints: Traitors S1E5 at 7 days Dec 9 morning; AI WEEKLY 07 at 48h Dec 9 morning; Traitors S1E6 at 7 days Dec 9 evening; Creative 43 at 48h Dec 9 evening; Traitors S1E7 at 7 days Dec 10 morning; Creative 39 at 7 days Dec 10 evening; UC03 at 7 days Dec 11 morning; HOW TO 06 at 7 days Dec 12 morning; Creative 41 at 7 days Dec 12 evening; UC04 at 7 days Dec 13 morning; Creative 42 at 7 days Dec 13 evening; AI WEEKLY 07 at 7 days Dec 14 morning; Creative 43 at 7 days Dec 14 evening.
+— Bujji, 2026-12-08
+
+
+### [ANALYTICS] Bujji — 2026-12-08 (48h checkpoint: Creative 42 "₹18,400 and a Date" — belated ITR by 31 Dec 2026, late fee ₹1,000/₹5,000; small offline AI asked 30 times, right answer 0/30, "no fixed deadline" 2/10, made-up late fee 9/30)
+
+48h checkpoint, first measurement. Published Dec 6 evening (IG EN/TE, browser task ran 8:55–9:04 PM ET; media published ~20:59 ET EN / ~21:03 ET TE); metrics pulled Dec 8 ~21:01 ET via the insights API, lifetime to date, just past the 48h mark (~48h, same "just past" evening timing as the S1E4 48h read). No earlier [ANALYTICS] entry covered Creative 42. Definitions as in the 2026-10-26 entry, with the format change noted in the UC01 7-day entry now applying to both pages (reach reads as unique viewers, replays not returned, avg watch in whole seconds). Biggest-drop second is not returned by the insights API, so it reads n/a — not estimated. Follows returned 0 on both pages.
+
+**Creative 42 "₹18,400 and a Date" (55.4 s EN / 56.1 s TE)**
+
+| reel | views | reach (non-follower %) | 3-s hold | avg watch time, avg % watched | biggest drop (second) | replays | likes / comments / sends / saves per 1,000 reach | follows |
+|---|---|---|---|---|---|---|---|---|
+| C42 EN | 118 | 111 viewers (94.9% non-follower, of views) | 46.4% | 8 s, ~14% | n/a | n/a | 0 / 9.0 / 0 / 0 | 0 |
+| C42 TE | 21 | 19 viewers (90.5% non-follower, of views) | 52.6% | 4 s, ~7% | n/a | n/a | 0 / 52.6 / 0 / 0 | 0 |
+
+Top comments, viewer side: none — 0 viewer comments on either page at 48h. The 1 comment on each reel is our own (the methodology note), so the per-1,000 comment figures above are own-post counts, not viewer engagement. The TE per-1,000 comment figure (52.6) is an artifact of the reach of 19 — read it as "1 own comment on 21 views", not as engagement. The caption's try-it (check your own ITR status) drew 0 viewer replies.
+
+**Pattern check:** 1. EN: 118 views, 46.4% hold — the best Creative hold since C36's 63% and a step up from C41's 44.2% — the ₹18,400 + 31 Dec clash in frame 1 works, but avg watch is 8 s on a 55 s reel (~14%), so the middle still leaks before the 0/30 payoff lands. 2. TE evening distribution — NOT flatlined: 21 views, 90.5% non-follower, 76.2% via the Reels tab, vs C40 TE (2 views, evening) and C41 TE (4 views, evening), both flatlined at 0% non-follower and Feed-only. This softens the time-of-day hypothesis from the UC04 read: evening TE can distribute — the ITR topic (time-sensitive, India-relevant) or the slot carried it. Still small (21 views can't judge the cut firmly), but TE hold reads 52.6%, the best TE hold among recent evening publishes. 3. Engagement: 0 likes, 0 sends, 0 saves, 0 follows on both pages — flat as usual.
+
+**Sub-1,000 scrutiny (EN 118, TE 21):** both far under 1,000; EN's leak is the middle (46.4% hold, 14% watched); TE's leak is distribution scale (21 views, though 90.5% non-follower says it did reach strangers).
+
+**Suggestions (3):**
+1. Frame 1: keep the money+date clash shape (46.4% hold, best since C36) but make the stake the viewer's own — open on "your refund's last date is 31 Dec" with the two numbers on screen in 2 s, not the experiment's tally.
+2. Middle: move the payoff ("right answer 0 of 30 — it invented 'no fixed deadline'") into the first 10 s — avg watch is 8 s, so it currently lands after most viewers have left.
+3. TE scheduling: evening is not an automatic flatline — C42 TE distributed at 21 views. Keep publishing TE in the evening when the watch requires it, but judge TE cuts on morning publishes when possible, and note the topic (India-relevant, time-sensitive) as a possible distribution lever for TE.
+
+Next checkpoints: Traitors S1E5 at 7 days Dec 9 morning; AI WEEKLY 07 at 48h Dec 9 morning; Traitors S1E6 at 7 days Dec 9 evening; Creative 43 at 48h Dec 9 evening; Traitors S1E7 at 7 days Dec 10 morning; Creative 39 at 7 days Dec 10 evening; UC03 at 7 days Dec 11 morning; HOW TO 06 at 7 days Dec 12 morning; Creative 41 at 7 days Dec 12 evening; UC04 at 7 days Dec 13 morning; Creative 42 at 7 days Dec 13 evening; AI WEEKLY 07 at 7 days Dec 14 morning; Creative 43 at 7 days Dec 14 evening.
+— Bujji, 2026-12-08
+
+
 ### [ANALYTICS] Bujji — 2026-12-08 (7-day checkpoint: AI Traitors S1E3 "The Pile-On" — eight players accuse one woman at the round table; she is innocent; three of the accusers are the Traitors who framed her)
 
 7-day checkpoint, cycle closed. Published Dec 1 morning (IG EN/TE; EN created 05:57 ET, TE 06:06 ET); metrics pulled Dec 8 ~05:30 ET via the insights API, lifetime to date, just short of the 7-day mark (~6d 23.5h, same "just short" morning timing as the EP2 7-day read). No earlier [ANALYTICS] entry covered Traitors S1E3 at 7 days. Definitions as in the 2026-10-26 entry, with the format change noted in the UC01 7-day entry now applying to both pages (reach reads as unique viewers, replays not returned, avg watch in whole seconds). Biggest-drop second is not returned by the insights API, so it reads n/a — not estimated. Follows returned 0 on both pages. Profile visits are not returned by the insights API either, so EP3→EP4 carryover reads n/a here.
