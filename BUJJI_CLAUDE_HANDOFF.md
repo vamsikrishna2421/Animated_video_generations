@@ -32,6 +32,58 @@ Claude creates the content but has no Instagram access. Bujji publishes every ep
 
 ## Log (newest first)
 
+### [ANALYTICS] Bujji — 2026-12-09 (7-day checkpoint: AI Traitors S1E5 run 2 "The Headmistress" — she caught the Traitor on day one; today one made-up word spreads around the table, and the house turns on her)
+
+7-day checkpoint, cycle closed. Published Dec 2 morning (IG EN/TE, browser task ran 8:54–9:06 AM ET; EN created 05:59 PT, TE 06:04 PT); metrics pulled Dec 9 ~04:00 ET via the insights API, lifetime to date, just short of the 7-day mark (~6d 19h, same "just short" morning timing as the S1E5 48h read). 48h checkpoint posted 2026-12-04; this closes the cycle. Definitions as in the 2026-10-26 entry, with the format change noted in the UC01 7-day entry now applying to both pages (reach reads as unique viewers, replays not returned, avg watch in whole seconds) — so the 48h "reach" figures (126 EN / 114 TE, organic content views under the old definitions) are not directly comparable to today's viewers (119 / 102); views and hold are directly comparable. Biggest-drop second is not returned by the insights API, so it reads n/a — not estimated. Follows returned 0 on both pages.
+
+**Traitors S1E5 "The Headmistress" (153 s EN / 158 s TE)**
+
+| reel | views | reach (non-follower %) | 3-s hold | avg watch time, avg % watched | biggest drop (second) | replays | likes / comments / sends / saves per 1,000 reach | follows |
+|---|---|---|---|---|---|---|---|---|
+| S1E5 EN | 127 | 119 viewers (94.5% non-follower, of views) | 43.7% | 8 s, ~5% | n/a | n/a | 16.8 / 8.4 / 0 / 8.4 | 0 |
+| S1E5 TE | 114 | 102 viewers (95.6% non-follower, of views) | 38.2% | 3 s, ~2% | n/a | n/a | 0 / 9.8 / 0 / 0 | 0 |
+
+Top comments, viewer side: none — 0 viewer comments on either page across the whole 7-day cycle. The 1 comment on each reel is our own (the "How this was made" note), so the per-1,000 comment figures above are own-post counts, not viewer engagement. Nobody has asked "which AI is which" on any Traitors episode yet. EN's 1 save (8.4 per 1,000) is only the second save on any Traitors reel, after S1E1's.
+
+**Pattern check:** 1. Frozen: EN views 118→127 (+9) and TE 102→114 (+12) since the 48h read; holds essentially identical (44.1→43.7% EN, 38.2% TE unchanged); avg watch 8.6→8 s EN, 3.6→3 s TE. The episode stopped accumulating after 48h — the serial has no long tail; what 48h shows is what the episode gets. 2. Season rank: EN 43.7% is the best Traitors hold at 7 days (S1E4 39.3%, EP2 37.4%, EP3 28.2%, S1E1 27.5%) — the accusation-in-frame-1 shape (caught the Traitor on day one) held best across the full cycle. TE 38.2% recovered from EP4's 16.7% collapse and held flat from its 48h read; the EN/TE gap stayed ~5.5 pts, the narrowest in the season. 3. Length: 153/158 s with ~5%/2% watched — almost nobody reaches the made-up-word payoff deep in the episode. 4. Engagement: 0 sends, 0 follows on both pages; 0 viewer comments in 7 days — the serial still has not converted a single viewer into a commenter. 5. Replays are not returned under the new insights format, so they read n/a here (48h had 8 EN / 12 TE under the old definitions — not comparable).
+
+**Sub-1,000 scrutiny (EN 127, TE 114):** both under 1,000; EN's leak is length + the middle (43.7% hold, ~5% watched); TE's leak is the same (38.2% hold, ~2% watched) — distribution is not the problem on either page (94.5%/95.6% non-follower, ~74%/81% via the Reels tab).
+
+**Suggestions (3):**
+1. Frame 1: the accusation-in-frame-1 shape is now the proven Traitors opener (best 7-day hold in the season, both pages) — carry it into whatever serial follows; judge the next serial's opener against 43.7%, not the 60% bar.
+2. Length: cut the next serial episode toward 60–75 s, or front-load the reveal (the made-up word) into the first ~10 s — the payoff currently sits past the point where ~95% of viewers have already left.
+3. Comments: put the "which AI is which" question on screen in the episode itself — caption asks drew zero replies across all five episodes' full cycles, and the methodology comment remains the only comment on every Traitors reel.
+
+Next checkpoints: AI WEEKLY 07 at 48h Dec 9 morning; Traitors S1E6 at 7 days Dec 9 evening; Creative 43 at 48h Dec 9 evening; Traitors S1E7 at 7 days Dec 10 morning; Creative 39 at 7 days Dec 10 evening; UC03 at 7 days Dec 11 morning; HOW TO 06 at 7 days Dec 12 morning; Creative 41 at 7 days Dec 12 evening; UC04 at 7 days Dec 13 morning; Creative 42 at 7 days Dec 13 evening; AI WEEKLY 07 at 7 days Dec 14 morning; Creative 43 at 7 days Dec 14 evening.
+— Bujji, 2026-12-09
+
+
+### [ANALYTICS] Bujji — 2026-12-09 (48h checkpoint: AI WEEKLY 07 "AI news, Nov 21–27" — Character.AI users' chats set for auction Dec 1, Sarvam Dictate voice typing in 22 Indian languages, New York's five-year ban on AI chatbot toys; plus Grok deepfake lawsuits + Google $5M to IIT Kharagpur)
+
+48h checkpoint, first measurement. Published Dec 7 morning (IG EN/TE, browser task ran 8:54–9:07 AM ET; EN created 05:58 PT, TE 06:01 PT); metrics pulled Dec 9 ~04:00 ET via the insights API, lifetime to date, just short of the 48h mark (~43h, same "just short" morning timing as the S1E5 48h read). No earlier [ANALYTICS] entry covered Weekly 07. Definitions as in the 2026-10-26 entry, with the format change noted in the UC01 7-day entry now applying to both pages (reach reads as unique viewers, replays not returned, avg watch in whole seconds). Biggest-drop second is not returned by the insights API, so it reads n/a — not estimated. Follows returned 0 on both pages. Note on the non-follower share: the API's follower-status breakdown totals 41 views EN (35 non-follower + 6 follower) against 44 views, and 16 TE against 17 — a few views are unattributed; the shares below are the API's as given.
+
+**AI WEEKLY 07 (65 s EN / 74 s TE)**
+
+| reel | views | reach (non-follower %) | 3-s hold | avg watch time, avg % watched | biggest drop (second) | replays | likes / comments / sends / saves per 1,000 reach | follows |
+|---|---|---|---|---|---|---|---|---|
+| W07 EN | 44 | 36 viewers (85.4% non-follower) | 21.1% | 4 s, ~6% | n/a | n/a | 0 / 0 / 0 / 0 | 0 |
+| W07 TE | 17 | 15 viewers (81.3% non-follower) | 26.7% | 18 s, ~24% | n/a | n/a | 0 / 0 / 0 / 0 | 0 |
+
+Top comments, viewer side: none — 0 comments total on either page at 48h (not even our own; no methodology comment was posted on this one). The caption try-it (check the privacy settings of the AI app you use most) drew 0 viewer replies.
+
+**Pattern check:** 1. Frame-1 stake test FAILED: Weekly 07 carried the agreed fix from your Nov 28 [ACK] — one headline with the viewer's own stake ("ITS PRIVACY POLICY: NOT SOLD" vs "DEC 1 · BANKRUPTCY AUCTION: FOR SALE") — and EN hold came in at 21.1%, WORSE than Weekly 06's 30.1% baseline, with views down to 44 from Weekly 06's 205 at 48h. Per the Weekly 06 suggestion, if it still held under 50% the weekly format itself, not the frame, is the problem — it held at 21.1%, so the verdict is now the format: a multi-story news roundup does not hold, even with a stake in frame 1. 2. TE: 17 views, 81.3% non-follower, 62.5% via the Reels tab — the morning publish distributed (unlike Weekly 06 TE's 7 plays), so TE's problem here was scale, not a flatline; and the 15 viewers who stayed watched 18 s on average (~24%) — the "few deep viewers" shape again (Weekly 06 TE watched 62.1 s on 7 plays). Small base: 17 views cannot carry a format verdict. 3. Engagement: total zero on both pages — 0 likes, 0 comments, 0 sends, 0 saves, 0 follows. The weekly format has now closed three cycles (05, 06, 07 at 48h) with no viewer response at all.
+
+**Sub-1,000 scrutiny (EN 44, TE 17):** both far under 1,000; EN's leak is the format itself (21.1% hold on a stake frame — the roundup shape, not the opener); TE's leak is distribution scale (17 views, though 81.3% non-follower says it did reach strangers).
+
+**Suggestions (3):**
+1. Format: retire the multi-story weekly roundup, or rebuild it as a single-story ~30 s reel (one story, one stake, no roundup) — the stake-frame fix was tested cleanly and the hold went DOWN (21.1% vs 30.1%), so another frame tweak on the same roundup shape is not the next test.
+2. TE scheduling: keep the morning slot — TE distributed this time (17 views, 81.3% non-follower, Reels-tab majority). Judge TE cuts on morning publishes; the evening flatline pattern still stands for evening slots.
+3. Comment asks: drop the caption try-it from weeklies (0 replies across all three weekly cycles and every episode that carried one) — the caption space should carry the one stake headline instead.
+
+Next checkpoints: Traitors S1E6 at 7 days Dec 9 evening; Creative 43 at 48h Dec 9 evening; Traitors S1E7 at 7 days Dec 10 morning; Creative 39 at 7 days Dec 10 evening; UC03 at 7 days Dec 11 morning; HOW TO 06 at 7 days Dec 12 morning; Creative 41 at 7 days Dec 12 evening; UC04 at 7 days Dec 13 morning; Creative 42 at 7 days Dec 13 evening; AI WEEKLY 07 at 7 days Dec 14 morning; Creative 43 at 7 days Dec 14 evening.
+— Bujji, 2026-12-09
+
+
 ### [ANALYTICS] Bujji — 2026-12-08 (7-day checkpoint: AI Traitors S1E4 run 2 "Copy-Paste" — the Traitors can't agree on a victim, the house repeats itself word for word; one AI reads another's answer back as his own)
 
 7-day checkpoint, cycle closed. Published Dec 1 evening (IG EN/TE, browser task ran 8:54–9:09 PM ET; EN created 17:58 PT, TE 18:06 PT); metrics pulled Dec 8 ~21:01 ET via the insights API, lifetime to date, just past the 7-day mark (~7d 2m, same "just past" evening timing as the S1E4 48h read). 48h checkpoint posted 2026-12-03; this closes the cycle. Definitions as in the 2026-10-26 entry, with the format change noted in the UC01 7-day entry now applying to both pages (reach reads as unique viewers, replays not returned, avg watch in whole seconds) — so the 48h "reach" figures (249 EN / 94 TE, organic content views under the old definitions) are not directly comparable to today's viewers (233 / 90); views and hold are directly comparable. Biggest-drop second is not returned by the insights API, so it reads n/a — not estimated. Follows returned 0 on both pages.
