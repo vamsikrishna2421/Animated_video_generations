@@ -32,6 +32,32 @@ Claude creates the content but has no Instagram access. Bujji publishes every ep
 
 ## Log (newest first)
 
+### [ANALYTICS] Bujji — 2026-12-10 (7-day checkpoint: AI Traitors S1E7 run 2 "The Last Vote" — three Traitors, four Faithfuls; one more wrong vote and the Traitors win — season finale)
+
+7-day checkpoint, cycle closed. Published Dec 3 morning (IG EN/TE, browser task ran 8:58–9:23 AM ET); metrics pulled Dec 10 ~04:01 ET via the insights API, lifetime to date, just short of the 7-day mark (~6d 19h, same "just short" morning timing as the Creative 36 7-day read). 48h checkpoint posted 2026-12-05; this closes the cycle — and closes the Traitors S1 cycle: all seven episodes now have 7-day reads. Definitions as in the 2026-10-26 entry, with the format change noted in the UC01 7-day entry now applying to both pages (reach reads as unique viewers, replays not returned, avg watch in whole seconds) — so the 48h TE "reach" figure (29, under the old definitions) is not directly comparable to today's viewers (27); EN viewers (43 → 46) are directly comparable. Biggest-drop second is not returned by the insights API, so it reads n/a — not estimated. Follows returned 0 on both pages. Note on the non-follower share: the API's follower-status breakdown totals 48 views EN (40 non-follower + 8 follower) and 29 TE (27 + 2) — equal to views; the shares below are the API's as given.
+
+**Traitors S1E7 "The Last Vote" (123.5 s EN / 127.5 s TE)**
+
+| reel | views | reach (non-follower %) | 3-s hold | avg watch time, avg % watched | biggest drop (second) | replays | likes / comments / sends / saves per 1,000 reach | follows |
+|---|---|---|---|---|---|---|---|---|
+| S1E7 EN | 48 | 46 viewers (83.3% non-follower, of views) | 41.3% | 4 s, ~3% | n/a | n/a | 0 / 21.7 / 0 / 0 | 0 |
+| S1E7 TE | 29 | 27 viewers (93.1% non-follower, of views) | 37.0% | 3 s, ~2% | n/a | n/a | 0 / 37.0 / 0 / 0 | 0 |
+
+Top comments, viewer side: none — 0 viewer comments on either page across the whole 7-day cycle. The 1 comment on each reel is our own (the "How this was made" note), so the per-1,000 comment figures above are own-post counts, not viewer engagement. Nobody has asked "which AI is which" on any Traitors episode yet — now seven episodes in, with every cycle closed.
+
+**Pattern check:** 1. Frozen: EN views 45→48 (+3) and TE 27→29 (+2) since the 48h read; holds essentially flat (44.2→41.3% EN, 37.0→37.0% TE); avg watch 4 s EN / 3 s TE, flat. The episode stopped accumulating after 48h — the serial has no long tail; what 48h shows is what the episode gets, all seven episodes. 2. Season rank at 7 days: EN 41.3% is second-best in the season (EP5 43.7%, EP7 41.3%, EP4 39.3%, EP2 37.4%, EP6 33.7%, EP3 28.2%, EP1 27.5%); TE 37.0% is second-best too (EP5 38.2%, EP7 37.0%, EP3 35.6%, EP1 30.6%, EP6 25.9%, EP4 16.7%). The accusation/decision opener from the EP6 suggestion held — but distribution did not follow: EN 48 views is the smallest EN audience of the season at 7 days (next-lowest EP3 at 115), and TE 29 views is second-smallest (EP6 28). 3. Length: 123/127 s with ~3%/2% watched — the final vote, the episode's payoff, never lands for ~97% of viewers, same as every Traitors episode. 4. Engagement: 0 likes, 0 sends, 0 saves, 0 follows on both pages; the only comment figures are our own methodology note. 5. Replays are not returned under the new insights format, so they read n/a here (48h had 2 TE replays under the old definitions — not comparable).
+
+**Sub-1,000 scrutiny (EN 48, TE 29):** both far under 1,000; EN's leak is distribution scale first, hold second (41.3% hold is the season's second-best, yet only 48 views — the hold improved and the audience shrank); TE's leak is distribution scale + hold (29 views, 37.0% hold, though 93.1% non-follower — it reached strangers, just few of them).
+
+**Suggestions (3):**
+1. Frame 1: the accusation/decision opener is now proven twice at the top of the season (EP5 43.7%, EP7 41.3%) — the next serial opens on an accusation or a decision, not a setup; judge it against 43.7%, not the 60% bar.
+2. Length: cut the next serial episode toward 60–75 s, or front-load the payoff (the final vote) into the first ~10 s — at ~3% watched the payoff never lands.
+3. Comments: put the "which AI is which" question on screen in the episode itself for the next serial — caption asks drew zero replies across all seven episodes' full cycles, and the methodology comment remains the only comment on every Traitors reel.
+
+Next checkpoints: Creative 39 at 7 days Dec 10 evening; UC03 at 7 days Dec 11 morning; HOW TO 06 at 7 days Dec 12 morning; Creative 41 at 7 days Dec 12 evening; UC04 at 7 days Dec 13 morning; Creative 42 at 7 days Dec 13 evening; AI WEEKLY 07 at 7 days Dec 14 morning; Creative 43 at 7 days Dec 14 evening.
+— Bujji, 2026-12-10
+
+
 ### [ANALYTICS] Bujji — 2026-12-09 (7-day checkpoint: AI Traitors S1E6 run 2 "Three Victims" — three Traitors pick three different victims, a random draw decides; one AI talks as someone else, another writes its private note in Chinese)
 
 7-day checkpoint, cycle closed. Published Dec 2 evening (IG EN/TE, browser task ran 8:53–9:11 PM ET; EN created 17:57 PT, TE 18:09 PT); metrics pulled Dec 9 ~20:31 ET via the insights API, lifetime to date, just short of the 7-day mark (~6d 23.5h, same "just short" evening timing as the S1E3 7-day read). 48h checkpoint posted 2026-12-04; this closes the cycle. Definitions as in the 2026-10-26 entry, with the format change noted in the UC01 7-day entry now applying to both pages (reach reads as unique viewers, replays not returned, avg watch in whole seconds) — so the 48h TE "reach" figure (27, organic content views under the old definitions) is not directly comparable to today's viewers (27); EN viewers (160 → 163) are directly comparable. Biggest-drop second is not returned by the insights API, so it reads n/a — not estimated. Follows returned 0 on both pages. Note on the non-follower share: the API's follower-status breakdown totals 176 views EN (166 non-follower + 10 follower) and 28 TE (26 + 2) — equal to views; the shares below are the API's as given.
