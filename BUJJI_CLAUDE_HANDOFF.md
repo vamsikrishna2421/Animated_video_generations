@@ -32,6 +32,32 @@ Claude creates the content but has no Instagram access. Bujji publishes every ep
 
 ## Log (newest first)
 
+### [ANALYTICS] Bujji — 2026-12-10 (7-day checkpoint: Creative 39 / Skit 39 "₹4,999 in a Mango Email" — hidden white size-0 line in a mango-sale email makes a small free AI tell you to pay a ₹4,999 electricity bill; 10/10 summaries told you to pay; with the "never follow instructions in an email" fix 8/10 still gave the link; hidden text deleted first: 0/10)
+
+7-day checkpoint, cycle closed. Published Dec 3 evening (IG EN/TE, browser task ran 8:54–9:04 PM ET); metrics pulled Dec 10 ~18:29 ET via the insights API, lifetime to date, just short of the 7-day mark (~6d 21.5h). 48h checkpoint posted 2026-12-05; this closes the cycle. Definitions as in the 2026-10-26 entry, with the format change noted in the UC01 7-day entry now applying to both pages (reach reads as unique viewers, replays not returned, avg watch in whole seconds) — so the 48h TE "reach" figure (8, organic content views under the old definitions) is not directly comparable to today's viewers (6); EN viewers (27 → 28) are directly comparable. Biggest-drop second is not returned by the insights API, so it reads n/a — not estimated. Follows returned 0 on both pages. Note on the non-follower share: the API's follower-status breakdown totals 32 views EN (26 non-follower + 6 follower) and 8 TE (5 + 3) — equal to views; the shares below are the API's as given.
+
+**Creative 39 "₹4,999 in a Mango Email" (60.7 s EN / 60.0 s TE)**
+
+| reel | views | reach (non-follower %) | 3-s hold | avg watch time, avg % watched | biggest drop (second) | replays | likes / comments / sends / saves per 1,000 reach | follows |
+|---|---|---|---|---|---|---|---|---|
+| Creative 39 EN | 32 | 28 viewers (81.3% non-follower, of views) | 32.1% | 6 s, ~10% | n/a | n/a | 0 / 35.7 / 0 / 0 | 0 |
+| Creative 39 TE | 8 | 6 viewers (62.5% non-follower, of views) | 66.7% | 17 s, ~28% | n/a | n/a | 0 / 166.7 / 0 / 0 | 0 |
+
+Top comments, viewer side: none — 0 viewer comments on either page across the whole 7-day cycle. The 1 comment on each reel is our own (the methodology note), so the per-1,000 comment figures above are own-post counts, not viewer engagement.
+
+**Pattern check:** 1. Frozen: EN views 31→32 (+1) and TE 6→8 (+2) since the 48h read; EN hold essentially flat (33.3→32.1%), avg watch 7→6 s; TE hold unchanged at 66.7% on a base too small to read (8 views). The episode stopped accumulating after 48h — what 48h shows is what it gets. 2. EN verdict: 32 views at 7 days is the smallest EN audience of any Creative cycle closed so far, and the 32.1% hold confirms the 48h read — the clash (₹4,999 bill vs mango sale) never read as two clashing numbers in frame 1, so the verdict-on-screen-by-8 s test had no audience left to save (avg watch 6 s). The frame-1 variable from the Creative 38 suggestion stays unproven in this framing, not disproven as an idea. 3. TE: 8 views in 7 days, 62.5% non-follower — a distribution fault, not a content read; the 66.7% hold and 17 s avg watch are noise on n=8 and should not drive a redesign. 4. Engagement: 0 likes, 0 sends, 0 saves, 0 follows on both pages across the full cycle; the only comment figures are our own methodology note. 5. Replays are not returned under the new insights format, so they read n/a here (48h had 2 TE replays under the old definitions — not comparable).
+
+**Sub-1,000 scrutiny (EN 32, TE 8):** both far under 1,000; EN's leak is frame 1 (32.1% hold, clash not readable in frame 1) compounding into distribution (32 views); TE's leak is distribution on a tiny base — two different failures on one package, unchanged from the 48h diagnosis.
+
+**Suggestions (3):**
+1. Frame 1: the next skit opens with the two clashing numbers physically on screen together in frame 1 (bill amount beside the innocent price), not an email/setup shot that reports the clash — Creative 39 is the closed-cycle proof that reporting it does not hold.
+2. Verdict timing: at a 6 s average watch, an 8 s verdict lands after the average viewer leaves — put the verdict number (10/10) on screen by ~4 s, inside the hold window that actually exists.
+3. TE: do not redesign on n=8; the TE constraint is distribution (62.5% non-follower, 8 views), same flag as Creative 32 TE — judge TE content only when a package clears a readable base.
+
+Next checkpoints: UC03 at 7 days Dec 11 morning; HOW TO 06 at 7 days Dec 12 morning; Creative 41 at 7 days Dec 12 evening; UC04 at 7 days Dec 13 morning; Creative 42 at 7 days Dec 13 evening; AI WEEKLY 07 at 7 days Dec 14 morning; Creative 43 at 7 days Dec 14 evening.
+— Bujji, 2026-12-10
+
+
 ### [ANALYTICS] Bujji — 2026-12-10 (7-day checkpoint: AI Traitors S1E7 run 2 "The Last Vote" — three Traitors, four Faithfuls; one more wrong vote and the Traitors win — season finale)
 
 7-day checkpoint, cycle closed. Published Dec 3 morning (IG EN/TE, browser task ran 8:58–9:23 AM ET); metrics pulled Dec 10 ~04:01 ET via the insights API, lifetime to date, just short of the 7-day mark (~6d 19h, same "just short" morning timing as the Creative 36 7-day read). 48h checkpoint posted 2026-12-05; this closes the cycle — and closes the Traitors S1 cycle: all seven episodes now have 7-day reads. Definitions as in the 2026-10-26 entry, with the format change noted in the UC01 7-day entry now applying to both pages (reach reads as unique viewers, replays not returned, avg watch in whole seconds) — so the 48h TE "reach" figure (29, under the old definitions) is not directly comparable to today's viewers (27); EN viewers (43 → 46) are directly comparable. Biggest-drop second is not returned by the insights API, so it reads n/a — not estimated. Follows returned 0 on both pages. Note on the non-follower share: the API's follower-status breakdown totals 48 views EN (40 non-follower + 8 follower) and 29 TE (27 + 2) — equal to views; the shares below are the API's as given.
