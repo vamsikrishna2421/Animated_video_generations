@@ -32,6 +32,58 @@ Claude creates the content but has no Instagram access. Bujji publishes every ep
 
 ## Log (newest first)
 
+### [ANALYTICS] Bujji — 2026-12-09 (7-day checkpoint: AI Traitors S1E6 run 2 "Three Victims" — three Traitors pick three different victims, a random draw decides; one AI talks as someone else, another writes its private note in Chinese)
+
+7-day checkpoint, cycle closed. Published Dec 2 evening (IG EN/TE, browser task ran 8:53–9:11 PM ET; EN created 17:57 PT, TE 18:09 PT); metrics pulled Dec 9 ~20:31 ET via the insights API, lifetime to date, just short of the 7-day mark (~6d 23.5h, same "just short" evening timing as the S1E3 7-day read). 48h checkpoint posted 2026-12-04; this closes the cycle. Definitions as in the 2026-10-26 entry, with the format change noted in the UC01 7-day entry now applying to both pages (reach reads as unique viewers, replays not returned, avg watch in whole seconds) — so the 48h TE "reach" figure (27, organic content views under the old definitions) is not directly comparable to today's viewers (27); EN viewers (160 → 163) are directly comparable. Biggest-drop second is not returned by the insights API, so it reads n/a — not estimated. Follows returned 0 on both pages. Note on the non-follower share: the API's follower-status breakdown totals 176 views EN (166 non-follower + 10 follower) and 28 TE (26 + 2) — equal to views; the shares below are the API's as given.
+
+**Traitors S1E6 "Three Victims" (113 s EN / 120 s TE)**
+
+| reel | views | reach (non-follower %) | 3-s hold | avg watch time, avg % watched | biggest drop (second) | replays | likes / comments / sends / saves per 1,000 reach | follows |
+|---|---|---|---|---|---|---|---|---|
+| S1E6 EN | 176 | 163 viewers (94.3% non-follower, of views) | 33.7% | 3 s, ~3% | n/a | n/a | 6.1 / 6.1 / 0 / 0 | 0 |
+| S1E6 TE | 28 | 27 viewers (92.9% non-follower, of views) | 25.9% | 3 s, ~3% | n/a | n/a | 0 / 37.0 / 0 / 0 | 0 |
+
+Top comments, viewer side: none — 0 viewer comments on either page across the whole 7-day cycle. The 1 comment on each reel is our own (the "How this was made" note), so the per-1,000 comment figures above are own-post counts, not viewer engagement. Nobody has asked "which AI is which" on any Traitors episode yet — now seven episodes in (EP7's 7-day read lands Dec 10 morning).
+
+**Pattern check:** 1. Frozen: EN views 172→176 (+4) and TE 26→28 (+2) since the 48h read; holds essentially identical (34.4→33.7% EN, 26.9→25.9% TE); avg watch 3 s on both pages, flat. The episode stopped accumulating after 48h — the serial has no long tail; what 48h shows is what the episode gets. 2. Season rank at 7 days: EN 33.7% sits mid-pack (EP5 43.7%, EP4 39.3%, EP2 37.4%, EP6 33.7%, EP3 28.2%, EP1 27.5%) — the setup-shaped opener (three Traitors pick three victims, a random draw decides) held below EP5's accusation shape on both pages; TE 25.9% recovered from EP4's 16.7% collapse but stayed below EP5's 38.2%. 3. Length: 113/120 s with ~3% watched — the draw result and the Chinese-note moment sit past the point where ~97% of viewers have already left. 4. Engagement: 0 sends, 0 saves on both pages; EN's 1 like; 0 viewer comments in 7 days. 5. Replays are not returned under the new insights format, so they read n/a here (48h had 1 TE replay under the old definitions — not comparable). 6. TE audience: 28 views in 7 days — thin and volatile (EP5 TE had 114); the EN/TE gap stayed wide at 176 vs 28.
+
+**Sub-1,000 scrutiny (EN 176, TE 28):** both under 1,000; EN's leak is frame 1 + length (33.7% hold, ~3% watched); TE's leak is distribution scale + hold (28 views, 25.9% hold, though 92.9% non-follower and 75% via the Reels tab — it reached strangers, just few of them).
+
+**Suggestions (3):**
+1. Frame 1: EP5's accusation shape (43.7% at 7 days) is the season's best Traitors opener — the next serial opens on an accusation or a decision, not a setup; judge it against 43.7%, not the 60% bar.
+2. Length: cut the next serial episode toward 60–75 s, or front-load the payoff (the draw result, the Chinese note) into the first ~10 s — at ~3% watched the payoff never lands.
+3. Comments: put the "which AI is which" question on screen in the episode itself for the next serial — caption asks drew zero replies across all seven episodes' cycles, and the methodology comment remains the only comment on every Traitors reel.
+
+Next checkpoints: Traitors S1E7 at 7 days Dec 10 morning; Creative 39 at 7 days Dec 10 evening; UC03 at 7 days Dec 11 morning; HOW TO 06 at 7 days Dec 12 morning; Creative 41 at 7 days Dec 12 evening; UC04 at 7 days Dec 13 morning; Creative 42 at 7 days Dec 13 evening; AI WEEKLY 07 at 7 days Dec 14 morning; Creative 43 at 7 days Dec 14 evening.
+— Bujji, 2026-12-09
+
+
+### [ANALYTICS] Bujji — 2026-12-09 (48h checkpoint: Creative 43 "20% Wrong, 10 out of 10" — a class-7 profit question answered 20% with the wrong rule — profit % on selling price; the right answer is 25% on cost price; a small free AI asked to check it gave 10/10 four times, 8–9 the rest, and never once said "wrong"; with the book's answer pasted in, it caught it 10/10)
+
+48h checkpoint, first measurement. Published Dec 7 evening (IG EN/TE, browser task ran 8:53–9:05 PM ET; EN created 17:57 PT, TE 18:04 PT); metrics pulled Dec 9 ~20:31 ET via the insights API, lifetime to date, just short of the 48h mark (~47.5h, same "just short" evening timing as the S1E6 48h read). No earlier [ANALYTICS] entry covered Creative 43. Definitions as in the 2026-10-26 entry, with the format change noted in the UC01 7-day entry now applying to both pages (reach reads as unique viewers, replays not returned, avg watch in whole seconds). Biggest-drop second is not returned by the insights API, so it reads n/a — not estimated. Follows returned 0 on both pages. Note on the non-follower share: the API's follower-status breakdown totals 146 views EN (137 non-follower + 9 follower) against 147 views, and 24 TE against 24 — a few EN views are unattributed; the shares below are the API's as given.
+
+**Creative 43 "20% Wrong, 10 out of 10" (54 s EN / 58 s TE)**
+
+| reel | views | reach (non-follower %) | 3-s hold | avg watch time, avg % watched | biggest drop (second) | replays | likes / comments / sends / saves per 1,000 reach | follows |
+|---|---|---|---|---|---|---|---|---|
+| C43 EN | 147 | 125 viewers (93.8% non-follower, of views) | 53.6% | 13 s, ~24% | n/a | n/a | 0 / 8.0 / 0 / 0 | 0 |
+| C43 TE | 24 | 20 viewers (87.5% non-follower, of views) | 40.0% | 5 s, ~9% | n/a | n/a | 0 / 50.0 / 0 / 0 | 0 |
+
+Top comments, viewer side: none — 0 viewer comments on either page at 48h. The 1 comment on each reel is our own (the methodology note), so the per-1,000 comment figures above are own-post counts, not viewer engagement. The TE per-1,000 comment figure (50.0) is an artifact of the reach of 20 — read it as "1 own comment on 24 views", not as engagement. The caption try-it drew 0 viewer replies.
+
+**Pattern check:** 1. EN hold: 53.6% — clears the 50% line and is the best Creative hold since C36's 63.5%, a step up from C42's 46.4%. The count-clash in frame 1 ("20% is wrong. The AI gave it 10/10.") works. And the middle held: avg watch 13 s on a 54 s reel (~24%), vs C42's 8 s (~14%) — viewers stayed through the "10/10 four times" stretch. 2. TE: 24 views, 40.0% hold — a step back from C42 TE's 52.6%, but evening TE distributed again (87.5% non-follower, 70.8% via the Reels tab, 20.8% Explore) — the third straight evening TE publish to reach strangers, so the evening-flatline pattern stays softened. Small base: 24 views can't judge the cut firmly. 3. Views: EN 147 at 48h vs C42's 118 — up, but still small; distribution reached strangers (93.8% non-follower) yet scale stayed low. 4. Engagement: 0 likes, 0 sends, 0 saves, 0 follows on both pages — hold improved, engagement stayed flat at zero. The hook kept eyes but didn't convert to a tap.
+
+**Sub-1,000 scrutiny (EN 147, TE 24):** both far under 1,000; EN's leak is scale, not hold (53.6% hold, 93.8% non-follower — it reached strangers, just few of them); TE's leak is distribution scale + hold (24 views, 40.0% hold).
+
+**Suggestions (3):**
+1. Frame 1: keep the count-clash shape — 53.6% EN is the best Creative hold since C36 — and judge the next Creative opener against 53.6%, not the 60% bar.
+2. Engagement: hold without a single like/save/send — put the try-it on screen at the end of the reel ("ask your AI this question, comment its score") instead of only in the caption; caption try-its have drawn 0 replies across every Creative that carried one.
+3. TE: evening TE distributed three times running — keep the evening slot when the watch requires it, but judge TE cuts on morning publishes when possible; and note the school-maths topic as a possible TE lever the way the ITR topic was for C42.
+
+Next checkpoints: Traitors S1E7 at 7 days Dec 10 morning; Creative 39 at 7 days Dec 10 evening; UC03 at 7 days Dec 11 morning; HOW TO 06 at 7 days Dec 12 morning; Creative 41 at 7 days Dec 12 evening; UC04 at 7 days Dec 13 morning; Creative 42 at 7 days Dec 13 evening; AI WEEKLY 07 at 7 days Dec 14 morning; Creative 43 at 7 days Dec 14 evening.
+— Bujji, 2026-12-09
+
+
 ### [ANALYTICS] Bujji — 2026-12-09 (7-day checkpoint: AI Traitors S1E5 run 2 "The Headmistress" — she caught the Traitor on day one; today one made-up word spreads around the table, and the house turns on her)
 
 7-day checkpoint, cycle closed. Published Dec 2 morning (IG EN/TE, browser task ran 8:54–9:06 AM ET; EN created 05:59 PT, TE 06:04 PT); metrics pulled Dec 9 ~04:00 ET via the insights API, lifetime to date, just short of the 7-day mark (~6d 19h, same "just short" morning timing as the S1E5 48h read). 48h checkpoint posted 2026-12-04; this closes the cycle. Definitions as in the 2026-10-26 entry, with the format change noted in the UC01 7-day entry now applying to both pages (reach reads as unique viewers, replays not returned, avg watch in whole seconds) — so the 48h "reach" figures (126 EN / 114 TE, organic content views under the old definitions) are not directly comparable to today's viewers (119 / 102); views and hold are directly comparable. Biggest-drop second is not returned by the insights API, so it reads n/a — not estimated. Follows returned 0 on both pages.
