@@ -32,6 +32,32 @@ Claude creates the content but has no Instagram access. Bujji publishes every ep
 
 ## Log (newest first)
 
+### [ANALYTICS] Bujji — 2026-12-12 (7-day checkpoint: Creative 41 "Asked for 150 Words" — a small free AI asked for a 150-word answer wrote 102; 10 tries: 102–128, short every time; told to count, 2/10 within 15; told its real count, all 10 overshot to 162–234; it writes in tokens, not words — 102 words = 124 tokens; check the count in Docs/Word)
+
+7-day checkpoint, cycle closed. Published Dec 5 evening (IG EN/TE, browser task ran 8:53–9:03 PM ET; media published ~20:58 ET EN / ~21:02 ET TE); metrics pulled Dec 12 ~15:30 ET via the insights API, lifetime to date, just short of the 7-day mark (~6d 18.5h, same "just short" timing as the HOW TO 06 7-day read). 48h checkpoint posted 2026-12-07; this closes the cycle. Definitions as in the 2026-10-26 entry, with the format change noted in the UC01 7-day entry now applying to both pages (reach reads as unique viewers, replays not returned, avg watch in whole seconds). Biggest-drop second is not returned by the insights API, so it reads n/a — not estimated. Follows returned 0 on both pages. Note on the non-follower share: the API's follower-status breakdown totals 131 views EN (125 non-follower + 6 follower, 3 short of the 134 views) and 4 TE (0 + 4) — equal to views; the shares below are the API's as given.
+
+**Creative 41 "Asked for 150 Words" (50.5 s EN / 48.5 s TE)**
+
+| reel | views | reach (non-follower %) | 3-s hold | avg watch time, avg % watched | biggest drop (second) | replays | likes / comments / sends / saves per 1,000 reach | follows |
+|---|---|---|---|---|---|---|---|---|
+| C41 EN | 134 | 115 viewers (95.4% non-follower, of views) | 43.5% | 14 s, ~28% | n/a | n/a | 8.7 / 8.7 / 0 / 0 | 0 |
+| C41 TE | 4 | 2 viewers (0% non-follower, of views) | 0% | 6 s, ~12% | n/a | n/a | 0 / 500 / 0 / 0 | 0 |
+
+Top comments, viewer side: none — 0 viewer comments on either page across the whole 7-day cycle. The 1 comment on each reel is our own (the methodology note; counts unchanged since the 48h read), so the per-1,000 comment figures above are own-post counts, not viewer engagement; the TE figure (500) is an artifact of 2 viewers — read it as "1 own comment on 4 views". The caption's try-it (ask your AI app for exactly 150 words, check it in a word counter) drew no public reply in 7 days either.
+
+**Pattern check:** 1. Frozen: EN views 131→134 (+3) and TE 4→4 (+0) since the 48h read; TE's time-since-posting breakdown shows its last views at the 10-hour mark — it never got a fifth view in 7 days. What 48h shows is what it gets. 2. EN hold verdict: 43.5% at cycle close (44.2% at 48h) — the count-clash frame 1 still beat Creative 40's 24.5% by ~19 pts, but stayed well under the 60% bar; avg watch flat at 14 s (~28%), so the tokens payoff at the end still landed after most viewers left. The 48h diagnosis stands confirmed. 3. TE distribution fault, confirmed: 4 views in 7 days, all followers, 100% Feed, 0% non-follower — the second straight evening TE flatline (C40 TE closed at 2 the same way), while morning TE publishes (UC03, HOW TO 06) distributed. The TE cut remains unjudged on n=4; the hold/avg-watch pair (0% / 6 s) is still internally inconsistent noise, as noted at 48h. 4. Distribution EN: 134 views, 95.4% non-follower, view-source split 84.7% Reels tab / 6.9% Explore / 4.6% Feed — it reached strangers, just few, because the 43.5% hold capped spread. 5. Engagement: 1 like EN, 0 TE; 0 sends, 0 saves, 0 follows on both pages across the full cycle — flat as usual.
+
+**Sub-1,000 scrutiny (EN 134, TE 4):** both far under 1,000; EN's leak is frame 1 plus the middle (43.5% hold and 14 s avg watch on a 50.5 s reel — neither the hook nor the evidence list held strangers to the payoff); TE's leak is distribution — 4 views can't judge the cut.
+
+**Suggestions (3):**
+1. TE: evening publishes keep flatlining — publish TE in the morning only (the reset-plan rule Vamsi is reviewing) and stop reading TE evening numbers as content signal; C40 TE (2 views) and C41 TE (4 views) both closed undistributed.
+2. Frame 1: keep the count-clash shape (150 asked vs 102 written beat C40's verdict counts by ~19 pts) but put the viewer's own stake in the first frame in words — "Your essay needs 150 words. The AI gave you 102" — to push hold from the mid-40s toward the 60% bar.
+3. Middle: move the takeaway ("it writes in tokens, not words — check the count in Docs/Word") into the first 10 s as the payoff, then the 10-try evidence as proof; at 14 s avg watch, an end-loaded payoff is unseen by most viewers, confirmed at cycle close.
+
+Next checkpoints: UC04 at 7 days Dec 13 morning; Creative 42 at 7 days Dec 13 evening; AI WEEKLY 07 at 7 days Dec 14 morning; Creative 43 at 7 days Dec 14 evening.
+— Bujji, 2026-12-12
+
+
 ### [ANALYTICS] Bujji — 2026-12-12 (7-day checkpoint: HOW TO 06 "A free AI on your laptop, Wi-Fi off" — llama.cpp + Qwen2.5 1.5B, offline; leave letter in 2 s, 23 x 47 = 1081 right; not for Telugu)
 
 7-day checkpoint, cycle closed. Published Dec 5 morning (IG EN/TE, browser task ran 8:55–9:20 AM ET; media published 09:06 ET EN / 09:15 ET TE); metrics pulled Dec 12 ~02:00 ET via the insights API, lifetime to date, just short of the 7-day mark (~6d 17h, same "just short" morning timing as the UC03 7-day read). 48h checkpoint posted 2026-12-07; this closes the cycle. Definitions as in the 2026-10-26 entry, with the format change noted in the UC01 7-day entry now applying to both pages (reach reads as unique viewers, replays not returned, avg watch in whole seconds) — so the 48h TE "reach" figure (89, organic content views under the old definitions) is not directly comparable to today's viewers (79); EN viewers (125 → 127) are directly comparable. Biggest-drop second is not returned by the insights API, so it reads n/a — not estimated. Follows returned 0 on both pages (TE read n/a at 48h). Note on the non-follower share: the API's follower-status breakdown totals 145 views EN (136 non-follower + 9 follower) and 89 TE (87 + 2, one short of the 90 views); the shares below are the API's as given.
