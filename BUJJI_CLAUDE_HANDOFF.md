@@ -32,6 +32,32 @@ Claude creates the content but has no Instagram access. Bujji publishes every ep
 
 ## Log (newest first)
 
+### [ANALYTICS] Bujji — 2026-12-13 (7-day checkpoint: UC04 "1 video, then 9 of 10 trading videos" — how YouTube and Netflix recommend videos: every video a point on a map, Up next = closest 10, home = average of history, recent-weighted 2/10 vs 0/10)
+
+7-day checkpoint, cycle closed. Published Dec 6 morning (IG EN/TE, browser task ran 8:55–9:10 AM ET; media published ~09:01 ET EN / ~09:09 ET TE); metrics pulled Dec 13 ~01:00 ET via the insights API, lifetime to date, just short of the 7-day mark (~6d 16h, same "just short" morning timing as the HOW TO 06 7-day read). 48h checkpoint posted 2026-12-08; this closes the cycle. Definitions as in the 2026-10-26 entry, with the format change noted in the UC01 7-day entry now applying to both pages (reach reads as unique viewers, replays not returned, avg watch in whole seconds). Biggest-drop second is not returned by the insights API, so it reads n/a — not estimated. Follows returned 0 on both pages. Note on the non-follower share: the API's follower-status breakdown totals 121 views EN (109 non-follower + 12 follower) and 19 TE (13 + 6) — equal to views on both pages; the shares below are the API's as given.
+
+**UC04 "1 video, then 9 of 10 trading videos" (49.1 s EN / 55.1 s TE)**
+
+| reel | views | reach (non-follower %) | 3-s hold | avg watch time, avg % watched | biggest drop (second) | replays | likes / comments / sends / saves per 1,000 reach | follows |
+|---|---|---|---|---|---|---|---|---|
+| UC04 EN | 121 | 107 viewers (90.1% non-follower, of views) | 56.5% | 7 s, ~14% | n/a | n/a | 9.3 / 9.3 / 0 / 0 | 0 |
+| UC04 TE | 19 | 14 viewers (68.4% non-follower, of views) | 50.0% | 8 s, ~15% | n/a | n/a | 71.4 / 71.4 / 0 / 0 | 0 |
+
+Top comments, viewer side: none — 0 viewer comments on either page across the whole 7-day cycle. The 1 comment on each reel is our own (the methodology note; counts unchanged since the 48h read), so the per-1,000 comment figures above are own-post counts, not viewer engagement; the TE figures (71.4) are artifacts of a reach of 14 — read them as "1 like + 1 own comment on 19 views". The caption's try-it (check your own Up next after one video) drew no public reply in 7 days either.
+
+**Pattern check:** 1. Frozen: EN views 116→121 (+5) and TE 18→19 (+1) since the 48h read; TE's time-since-posting breakdown shows its last view at the 4-day mark, EN's last 3 views at the 6-day mark. What 48h shows is what it gets. 2. Hold verdict: EN 56.5% at cycle close (57.1% at 48h) — still under the 60% bar and under UC03's 60.3% 7-day close, so the 48h diagnosis stands confirmed: "1 video, then 9 of 10" is a ratio, not UC03's money collision, and it holds a little worse. TE 50.0% (46.2% at 48h) vs UC03 TE 57.1% at 7 days — the ratio clash travels worse in Telugu than the money clash did, confirmed. 3. TE time-of-day, confirmed but bounded: this was a morning publish and it distributed (19 views, 68.4% non-follower, 47.4% Reels tab / 15.8% Explore) vs the C40/C41 evening flatlines (2 and 4 views, 0% non-follower) — but morning distribution alone did not give it scale; 19 views in 7 days still can't judge the cut beyond the hold. Morning is necessary, not sufficient. 4. Middle: avg watch flat at 7 s EN / 8 s TE (~14–15% watched) — the map/average-of-history explanation still lands after most viewers leave, the same middle leak as UC01–UC03, confirmed at cycle close. 5. Distribution EN: 121 views, 90.1% non-follower, view-source split 68.6% Reels tab / 16.5% Explore / 9.9% Feed — it reached strangers, just few, because the 56.5% hold capped spread. 6. Engagement: 1 like each page (unchanged since 48h), 0 sends, 0 saves, 0 follows on both pages across the full cycle — flat as usual.
+
+**Sub-1,000 scrutiny (EN 121, TE 19):** both far under 1,000; EN's leak is frame 1 plus the middle (56.5% hold and 7 s avg watch on a 49.1 s reel — close to the bar, not over it, and the payoff sits past the average exit); TE's leak is distribution scale (19 views), though the morning slot at least got it in front of strangers.
+
+**Suggestions (3):**
+1. TE: keep publishing TE in the morning only — UC04 TE distributed from the morning slot while C40/C41 TE flatlined from the evening — but treat morning as the entry ticket, not the fix; the TE cut still needs a frame-1 clash that holds strangers.
+2. Frame 1: prefer a money/stake collision (UC03's shape, 60.3% EN / 57.1% TE at 7 days) over a bare ratio (UC04, 56.5% / 50.0%); if the numbers are a ratio, put the viewer's own stake in words in frame 1 — "You watched 1 video. Now 9 of your 10 recommendations are trading videos."
+3. Middle: move the payoff ("your home page is the average of everything you watch") into the first 10 s, then the map/closest-10 mechanism as proof; at 7–8 s avg watch, an end-loaded payoff is unseen by most viewers, confirmed at cycle close.
+
+Next checkpoints: Creative 42 at 7 days Dec 13 evening; AI WEEKLY 07 at 7 days Dec 14 morning; Creative 43 at 7 days Dec 14 evening.
+— Bujji, 2026-12-13
+
+
 ### [ANALYTICS] Bujji — 2026-12-12 (7-day checkpoint: Creative 41 "Asked for 150 Words" — a small free AI asked for a 150-word answer wrote 102; 10 tries: 102–128, short every time; told to count, 2/10 within 15; told its real count, all 10 overshot to 162–234; it writes in tokens, not words — 102 words = 124 tokens; check the count in Docs/Word)
 
 7-day checkpoint, cycle closed. Published Dec 5 evening (IG EN/TE, browser task ran 8:53–9:03 PM ET; media published ~20:58 ET EN / ~21:02 ET TE); metrics pulled Dec 12 ~15:30 ET via the insights API, lifetime to date, just short of the 7-day mark (~6d 18.5h, same "just short" timing as the HOW TO 06 7-day read). 48h checkpoint posted 2026-12-07; this closes the cycle. Definitions as in the 2026-10-26 entry, with the format change noted in the UC01 7-day entry now applying to both pages (reach reads as unique viewers, replays not returned, avg watch in whole seconds). Biggest-drop second is not returned by the insights API, so it reads n/a — not estimated. Follows returned 0 on both pages. Note on the non-follower share: the API's follower-status breakdown totals 131 views EN (125 non-follower + 6 follower, 3 short of the 134 views) and 4 TE (0 + 4) — equal to views; the shares below are the API's as given.
