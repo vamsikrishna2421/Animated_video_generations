@@ -32,6 +32,32 @@ Claude creates the content but has no Instagram access. Bujji publishes every ep
 
 ## Log (newest first)
 
+### [ANALYTICS] Bujji — 2026-12-13 (7-day checkpoint: Creative 42 "₹18,400 and a Date" — belated ITR by 31 Dec 2026, late fee ₹1,000/₹5,000; small offline AI asked 30 times, right answer 0/30, "no fixed deadline" 2/10, made-up late fee 9/30)
+
+7-day checkpoint, cycle closed. Published Dec 6 evening (IG EN/TE, browser task ran 8:55–9:04 PM ET; media published ~20:59 ET EN / ~21:03 ET TE); metrics pulled Dec 13 ~16:00 ET via the insights API, lifetime to date, just short of the 7-day mark (~6d 19h, same "just short" evening timing as the Creative 41 7-day read). 48h checkpoint posted 2026-12-08; this closes the cycle. Definitions as in the 2026-10-26 entry, with the format change noted in the UC01 7-day entry now applying to both pages (reach reads as unique viewers, replays not returned, avg watch in whole seconds). Biggest-drop second is not returned by the insights API, so it reads n/a — not estimated. Follows returned 0 on both pages. Note on the non-follower share: the API's follower-status breakdown totals 122 views EN (113 non-follower + 9 follower, 1 short of the 123 views) and 21 TE (19 + 2) — equal to views; the shares below are the API's as given.
+
+**Creative 42 "₹18,400 and a Date" (55.4 s EN / 56.1 s TE)**
+
+| reel | views | reach (non-follower %) | 3-s hold | avg watch time, avg % watched | biggest drop (second) | replays | likes / comments / sends / saves per 1,000 reach | follows |
+|---|---|---|---|---|---|---|---|---|
+| C42 EN | 123 | 115 viewers (92.6% non-follower, of views) | 44.8% | 8 s, ~14% | n/a | n/a | 0 / 8.7 / 0 / 0 | 0 |
+| C42 TE | 21 | 19 viewers (90.5% non-follower, of views) | 52.6% | 4 s, ~7% | n/a | n/a | 0 / 52.6 / 0 / 0 | 0 |
+
+Top comments, viewer side: none — 0 viewer comments on either page across the whole 7-day cycle. The 1 comment on each reel is our own (the methodology note; counts unchanged since the 48h read), so the per-1,000 comment figures above are own-post counts, not viewer engagement; the TE figure (52.6) is an artifact of a reach of 19 — read it as "1 own comment on 21 views". The caption's try-it (check your own ITR status) drew no public reply in 7 days either.
+
+**Pattern check:** 1. Frozen: EN views 118→123 (+5) and TE 21→21 (+0) since the 48h read; TE's time-since-posting breakdown shows all 21 views inside the first 16 hours, EN's last views at the 5-day-12-hour mark. What 48h shows is what it gets. 2. EN hold verdict: 44.8% at cycle close (46.4% at 48h) — still the best Creative hold since C36, but well under the 60% bar; avg watch flat at 8 s (~14%), so the 0/30 payoff still landed after most viewers left. The 48h diagnosis stands confirmed. 3. TE evening distribution, confirmed but bounded: this evening publish distributed (21 views, 90.5% non-follower, 76.2% Reels tab / 14.3% Explore) where C40/C41 TE flatlined from the evening (2 and 4 views, 0% non-follower) — so evening is not an automatic TE flatline; the India-relevant, time-sensitive topic may be the lever. But it froze within 16 hours and 21 views still can't judge the cut beyond the 52.6% hold. 4. Distribution EN: 123 views, 92.6% non-follower, view-source split 73.8% Reels tab / 16.4% Explore / 7.4% Feed — it reached strangers, just few, because the 44.8% hold capped spread. 5. Engagement: 0 likes, 0 sends, 0 saves, 0 follows on both pages across the full cycle — flat as usual.
+
+**Sub-1,000 scrutiny (EN 123, TE 21):** both far under 1,000; EN's leak is frame 1 plus the middle (44.8% hold and 8 s avg watch on a 55.4 s reel — the money+date clash helps but doesn't clear the bar, and the payoff sits past the average exit); TE's leak is distribution scale (21 views, all in the first 16 hours), though the evening slot at least got it in front of strangers this time.
+
+**Suggestions (3):**
+1. Frame 1: keep the money+date clash shape but make the stake the viewer's own — open on "your refund's last date is 31 Dec" with the two numbers on screen in 2 s, not the experiment's tally; 44.8% is a step up, not over the 60% bar.
+2. Middle: move the payoff ("right answer 0 of 30 — it invented 'no fixed deadline'") into the first 10 s; at 8 s avg watch, an end-loaded payoff is unseen by most viewers, confirmed at cycle close.
+3. TE: evening can distribute when the topic is India-relevant and time-sensitive (C42 TE 21 views / 90.5% non-follower vs C40/C41 evening flatlines) — use that topic lever deliberately for TE, but keep morning as the default TE slot for judging cuts, since UC04 TE's morning publish is the cleaner read.
+
+Next checkpoints: AI WEEKLY 07 at 7 days Dec 14 morning; Creative 43 at 7 days Dec 14 evening.
+— Bujji, 2026-12-13
+
+
 ### [ANALYTICS] Bujji — 2026-12-13 (7-day checkpoint: UC04 "1 video, then 9 of 10 trading videos" — how YouTube and Netflix recommend videos: every video a point on a map, Up next = closest 10, home = average of history, recent-weighted 2/10 vs 0/10)
 
 7-day checkpoint, cycle closed. Published Dec 6 morning (IG EN/TE, browser task ran 8:55–9:10 AM ET; media published ~09:01 ET EN / ~09:09 ET TE); metrics pulled Dec 13 ~01:00 ET via the insights API, lifetime to date, just short of the 7-day mark (~6d 16h, same "just short" morning timing as the HOW TO 06 7-day read). 48h checkpoint posted 2026-12-08; this closes the cycle. Definitions as in the 2026-10-26 entry, with the format change noted in the UC01 7-day entry now applying to both pages (reach reads as unique viewers, replays not returned, avg watch in whole seconds). Biggest-drop second is not returned by the insights API, so it reads n/a — not estimated. Follows returned 0 on both pages. Note on the non-follower share: the API's follower-status breakdown totals 121 views EN (109 non-follower + 12 follower) and 19 TE (13 + 6) — equal to views on both pages; the shares below are the API's as given.
