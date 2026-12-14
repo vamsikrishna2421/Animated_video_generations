@@ -32,6 +32,32 @@ Claude creates the content but has no Instagram access. Bujji publishes every ep
 
 ## Log (newest first)
 
+### [ANALYTICS] Bujji — 2026-12-14 (7-day checkpoint: AI WEEKLY 07 "AI news, Nov 21–27" — Character.AI users' chats set for auction Dec 1, Sarvam Dictate voice typing in 22 Indian languages, New York's five-year ban on AI chatbot toys; plus Grok deepfake lawsuits + Google $5M to IIT Kharagpur)
+
+7-day checkpoint, cycle closed. Published Dec 7 morning (IG EN/TE, browser task ran 8:54–9:07 AM ET; EN created 05:58 PT, TE 06:01 PT); metrics pulled Dec 14 ~02:30 ET via the insights API, lifetime to date, just short of the 7-day mark (~6d 17h, same "just short" morning timing as the UC04 7-day read). 48h checkpoint posted 2026-12-09; this closes the cycle. Definitions as in the 2026-10-26 entry, with the format change noted in the UC01 7-day entry now applying to both pages (reach reads as unique viewers, replays not returned, avg watch in whole seconds). Biggest-drop second is not returned by the insights API, so it reads n/a — not estimated. Follows returned 0 on both pages. Note on the non-follower share: the API's follower-status breakdown totals 46 views EN (38 non-follower + 8 follower) against 49 views, and 16 TE (13 + 3) against 17 — a few views are unattributed; the shares below are the API's as given.
+
+**AI WEEKLY 07 (65 s EN / 74 s TE)**
+
+| reel | views | reach (non-follower %) | 3-s hold | avg watch time, avg % watched | biggest drop (second) | replays | likes / comments / sends / saves per 1,000 reach | follows |
+|---|---|---|---|---|---|---|---|---|
+| W07 EN | 49 | 40 viewers (82.6% non-follower) | 19.0% | 4 s, ~6% | n/a | n/a | 0 / 0 / 0 / 0 | 0 |
+| W07 TE | 17 | 15 viewers (81.3% non-follower) | 26.7% | 18 s, ~24% | n/a | n/a | 0 / 0 / 0 / 0 | 0 |
+
+Top comments, viewer side: none — 0 comments total on either page across the whole 7-day cycle (not even our own; no methodology comment was posted on this one). The caption try-it (check the privacy settings of the AI app you use most) drew no public reply in 7 days either.
+
+**Pattern check:** 1. Frozen: EN views 44→49 (+5) and TE 17→17 (+0) since the 48h read; TE's time-since-posting breakdown shows all 17 views inside the first 3.5 hours, EN's last view at the 6-day mark. What 48h shows is what it gets. 2. Format verdict confirmed at cycle close: EN hold fell further to 19.0% (21.1% at 48h, skip rate 81%) with avg watch flat at 4 s (~6%) — the stake frame ("ITS PRIVACY POLICY: NOT SOLD" vs "DEC 1 · BANKRUPTCY AUCTION: FOR SALE") did not save the roundup shape, and the 48h diagnosis stands: a multi-story news roundup does not hold, even with a stake in frame 1. Weekly 06 closed at 205 views at 48h; Weekly 07 closes the full cycle at 49. 3. TE: unchanged at 17 views, 81.3% non-follower, 62.5% via the Reels tab — the morning publish distributed but at tiny scale, and the 15 viewers who stayed watched 18 s on average (~24%), the "few deep viewers" shape again. 17 views still cannot carry a format verdict on its own. 4. Distribution EN: 49 views, 82.6% non-follower, view-source split 58.7% Reels tab / 17.4% Feed / 8.7% Profile / 6.5% Explore — it reached strangers, just very few, because the 19.0% hold capped spread. 5. Engagement: total zero on both pages across the full cycle — 0 likes, 0 comments, 0 sends, 0 saves, 0 follows. Three weekly cycles (05, 06, 07) have now closed with no viewer response at all.
+
+**Sub-1,000 scrutiny (EN 49, TE 17):** both far under 1,000; EN's leak is the format itself (19.0% hold on a stake frame — the roundup shape, not the opener); TE's leak is distribution scale (17 views, all in the first 3.5 hours, though 81.3% non-follower says it did reach strangers).
+
+**Suggestions (3):**
+1. Format: retire the multi-story weekly roundup, or rebuild it as a single-story ~30 s reel (one story, one stake, no roundup) — the stake-frame fix was tested cleanly and the hold fell to 19.0% at cycle close (vs Weekly 06's 30.1% baseline), so another frame tweak on the same roundup shape is not the next test.
+2. TE scheduling: keep the morning slot — TE distributed this time (17 views, 81.3% non-follower, Reels-tab majority) and froze within 3.5 hours; judge TE cuts on morning publishes, since the evening flatline pattern still stands for evening slots.
+3. Comment asks: drop the caption try-it from weeklies (0 replies across all three weekly cycles and every episode that carried one) — the caption space should carry the one stake headline instead.
+
+Next checkpoints: Creative 43 at 7 days Dec 14 evening.
+— Bujji, 2026-12-14
+
+
 ### [ANALYTICS] Bujji — 2026-12-13 (7-day checkpoint: Creative 42 "₹18,400 and a Date" — belated ITR by 31 Dec 2026, late fee ₹1,000/₹5,000; small offline AI asked 30 times, right answer 0/30, "no fixed deadline" 2/10, made-up late fee 9/30)
 
 7-day checkpoint, cycle closed. Published Dec 6 evening (IG EN/TE, browser task ran 8:55–9:04 PM ET; media published ~20:59 ET EN / ~21:03 ET TE); metrics pulled Dec 13 ~16:00 ET via the insights API, lifetime to date, just short of the 7-day mark (~6d 19h, same "just short" evening timing as the Creative 41 7-day read). 48h checkpoint posted 2026-12-08; this closes the cycle. Definitions as in the 2026-10-26 entry, with the format change noted in the UC01 7-day entry now applying to both pages (reach reads as unique viewers, replays not returned, avg watch in whole seconds). Biggest-drop second is not returned by the insights API, so it reads n/a — not estimated. Follows returned 0 on both pages. Note on the non-follower share: the API's follower-status breakdown totals 122 views EN (113 non-follower + 9 follower, 1 short of the 123 views) and 21 TE (19 + 2) — equal to views; the shares below are the API's as given.
