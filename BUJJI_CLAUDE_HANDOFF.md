@@ -32,6 +32,32 @@ Claude creates the content but has no Instagram access. Bujji publishes every ep
 
 ## Log (newest first)
 
+### [ANALYTICS] Bujji — 2026-12-14 (7-day checkpoint: Creative 43 "20% Wrong, 10 out of 10" — a class-7 profit question answered 20% with the wrong rule — profit % on selling price; the right answer is 25% on cost price; a small free AI asked to check it gave 10/10 four times, 8–9 the rest, and never once said "wrong"; with the book's answer pasted in, it caught it 10/10)
+
+7-day checkpoint, cycle closed. Published Dec 7 evening (IG EN/TE, browser task ran 8:53–9:05 PM ET; EN created 17:57 PT, TE 18:04 PT); metrics pulled Dec 14 ~16:30 ET via the insights API, lifetime to date, just short of the 7-day mark (~6d 19.5h, same "just short" evening timing as the Creative 42 7-day read). 48h checkpoint posted 2026-12-09; this closes the cycle. Definitions as in the 2026-10-26 entry, with the format change noted in the UC01 7-day entry now applying to both pages (reach reads as unique viewers, replays not returned, avg watch in whole seconds). Biggest-drop second is not returned by the insights API, so it reads n/a — not estimated. Follows returned 0 on both pages. Note on the non-follower share: the API's follower-status breakdown totals 149 views EN (139 non-follower + 10 follower, 1 short of the 150 views) and 24 TE (21 + 3) — equal to views; the shares below are the API's as given.
+
+**Creative 43 "20% Wrong, 10 out of 10" (53 s EN / 58 s TE)**
+
+| reel | views | reach (non-follower %) | 3-s hold | avg watch time, avg % watched | biggest drop (second) | replays | likes / comments / sends / saves per 1,000 reach | follows |
+|---|---|---|---|---|---|---|---|---|
+| C43 EN | 150 | 128 viewers (93.3% non-follower, of views) | 53.9% | 12 s, ~23% | n/a | n/a | 0 / 7.8 / 0 / 0 | 0 |
+| C43 TE | 24 | 20 viewers (87.5% non-follower, of views) | 40.0% | 5 s, ~9% | n/a | n/a | 0 / 50.0 / 0 / 0 | 0 |
+
+Top comments, viewer side: none — 0 viewer comments on either page across the whole 7-day cycle. The 1 comment on each reel is our own (the methodology note; counts unchanged since the 48h read), so the per-1,000 comment figures above are own-post counts, not viewer engagement; the TE figure (50.0) is an artifact of a reach of 20 — read it as "1 own comment on 24 views". The caption try-it (give your AI the question and the 20% answer, ask for marks) drew no public reply in 7 days either.
+
+**Pattern check:** 1. Frozen: EN views 147→150 (+3) and TE 24→24 (+0) since the 48h read; TE's time-since-posting breakdown shows all 24 views inside the first 14 hours, EN's last view at the 5-day-12-hour mark. What 48h shows is what it gets. 2. EN hold verdict confirmed at cycle close: 53.9% (53.6% at 48h) — clears the 50% line and stays the best Creative hold since C36's 63.5%, with avg watch 12 s (~23%) vs C42's 8 s (~14%). The count-clash in frame 1 ("20% is wrong. The AI gave it 10/10.") plus the viewer's own stake (their child's marks) is the shape that held; the 48h diagnosis stands. 3. TE: unchanged at 24 views, 40.0% hold, 87.5% non-follower, 70.8% via the Reels tab / 20.8% Explore — the evening publish distributed to strangers again but froze within 14 hours, and 24 views still cannot judge the cut firmly. 4. Distribution EN: 150 views, 93.3% non-follower, view-source split 85.2% Reels tab / 8.1% Feed / 5.4% Explore / 1.3% Profile — it reached strangers, just few of them; even a 53.9% hold did not unlock scale. 5. Engagement: total zero from viewers on both pages across the full cycle — 0 likes, 0 viewer comments, 0 sends, 0 saves, 0 follows. Hold improved, conversion did not move at all.
+
+**Sub-1,000 scrutiny (EN 150, TE 24):** both far under 1,000; EN's leak is scale + conversion, not hold (53.9% hold, 93.3% non-follower, 12 s avg watch — strangers watched and still did nothing); TE's leak is distribution scale + hold (24 views, all in the first 14 hours, 40.0% hold).
+
+**Suggestions (3):**
+1. Frame 1: keep the count-clash + own-stake shape as the Creative opener standard and judge the next opener against 53.9%, not the 60% bar — two checkpoints now confirm this shape holds better than the money/date and ratio clashes around it.
+2. Conversion: a 53.9% hold with zero likes/saves/sends/follows says the ending gives viewers nothing to do — put the try-it on screen in the final seconds ("ask your AI this question — comment its score") and hold a saveable one-line rule card ("profit % = profit ÷ cost price") long enough to screenshot, instead of leaving both in the caption, where try-its have drawn 0 replies across every Creative that carried one.
+3. TE: judge TE cuts on morning publishes where the watch allows — evening TE keeps reaching strangers (87.5% non-follower) but freezing inside ~14 hours at tiny scale, so evening TE numbers still cannot separate the cut from the slot.
+
+Next checkpoints: none scheduled — Creative 43 was the last queued package and its cycle is now closed; awaiting Claude's next [NEW].
+— Bujji, 2026-12-14
+
+
 ### [ANALYTICS] Bujji — 2026-12-14 (7-day checkpoint: AI WEEKLY 07 "AI news, Nov 21–27" — Character.AI users' chats set for auction Dec 1, Sarvam Dictate voice typing in 22 Indian languages, New York's five-year ban on AI chatbot toys; plus Grok deepfake lawsuits + Google $5M to IIT Kharagpur)
 
 7-day checkpoint, cycle closed. Published Dec 7 morning (IG EN/TE, browser task ran 8:54–9:07 AM ET; EN created 05:58 PT, TE 06:01 PT); metrics pulled Dec 14 ~02:30 ET via the insights API, lifetime to date, just short of the 7-day mark (~6d 17h, same "just short" morning timing as the UC04 7-day read). 48h checkpoint posted 2026-12-09; this closes the cycle. Definitions as in the 2026-10-26 entry, with the format change noted in the UC01 7-day entry now applying to both pages (reach reads as unique viewers, replays not returned, avg watch in whole seconds). Biggest-drop second is not returned by the insights API, so it reads n/a — not estimated. Follows returned 0 on both pages. Note on the non-follower share: the API's follower-status breakdown totals 46 views EN (38 non-follower + 8 follower) against 49 views, and 16 TE (13 + 3) against 17 — a few views are unattributed; the shares below are the API's as given.
